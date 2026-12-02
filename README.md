@@ -13,8 +13,10 @@ dates and milestones in `docs/ROADMAP.md`.
 
 > **Status (3 December 2026).** `data/dataset/v4_build22/` is the **complete data set**: every IPO and every column
 > we collected (232 IPOs, 125 columns). **Version 5** (`data/dataset/v5/`) selects from it the columns used in this
-> project, i.e. in the progress report and the IISEC 2027 paper. The selection is made without looking at the target
-> and is recorded with its reasons in `data/manual/v5_feature_selection.csv`; the models are trained on v5. One IPO
+> project, i.e. in the progress report and the IISEC 2027 paper: 232 IPOs, 95 columns, of which 8 offer-and-company
+> inputs (t0), 3 demand inputs (t1) and 8 recent-market variables at each decision time. The selection is made without
+> looking at the target and is recorded with its reasons in `data/manual/v5_feature_selection.csv` (summary in
+> `docs/DEVIATIONS.md`, section C); the models are trained on v5. One IPO
 > that the universe step had missed (HATSN, first trading day 2023-09-22) will be added in a later build. Results will
 > be added here.
 

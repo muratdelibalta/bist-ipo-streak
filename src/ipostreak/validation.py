@@ -31,29 +31,22 @@ K = 5
 BOUNDS_CLASSES = (0, 3, 6, 9)
 FIRST_ORIGIN = "2023-01-01"
 
-# ---- the features of each block (v5 column selection; one place to change it)
-O_COLS = ["o_price", "o_offer_size_tl", "o_free_float_pct", "o_share_existing_pct", "o_has_additional_sale",
-          "o_valuation_discount_pct", "o_price_stabilisation", "o_proceeds_invest_pct", "o_proceeds_debt_pct",
-          "o_proceeds_wc_pct", "o_lead_ipos_365d"]
-C_COLS = ["c_firm_age_years", "c_mcap_tl", "c_profit_margin_pct", "c_revenue_growth_pct", "c_roe_pct",
-          "c_equity_to_assets_pct", "c_pe", "c_ev_ebitda", "c_pb", "c_netdebt_ebitda", "c_peg"]
-D_COLS = ["d_participants", "d_participants_retail", "d_demand_multiple", "d_demand_multiple_retail",
-          "d_demand_multiple_inst", "d_alloc_retail_pct", "d_pe_post", "d_pb_post"]
+# ---- the features of each block: the v5 column selection (data/manual/v5_feature_selection.csv, decision "keep").
+# The plan's blocks C (company) and O (offer) always enter together, so v5 reports them as one block O (offer and
+# company, known at t0); the column names keep their v4 prefixes.
+O_COLS = ["o_price", "o_free_float_pct", "o_share_existing_pct", "o_has_additional_sale", "o_valuation_discount_pct",
+          "o_price_stabilisation", "c_firm_age_years", "c_mcap_tl"]
+D_COLS = ["d_participants", "d_demand_multiple", "d_alloc_retail_pct"]
 R_COLS = ["r_n_ipos_90d", "r_n_ipos_30d", "r_last10_mean_obs_streak", "r_n_running_streaks", "r_days_since_last_ipo",
-          "r_mkt_ret_20d", "r_mkt_vol_20d", "r_n_scheduled_offerings", "r_regime_equal_alloc"]
+          "r_mkt_ret_20d", "r_mkt_vol_20d", "r_n_scheduled_offerings"]
 # heavy-tailed positive amounts and counts enter as log(1 + x) (sign kept); fixed before any model was run
-LOG_COLS = {"o_price", "o_offer_size_tl", "o_lead_ipos_365d", "c_firm_age_years", "c_mcap_tl", "c_pe", "c_pb",
-            "c_ev_ebitda", "c_peg", "d_participants", "d_participants_retail", "d_demand_multiple",
-            "d_demand_multiple_retail", "d_demand_multiple_inst", "d_pe_post", "d_pb_post"}
-# the data set's plausibility bounds (dataset_v4/s5_assemble.BOUNDS); outside -> missing in the model
-DATA_BOUNDS = {"c_peg": (0.0005, 100), "c_pe": (0.2, 1000), "c_pb": (0.02, 500), "c_ev_ebitda": (0.2, 1000),
-               "d_pe_post": (0.2, 1000), "d_pb_post": (0.02, 500), "c_netdebt_ebitda": (-100, 200),
-               "c_profit_margin_pct": (-1000, 1000), "c_revenue_growth_pct": (-100, 5000), "c_roe_pct": (-1000, 2000),
-               "c_equity_to_assets_pct": (-200, 100.5), "o_free_float_pct": (1, 100), "o_share_existing_pct": (0, 100),
-               "o_valuation_discount_pct": (0, 60), "d_alloc_retail_pct": (0, 100), "d_demand_multiple": (0.01, 2000)}
+LOG_COLS = {"o_price", "c_firm_age_years", "c_mcap_tl", "d_participants", "d_demand_multiple"}
+# the data set's plausibility bounds (dataset_v4/s5_assemble.BOUNDS) of the columns used; outside -> missing in the model
+DATA_BOUNDS = {"o_free_float_pct": (1, 100), "o_share_existing_pct": (0, 100), "o_valuation_discount_pct": (0, 60),
+               "d_alloc_retail_pct": (0, 100), "d_demand_multiple": (0.01, 2000)}
 
-LADDER = {  # information set -> (decision time, blocks)
-    "t0: C+O": ("t0", "CO"), "t0: C+O+R": ("t0", "COR"), "t1: C+O+D": ("t1", "COD"), "t1: C+O+D+R": ("t1", "CODR")}
+LADDER = {  # information set -> (decision time, blocks); the plan's C+O is block O here
+    "t0: O": ("t0", "O"), "t0: O+R": ("t0", "OR"), "t1: O+D": ("t1", "OD"), "t1: O+D+R": ("t1", "ODR")}
 FAMILIES = ["ordinal_logit", "threshold_logit", "stacked_gbm", "hazard_logit", "hurdle_nb", "random_forest"]
 EXTRA = ["mlp"]                                  # course coverage, not in ENS
 REFERENCES = {"most frequent class": "rule_mode", "climatology": "rule_all", "last-10 rule": "rule_recent",
@@ -82,15 +75,18 @@ def prepare(df: pd.DataFrame, panel_path=None) -> pd.DataFrame:
 def block_columns(blocks: str, when: str, columns) -> list[str]:
     cols = []
     for b in blocks:
-        if b == "C":
-            cols += C_COLS
-        elif b == "O":
+        if b == "O":
             cols += O_COLS
         elif b == "D":
             cols += D_COLS
         elif b == "R":
             cols += [f"{r}_{when}" for r in R_COLS]
-    return [c for c in cols if c in columns]
+        else:
+            raise ValueError(f"unknown block {b!r}")
+    missing = [c for c in cols if c not in set(columns)]
+    if missing:
+        raise KeyError(f"the data set lacks the feature columns {missing}")
+    return cols
 
 
 def model_matrix(df: pd.DataFrame, cols: list[str]) -> pd.DataFrame:
@@ -214,7 +210,7 @@ def paired(per: pd.DataFrame, a: tuple[str, str], b: tuple[str, str], n_boot: in
 
 def tests(per: pd.DataFrame) -> pd.DataFrame:
     """H1 and H2 (primary), H3 (secondary, Holm within the group)."""
-    T1, T0 = "t1: C+O+D+R", "t0: C+O+R"
+    T1, T0 = "t1: O+D+R", "t0: O+R"
     rows = [{"hypothesis": "H1", **paired(per, (T1, "ENS"), (T0, "ENS"))},
             {"hypothesis": "H2", **paired(per, (T1, "ENS"), (T1, "point-in-time recency rule"))}]
     h3 = [{"hypothesis": "H3", **paired(per, (T1, "ENS"), (T1, "demand logit"))}]
@@ -223,8 +219,8 @@ def tests(per: pd.DataFrame) -> pd.DataFrame:
             if ref == "most frequent class":
                 continue
             h3.append({"hypothesis": "H3", **paired(per, (T1, fam), (T1, ref))})
-    h3.append({"hypothesis": "H3", **paired(per, (T0, "ENS"), ("t0: C+O", "ENS"))})
-    h3.append({"hypothesis": "H3", **paired(per, (T1, "ENS"), ("t1: C+O+D", "ENS"))})
+    h3.append({"hypothesis": "H3", **paired(per, (T0, "ENS"), ("t0: O", "ENS"))})
+    h3.append({"hypothesis": "H3", **paired(per, (T1, "ENS"), ("t1: O+D", "ENS"))})
     adj = ev.holm({i: r["p_boot"] for i, r in enumerate(h3)})
     for i, r in enumerate(h3):
         r["p_holm"] = adj[i]

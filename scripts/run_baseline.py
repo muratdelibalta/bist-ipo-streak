@@ -2,7 +2,7 @@
 
     uv run python scripts/run_baseline.py [--data data/dataset/v5/dataset_v5.csv] [--out results/baseline]
 
-Runs every forecast of the plan on the information ladder (t0: C+O, t0: C+O+R, t1: C+O+D, t1: C+O+D+R), then the
+Runs every forecast of the plan on the information ladder (t0: O, t0: O+R, t1: O+D, t1: O+D+R; O is the plan's C+O), then the
 plan's leakage control (the same pipeline with the targets permuted across IPOs, seed 0), prints every table and writes
 per_ipo.csv, summary.csv, tests.csv, folds.csv and the same three files for the permuted run.
 The notebook notebooks/baseline_validation.ipynb runs the same functions.

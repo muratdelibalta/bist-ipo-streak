@@ -1,0 +1,79 @@
+column,block_v4,block_v5,decision,reason
+o_price,O,O,keep,offer price (range midpoint at t0 for the 4 price-range offers)
+o_offer_size_tl,O,,drop,"author's decision, 3 Dec 2026 (made without the target): follows from c_mcap_tl, o_free_float_pct and o_share_existing_pct (identity holds for 232/232); Spearman +0.97 with c_mcap_tl"
+o_free_float_pct,O,O,keep,"author's decision, 3 Dec 2026 (made without the target)"
+o_share_existing_pct,O,O,keep,"author's decision, 3 Dec 2026 (made without the target)"
+o_has_additional_sale,O,O,keep,all 232 values rest on one reading (status B); second reading still open
+o_valuation_discount_pct,O,O,keep,"author's decision, 3 Dec 2026 (made without the target)"
+o_price_stabilisation,O,O,keep,"author's decision, 3 Dec 2026 (made without the target)"
+o_proceeds_invest_pct,O,,drop,"author's decision, 3 Dec 2026 (made without the target): use-of-proceeds shares not used; the three shares are range midpoints and sum to 100 for 149 of 215 IPOs"
+o_proceeds_debt_pct,O,,drop,"author's decision, 3 Dec 2026 (made without the target): use-of-proceeds shares not used"
+o_proceeds_wc_pct,O,,drop,"author's decision, 3 Dec 2026 (made without the target): use-of-proceeds shares not used"
+o_lead_ipos_365d,O,,drop,"author's decision, 3 Dec 2026 (made without the target): the 365-day window is cut short for the 52 IPOs of 2021 (the sample starts in January 2021)"
+c_firm_age_years,C,O,keep,company block reduced to firm age and market value; C and O merged into block O
+c_mcap_tl,C,O,keep,company block reduced to firm age and market value; C and O merged into block O
+c_profit_margin_pct,C,,drop,"author's decision, 3 Dec 2026 (made without the target): company block reduced to firm age and market value"
+c_revenue_growth_pct,C,,drop,"author's decision, 3 Dec 2026 (made without the target): company block reduced to firm age and market value"
+c_roe_pct,C,,drop,"author's decision, 3 Dec 2026 (made without the target): company block reduced to firm age and market value"
+c_equity_to_assets_pct,C,,drop,"author's decision, 3 Dec 2026 (made without the target): company block reduced to firm age and market value"
+c_pe,C,,drop,"author's decision, 3 Dec 2026 (made without the target): equals c_pb / (c_roe_pct / 100) for 216/216 IPOs; undefined for loss makers"
+c_ev_ebitda,C,,drop,"author's decision, 3 Dec 2026 (made without the target): 23 % empty (41 cells not yet read); net debt of 27 IPOs not checked"
+c_pb,C,,drop,"author's decision, 3 Dec 2026 (made without the target): company block reduced to firm age and market value"
+c_netdebt_ebitda,C,,drop,"author's decision, 3 Dec 2026 (made without the target): 23 % empty (40 cells not yet read); net debt of 27 IPOs not checked"
+c_peg,C,,drop,"author's decision, 3 Dec 2026 (made without the target): 31 % empty (64 structural); derived from c_pe"
+d_participants,D,D,keep,"author's decision, 3 Dec 2026 (made without the target)"
+d_participants_retail,D,,drop,"author's decision, 3 Dec 2026 (made without the target): Spearman +1.00 with d_participants (median retail/total 0.9994)"
+d_demand_multiple,D,D,keep,about half the values rest on one reading
+d_demand_multiple_retail,D,,drop,"author's decision, 3 Dec 2026 (made without the target): 68 structural gaps (sale on the exchange); Spearman +0.90 with d_demand_multiple"
+d_demand_multiple_inst,D,,drop,"author's decision, 3 Dec 2026 (made without the target): 68 structural gaps (sale on the exchange); Spearman +0.80 with d_demand_multiple"
+d_alloc_retail_pct,D,D,keep,"author's decision, 3 Dec 2026 (made without the target)"
+d_pe_post,D,,drop,"author's decision, 3 Dec 2026 (made without the target): copy of c_pe at t1 (Spearman +0.99)"
+d_pb_post,D,,drop,"author's decision, 3 Dec 2026 (made without the target): copy of c_pb at t1 (Spearman +0.95)"
+r_n_ipos_90d_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_n_ipos_30d_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_last5_mean_obs_streak_t0,R,,drop,R block reduced to nine variables: Spearman +0.85 with r_last10_mean_obs_streak
+r_last10_mean_obs_streak_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_last10_share_obs_ge5_t0,R,,drop,R block reduced to nine variables: Spearman +0.94 with r_last10_mean_obs_streak
+r_last10_share_zero_t0,R,,drop,R block reduced to nine variables: Spearman +0.996 with r_pit_share_c0
+r_last10_share_running_t0,R,,drop,R block reduced to nine variables: Spearman +0.98 with r_n_running_streaks
+r_n_running_streaks_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_days_since_last_ipo_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_pit_share_c0_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c1_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c2_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c3_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c4_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c0_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c1_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c2_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c3_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c4_t0,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_mkt_ret_20d_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_mkt_ret_60d_t0,R,,drop,R block reduced to nine variables: contains the 20-day window of r_mkt_ret_20d
+r_mkt_vol_20d_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_n_scheduled_offerings_t0,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_regime_equal_alloc_t0,R,,drop,"author's decision, 3 Dec 2026 (made without the target): R block reduced to eight variables; the marker (1 from 30 March 2023) is 1 for every test IPO in the windows where it varies in training, so it cannot rank test IPOs; the plan's before/after split uses the date"
+r_n_ipos_90d_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_n_ipos_30d_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_last5_mean_obs_streak_t1,R,,drop,R block reduced to nine variables: Spearman +0.85 with r_last10_mean_obs_streak
+r_last10_mean_obs_streak_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_last10_share_obs_ge5_t1,R,,drop,R block reduced to nine variables: Spearman +0.94 with r_last10_mean_obs_streak
+r_last10_share_zero_t1,R,,drop,R block reduced to nine variables: Spearman +0.996 with r_pit_share_c0
+r_last10_share_running_t1,R,,drop,R block reduced to nine variables: Spearman +0.98 with r_n_running_streaks
+r_n_running_streaks_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_days_since_last_ipo_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_pit_share_c0_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c1_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c2_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c3_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pit_share_c4_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c0_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c1_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c2_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c3_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_pitall_share_c4_t1,R,,reference,"not a model input: class shares used by the reference forecasts (point-in-time recency rule, climatology)"
+r_mkt_ret_20d_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_mkt_ret_60d_t1,R,,drop,R block reduced to nine variables: contains the 20-day window of r_mkt_ret_20d
+r_mkt_vol_20d_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_n_scheduled_offerings_t1,R,R,keep,the R variables chosen by the author (2 Dec 2026; r_regime_equal_alloc dropped 3 Dec)
+r_regime_equal_alloc_t1,R,,drop,"author's decision, 3 Dec 2026 (made without the target): R block reduced to eight variables; the marker (1 from 30 March 2023) is 1 for every test IPO in the windows where it varies in training, so it cannot rank test IPOs; the plan's before/after split uses the date"
