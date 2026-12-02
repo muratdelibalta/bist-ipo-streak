@@ -11,13 +11,17 @@ repository holds the data set, the code that builds it from public documents, an
 Target venues: **IEEE IISEC 2027** (conference paper), then an extended version for **Borsa Istanbul Review**;
 dates and milestones in `docs/ROADMAP.md`.
 
-> **Status (3 December 2026).** The data set in `data/dataset/v4_build22/` is the current version (232 IPOs).
-> Version 5 will add one IPO that the universe step had missed (HATSN, first trading day 2023-09-22) and the final
-> column selection; the models are trained on v5. Results will be added here.
+> **Status (3 December 2026).** `data/dataset/v4_build22/` is the **complete data set**: every IPO and every column
+> we collected (232 IPOs, 125 columns). **Version 5** (`data/dataset/v5/`) selects from it the columns used in this
+> project, i.e. in the progress report and the IISEC 2027 paper. The selection is made without looking at the target
+> and is recorded with its reasons in `data/manual/v5_feature_selection.csv`; the models are trained on v5. One IPO
+> that the universe step had missed (HATSN, first trading day 2023-09-22) will be added in a later build. Results will
+> be added here.
 
 ## The data set
 
-`data/dataset/v4_build22/dataset_v4.csv` — one row per IPO, 120 columns, raw units (sha256 in `dataset_v4.sha256`).
+`data/dataset/v4_build22/dataset_v4.csv` — one row per IPO, 125 columns, raw units (sha256 in `dataset_v4.sha256`).
+A descriptive analysis of it (no model) is in `notebooks/veri_seti_analizi_build22.ipynb`.
 
 | block | columns | known at | content |
 |---|---|---|---|
@@ -25,7 +29,7 @@ dates and milestones in `docs/ROADMAP.md`.
 | O | `o_*` (11) | t0 | offer terms: price, size, free float, existing shares sold, discount, price stabilisation, use of proceeds, lead manager's IPO count |
 | C | `c_*` (11) | t0 | company and valuation: firm age, margin, growth, ROE, equity/assets, P/E, EV/EBITDA, P/B, net debt/EBITDA, PEG |
 | D | `d_*` (8) | t1 | demand and allocation: participants, demand multiples, retail share, post-offer P/E and P/B |
-| R | `r_*_t0`, `r_*_t1` (2 × 27) | t0 / t1 | the recent IPO market and the stock market as known at each decision time |
+| R | `r_*_t0`, `r_*_t1` (2 × 24) | t0 / t1 | the recent IPO market and the stock market as known at each decision time |
 | raw inputs | `x_*` | – | numerators, denominators, periods and sources of the ratios (not model features) |
 
 Files next to it:
@@ -51,6 +55,7 @@ Every value entered by hand is in `data/manual/` with its document, page and the
 | `src/ipostreak/` | library of the frozen pipeline: exchange bulletins, KAP index, universe, labels, R block, models, evaluation |
 | `scripts/01–08` | frozen pipeline: bulletins, KAP index, share-day panel, universe, KAP downloads, labels (see `docs/DATA.md`) |
 | `tools/` | page reading list, OCR reproducibility test, the helpers used to check and enter values by hand |
+| `notebooks/` | `veri_seti_analizi_build22.ipynb`: descriptive analysis of the complete data set v4 (Turkish; no model). `baseline_validation.ipynb`: baseline results under the leakage-free validation, on v5 (same functions as `scripts/run_baseline.py`) |
 | `report_src/` | HTML report of the data set |
 | `data/manual/` | every hand-made input, with document and page |
 | `data/v4/` | frozen inputs of the build: `page_readings.csv` (which page was read how), KAP search hits, prospectus file list |
@@ -65,6 +70,9 @@ Every value entered by hand is in `data/manual/` with its document, page and the
 | `docs/references/` | the references of each stage with DOIs (the PDFs are not redistributed) |
 | `docs/proposal/` | the course proposal |
 | `tests/` | unit tests (`uv run pytest -q`) |
+
+The notebooks need the `notebooks` dependency group (`uv sync --group notebooks`); to run one from the command line:
+`uv run --group notebooks jupyter nbconvert --to notebook --execute --inplace notebooks/<name>.ipynb`.
 
 ## Reproducing the data set
 

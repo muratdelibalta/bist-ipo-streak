@@ -30,6 +30,10 @@ dev = [
     "pytest>=8.3",
     "ruff>=0.6",
 ]
+notebooks = [
+    "ipykernel>=7.4.0",
+    "nbconvert>=7.17.2",
+]
 
 [build-system]
 requires = ["hatchling"]
