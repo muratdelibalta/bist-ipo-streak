@@ -1,0 +1,95 @@
+{
+ "code": "GRTRK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1138540,
+   "publishDate": "14.04.2023 16:59:01",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Graınturk Tarım A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1138540_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d86d233be01878002957e7724",
+     "bytes": 156506
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1138538,
+   "publishDate": "14.04.2023 16:58:45",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Graınturk Tarım A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1138538_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d86d233be01877edd372053e0",
+     "bytes": 4887412
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1138524,
+   "publishDate": "14.04.2023 16:55:44",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Graınturk Tarım A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1138524_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328d86d233be01878009235478b5",
+     "bytes": 4983642
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1138750,
+   "publishDate": "14.04.2023 18:10:45",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1140439,
+   "publishDate": "24.04.2023 11:56:04",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "GRTRK Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1140439_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d86d233bd0187b271be4e5a39",
+     "bytes": 210405
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1140439_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d86d233bd0187b271be9f5a3a",
+     "bytes": 286601
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

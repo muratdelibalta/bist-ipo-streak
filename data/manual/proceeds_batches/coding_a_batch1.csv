@@ -1,0 +1,49 @@
+code,invest_pct,debt_pct,wc_pct,other_pct,page,note
+AGROT,55,,45,,46,range; 28.2 table: Antalya glass greenhouse rebuild 40-50 (45) + revision of systems in all greenhouses 5-15 (10) = invest; 'isletme sermayesinin guclendirilmesi 40-50' wc 45
+AHGAZ,100,,,,34,range; 28.2 (text continues p35): '%80-90' acquisitions/other energy investments/financial-sector company purchases (85) + '%10-20' renewal and expansion infrastructure investments (15)
+AKHAN,,55,45,,41,"28.2 p41-42 (list continues on p42, read from page image): 'isletme sermayesi %45'; 'finansal borclarin kapatilmasi' bank loans %40 + 'finansal kiralama borclarinin geri odenmesi' (leasing debt) %15 = debt 55"
+ASTOR,62.5,22.5,22.5,,25,"range; summary item only (E.2b): production plant and new products 40-45, GES 10-15, EV charging 5-10 = invest 62.5; 'isletme sermayesi 20-25'; 'finansal borclarin odenmesi 20-25'; '%10 degisiklik' clause ignored"
+ATAKP,,,,,57,passage is not about the use of proceeds (p8: SPK/Borsa conditions; p57: interests section that only refers to item 28.2)
+AYDEM,,100,,,27,"28.2: 'halka arz gelirlerinin tamamini ... mali borclarinin bir kisminin geri odemesinde' (all proceeds to debt repayment; no % sign, 'tamamini' read as 100); p21 is not about use"
+BALSU,40,30,30,,53,28.2 table: ongoing domestic/foreign investments '%40'; working capital '%30'; 'banka kredilerinin odenmesi %30'
+BESTE,100,,,,223,28.2: 'yeni yatirim yapilmasi %100' (new RES/GES plants and plant purchases); summary p34 and p141 agree
+BORSK,55,,45,,35,"28.2 p35-36 (item C on p36, read from page image): 'isletme sermayesi %45' (advances to farmers); 'yatirimlar %50'; 'AR-GE faaliyetleri %5' coded as invest; shift clause ignored"
+BULGS,90,,10,,42,summary item only (E.2b; venture capital trust): 'yeni girisim sermayesi imkanlarinin finansmani 90' (investments in defence 40 + other-sector companies 50) = invest; 'isletme sermayesi 10'; shift clause ignored
+BVSAN,70,,30,,53,28.2 (garbled OCR checked on page image): '%40' factory building construction + '%30' machinery and equipment = invest 70; 'kalan %30 isletme sermayesi'
+CITAS,65,,35,,233,range; 28.2 table: 'isletme sermayesinin guclendirilmesi 30-40'; new branch and other investments 30-40 (35) + new depot 10-20 (15) + GES 10-20 (15) = invest 65
+EBEBK,65,,35,,122,28.2: 'magazalasma ve online kanal yatirimlari %55' + 'yenilenebilir enerji (GES) yatirimlari %10' = invest; 'net isletme sermaye finansmani %35'; also on p121
+EKDMR,,,,,254,"no shares in passage: p38 and p254 passages hold only the shift clause ('%10u gecmeyecektir'); page images show only rolling-mill ~%25 and billet welding %10, full table on an earlier page; left empty"
+EKOS,67.5,,27.5,5,15,"range; 28.2 table (also p14): capacity 15-25, transformer plant 5-10, energy storage/e-house plant 25-30, EV charging 4-6, GES/RES 5-10 = invest 67.5; 'isletme sermayesi 25-30'; 'kuresel izdusum ... ihracat potansiyeli 4-6' (sales/marketing abroad, p16) = other"
+EKSUN,30,30,40,,105,28.2 table (izahname_1122925_1.pdf): renewable plant %20 + flour silo/plant/machinery %10 = invest; 'finansal borclarin odenmesi %30'; 'isletme sermayesinin finansmani %40'; p103 agrees
+EUPWR,97.5,15,30,,104,"range; 28.2 table p104-105 (garbled OCR checked on page images): R&D/new investments 5-25, equipment 5-20, renewables 5-25, ongoing investments 5-25, machinery/vehicles 5-20, real estate/new plant 5-30, panel/transformer plant 5-15 = invest 97.5; 'finansman ve kisa vadeli borc odemeleri %10-%20'; 'isletme sermayesi %20-%40'"
+FZLGY,100,,,,21,"28.2 (REIT): 'halka arz gelirinin tamaminin ... devam etmekte olan projelerin finansmaninda'; table on gross proceeds gives projects 37+17+32+8=94 and 'tahmini halka arz maliyeti 6', the cost is not a use of net proceeds so all net proceeds = invest (alternative reading: 94)"
+GESAN,46,23,31,,53,28.2 table (garbled OCR checked on page image): new investment opportunities %14 + ongoing investments/capacity/machinery %32 = invest; raw material %7 + 'faaliyet giderleri' %6 + 'isletme sermayesi olarak tutulmasi' %18 = wc; 'finansman ve kisa vadeli borc odemeleri %23'
+INTET,65,,35,,319,28.2 (starts p318): 'isletme sermayesinin guclendirilmesi 35'; 'yatirimlarin finansmani 65'; summary p27 agrees
+ISKPL,22.5,32.5,42.5,,47,range; 28.2 table: 'isletme sermayesi %35-%50'; 'mevcut kredi borclarinin bir kisminin geri odenmesi %25-%40'; ongoing investments/organic or acquisition growth %15-%30
+ISSEN,17.5,50,32.5,,131,"range; 28.2 table: 'isletme sermayesi 27,5-37,5'; 'mevcut kredi borclarinin ... geri odenmesi 47,5-52,5'; ongoing investments/growth 15-20"
+KAYSE,52.5,,57.5,,58,"range; 28.2 runs p58-62, items read from page images p59-61 (pages 60-61 not in the CSV): 'AR-GE faaliyetleri %10-%15' + 'GES %15-%20' + 'entegrasyon ve modernizasyon %20-%25' = invest; 'isletme sermayesi %55-%60' (farmer advances)"
+KCAER,67.5,,32.5,,25,range; 28.2 p25-26 (p26 read from page image): 'yatirim harcamalari %65-%70'; 'isletme sermayesi %30-%35'
+KONKA,,,,,25,no new shares: 'halka arz ortak satisi seklinde ... sirket'e dogrudan nakit girisi olmayacaktir'
+LIDER,70,20,10,,38,28.2: '%70 yeni tasit yatirimlari'; '%20 kisa vadeli kredi borclarinin kapatilmasi'; '%10 filo kiralama faaliyetine iliskin giderlerin karsilanmasi' (operating expenses) = wc; shift clause ignored
+LXGYO,92.5,,7.5,,213,range; 28.2 table (checked on page image): 'proje maliyetlerinin finansmani %100-%85' (92.5); 'isletme sermayesi ve faaliyet giderleri %0-%15' (7.5)
+MAKIM,,,,,28,no new shares: 'dogrudan ortak satisi ... sirket'e herhangi bir nakit girisi olmayacaktir'
+MCARD,70,,30,,222,28.2 table: fleet vehicle renewal/expansion %25 + 'ar-ge yatirimlari %15' + fintech/startup investments %30 = invest; 'isletme sermayesi ve operasyonel faaliyetler %30'; text also calls vehicle renewal 'isletme sermayesi' (ambiguous); summary p53-54 and p219 agree
+MEKAG,56.5,,43.5,,7,range; 28.2 table: 'yatirim harcamalari %42-%45' + 'GES %5-%8' + 'ar-ge ve urun gelistirme harcamalari %5-%8' = invest; 'isletme sermayesi %42-%45'; shift clause ignored
+NETCD,52.5,,40,7.5,22,split; range; summary p22 (28.2 on p31 agrees but is cut): '%75-85 ar-ge yatirimlarinin finansmani ile ... ilave isletme sermayesi' 80 split 40/40; '%5-10 pazarlama' other; '%10-15 fiziki ve teknolojik ortamlar' invest; '%10 gecis' ignored
+OBAMS,45,15,35,,10,"range; 28.2 table p10-11 (p11 read from page image): 'urun cesitlendirme, enerji ve kapasite artisi yatirimlari %40-%50'; 'isletme sermayesi %30-%40'; 'finansal borcluluk seviyesinin azaltilmasi %10-%20'"
+OZATD,40,42.5,17.5,,2,"range; passage is annex EK-1 fund-use report, not 28.2 (garbled OCR checked on page image): 'finansman giderlerinin azaltilmasi %40-45' (bank loan repayment) = debt; 'ust yapi ve alt yapi %20-25' + 'GES %15-20' = invest; 'isletme sermayesi %15-20'"
+PASEU,90,,10,,30,"28.2 (table on p30, also p29): 'DTI (demiryolu tren isletmeciligi) %40' + 'terminal yatirimlari %30' + 'havayolu ve diger yatirimlar %20' = invest; 'isletme sermayesi %10'; DTI item read as investment (ambiguous)"
+PATEK,80,,20,,28,28.2 table: 'yatirim harcamalari %45' + 'ar-ge (urun gelistirme) yeni urun yatirimlari %35' = invest; 'isletme sermayesi %20'
+RUBNS,70,,30,,6,28.2: dye-fabric factory %40 + GES %20 + 'atakoy prestij konaklari insaati yatirimi' %10 = invest; '%30 hammadde alimi ve isletme sermayesi' = wc
+SARAE,15,30,55,,296,28.2 table (same in both files): 'yatirim harcamalari 15'; 'isletme sermayesi finansmani 55'; 'finansal borc odemesi 30'
+SEGMN,50,,50,,153,28.2 table (OCR '%3' checked on page image = %30): 'isletme sermayesi %50'; 'entegrasyon ve modernizasyon %20' + 'yeni yatirimlar %30' = invest
+SEGYO,25,65,,,17,range; 28.2 p17-18 (p18 read from page image): '%60-%70' early repayment of FX loans = debt; remaining '%20-%30' housing project 'Seker Sile Evleri' = invest; leftover to Izmir building strengthening has no share
+SNICA,40,30,30,,35,28.2 (table on next page): 'yurtdisinda yatirim yapilmasi 40' (acquisition or new plant abroad); 'isletme sermayesi 30'; 'finansal borclarin odenmesi 30'
+SOHOE,30,,60,10,96,"28.2 p96-97 (p97 from text layer): 'magazalasma yatirimlari 30' (stores: rent, fixed assets, staff) = invest; 'markalasma yatirimlari 10' (advertising) = other; 'kreasyon yatirimlari 60' (design, raw material, operating expenses) = wc; labels say 'yatirim' (ambiguous)"
+SUWEN,50,20,30,,16,"28.2 p16-17: 'yatirim finansmani %50' (new stores, domestic 30 + Romania 20); 'isletme sermayesi finansmani %30'; 'finansal borclarin azaltilmasi %20'"
+TABGD,80,20,,,84,28.2 table: 'yatirim finansmani 40' (new restaurants) + 'yenilenebilir enerji yatirimlari 25' + 'dijitallesme ve teknoloji yatirimlari 15' = invest; 'finansal borcluluk seviyesinin azaltilmasi 20'
+TERA,,,100,,34,"28.2 (text on p35, garbled OCR checked on page image): 'fonun tamaminin isletme sermayesi ihtiyaci icin kullanilacak' ('tamaminin' read as 100)"
+TKNKA,30,30,40,,279,28.2 table: 'buyume yatirimlarinin finansmani 30'; 'isletme sermayesi 40'; 'finansal borcluluk seviyesinin azaltilmasi 30'
+UCAYM,100,,,,136,range; 28.2.1 table: GES %40-%50 + new branches 'sube aginin genisletilmesi' %10-%15 + sustainability investments %30-%40 + EV charging network %5-%10 = invest (branch item could be read as sales network)
+UNLU,10,,45,45,54,"28.2 p54-55 (table on p55): 'yatirim harcamalari 10' = invest; margin lending to clients 25 + overdue-receivable portfolio purchases 20 = wc (financing of receivables); 'hazine yonetimine iliskin kaynak 45' = other (financial firm, ambiguous)"
+ZGYO,55,30,15,,47,range; 28.2 (table on p48; also p19 of izahname_1532545_1): REIT land projects %20-30 + 'Z Lagun diplomatik site' %25-35 = invest; 'finansal yukumluluk odemesi %25-35'; 'isletme sermayesi %10-20'; '%10 gecis' ignored

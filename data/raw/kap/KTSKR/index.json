@@ -1,0 +1,77 @@
+{
+ "code": "KTSKR",
+ "disclosures": [
+  {
+   "kind": "ftr",
+   "index": 944296,
+   "publishDate": "25.06.2021 20:55:41",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Kütahya Şeker Fabrikası A.Ş.Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_944296_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7a441f5e017a4423ebcf0036",
+     "bytes": 2698609
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 944278,
+   "publishDate": "25.06.2021 20:40:43",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Kütahya Şeker Fabrikası A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_944278_1.pdf",
+     "name": "Izahname 1. Bölüm.pdf",
+     "id": "4028328c794d2f89017a43e601111a6b",
+     "bytes": 4702283
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 944626,
+   "publishDate": "28.06.2021 18:31:43",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 946159,
+   "publishDate": "05.07.2021 14:32:02",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Kütahya Şeker Fabrikası A.Ş nin Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_946159_1.pdf",
+     "name": "İdari Sorumluluğu Bulanan Kişiler.pdf",
+     "id": "4028328d7a4e446d017a7668a4147a91",
+     "bytes": 109387
+    },
+    {
+     "n": 2,
+     "file": "sonuc_946159_2.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328d7a4e446d017a7668a41d7a92",
+     "bytes": 114669
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

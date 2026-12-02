@@ -1,0 +1,88 @@
+{
+ "code": "SKYMD",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1220379,
+   "publishDate": "27.11.2023 20:23:29",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Şeker Yatırım Menkul Değerler A.Ş.nin Paylarına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1220379_1.pdf",
+     "name": "Sekeryatirim_TSSD.pdf",
+     "id": "4028328c8b2fcee7018c119e544e5beb",
+     "bytes": 625467
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1220383,
+   "publishDate": "27.11.2023 21:04:19",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "Şeker Yatırım Menkul Değerler A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1220383_1.pdf",
+     "name": "Şeker Yatırım_FTR_20231031.pdf",
+     "id": "4028328d8b2fcee7018c11359725333d",
+     "bytes": 4368685
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1220358,
+   "publishDate": "27.11.2023 20:13:53",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Şeker Yatırım Menkul Değerler A.Ş.nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1220358_1.pdf",
+     "name": "SKYMD SPK Onayli Izahname 1.pdf",
+     "id": "4028328c8b2fcee7018c11b3f0d95d8c",
+     "bytes": 3987682
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1221985,
+   "publishDate": "04.12.2023 15:53:39",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Şeker Yatırım Menkul Değerler A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1221985_1.pdf",
+     "name": "Halka_Arz_Satis_Sonuclari_SKYMD.pdf",
+     "id": "4028328c8b2fcee8018c34c782364842",
+     "bytes": 225448
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1220656,
+   "publishDate": "28.11.2023 18:10:17",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,78 @@
+{
+ "code": "ISSEN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 975381,
+   "publishDate": "05.11.2021 21:28:46",
+   "kapTitle": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
+   "stockCodes": "ISSEN",
+   "summary": "Tasarruf Sahiplerine Satış Duyurusu Hakkında",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_975381_1.pdf",
+     "name": "Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7bf4b81c017cf131c87637ec",
+     "bytes": 847964
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 975371,
+   "publishDate": "05.11.2021 21:20:56",
+   "kapTitle": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
+   "stockCodes": "ISSEN",
+   "summary": "Fiyat Tespit Raporu Hakkında",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_975371_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7bf4b81d017cf149f2df7955",
+     "bytes": 3868381
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 975367,
+   "publishDate": "05.11.2021 21:18:24",
+   "kapTitle": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
+   "stockCodes": "ISSEN",
+   "summary": "İşbir Sentetik Dokuma San. A.Ş.?nin SPK tarafından onaylanan İzahnamesinin eki olan Gayrimenkul Değerleme Kuruluşu Sorumluluk Beyanı Hk.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_975367_1.pdf",
+     "name": "Ek 7 - Gayrimenkul Değerleme Kuruluşu Sorumluluk Beyanı.pdf",
+     "id": "4028328d7bf4b81d017cf14fc3f779f2",
+     "bytes": 2703388
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 977700,
+   "publishDate": "15.11.2021 13:12:28",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "İşbir Sentetik Dokuma San. A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_977700_1.pdf",
+     "name": "İşbir Sentetik Dağıtım Sonuçları.pdf",
+     "id": "4028328d7bf4b81c017d230fb8a168c3",
+     "bytes": 288295
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

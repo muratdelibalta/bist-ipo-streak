@@ -1,0 +1,1132 @@
+===== PAGE 1 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+TURKCELL ILETISIM 
+HIZMETLERI 
+ THIRD QUARTER 2021 RESULTS  
+“GUIDANCE UPGRADE  
+ON STRONG SET OF RESULTS”  
+===== PAGE 2 =====
+                                   
+ 
+ 
+ 
+2 
+ 
+ Third Quarter 2021 Results 
+  
+Contents 
+HIGHLIGHTS 
+QUARTER HIGHLIGHTS            3 
+COMMENTS BY CEO, MURAT ERKAN          4 
+ 
+FINANCIAL AND OPERATIONAL REVIEW  
+FINANCIAL REVIEW OF TURKCELL GROUP         7 
+OPERATIONAL REVIEW OF TURKCELL TURKEY       10 
+ 
+TURKCELL INTERNATIONAL 
+lifecell            12 
+BeST            13 
+Kuzey Kıbrıs Turkcell          13 
+ 
+TECHFIN 
+Paycell            14 
+Financell            14 
+ 
+TURKCELL GROUP SUBSCRIBERS        15 
+ 
+OVERVIEW OF THE MACROECONOMIC ENVIRONMENT     15 
+ 
+RECONCILIATION OF NON-GAAP FINANCIAL MEASUREMENTS                                     16 
+ 
+Appendix A – Tables          18 
+ 
+ 
+• Please note that all financial data is consolidated and comprises that of Turkcell Iletisim Hizmetleri A.S. (the “Company”, or “Turkcell”) and 
+its subsidiaries and associates (together referred to as the “Group”), unless otherwise stated.  
+ 
+• We have four reporting segments: 
+ 
+o "Turkcell Turkey" which comprises our telecom , digital services and digital business services  related businesses in Turkey (as 
+used in our previous releases  in periods prior to Q115 , this term covered only  the mobile businesses). All non -financial data 
+presented in this press release is unconsolidated and comprises Turkcell Turkey only figures, unless otherwise stated. The terms 
+"we", "us", and "our" in this press release refer only to Turkcell Turkey, except in discussions of financial data, where such terms 
+refer to the Group, and except where context otherwise requires. 
+ 
+o “Turkcell International” which comprises all of our telecom and digital services related businesses outside of Turkey. 
+ 
+o “Techfin” which comprises all of our financial services businesses.  
+ 
+o “Other” which mainly comprise s our non-group call center and energy businesses,  retail channel operations, smart devices 
+management and consumer electronics sales through digital channels and intersegment eliminations. 
+ 
+• In this press release, a year-on-year comparison of our key indicators is provided and figures in parentheses following the operational and 
+financial results for September 30, 2021 refer to the same item as at September 30, 2020. For further details, please refer to our consolidated 
+financial statements and notes as at and for September 30, 2021, which can be accessed via our website in the investor relations section 
+(www.turkcell.com.tr). 
+ 
+• Selected financial information presented i n this press release for the third quarter and nine months of 2020 and 2021 is based on IFRS 
+figures in TRY terms unless otherwise stated. 
+ 
+• In the tables used in this press release totals may not foot due to rounding differences. The same applies to the calculations in the text. 
+ 
+• Year-on-year and quarter-on-quarter percentage comparisons appearing in this press release reflect mathematical calculation. 
+===== PAGE 3 =====
+                                   
+ 
+ 
+ 
+3 
+ 
+ Third Quarter 2021 Results 
+FINANCIAL HIGHLIGHTS 
+ 
+TRY million Q320 Q321                y/y% 9M20 9M21                y/y% 
+Revenue 7,649 9,354 22.3% 21,232 25,729 21.2% 
+EBITDA1 3,394 4,030 18.7% 9,027 10,802 19.7% 
+   EBITDA Margin (%) 44.4% 43.1% (1.3pp) 42.5% 42.0% (0.5pp) 
+EBIT2 1,877 2,212 17.8% 4,687 5,586 19.2% 
+   EBIT Margin (%) 24.5% 23.6% (0.9pp) 22.1% 21.7% (0.4pp) 
+Net Income  1,211 1,429 18.0% 2,935 3,647 24.2% 
+ 
+THIRD QUARTER HIGHLIGHTS 
+• Another quarter with strong set of financial results: 
+ 
+o Group revenues up 22.3% year-on-year on subscriber base expansion, increased data and digital services 
+revenues as well as the contribution of international operations, techfin, and equipment revenues  
+ 
+o EBITDA up 18.7% year -on-year leading to an EBITDA margin of 43.1%; EBIT up 17.8% year-on-year 
+resulting in an EBIT margin of 23.6% 
+ 
+o All time high quarterly n et income  of TRY1,429 million, up 18 .0% year -on-year mainly on  robust 
+operational performance and disciplined financial risk management  
+ 
+o Free cash flow3 generation of TRY1,037 million; leverage at 0.9x; long FX position at US$122 million 
+ 
+• Robust operational performance continued: 
+ 
+o Turkcell Turkey subscriber base up by 1.2 million quarterly net additions; highest quarterly net additions 
+since Q207; 2.5 million total net additions in the first nine months of 2021 
+ 
+o 464 thousand quarterly mobile postpaid net additions; postpaid subscriber base  share at 65.5% 
+ 
+o 643 thousand quarterly prepaid subscriber net additions  supported by visitors to Turkey during the 
+tourism season 
+ 
+o Mobile ARPU4 up 12.3% year-on-year mainly on upsell efforts and higher data and digital services usage 
+ 
+o Residential fiber ARPU growth of 10.0% year-on-year  
+ 
+o Data usage of 4.5G users at 15.2 GB in Q321; smartphone penetration at 84% 
+ 
+o Digital channels’ share in sales at 16.5%5 
+ 
+• We revise our 2021 guidance6. Accordingly, we now target revenue growth of ~20% up from ~18%, an EBITDA 
+of ~TRY14.5 billion compared to ~TRY14.3 billion, and operational capex over sales ratio7 of ~21% which was 
+21% - 22% previously. 
+ 
+(1) EBITDA is a non-GAAP financial measure. See page 16 for the explanation of how we calculate Adjusted EBITDA and its reconciliation to net income.  
+(2) EBIT is a non-GAAP financial measure and is equal to EBITDA minus depreciation and amortization expenses. 
+(3) Free cash flow calculation includes EBITDA and the following items as per IFRS cash flow statement; acquisition of proper ty, plant and equipment, 
+acquisition of intangible assets, change in operating assets/liabilities, payment of lease liabilities and income tax paid. 
+(4) Excluding M2M 
+(5) Share of sales from digital channels (including voice, data, services & smart devices) in Turkcell Turkey consumer sales (excluding fixed busines s) and 
+equipment related revenues in other segment. 
+(6) Please note that this paragraph contains forward looking statements based on our current estimates and expectations regarding market conditions for 
+each of our different businesses. No assurance can be given that actual results will be consistent with such estimates and expectations. For a discussion of 
+factors that may affect our results, see our Annual Report on Form 20-F for 2020 filed with U.S. Securities and Exchange Commission, and in particular, the 
+risk factor section therein. 
+(7) Excluding license fee 
+For further details, please refer to our consolidated financial statements and notes as at September 30, 2021 via our website in the investor relations section 
+(www.turkcell.com.tr). 
+===== PAGE 4 =====
+                                   
+ 
+ 
+ 
+4 
+ 
+ Third Quarter 2021 Results 
+COMMENTS BY CEO, MURAT ERKAN 
+ 
+Record subscriber gain enabled strong results; we are raising our guidance  
+As Turkcell Group, we have put our signature to successful results by once again maintaining our strong 
+performance in the third quarter of 2021. This quarter has been a period of increased mobility wit h the end of 
+COVID-19 restrictions, as Turks living abroad visited our country more frequently and foreign touristic visits were 
+significantly above the level of the previous year, although they have yet to reach pre-pandemic levels. We remain 
+the first choice of new and existing customers with our offers that touch their lives, our focus on quality, and with 
+our diversified business model enriched by consumer/corporate digital services and techfin solutions. 
+Thanks to our customer-centricity, innovative and extensive product portfolio, all further supported by increased 
+mobility with widespread vaccination activities and seasonality, we have achieved the highest quarterly net 
+subscriber addition level of the past 14 years with a net 1.2 million new subscrib ers in total in mobile, fixed 
+broadband, and IPTV in this quarter. Thus, we cemented our leadership of the market by gaining a net 2.5 million 
+subscribers in the first 9 months of the year.   
+We have recorded 464 thousand postpaid and 643 thousand prepaid subscribers, making for a net of 1.1 million 
+mobile subscribers in total in this quarter, by means of the rising visits of tourists and Turks residing abroad over 
+the summer season, as well as the contribution of offerings we created leveraging our analytical capabilities, and 
+our effectively employed digital channels. Mobile blended ARPU (excluding M2M) has reached TRY57.5 increasing 
+12.3% year over year on the back of rising data and digital service use in the summer season, upsell to higher 
+packages supported by our smart data analysis models, and price adjustments.  
+In the fixed broadband segment, we have added net 71 thousand subscribers in total, 60 thousand of which were 
+fiber. This was achieved with the quality and high-speed infrastructure services we offered our customers to meet 
+their fixed internet connection needs that have continued in the post-pandemic period, along with the rising fiber 
+homepass and strong take-up rate trend. Accordingly, our fixed broadband subscriber base has exceeded 2.6 
+million.  
+In this quarter, consolidated revenues reached TRY9.4 billion rising 22.3% on an annual basis. While EBITDA1 has 
+reached TRY4 billion on a rise of 18.7%, the EBITDA margin was at 43.1%. Our net profit grew by 18.0% to TRY1.4 
+billion. With these results in the first nine months we have generated a revenue of TRY25.7 billion on growth of 
+21.2% and EBITDA of TRY10.8 billion with an increase of 19.7%. Considering our expectations in the last quarter 
+we once again revise our full year guidance2 upwards. We have increased our revenue growth guidance to around 
+20% level and our nominal EBITDA guidance to around TRY14.5 billion for 2021. We update our operational capex 
+to sales ratio3 target to around the 21% level. 
+We take advance firmly in our three main strategic focus areas   
+The stand-alone revenue of digital services, which are developed by Turkcell engineers with an aim of contributing 
+to the digital transformation of Turkey and are offered under the Turkcell b rand ecosystem, increased 31% to 
+TRY435 million in this quarter. Stand-alone paid users have reached 3.6 million with a rise of 930 thousand year 
+over year. BiP, offering uninterrupted communication with its robust infrastructure, launched new features in 
+demand by our customers such as status sharing and group video call of up to 15 persons. The 3 -month active 
+users of BiP have reached 27.2 million by tripling from the same period of last year. Thanks to the offers that we 
+have customized to meet customer needs, and to the product experience enhanced with rich content at an 
+optimal price level, TV+ customers exceeded 1 million and the IPTV penetration among residential fiber users has 
+===== PAGE 5 =====
+                                   
+ 
+ 
+ 
+5 
+ 
+ Third Quarter 2021 Results 
+reached 63.1%. Our TV+ focus, whereby we increased our market share for the last 12 quarters, will continue in 
+the forthcoming quarters.  
+The revenue of Digital Business Services through which we offer new generation technologies to automatize the 
+business processes of our corporate customers, cloud-based software services enabling end-to-end digitalization, 
+data center and IoT services was registered at TRY499 million in this quarter. We have led in the digital 
+transformation processes of our customers by signing 575 projects with a contract value of TRY 221 million in this 
+quarter. From system integration projects we have a contract value (backlog) of TRY832 million to be realized 
+beyond the third quarter of 2021. This quarter we opened the Turkcell European Data Center, in which we 
+invested to transform Turkey into a hub of data and cloud technologies. Additionally, we have included our data 
+storage product “Object Storage” for Turkcell Cloud users and cybersecurity service “WatchGuard” in our product 
+portfolio. In the forthcoming period, we aim to digitalize the end-to-end infrastructure services of private health 
+institutions by enhancing our competences in the field of hospital management systems in which we are already 
+the market leader, and to leverage the opportunities of remote education technologies in the market.  
+Our techfin business had a strong quarter with the contribution of Paycell and Financell, and revenues rose 37% 
+year on year to TRY281 million. The revenues of Financell increased 28.1% this quarter due to the end of loan 
+portfolio contraction, increased average interest rates and support from the emerging insurance business. With 
+its wide service portfolio Paycell’s 3 -month active users reached 6 million. In line with the global trend, Paycell 
+has enabled its users to continue their new payment habits in the post-pandemic period. The transaction volume 
+of “Pay Later” allowing expenditures to be reflected on Turkcell invoices, increased 84% annually to TRY455 million 
+and the transaction volume over Paycell Card has increased to around sixfold of the same period of last year. In 
+this quarter, we ensured the widespread availability of our virtual and physical POS solutions designed for 
+merchants. While the number of Android POS devices we offered for the use of SMEs reached 1,700, we provided 
+virtual POS integration on approximately 900 e-commerce websites including Turkcell channels. Within this scope, 
+the transaction volume of POS devices was 8 times that of last year at TRY475 million.  
+We are among the three fastest operators in the world 
+We serve our customers a bove world standards, by distinguishing ourselves from other operators with our 
+resilient network enriched with analytical competences, our broad spectrum and robust and modern 
+infrastructure. According to the report prepared by the Global Mobile Suppliers Association (GSA), we rank among 
+the three operators providing the world’s highest speed thanks to our strong LTE network that has the capability 
+to reach speeds of 1.6 Gbps, owning the fastest 4.5G network infrastructure in Europe. 
+Sustainability remains our focus  
+We adopt a human -centric and environmentally sensitive approach in all our business processes and act by 
+considering the footprint we leave on the world with our products and services. Sustainability is a focus that we 
+have factored into our business model, and we continue to implement it in our Group companies. We have also 
+placed the Human Rights Policy and Environmental Policy adopted at the beginning of 2021 on the agenda of our 
+subsidiaries.  
+We have minimized not only  our environmental impact by means of our renewable energy investments and 
+recycling projects, but also continue developing new products and projects. We also produce solutions to the 
+problem of climate change causing the disasters of fire and flood, along with humanitarian aid in the wake of such 
+disasters. This year, we have determined the theme of the “Women Developers of the Future” project as 
+“Climathon”, having put it into practice in cooperation with TOBB (The Union of Chambers and Commodity 
+Exchanges of Turkey). In the contest women will offer technological solutions to climate change where the 
+===== PAGE 6 =====
+                                   
+ 
+ 
+ 
+6 
+ 
+ Third Quarter 2021 Results 
+categories are waste management, emissions reduction, the use of renewable and efficient energy, and 
+sustainable agriculture. Within the scope of the contest,  participating women are provided with capacity 
+increasing and climate change-based trainings to develop their knowledge of technology and entrepreneurship.  
+While focusing on technological solutions for a sustainable environment, we also aim to contribute  to gender 
+equality and to reduce inequalities.   
+We will work with all our strength to render quality service to our customers   
+We have achieved leadership in the category of ‘Customer-Centric Culture’ at the European Customer Centricity 
+Awards, one of the world’s most prestigious contests concerning customer experience. By keeping our customers 
+in focus at all times, we will continue to serve Turkcell quality to existing and new subscribers with our mobile and 
+fixed broadband services, and our innovative digital solutions.  
+I extend my thanks to all our teammates for their contribution to our successes, and to our Board of Directors for 
+their support in realizing our strategy, which is the key to our achievements. We also express our gratitude to our 
+customers and business associates for remaining with us on our journey. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(1) EBITDA is a non-GAAP financial measure. See page 16 for the explanation of how we calculate Adjusted EBITDA and its reconciliation to net income. 
+(2) Please note that this paragraph contains forward looking statements based on our current estimates and expectations regarding market conditions for 
+each of our different businesses. No assurance can be given that actual results will be consistent with such estimates and expectations. For a discussion of 
+factors that may affect our results, see our Annual Report on Form 20-F for 2020 filed with U.S. Securities and Exchange Commission, and in particular, the 
+risk factor section therein. 
+(3) Excluding license fee 
+===== PAGE 7 =====
+                                   
+ 
+ 
+ 
+7 
+ 
+ Third Quarter 2021 Results 
+ FINANCIAL AND OPERATIONAL REVIEW  
+Financial Review of Turkcell Group  
+ 
+Profit & Loss Statement (million TRY) 
+ Quarter  Nine Months 
+Q320  Q321  y/y% 9M20 9M21 y/y% 
+Revenue 7,649.5 9,354.2 22.3% 21,231.6 25,729.0 21.2% 
+Cost of revenue1 (3,727.2) (4,611.1) 23.7% (10,423.1) (12,918.2) 23.9% 
+Cost of revenue1/Revenue (48.7%) (49.3%) (0.6pp) (49.1%) (50.2%) (1.1pp) 
+Gross Margin1 51.3% 50.7% (0.6pp) 50.9% 49.8% (1.1pp) 
+Administrative expenses  (184.2) (219.3) 19.1%  (538.9) (642.2) 19.2% 
+Administrative expenses/Revenue (2.4%) (2.3%) 0.1pp (2.5%) (2.5%) - 
+Selling and marketing expenses  (295.6) (429.9) 45.4%  (972.2) (1,201.9) 23.6% 
+Selling and marketing expenses/Revenue (3.9%) (4.6%) (0.7pp) (4.6%) (4.7%) (0.1pp) 
+Net impairment losses on financial and contract assets  (48.5) (64.1) 32.2%  (270.1) (164.5) (39.1%) 
+EBITDA2 3,393.9 4,029.8 18.7% 9,027.3 10,802.2 19.7% 
+EBITDA Margin  44.4% 43.1% (1.3pp) 42.5% 42.0% (0.5pp) 
+Depreciation and amortization  (1,516.6) (1,817.6) 19.8%  (4,340.2) (5,216.4) 20.2% 
+EBIT3 1,877.3 2,212.2 17.8% 4,687.1 5,585.8 19.2% 
+EBIT Margin 24.5% 23.6% (0.9pp) 22.1% 21.7% (0.4pp) 
+Net finance income / (costs)  (294.7) (359.2) 21.9%  (749.8) (1,131.4) 50.9% 
+    Finance income 1,307.8 (111.8) (108.5%) 2,435.5 948.5 (61.1%) 
+    Finance costs (1,602.5) (247.4) (84.6%) (3,185.3) (2,079.8) (34.7%) 
+Other income / (expense) (11.2) (20.2) 80.4% (156.4) (324.8) 107.7% 
+Non-controlling interests (0.0) (0.0) - (2.5) (0.0) (100.0%) 
+Share of profit of equity accounted investees  (5.3) (2.1) (60.4%)  (8.6) 26.5 (408.1%) 
+Income tax expense (355.5) (401.6) 13.0%  (834.8) (509.5) (39.0%) 
+Net Income 1,210.6 1,429.1 18.0% 2,935.0 3,646.5 24.2% 
+ 
+(1) Excluding depreciation and amortization expenses.  
+(2) EBITDA is a non-GAAP financial measure. See page 16 for the explanation of how we calculate Adjusted EBITDA and its reconciliation to net income. 
+(3) EBIT is a non-GAAP financial measure and is equal to EBITDA minus depreciation and amortization expenses. 
+ 
+Revenue of the Group grew by 22.3% year-on-year in Q321. Turkcell Turkey’s growing subscriber base and higher 
+data and digital services revenues as well as the contribution of our international operations and equipment sales 
+were the main drivers behind this growth.   
+ 
+Turkcell Turkey revenues, comprising  75% of Group revenues, rose 17.2% year-on-year to TR Y7,050 million 
+(TRY6,013 million). 
+ 
+- Consumer segment revenues grew 17.5% year-on-year on the back of increased mobile and fixed subscribers, 
+upsell efforts and price adjustments. 
+ 
+- Corporate segment revenues rose 14.1% year-on-year. Digital business services revenues grew 13.6% year-
+on-year. 
+ 
+- Standalone digital services revenues  registered as part of consumer and corporate segments  grew 31.3% 
+year-on-year. This performance was supported by the increased number of paid users, which rose 0.9 million 
+year-on-year to 3.6 million. 
+ 
+- Wholesale revenues grew 26.8% to TRY496 million (TRY391 million), mainly with customers’ data capacity 
+upgrades, the positive impact of currency movements and increased international carrier traffic. 
+ 
+Turkcell International revenues, comprising 10% of Group revenues, rose 39.2% to TRY 915 million (TRY 658 
+million). Our Ukrainian operations, having registered a strong subscriber and ARPU performance, were the main 
+driver of this robust revenue performance. Currency movements also positively impacted the revenues of Turkcell 
+International.  
+ 
+===== PAGE 8 =====
+                                   
+ 
+ 
+ 
+8 
+ 
+ Third Quarter 2021 Results 
+Techfin segment revenues, comprising 3% of Group revenues, rose 37% to TRY281 million (TRY205 million). This 
+was driven by 53% rise in Paycell revenues and 28% growth in that of Finance company. Please refer to the Techfin 
+section for details. 
+ 
+Other subsidiaries' revenues , at 12% of Group revenues, including mainly non-group call center and energy 
+business revenues, and consumer electronics sales revenues, rose 43.1% to TRY1,107 million (TRY773 million). 
+This was driven primarily by increased equipment revenues.  
+ 
+Cost of revenue (excluding depreciation and amortization) rose to 49.3% (48.7%) as a percentage of revenues in 
+Q321. This was due mainly to the Turkcell Energy subsidiary’s increased cost of goods sold (0.8pp) and radio costs 
+(0.5pp), despite the decline in other cost items (0.7pp). 
+ 
+Administrative Expenses decreased to 2.3% (2.4%) as a percentage of revenues in Q321. 
+ 
+Selling and Marketing Expenses increased to 4.6% (3.9%) as a percentage of revenues in Q 321. This was driven 
+mainly by the increase in selling expenses (0.6pp)  with higher mobility  and marketing expenses (0. 1pp) as a 
+percentage of revenues. 
+ 
+Net impairment losses on financial and contract assets was at 0.7% (0.6%) as a percentage of revenues in Q321. 
+ 
+EBITDA1 rose by 18.7% year-on-year in Q321 leading to an EBITDA margin of 43.1% (44.4%).  
+ 
+- Turkcell Turkey’s EBITDA rose 16.0% year-on-year to TRY3,316 million (TRY2,859 million) leading to an EBITDA 
+margin of 47.0% (47.6%). 
+ 
+- Turkcell International EBITDA grew 51.7% year-on-year to TRY451 million (TRY298 million), which resulted in 
+an EBITDA margin of 49.3% (45.2%) on 4.1pp improvement. 
+ 
+- Techfin segment EBITDA rose 20.8% to TRY174 million (TRY144 million) with an EBITDA margin of 61.7% 
+(70.2%). 
+ 
+- The EBITDA of other subsidiaries was at TRY88 million (TRY93 million). 
+ 
+Depreciation and amortization expenses increased 19.8% year-on-year in Q321. 
+ 
+Net finance expense increased to TRY359 million (TRY295 million) in Q 321. This was driven mainly by  a higher 
+interest expense on financial assets and liabilities. 
+ 
+See Appendix A for details of net foreign exchange gain and loss. 
+ 
+Income tax expense increased to TRY402 million (TRY356 million) due mainly to a higher deferred tax expense  
+incurred in Q321. 
+ 
+Net income of the Group rose 18.0% to TRY1,429 million (TRY1,211 million) in Q321. This was driven mainly by 
+solid operational performance as well as prudent financial risk management. 
+ 
+Total cash & debt:  Consolidated cash as of September 30, 2021 declined to TRY12,322 million from TRY12,443 
+million as of June 30, 2021. The positive impact of currency movements and cash flow generation was offset by 
+the second installment payment of the dividend distribution. Excluding FX swap transactions, 86% of our cash is 
+in US$, 9% in EUR, and 4% in TRY. 
+ 
+Consolidated debt as of September 30, 2021 increased to TRY24,805 million from TRY24,077 million as of June 
+30, 2021 due mainly to the new borrowings and the impact of currency movements. Please note that TRY2,156 
+million of our consolidated debt is comprised of lease obligations. 
+ 
+Consolidated debt breakdown excluding lease obligations: 
+ 
+- Turkcell Turkey’s debt was at TRY 20,261 million, of which TRY 12,293 million (US $1,390 million) was 
+denominated in US$, TRY6,588 million (EUR639 million) in EUR, TRY530 million (CNY390 million) in CNY, and 
+the remaining TRY850 million in TRY. 
+ 
+- The finance company had a debt balance of TRY 1,056 million, of which TRY187 million (US$21 million) was 
+denominated in US$, and TRY457 million (EUR44 million) in EUR with the remaining TRY413 million in TRY. 
+ 
+(1) EBITDA is a non-GAAP financial measure. See page 16 for the explanation of how we calculate adjusted EBITDA and its reconciliation to net income 
+===== PAGE 9 =====
+                                   
+ 
+ 
+ 
+9 
+ 
+ Third Quarter 2021 Results 
+- The debt balance of lifecell was TRY1,170 million, fully denominated in UAH. 
+ 
+- Under the Other segment we have a debt balance of TRY162 million (US$18 million), fully denominated in 
+US$.  
+ 
+TRY1,025 million of lease obligations is denominated in TRY, TRY59 million (US$7 million) in US$, TRY223 million 
+(EUR22 million) in EUR , and the remaining balance in other local currencies ( Please note that the figures in 
+parentheses refer to US$ or EUR equivalents).  
+ 
+Net debt as of September 30, 2021 was at TRY12,483 million with a net debt to EBITDA ratio of 0.9 times. Excluding 
+finance company consumer loans, our telco only net debt was at TRY10,522 million with a leverage of 0.8 times. 
+ 
+Turkcell Group had a long FX position of US$122 million as at the end of the third quarter. (Please note that this 
+figure takes advance payments into account).  
+ 
+Capital expenditures: Capital expenditures, including non-operational items, amounted to TRY2,217 million in 
+Q321. In Q 321 and 9M21, operational capital expenditures (excluding license fees) at the Group level were at 
+14.7% and 19.2% of total revenues, respectively. 
+ 
+Capital expenditures (million TRY) Quarter Nine Months Q320 Q321 9M20 9M21 
+     Operational Capex  1,479.0 1,379.2 3,487.4 4,944.6 
+     License and Related Costs 2.4 - 33.4 - 
+     Non-operational Capex (Including IFRS15 & IFRS16)  1,391.3 837.4 2,673.4 2,242.3 
+Total Capex 2,872.6 2,216.6 6,194.2 7,186.9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== PAGE 10 =====
+                                   
+ 
+ 
+ 
+10 
+ 
+ Third Quarter 2021 Results 
+Summary of Operational Data Q320 Q221 Q321 y/y %                 q/q %                 
+Number of subscribers (million) 36.9 38.1 39.3 6.5% 3.1% 
+Mobile Postpaid (million)   21.5 22.9 23.3 8.4% 1.7% 
+   Mobile M2M (million) 2.7 3.0 3.2 18.5% 6.7% 
+Mobile Prepaid (million) 12.2 11.7 12.3 0.8% 5.1% 
+Fiber (thousand) 1,599.4 1,754.1 1,813.6 13.4% 3.4% 
+ADSL (thousand) 694.0 725.5 739.7 6.6% 2.0% 
+Superbox (thousand)1 550.5 625.7 613.6 11.5% (1.9%) 
+Cable (thousand) 66.9 62.2 59.8 (10.6%) (3.9%) 
+IPTV (thousand) 811.1 961.0 1,011.9 24.8% 5.3% 
+Churn (%)2          
+Mobile Churn (%)3 2.4% 1.7% 1.9% (0.5pp) 0.2pp 
+Fixed Churn (%) 2.1% 1.3% 1.4% (0.7pp) 0.1pp 
+ARPU4 (Average Monthly Revenue per User) (TRY)          
+Mobile ARPU, blended  47.5 48.2 52.9 11.4% 9.8% 
+   Mobile ARPU, blended (excluding M2M) 51.2 52.3 57.5 12.3% 9.9% 
+Postpaid 60.9 59.9 65.0 6.7% 8.5% 
+   Postpaid (excluding M2M) 68.9 68.1 74.2 7.7% 9.0% 
+Prepaid 24.0 25.5 29.9 24.6% 17.3% 
+Fixed Residential ARPU, blended 71.5 76.4 78.6 9.9% 2.9% 
+   Residential Fiber ARPU 72.3 76.6 79.5 10.0% 3.8% 
+Average mobile data usage per user (GB/user) 12.2 13.4 13.7 12.3% 2.2% 
+Mobile MoU (Avg. Monthly Minutes of usage per subs) blended 556.1 564.8 559.2 0.6% (1.0%) 
+ 
+(1) Superbox subscribers are included in mobile subscribers. 
+ 
+(2) Churn figures represent average monthly churn figures for the respective quarters.    
+ 
+(3) In Q117, our churn policy was revised to extend from 9 months to 12 months (the period at the end of which we disconnect prepaid subscribers who 
+have not topped up above TRY10). Additionally, under our revised policy, prepaid customers who last topped up before March is disconnected at the latest 
+by year-end. As a regulatory requirement, we started to disconnect prepaid lines in accordance with the new ICTA regulation, which requires deactivation 
+of prepaid lines which lack residency documents by the 6 th month of subscription starting from 2019. Furthermore, as required by the ICTA, the line of a 
+deceased customer shoul d either be transferred to a s uccessor/another user or terminated. Lines, which are not transferred or terminated, are  to be 
+disconnected at the end of seven months. 
+ 
+(4) Starting from Q121, as a consequence of the change in reportable segments, commission revenues resulting from devices and accessories sales have 
+been excluded from the mobile ARPU of Turkcell Turkey since these commissions are now reported under the Other segment.  
+ 
+Turkcell Turkey’s subscriber base continued to expand reaching 39.3 million on 1.2 million net quarterly additions.  
+This number marked the highest quarterly net addition  performance since Q207.  We achieved this  robust 
+performance thanks to our customer-centric strategy as well as rich and differentiated value proposition offered 
+to our customers. Along with these, increased mobility with improvement in the pandemic environment and a 
+higher number of visitors to the country on rising tourism activity also contributed to customer net additions.  
+ 
+Our subscriber base expanded by 1.1 million quarterly net additions on the mobile front, reaching 35.7 million in 
+total. This was driven  by strong net addition performance from both postpaid and prepaid segments. We 
+registered 464 thousand quarterly net additions to the postpaid subscriber base, which reached 65.5% (63.8%) of 
+total mobile subscribers. Meanwhile, prepaid subscribers grew by 643 thousand quarterly net additions backed 
+by improved tourism activity. 
+ 
+On the fixed front, our subscriber base  exceeded 2.6 million as of Q321 on 71 thousand quarterly net additions. 
+We registered 60 thousand quarterly net additions to our fiber subscribers on demand for high-quality broadband 
+connections. IPTV subscribers exceeded 1 million milestone on 51 thousand quarterly net additions. Accordingly, 
+63% of residential fiber subscribers also have IPTV subscriptions.  
+ 
+The average monthly mobile churn rate was at 1.9% in Q321. Meanwhile the average monthly fixed churn rate 
+===== PAGE 11 =====
+                                   
+ 
+ 
+ 
+11 
+ 
+ Third Quarter 2021 Results 
+was 1.4%. The improvement in both mobile and fixed churn rate s compared to the previous year resulted from 
+our customer-oriented approach and our analytical capabilities that allow us to make the right offer to the right 
+customer at the right time.  
+ 
+Our mobile ARPU (excluding M2M) rose 1 2.3% year-on-year driven mainly by a rising postpaid subscriber base, 
+price adjustments and upsell efforts as well as increased data and digital services usage. 
+ 
+Our residential fiber ARPU growth was 10.0% year-on-year, driven mainly by price adjustments, upsell efforts to 
+higher speed offerings and increased IPTV penetration. 
+ 
+Average monthly mobile data usage per user rose 12.3% year-on-year to 13.7 GB with the increasing number and 
+data consumption of 4.5G users. Accordingly, the average mobile data usage of 4.5G users reached 15.2 GB in 
+Q321.  
+ 
+Total smartphone penetration on our network reached 84% in Q 321 on a 4.6pp year-on-year increase. 9 2% of 
+those smartphones were 4.5G compatible. 4.5G subscriptions reached 34.1 million, while only 70% of these had 
+4.5G compatible smartphones at the end of Q321. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== PAGE 12 =====
+                                   
+ 
+ 
+ 
+12 
+ 
+ Third Quarter 2021 Results 
+TURKCELL INTERNATIONAL 
+ 
+lifecell1 Financial Data  Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Revenue (million UAH) 1,745.5 2,159.2 23.7% 4,922.0 6,076.3 23.5% 
+EBITDA (million UAH) 909.8 1,224.0 34.5% 2,588.0 3,432.2 32.6% 
+EBITDA margin (%) 52.1% 56.7% 4.6pp 52.6% 56.5% 3.9pp 
+Net income / (loss) (million UAH) 36.8 173.8 372.3% (148.1) 373.0 (351.9%) 
+Capex (million UAH) 860.6 713.7 (17.1%) 1,936.7 2,274.3 17.4% 
+Revenue (million TRY) 455.5 684.6 50.3% 1,244.2 1,809.1 45.4% 
+EBITDA (million TRY) 237.3 388.0 63.5% 654.3 1,021.9 56.2% 
+EBITDA margin (%) 52.1% 56.7% 4.6pp 52.6% 56.5% 3.9pp 
+Net income / (loss) (million TRY) 9.5 54.9 477.9% (35.8) 112.7 (414.8%) 
+ 
+(1) Since July 10, 2015, we hold a 100% stake in lifecell. 
+ 
+lifecell (Ukraine) continued its growth momentum in Q321. Accordingly, lifecell reported strong revenue growth 
+of 23.7% year-on-year in Q321 in local currency. This was driven by subscriber base expansion and ARPU growth 
+on the back of price adjustments, mobile data and messaging revenues. Meanwhile, lifecell’s EBITDA rose 34.5% 
+year-on-year, which led to an EBITDA margin of 56.7%  on a 4.6pp improvement year -on-year. Strong revenue 
+growth was the main driver behind this improvement.  
+ 
+lifecell revenues in TRY terms grew 50.3% year-on-year in Q321 positively impacted by currency movements and 
+robust operational performance. lifecell’s EBI TDA in TRY terms grew by 63.5% , leading to an EBITDA margin of 
+56.7%. 
+ 
+lifecell Operational Data Q320 Q221 Q321 y/y% q/q% 
+Number of subscribers (million)2 9.1 9.5 9.9 8.8% 4.2% 
+    Active (3 months)3 7.8 8.4 8.9 14.1% 6.0% 
+MOU (minutes) (12 months) 180.8 186.8 180.6 (0.1%) (3.3%) 
+ARPU (Average Monthly Revenue per User), 
+blended (UAH) 64.7 71.9 74.2 14.7% 3.2% 
+    Active (3 months) (UAH) 76.3 81.9 83.0 8.8% 1.3% 
+ 
+(2) We may occasionally offer campaigns and tariff schemes that have an active subscriber life differing from the one that we normally use to deactivate 
+subscribers and calculate churn. 
+ 
+(3) Active subscribers are those who in the past three months made a revenue generating activity. 
+ 
+lifecell continued to expand its subscriber base in Q321 leveraging the attractiveness of its regional offerings and 
+appealing content packages. Meanwhile, lifecell’s 3-month active ARPU rose 8.8% year-on-year, driven mainly by 
+price adjustments and increased data consumption. 
+ 
+lifecell continued to increase the penetration of its 4.5G users within its customer base in Q321. The 3-month 
+active 4.5G subscribers grew 4 0% year -on-year reaching 71% of total data users as at the end of  Q321. The 
+increase in 4.5G users supported the gr owth of overall data consumption. Accordingly, average monthly data 
+consumption per user rose  14% year -on-year in Q 321. Meanwhile, lifecell continued its leadership of the 
+Ukrainian market in smartphone penetration, which reached 83% as of the end of Q321. 
+ 
+lifecell continued to enrich customer experience through its digital services while increasing their penetration of 
+its customer base. As part these efforts, lifecell introduced its new intellectual game , WinQuiz in Q321. 
+Accordingly, lifecell’s digital services 3-month active users grew 26% year-on-year in Q321. 
+ 
+ 
+===== PAGE 13 =====
+                                   
+ 
+ 
+ 
+13 
+ 
+ Third Quarter 2021 Results 
+BeST1  Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Number of subscribers (million) 1.4 1.5 7.1% 1.4 1.5 7.1% 
+    Active (3 months) 1.1 1.1 - 1.1 1.1 - 
+Revenue (million BYN) 35.8 35.1 (2.0%) 100.9 110.2 9.2% 
+EBITDA (million BYN) 8.1 9.3 14.8% 24.1 27.9 15.8% 
+EBITDA margin (%) 22.6% 26.4% 3.8pp 23.9% 25.4% 1.5pp 
+Net loss (million BYN) (7.1) (8.2) 15.5% (24.1) (24.2) 0.4% 
+Capex (million BYN) 15.8 18.8 19.0% 35.5 46.8 31.8% 
+Revenue (million TRY) 101.2 119.3 17.9% 281.3 350.6 24.6% 
+EBITDA (million TRY) 22.9 31.5 37.6% 67.2 89.2 32.7% 
+EBITDA margin (%) 22.6% 26.4% 3.8pp 23.9% 25.4% 1.5pp 
+Net loss (million TRY) (20.0) (28.0) 40.0% (67.1) (77.0) 14.8% 
+ 
+(1) BeST, in which we hold an 80% stake, has operated in Belarus since July 2008. 
+ 
+BeST revenues declined 2.0% year-on-year in Q321 in local currency terms. Despite the rise in voice , messaging 
+and mobile data revenues, this was due  mainly to declining handset sales . Excluding handset sales, services 
+revenue growth was at 15.5%. BeST’s EBITDA was at BYN9.3 million in Q321 with an EBITDA margin of 26.4%  on 
+a 3.8pp improvement. The decline in lower margin handset sales had a positive impact on EBITDA margin. BeST’s 
+revenues in TRY terms grew by 17.9% year-on-year in Q321, while its EBITDA margin was at 26.4%.  
+ 
+BeST continued to expand its 4G network in Q321 leading the market in terms of 4G geographical coverage.  At 
+the end of Q321, BeST provides LTE services in 6 regions through over three thousand sites to its customers. 
+Recently, it launched LTE-800 services over the beCloud network in  the Vitebsk Region, which  enables higher 
+coverage and better customer experience. Having been expandi ng its 4G network,  BeST has also continued to 
+increase the penetration of 4G services within its customer base. Accordingly,  4G subscribers comprised 70% of 
+the 3-month active subscriber base as of Q321. Meanwhile, the average monthly data consumption of subscribers 
+rose 25% year-on-year to 13.7 GB.  
+ 
+BeST continued its efforts to increase the penetration of digital  services, which supports ARPU growth and 
+customer retention. Accordingly, 37% of 3-month active subscribers use at least one digital service as of Q321. 
+ 
+Kuzey Kıbrıs Turkcell2 (million TRY)  Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Number of subscribers (million) 0.5 0.5 - 0.5 0.5 - 
+Revenue 66.0 81.7 23.8% 173.9 216.5 24.5% 
+EBITDA 24.6 34.7 41.1% 64.5 85.9 33.2% 
+EBITDA margin (%)    37.3%  42.4% 5.1pp    37.1%    39.7% 2.6pp 
+Net income 10.7 20.7 93.5% 25.6 42.8 67.2% 
+Capex 19.0 19.1 0.5% 45.1 47.6 5.5% 
+ (2) Kuzey Kıbrıs Turkcell, in which we hold a 100% stake, has operated in Northern Cyprus since 1999 
+ 
+Kuzey Kıbrıs Turkcell revenues grew 23.8% year-on-year in Q321, driven by higher data, handset sales and voice 
+revenues backed by increased mobility. The EBITDA of Kuzey Kıbrıs Turkcell rose 41.1% year-on-year leading to an 
+EBITDA margin of 42.4%. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== PAGE 14 =====
+                                   
+ 
+ 
+ 
+14 
+ 
+ Third Quarter 2021 Results 
+TECHFIN 
+ 
+Paycell Financial Data (million TRY) 
+ Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Revenue 77.8 118.8 52.7% 205.1 328.9 60.4% 
+EBITDA 47.0 55.1 17.2% 110.3 158.0 43.2% 
+EBITDA Margin (%) 60.4% 46.4% (14.0pp) 53.8% 48.1% (5.7pp) 
+Net Income 37.8 36.3 (4.0%) 85.6 106.4 24.3% 
+ 
+Paycell continued its strong momentum registerin g 52.7% year-on-year revenue growth in Q321 . This robust 
+performance resulted mainly from the continued demand for mobile payment services, particularly the Pay Later 
+solution, as well as increased Paycell card transactions and recently launched POS offerings.  
+ 
+The quarterly transaction volume of Pay Later service rose 84% to TRY455 million, which was supported by a 69% 
+increase in Pay Later 3-month active users to 3.7 million. The increased volume of digital content purchases also 
+contributed to higher Pay Later usage volume. Meanwhile, Paycell card transactions grew strongly  to TRY657 
+million, which was 5.6 times that of Q320. Paycell registered increasing volumes in POS services, particularly 
+virtual POS solutions, which supported topline growth in Q321.  Overall, the total transaction volume exceed ed 
+TRY3.4 billion for the quarter , which derived from  an increase in  3-month active users  to 6 million  and their 
+increased usage.  
+ 
+Paycell’s EBITDA rose 17.2% year -on-year leading to an EBITDA margin of 46.4%.  The decline in EBITDA margin 
+was due mainly to increased marketing activity and other operational expenses incurred to scale the business.  
+ 
+Financell Financial Data (million TRY) 
+ Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Revenue 127.2 162.9 28.1% 421.9 424.5 0.6% 
+EBITDA 96.3 119.6 24.2% 271.0 291.5 7.6% 
+EBITDA Margin (%) 75.7% 73.4% (2.3pp) 64.2% 68.7% 4.5pp 
+Net Income 69.1 61.8 (10.6%) 179.4 225.1 25.5% 
+ 
+Financell registered strong year-on-year revenue growth of 28.1% in Q321. While the average loan portfolio was 
+around TRY1.9 billion  for both Q321 and Q320, the increase in revenues resulted mainly from higher average 
+interest rate on the loan portfolio in Q321. Increased revenues from insurance operations also supported topline 
+growth. Meanwhile, Financell reported EBITDA growth of 24.2% year -on-year, resulting in an EBITDA margin of 
+73.4%. Q320 EBITDA performance was positively impacted by the sale of doubtful receivables. The year-on-year 
+decline in net income was mainly impacted by fair valuation of derivative instruments. 
+ 
+The loan portfolio of Financell increased to TRY2 billion as of the end Q321. Although the installment limitation 
+on consumer loans for telecom devices still limits the growth of the loan portfolio, th e increase in loan portfolio 
+was supported by the financing provided to corporate customers  as well as the increased mobility with the 
+improvement in pandemic conditions.  Accordingly, Financell has provided loans to over 7,000  corporate 
+customers to date.  Meanwhile, Financell’s cost of ris k was at  0.3% Q 321 thanks to  a successful collection 
+performance and customer portfolio improvement. Having insured 82% of the loans it granted over the past year 
+with an insurance product, Financell continued to support its strong collection performance. Financell’s market 
+share for loans granted under TRY5 thousand in Turkey was 24%. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== PAGE 15 =====
+                                   
+ 
+ 
+ 
+15 
+ 
+ Third Quarter 2021 Results 
+Turkcell Group Subscribers 
+ 
+Turkcell Group registered subscribers amounted to approximately 51.2 million as of September 30, 2021. This 
+figure is calculated by taking the number of subscribers of Turkcell Turkey , and of each of our subsidiaries. It 
+includes the total number of mobile, fiber, ADSL , cable and IPTV subscribers of Turkcell Turkey,  and the mobile 
+subscribers of lifecell and BeST, as well as those of Kuzey Kıbrıs Turkcell. 
+ 
+Turkcell Group Subscribers Q320 Q221 Q321 y/y% q/q% 
+Mobile Postpaid (million)   21.5 22.9 23.3 8.4% 1.7% 
+Mobile Prepaid (million) 12.2 11.7 12.3 0.8% 5.1% 
+Fiber (thousand) 1,599.4 1,754.1 1,813.6 13.4% 3.4% 
+ADSL (thousand) 694.0 725.5 739.7 6.6% 2.0% 
+Superbox (thousand)1 550.5 625.7 613.6 11.5% (1.9%) 
+Cable (thousand) 66.9 62.2 59.8 (10.6%) (3.9%) 
+IPTV (thousand) 811.1 961.0 1,011.9 24.8% 5.3% 
+Turkcell Turkey subscribers (million)2 36.9 38.1 39.3 6.5% 3.1% 
+lifecell (Ukraine)  9.1 9.5 9.9 8.8% 4.2% 
+BeST (Belarus) 1.4 1.4 1.5 7.1% 7.1% 
+Kuzey Kıbrıs Turkcell  0.5 0.5 0.5 - - 
+Turkcell Group Subscribers (million) 47.9 49.6 51.2 6.9% 3.2% 
+(1) Superbox subscribers are included in mobile subscribers. 
+(2) Subscribers to more than one service are counted separately for each service. 
+ 
+ 
+OVERVIEW OF THE MACROECONOMIC ENVIRONMENT  
+ 
+The foreign exchange rates used in our financial reporting, along with certain macroeconomic indicators, are set 
+out below. 
+ 
+   Quarter   Nine Months 
+ Q320 Q221 Q321 y/y% q/q% 9M20 9M21 y/y% 
+GDP Growth (Turkey) 6.3% 21.7% n.a n.a n.a 0.2% n.a n.a 
+Consumer Price Index (Turkey)(yoy) 11.7% 17.5% 19.6% 7.9pp 2.1pp 11.7% 19.6% 7.9pp 
+US$ / TRY rate               
+   Closing Rate 7.8080 8.7052 8.8433 13.3% 1.6% 7.8080 8.8433 13.3% 
+   Average Rate 7.1891 8.4135 8.5212 18.5% 1.3% 6.7183 8.1477 21.3% 
+EUR / TRY rate               
+   Closing Rate 9.1281 10.3645 10.3135 13.0% (0.5%) 9.1281 10.3135 13.0% 
+   Average Rate 8.4187 10.1310 10.0656 19.6% (0.6%) 7.5824 9.7550 28.7% 
+US$ / UAH rate               
+   Closing Rate 28.30 27.18 26.58 (6.1%) (2.2%) 28.30 26.58 (6.1%) 
+   Average Rate 27.55 27.59 26.87 (2.5%) (2.6%) 26.59 27.51 3.5% 
+US$ / BYN rate               
+   Closing Rate 2.6403 2.5312 2.5083 (5.0%) (0.9%) 2.6403 2.5083 (5.0%) 
+   Average Rate 2.5408 2.5574 2.5088 (1.3%) (1.9%) 2.4111 2.5591 6.1% 
+ 
+ 
+ 
+ 
+===== PAGE 16 =====
+                                   
+ 
+ 
+ 
+16 
+ 
+ Third Quarter 2021 Results 
+RECONCILIATION OF NON-GAAP FINANCIAL MEASUREMENTS: We believe Adjusted EBITDA, among other measures, 
+facilitates performance comparisons from period to period and management decision making. It also facilitates performance com parisons 
+from company to company. Adjusted EBITDA as a performance measure elimin ates potential differences caused by variations in capital 
+structures (affecting interest expense), tax positions (such as the impact of changes in effective tax rates on periods or companies) and the 
+age and book depreciation of tangible assets (affecting relative depreciation expense). We also present Adjusted EBITDA because we believe 
+it is frequently used by securities analysts, investors and other interested parties in evaluating the performance of other m obile operators 
+in the telecommunications industry in Europe, many of which present Adjusted EBITDA when reporting their results.  
+ 
+Our Adjusted EBITDA definition includes Revenue, Cost of Revenue excluding depreciation and amortization, Sel ling and Marketing 
+expenses, Administrative expenses and Net impairment losses on financial and contract assets, but excludes translation gain/(loss), finance 
+income, finance expense, share of profit of equity accounted investees, gain on sale of investments, minority interest and ot her 
+income/(expense).  
+ 
+Nevertheless, Adjusted EBITDA has limitations as an analytical tool, and you should not consider it in isolation from, or as a substitute for 
+analysis of our results of operations, as reported under IFRS. The following table provides a reconciliation of Adjusted EBITDA, as calculated 
+using financial data prepared in accordance with IFRS as issued by the IASB, to net profit, which we believe is the most directly comparable 
+financial measure calculated and presented in accordance with IFRS as issued by the IASB. 
+ 
+Turkcell Group (million TRY) 
+ Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Adjusted EBITDA 3,393.9 4,029.8 18.7% 9,027.3 10,802.2 19.7% 
+Depreciation and amortization  (1,516.6) (1,817.6) 19.8%  (4,340.2) (5,216.4) 20.2% 
+EBIT 1,877.3 2,212.2 17.8% 4,687.1 5,585.8 19.2% 
+Finance income 1,307.8 (111.8) (108.5%) 2,435.5 948.5 (61.1%) 
+Finance costs (1,602.5) (247.4) (84.6%) (3,185.3) (2,079.8) (34.7%) 
+Other income / (expense) (11.2) (20.2) 80.4% (156.4) (324.8) 107.7% 
+Share of profit of equity accounted investees  (5.3) (2.1) (60.4%)  (8.6) 26.5 n.m 
+Consolidated profit before income tax & 
+minority interest 1,566.1 1,830.7 16.9% 3,772.3 4,156.1 10.2% 
+Income tax expense  (355.5) (401.6) 13.0%  (834.8) (509.5) (39.0%) 
+Consolidated profit before minority interest 1,210.7 1,429.1 18.0% 2,937.6 3,646.6 24.1% 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== PAGE 17 =====
+                                   
+ 
+ 
+ 
+17 
+ 
+ Third Quarter 2021 Results 
+NOTICE: This release includes forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, Section 21E 
+of the Securities Exchange Act of 1934 and the Safe Harbor provisions of the US Private Securities Litigation Reform Act of 1995. This includes, 
+in particular, our targets for revenue, EBITDA and capex for 2021. More generally, all statements other than statements of historical facts 
+included in this press release, including, without limitation, certain statements regarding the launc h of new businesses, our operations, 
+financial position and business strategy may constitute forward-looking statements.  In addition, forward-looking statements generally can 
+be identified by the use of forward-looking terminology such as, among others, "will," "expect," "intend," "estimate," "believe", "continue" 
+and “guidance”.  
+Although Turkcell believes that the expectations reflected in such forward -looking statements are reasonable at this time, it can give no 
+assurance that such expectations will prove to be correct. All subsequent written and oral forward -looking statements attributable to us 
+are expressly qualified in their entirety by reference to these cautionary statements. For a discussion of certain factors th at may affect the 
+outcome of suc h forward looking statements, see our Annual Report on Form 20 -F for 20 20 filed with the U.S. Securities and Exchange 
+Commission, and in particular the risk factor section therein. We undertake no duty to update or revise any forward -looking statements, 
+whether as a result of new information, future events or otherwise. 
+The Company makes no representation as to the accuracy or completeness of the information contained in this press release, which remains 
+subject to verification, completion and change. No responsibility or liability is or will be accepted by the Company or any of its subsidiaries, 
+board members, officers, employees or agents as to or in relation to the accuracy or completeness of the information contained in this press 
+release or any other written or oral information made available to any interested party or its advisers. 
+ 
+ABOUT TURKCELL: Turkcell is a digital operator headquartered in Turkey, serving its customers with its unique portfolio of digital 
+services along with voice, messaging, data  and IPTV services on its mobile and fixed networks. Turkcell Group companies operate in 4 
+countries – Turkey, Ukraine, Belarus, and Northern Cyprus. Turkcell launched LTE services in its home country on April 1 st, 2016, employing 
+LTE-Advanced and 3 carrier aggregation technologies in 81 cities. Turkcell offers up to 10 Gbps fiber internet speed with its FTTH services. 
+Turkcell Group reported TRY9.4 billion revenue in Q321 with total assets of TRY57.3 billion as of September 30, 2021. It has been listed on 
+the NYSE and the BIST since July 2000, and is the only NYSE-listed company in Turkey. Read more at www.turkcell.com.tr. 
+ 
+For further information please contact Turkcell 
+ 
+Investor Relations 
+Tel: + 90 212 313 1888 
+investor.relations@turkcell.com.tr 
+Corporate Communications: 
+Tel: + 90 212 313 2321 
+Turkcell-Kurumsal-Iletisim@turkcell.com.tr 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== PAGE 18 =====
+                                   
+ 
+ 
+ 
+18 
+ 
+ Third Quarter 2021 Results 
+Appendix A – Tables 
+ 
+Table: Net foreign exchange gain and loss details 
+ 
+Million TRY 
+ Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Net FX loss before hedging (1,434.4) (25.6) (98.2%) (2,664.2) (1,401.3) (47.4%) 
+Swap interest income/(expense) (82.0) (109.2) 33.2% (306.7) (333.2) 8.6% 
+Fair value gain on derivative 
+financial instruments 1,276.0 (105.3) (108.3%) 2,533.7 699.5 (72.4%) 
+Net FX gain / (loss) after hedging (240.4) (240.1) (0.1%) (437.3) (1,035.0) 136.7% 
+ 
+ 
+Table: Income tax expense details 
+ 
+Million TRY 
+ Quarter   Nine Months  
+Q320 Q321 y/y% 9M20 9M21 y/y% 
+Current tax expense (230.0) (187.6) (18.4%) (588.5) (574.9) (2.3%) 
+Deferred tax income / 
+(expense) (125.5) (214.0) 70.5% (246.3) 65.4 n.m 
+Income Tax expense (355.5) (401.6) 13.0% (834.8) (509.5) (39.0%) 
+ 
+ 
+ 
+===== PAGE 19 =====
+Quarter Ended Quarter Ended Quarter Ended Nine Months Nine Months
+Sep 30, Jun 30, Sep 30, Sep 30, Sep 30,
+2020 2021 2021 2020 2021
+Consolidated Statement of Operations Data 
+Turkcell Turkey 6,013.4 6,505.3 7,050.3 16,764.1 19,534.2
+Turkcell International 657.6 840.2 915.3 1,795.1 2,463.7
+Fintech 205.0 241.8 281.5 619.9 745.9
+Other 773.4 961.0 1,107.1 2,052.4 2,985.3
+Total revenues 7,649.5 8,548.3 9,354.2 21,231.6 25,729.0
+Direct cost of revenues (5,243.8)            (6,137.0)            (6,428.7)            (14,763.3)          (18,134.6)          
+Gross profit 2,405.7 2,411.3 2,925.6 6,468.3 7,594.4
+    Administrative expenses (184.2)               (223.6)               (219.3)               (538.9)               (642.2)               
+    Selling & marketing  expenses (295.6)               (413.8)               (429.9)               (972.2)               (1,201.9)            
+    Other Operating Income / (Expense) (11.2)                 (292.5)               (20.2)                 (156.4)               (324.8)               
+Net impairment loses on financial and contract assets (48.5)                 (50.8)                 (64.1)                 (270.1)               (164.5)               
+Operating profit before financing costs 1,866.1 1,430.5 2,192.1 4,530.8 5,260.9
+Finance costs (1,602.5)            (23.5)                 (247.4)               (3,185.3)            (2,079.8)            
+Finance income 1,307.8             (541.6)               (111.8)               2,435.5             948.5                
+Share of profit of equity accounted investees (5.3)                   10.9                   (2.1)                   (8.6)                   26.5                   
+Income before tax and non-controlling interest 1,566.1             876.3                1,830.7             3,772.3             4,156.1             
+Income tax expense (355.5)               236.2                (401.6)               (834.8)               (509.5)               
+Income from continuing operations before non-controlling interest 1,210.7             1,112.5             1,429.1             2,937.6             3,646.6             
+Discontinued operations -                    -                    -                    -                    -                    
+Non-controlling interests (0.0)                   (0.0)                   (0.0)                   (2.5)                   (0.0)                   
+Net income 1,210.6             1,112.5             1,429.1             2,935.0             3,646.5             
+Net income per share 0.55                0.51                0.65                1.34                1.67                
+Other Financial Data
+Gross margin 31.4% 28.2% 31.3% 30.5% 29.5%
+EBITDA(*) 3,393.9             3,465.9             4,029.8             9,027.3             10,802.2           
+Total Capex 2,872.6             2,713.1             2,216.6             6,194.2             7,186.9             
+Operational capex 1,479.0             2,097.7             1,379.2             3,487.4             4,944.6             
+Licence and related costs 2.4                     -                    -                    33.4                   -                    
+Non-operational Capex 1,391.3             615.4                837.4                2,673.4             2,242.3             
+Consolidated Balance Sheet Data (at period end)
+Cash and cash equivalents 13,523.9           12,442.7           12,321.8           13,523.9           12,321.8           
+Total assets 51,528.1           55,860.8           57,307.2           51,528.1           57,307.2           
+Long term debt 16,821.5           18,616.5           19,168.1           16,821.5           19,168.1           
+Total debt 22,840.8           24,077.4           24,804.6           22,840.8           24,804.6           
+Total liabilities 31,239.1           35,607.4           35,390.3           31,239.1           35,390.3           
+Total shareholders’ equity / Net Assets 20,289.0           20,253.5           21,917.0           20,289.0           21,917.0           
+(*) Please refer to the notes on reconciliation of Non-GAAP Financial measures on page 16
+For further details, please refer to our consolidated financial statements and notes as at 30 September 2021 on our web site
+TURKCELL ILETISIM HIZMETLERI A.S.
+IFRS SELECTED FINANCIALS (TRY Million)
+===== PAGE 20 =====
+Quarter Ended Quarter Ended Quarter Ended Nine Months Nine Months
+Sep 30, Jun 30, Sep 30, Sep 30, Sep 30,
+2020 2021 2021 2020 2021
+Consolidated Statement of Operations Data 
+Turkcell Turkey 6,013.4                6,505.3                7,050.3                16,764.1              19,534.2              
+Turkcell International 657.6                  840.2                  915.3                  1,795.1                2,463.7                
+Fintech 205.0                  241.8                  281.5                  619.9                  745.9                  
+Other 773.4 961.0 1,107.1 2,052.4 2,985.3
+Total revenues 7,649.5                8,548.3                9,354.2                21,231.6              25,729.0              
+Direct cost of revenues (5,243.8)              (6,137.0)              (6,428.7)              (14,763.3)            (18,134.6)            
+Gross profit 2,405.7                2,411.3                2,925.6                6,468.3                7,594.4                
+    Administrative expenses (184.2)                 (223.6)                 (219.3)                 (538.9)                 (642.2)                 
+    Selling & marketing  expenses (295.6)                 (413.8)                 (429.9)                 (972.2)                 (1,201.9)              
+    Other Operating Income / (Expense) 1,212.6                1,115.0                240.1                  2,121.9                2,053.8                
+Operating profit before financing and investing costs 3,138.5 2,888.8 2,516.5 7,079.0 7,804.1
+Net impairment loses on financial and contract assets (48.5)                   (50.8)                   (64.1)                   (270.1)                 (164.5)                 
+Income from investing activities 44.1                    (13.2)                   23.9                    163.3                  61.5                    
+Expense from investing activities (1.4)                     (22.7)                   (1.9)                     (1.4)                     (72.1)                   
+Share of profit of equity accounted investees (5.3)                     10.9                    (2.1)                     (8.6)                     26.5                    
+Income before financing costs 3,127.4                2,813.1                2,472.3                6,962.3                7,655.5                
+Finance income 1,210.2                (721.3)                 (170.3)                 2,275.0                481.5                  
+Finance expense (2,771.4)              (1,215.5)              (471.3)                 (5,465.1)              (3,980.9)              
+Income from continuing operations before tax and non-controlling interest 1,566.1                876.3                  1,830.7                3,772.3                4,156.1                
+Income tax expense from continuing operations (355.5)                 236.2                  (401.6)                 (834.8)                 (509.5)                 
+Income from continuing operations before non-controlling interest 1,210.7                1,112.5                1,429.1                2,937.6                3,646.6                
+Discontinued operations -                      -                      -                      -                      -                      
+Income before non-controlling interest 1,210.7                1,112.5                1,429.1                2,937.6                3,646.6                
+Non-controlling interest (0.0)                     (0.0)                     (0.0)                     (2.5)                     (0.0)                     
+Net income 1,210.6                1,112.5                1,429.1                2,935.0                3,646.5                
+Net income per share 0.55 0.51 0.65 1.34 1.67
+Other Financial Data
+Gross margin 31.4% 28.2% 31.3% 30.5% 29.5%
+EBITDA(*) 3,393.9                3,465.9                4,029.8                9,027.3                10,802.2              
+Total Capex 2,872.6                2,713.1                2,216.6                6,194.2                7,186.9                
+Operational capex 1,479.0                2,097.7                1,379.2                3,487.4                4,944.6                
+Licence and related costs 2.4                      -                      -                      33.4                    -                      
+Non-operational Capex 1,391.3                615.4                  837.4                  2,673.4                2,242.3                
+Consolidated Balance Sheet Data (at period end)
+Cash and cash equivalents 13,523.9              12,442.7              12,321.8              13,523.9              12,321.8              
+Total assets 51,528.1              55,860.8              57,307.2              51,528.1              57,307.2              
+Long term debt 16,821.5              18,616.5              19,168.1              16,821.5              19,168.1              
+Total debt 22,840.8              24,077.4              24,804.6              22,840.8              24,804.6              
+Total liabilities 31,239.1              35,607.4              35,390.3              31,239.1              35,390.3              
+Total shareholders’ equity / Net Assets 20,289.0              20,253.5              21,917.0              20,289.0              21,917.0              
+TURKCELL ILETISIM HIZMETLERI A.S.
+TURKISH ACCOUNTING STANDARDS SELECTED FINANCIALS (TRY Million)

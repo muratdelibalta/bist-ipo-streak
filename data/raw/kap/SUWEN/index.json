@@ -1,0 +1,85 @@
+{
+ "code": "SUWEN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1018744,
+   "publishDate": "08.04.2022 19:37:34",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Suwen Tekstil Sanayi Pazarlama A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1018744_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7fd4339b018009e6fdfa79f8",
+     "bytes": 283580
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1018745,
+   "publishDate": "08.04.2022 19:38:20",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Suwen Tekstil Sanayi Pazarlama A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1018745_1.pdf",
+     "name": "Suwen Fiyat Tespit Raporu_01-30.pdf",
+     "id": "4028328d7fd4339b018009ea9dfe7a2b",
+     "bytes": 3701662
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1018714,
+   "publishDate": "08.04.2022 19:26:36",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Suwen Tekstil Sanayi Pazarlama A.Ş.'nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1018714_1.pdf",
+     "name": "İzahname-01-53.pdf",
+     "id": "4028328d7fd4339b018009c0ed807614",
+     "bytes": 5098043
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1021399,
+   "publishDate": "18.04.2022 09:52:39",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Suwen Tekstil Sanayi Pazarlama A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1021399_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d8029261b01803b62b2564bd2",
+     "bytes": 132223
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1021399_2.pdf",
+     "name": "Talep ve Dağıtım Tablosu.pdf",
+     "id": "4028328d8029261b01803b62b25d4bd3",
+     "bytes": 5385
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

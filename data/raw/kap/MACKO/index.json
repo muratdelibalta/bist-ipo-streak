@@ -1,0 +1,85 @@
+{
+ "code": "MACKO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1102742,
+   "publishDate": "16.01.2023 22:49:46",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mackolik İnternet Hizmetleri Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1102742_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8588f3000185bc15585a51bc",
+     "bytes": 148183
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1102741,
+   "publishDate": "16.01.2023 22:49:26",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mackolik İnternet Hizmetleri Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1102741_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8588f3010185bb4e479d4287",
+     "bytes": 4786874
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1102733,
+   "publishDate": "16.01.2023 22:47:09",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mackolik İnternet Hizmetleri Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1102733_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328c8588f3000185bc176e4b527b",
+     "bytes": 4152665
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1103579,
+   "publishDate": "23.01.2023 08:42:24",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "MACKO Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1103579_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c8588f3010185dae13c287c3e",
+     "bytes": 121332
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1103579_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c8588f3010185dae13c2d7c3f",
+     "bytes": 125816
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

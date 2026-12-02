@@ -1,0 +1,96 @@
+{
+ "code": "ENDAE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1385628,
+   "publishDate": "29.01.2025 12:30:21",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Enda Enerji Holding A.Ş'nin Paylarına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1385628_1.pdf",
+     "name": "Enda_TSSD.pdf",
+     "id": "4028328c949953a00194b0a31cbb6928",
+     "bytes": 919443
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1385629,
+   "publishDate": "29.01.2025 12:30:33",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Enda Enerji Holding A.Ş nin Fiyat Tespit Raporu 1",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1385629_1.pdf",
+     "name": "Enda_Enerji_FTR_Parça1.pdf",
+     "id": "4028328c949953a00194b0ac472f6a3e",
+     "bytes": 4137676
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1385617,
+   "publishDate": "29.01.2025 12:28:18",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Enda Enerji Holding A.Ş nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1385617_1.pdf",
+     "name": "EndaEnerji_Onayliizahname_Parça1.pdf",
+     "id": "4028328c949953a00194b0932b3f6794",
+     "bytes": 4106231
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1391165,
+   "publishDate": "10.02.2025 10:27:08",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Enda Enerji Holding A.Ş.Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1391165_1.pdf",
+     "name": "ENDA_HalkaArz_Sonuc.pdf",
+     "id": "4028328c949953a30194eeb424156db5",
+     "bytes": 116221
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1391536,
+   "publishDate": "10.02.2025 17:10:34",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Enda Enerji Holding A.Ş.Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1391536_1.pdf",
+     "name": "ENDA_HalkaArz_Sonuc_Duzeltme.pdf",
+     "id": "4028328d949955a90194f030be8824fd",
+     "bytes": 116069
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

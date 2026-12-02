@@ -1,0 +1,67 @@
+{
+ "code": "GESAN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 954447,
+   "publishDate": "03.08.2021 16:41:13",
+   "kapTitle": "GİRİŞİM ELEKTRİK SANAYİ TAAHHÜT VE TİCARET A.Ş.",
+   "stockCodes": "GESAN",
+   "summary": "Girişim Elektrik Sanayi Taahhüt ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_954447_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7afb2945017b0c32ec4a4998",
+     "bytes": 1362671
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 954428,
+   "publishDate": "03.08.2021 16:37:20",
+   "kapTitle": "GİRİŞİM ELEKTRİK SANAYİ TAAHHÜT VE TİCARET A.Ş.",
+   "stockCodes": "GESAN",
+   "summary": "Girişim Elektrik Sanayi Taahhüt ve Ticaret A.Ş. SPK tarafından onaylanan Izahnamesi",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_954428_1.pdf",
+     "name": "İzahname 1. Kısım (1-68 Sayfa).pdf",
+     "id": "4028328d7afb2dbd017b0c0dd4c14c9a",
+     "bytes": 4998919
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 958180,
+   "publishDate": "16.08.2021 01:09:09",
+   "kapTitle": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OYA, OYYAT",
+   "summary": "Girişim Elektrik Sanayi Taahüt ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_958180_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328c7afb2945017b4bd69d621394",
+     "bytes": 221630
+    },
+    {
+     "n": 2,
+     "file": "sonuc_958180_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımları.pdf",
+     "id": "4028328c7afb2945017b4bd69d6c1395",
+     "bytes": 185234
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

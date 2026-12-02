@@ -1,0 +1,61 @@
+code,item,value,period,doc,page,found_page,reader
+ADGYO,debt_long,0.0,30.06.2023,izahname_1193996_1.pdf,9,9.0,fork3
+ADGYO,debt_short_ltpart,0.0,30.06.2023,izahname_1193996_1.pdf,9,9.0,fork3
+ADGYO,depreciation,83317.0,FY2022,izahname_1193997_1.pdf,12,12.0,fork3
+ARASE,cash,286850989.0,30.06.2021,ftr_973285_1.pdf,42,42.0,fork3
+ARASE,debt_long,130447870.0,30.06.2021,ftr_973286_1.pdf,10,10.0,fork3
+ARASE,debt_short,0.0,30.06.2021,ftr_973286_1.pdf,10,10.0,fork3
+ARASE,debt_short_ltpart,54855574.0,30.06.2021,ftr_973286_1.pdf,10,10.0,fork3
+ARASE,depreciation,46137677.0,FY2020,ftr_973286_1.pdf,29,29.0,fork3
+ARMGD,cash,696465574.0,30.09.2024,izahname_1367584_1.pdf,8,,fork3
+ARMGD,depreciation,66225901.0,FY2023,izahname_1367584_1.pdf,13,13.0,fork3
+ASTOR,depreciation,67565004.0,FY2021,izahname_1091101_1.pdf,3,3.0,fork3
+AYDEM,net_profit,-557431333.0,FY2020,izahname_926406_1.pdf (held),11,11.0,main
+AYDEM,net_profit_prev,-571112310.0,FY2019,izahname_926406_1.pdf (held),11,11.0,main
+BESTE,depreciation,237253802.0,FY2024,izahname_1550722_1.pdf,11,11.0,fork3
+BETAE,cash,293388053.0,31.03.2026,ftr_1616583_1.pdf,37,37.0,fork3
+BETAE,debt_short_ltpart,1047429957.0,31.03.2026,ftr_1616583_1.pdf,37,37.0,fork3
+BETAE,depreciation,152265064.0,FY2025,izahname_1616577_3.pdf,14,14.0,fork3
+BINHO,debt_long,0.0,30.06.2023,izahname_1217193_1.pdf,43,,fork1
+BINHO,debt_short,0.0,30.06.2023,izahname_1217193_1.pdf,43,,fork1
+BINHO,debt_short_ltpart,0.0,30.06.2023,izahname_1217193_1.pdf,43,,fork1
+DOFER,depreciation,17457806.0,FY2022,izahname_1201470_1.pdf,24,24.0,fork2
+DOFER,net_profit,38259969.0,FY2022,izahname_1201470_1.pdf,23,23.0,fork2
+DOFER,net_profit_prev,6325803.0,FY2021,izahname_1201470_1.pdf,23,23.0,fork2
+DOFER,operating_profit,70199493.0,FY2022,izahname_1201470_1.pdf,23,23.0,fork2
+ENSRI,depreciation,2291585.0,FY2021,audit_1009700_2.pdf,11,,main
+EYGYO,depreciation,72241.0,15.09-31.12.2021,izahname_1088196_1.pdf,11 (printed 5),11.0,fork2
+EYGYO,net_profit,8968758.0,15.09-31.12.2021,izahname_1088196_1.pdf,9 (printed 3),9.0,fork2
+EYGYO,operating_profit,-3022598.0,15.09-31.12.2021,izahname_1088196_1.pdf,9 (printed 3),9.0,fork2
+GESAN,depreciation,8738325.0,FY2020,izahname_954434_1.pdf,81,81.0,fork1
+GESAN,net_profit,217042913.0,FY2020,izahname_954434_1.pdf,79,79.0,fork1
+GESAN,net_profit_prev,23475898.0,FY2019,izahname_954434_1.pdf,79,79.0,fork1
+HEDEF,debt_short,0.0,30.06.2021,izahname_969099_1.pdf,8,8.0,fork3
+HEDEF,debt_short_ltpart,191637.0,30.06.2021,izahname_969099_1.pdf,8,8.0,fork3
+HEDEF,depreciation,63806.0,FY2020,izahname_969101_1.pdf,11,11.0,fork3
+HRKET,depreciation,286178363.0,FY2023,izahname_1285232_3.pdf,13,13.0,fork3
+HTTBT,debt_long,0.0,30.09.2021,izahname_1002970_1.pdf,45,45.0,fork1
+HTTBT,debt_short_ltpart,0.0,30.09.2021,izahname_1002970_1.pdf,45,45.0,fork1
+KBORU,operating_profit,138307776.0,FY2022,audit_1222078_1.pdf,10,,main
+KLRHO,debt_long,3373000.0,31.12.2021,izahname_1039552_1.pdf,9,,fork3
+KLRHO,debt_short,0.0,31.12.2021,izahname_1039552_1.pdf,9,9.0,fork3
+KLRHO,debt_short_ltpart,17204000.0,31.12.2021,izahname_1039552_1.pdf,9,,fork3
+KLRHO,net_profit,1515447000.0,FY2021,izahname_1039552_1.pdf,"10-11, 15",,fork3
+KLRHO,net_profit_prev,331542000.0,FY2020,izahname_1039552_1.pdf,"10-11, 15",,fork3
+KLRHO,operating_profit,240205000.0,FY2021,izahname_1039552_1.pdf,10,,fork3
+KLSER,cash,583294462.0,31.03.2023,izahname_1172844_1.pdf,42,42.0,fork1
+KLSER,debt_short,1922047187.0,31.03.2023,izahname_1172844_1.pdf,43,43.0,fork1
+KLSER,debt_short_ltpart,139469075.0,31.03.2023,izahname_1172844_1.pdf,43,43.0,fork1
+LXGYO,cash,86292759.0,2025-12-31,izahname_1560469_1.pdf,8,,fork2
+LXGYO,debt_short,316642671.0,2025-12-31,izahname_1560469_1.pdf,9,,fork2
+MOGAN,debt_short,0.0,30.09.2023,ftr_1251707_1.pdf,40,40.0,fork3
+MOGAN,net_profit,-950266301.0,FY2022,ftr_1251707_1.pdf,37,37.0,fork3
+MOGAN,net_profit_prev,1703579788.0,FY2021,ftr_1251707_1.pdf,37,,fork3
+SURGY,debt_long,0.0,2023-06-30,ftr_1222172_1.pdf,20 (printed 19),19.0,fork2
+SURGY,debt_short,0.0,2023-06-30,ftr_1222172_1.pdf,20 (printed 19),19.0,fork2
+TNZTP,debt_long,14875259.0,30.09.2022,izahname_1092419_1.pdf,8,8.0,fork1
+TNZTP,debt_short,2802587.0,30.09.2022,izahname_1092419_1.pdf,8,8.0,fork1
+TNZTP,debt_short_ltpart,17332480.0,30.09.2022,izahname_1092419_1.pdf,8,,fork1
+TNZTP,equity,674650034.0,30.09.2022,izahname_1092419_1.pdf,8,8.0,fork1
+VBTYZ,debt_short,0.0,31.12.2020,ftr_944259_1.pdf,11,11.0,fork3
+YIGIT,depreciation,72957811.0,FY2023,izahname_1290960_1.pdf,13,13.0,fork3

@@ -1,0 +1,1231 @@
+===== PAGE 1 =====
+PENTA FİYAT TESPİT RAPORU NİSAN 2021
+İS YATIRIM
+İş Yatzram Menkul Değerler A.Ş.
+KUL
+- i: 39
+===== PAGE 2 =====
+PENTA FİYAT TESPİT RAPORU I NİSAN 2021
+ÖNEMLİ
+Sermaye Piyasası Kurul'unun VII-128.1 sayılı Pay Tebliği'nin 29. maddesinin 1.
+fikrası uyarmca halka arz edilecek payların satış fiyatımn borsa fiyatından farklı
+veya nominal değerinden yüksek olması durumunda, söz konusu satış fiyatı ve bu
+fiyatm hesaplanmasmda kullanılan yöntemlere ilişkin olarak halka arzda saüşa
+aracılık eden yetkili kuruluşça fiyat tespit raporu hazırlanması gerekmektedir.
+Sennaye piyasası mevzuatına tabi ortaklıkların, sermaye piyasası kurumlarının ve
+ihraççıların, sermaye piyasası mevzuatı uyarınca yaptıracakları değerleme
+faaliyetlerinde kullanılacak değerleme standartlarına ilişkin esasim düzenleyen
+Sermaye Piyasası Kurulu'nun 111-62.1 sayılı Sermaye Piyasasında Değerleme
+Standartları Hakkında Tebliği'nin 3- Maddesinin 1. fıkrası uyarınca Serınaye
+Piyasası Mevzuatı uyarınca yapılan değerleme faaliyetlerinde, Türkiye Değerleme
+Uzmanları Birliği ve Türkiye Sermaye Piyasaları Birliği tarafından yayımlanan
+Uluslararası Değerleme Standartlarına uyulması zorunludur.
+Türkiye Sermaye Piyasaları Birliği'nin 23 Haziran 2017 tarih ve 38 sayılı Genelgesi
+ile Uluslararası Değerleme Standartları Konseyi (IVSC) tarafından yayımlanan
+Uluslararası Değerleme Standartları 2017 çalışmasının Kurul'un 22.06.2017 tarih
+ve 25/856 sayılı kararı ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu Penta Teknoloji Ürünleri Dağıtım Ticaret
+AŞ.'nin halka arz edilecek paylarının satış fiyatı ve bu fiyatın hesaplanmasında
+kullanılan yöntemlere ilişkin olarak İş Yatırım Menkul Değerler A.Ş. tarafından
+Uluslararası Değerleme Standartları 2017'ye uyumlu şekilde, Penta ile İş Yatırım
+arasında 15.02.2021 tarihinde imzalanmış olan Halka Arz Aracılık Yetki
+Sözleşmesi kapsamında, rapor tarihi itibarıyla edinilen bilgi ve veriler çerçevesinde,
+bilinen ve genel kabul gömüş değerleme yöntemleri kullanılarak hazırlanmıştır.
+i
+ENKUL
+İş Yatırım Menkul Değerler AŞ.
+lii
+===== PAGE 3 =====
+PENTA FİYAT TESPİT RAPORU INiSAN 2021
+içindekiler
+1. Rapor Özeti
+1.1. Raporun Amacı
+1,2. Etik İlkeler
+1.3. Sınırlayıcı Şartlar
+1,4, Sorumluluk Beyanı
+Z Şirket Hakkında Bilgi
+2.1. Genel Bakış
+2. Z Tarihçe
+2.3. Hissedarlık Yapısı
+2.4. Penta'nşn Ürünleri ve Tedarikçileri
+2.4.1. Ürün Gamı
+2.4.2. Tedarikçiler
+2,5. Mali Tablolar ve Önemli Finansal Bilgiler
+Sektörel Bilgiler
+3.
+Büyümeyi Destekleyen Unsurlar
+4.
+Değerleme
+5.
+5,1. İndirgenmiş Nakit Akışları Anaiizi (İNAA) Yöntemi
+5.1.1. Penta için İNAA Çalışması
+512. Çarpan Analizi Yöntemi
+5.2.1. Penta için Çarpan Analizi Çalışması
+6.
+Sonuçlar ve Görüş
+Ekler
+7.
+İş Yatırım Menkul Değerler A.Ş.
+1
+1
+1
+1
+2
+3
+3
+3
+4
+4
+4
+5
+8
+11
+13
+16
+16
+18
+24
+24
+28
+29
+MEN
+===== PAGE 4 =====
+PENTA FİYAT TESPİT RAPORU t NİSAN 2021
+Tablolar
+Tablo 1 Tarihçe
+Tablo 2 Hissedarlık Yapısı
+Tablo 3 Ürün Sınıflan
+Tablo 4 Müşterilerin Satışlardaki Payı
+Tablo 5 Satış Kanallarının Büyüme ve Gelişimi
+Tablo 6 ABD Doları / TL Kurları
+Tablo 7 Bilanço
+Tablo 8 Gelir Tablosu
+Tablo 9 FAVÖK Hesabı
+Tablo 10 Net Saüş Projeksiyonları
+Tablo 11 SMM ve Faaliyet Giderleri Projeksiyonlan
+Tablo 12 Yatırım ve Amortisman Harcamaları
+Tablo 13 Gelir Tablosu Projeksiyonları ($)
+Tablo 14 Gelir Tablosu Projeksiyonları (TL)
+Tablo 15 Kur Tahninıeri
+Tablo 16 Net İşleme Sermayesi Projeksiyonları
+Tablo 17 Sermaye Maliyeti Hesaplaması
+Tablo 18 Net Borç Tablosu (2020)
+Tablo 19 Nakit Akışı için Gerekli Düzeltmeler
+Tablo 20 NA Analizi Sonuçlan
+Tablo 21 İNA Analizi - Hassasiyet Çalışması
+Tablo 22 Penta Benzer Şirket Listesi — Türkiye
+Tablo 23 Penta Benzer Şirket Listesi - Yurtdışı
+Tablo 24 Penta veriler
+Tablo 25 Benzer Şirketler FD/FAVÖK Çarpanları - Türkiye
+Tablo 26 Benzer Şirketler FDİFAVÖK Çarpanları - Yurtdışı
+Tablo 27 Penta FD/FAVÖK Çarpanına Göre Özsermaye Değeri Hesaplaması
+Tablo 28 Çarpan Analizi Yöntemi Sonuçlan
+Tablo 29 Değerleme Yöntemleri Sonuçlan
+Tablo 30 Değerleme Sonucu
+İş Yatırım Menkul Değerler AŞ.
+3
+4
+5
+6
+8
+8
+9
+10
+10
+18
+19
+19
+20
+20
+20
+21
+21
+22
+22
+23
+23
+24
+25
+26
+26
+26
+27
+27
+28
+28
+liv
+===== PAGE 5 =====
+PENTA FİYAT TESPİT RAPORUINİSAN 2021
+Kısaltmalar
+ABD$
+AOSM
+B2B
+BT
+ÇAD
+CPU
+CRM
+FAVÖK
+FVÖK
+GSYİH
+FIDD
+DC
+IMF
+İNA
+KDS
+mn
+Nis
+sMM
+SNA
+İFRS
+TL
+TMS
+YBBO
+İş Yatırım Menkul Değerler A.Ş.
+Yüzde
+ABD Doları
+Ağırlıklı Ortalama Sermaye Maliyeti
+Business To Business - Firmadan- Firmaya
+Bilişim Teknolojileri
+Computed aided design - Bilgisayar destekli! grafik7tasarın-t*;
+Central Processing Unit - Merkezi İşlem Birimi
+Cuştömer Relatiohs+lanagement Müşteri? İlişkileri: Yönetimi-
+Defter Değeri
+Faiz, Amortisman Öncesi -Kar
+Firma Değeri
+Faiz ve Vergi Öncesiz Kar
+Gayrisafi Yurtiçi Hasılat
+Hard Disk Drive - Ana Bellek Sürücüsü
+International Data Corporation
+International Monetary Fund
+İndirgenmiş Nakit Akımları
+Katma. Değerli' Sattı
+milyon
+Net İşletme Sermayesi
+Piyasa Değeri
+Satilan Matın Mafiyeti
+Serbest Nakit Akımları
+Türkiye Finansal Raporlama Standartlari
+Türk Lirası
+Türkiye Muhasebe Standartlari -
+Yıllık Bileşik Büyüme Oram
+===== PAGE 6 =====
+PENTA FİYAT TESPİT RAPORU I NİSAN 2021
+1, Rapor özeti
+1.1.Raporun Amact
+Bu rapor, İş Yatırım Menkul Değerler A.Ş. ("İş Yatırım”) ile Penta Teknoloji Ürünleri
+Dağıtım Ticaret A.Ş. ("Penta” veya "Şirket") arasında 15.02.2021 tarihinde imzalanmış
+olan halka arza aracılık yetki sözleşmesi kapsarmnda Şirket paylarının halka arzında
+fiyata esas teşkil edecek değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye
+Piyasasında Değerleme Standartları Hakkında Tebliğ”i gereği Uluslm•arası Değerleme
+Standartları 'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+1.2.Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası
+Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında
+Tebliğ”i ve Uluslararası Değerleme Standartları dikkate alınarak aşağdaki eük ilkeler
+çerçevesinde hazırlandığım beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar
+Şirket ve Şirket hissedarlarma zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda
+bulunulmamış ve bu şekilde reldam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış
+ve bildirilmemiştir.
+Önceden belirlenmiş fikirleri ve sonuçlan içeren bir görevi kabul eünemiştir.
+Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamamnda ve verimli şekilde
+hareket edilmiştir,
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine
+getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut
+değerleme raporunda yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış
+bilgilerden oluşmaktadır.
+1.3.Smırlayıcı Şartlar
+Değerlendirmemizde kullanılan veriler, Şirket adma DRT Bağımsız Deneüm ve Serbest
+Muhasebeci Mali Müşavirlik A.Ş. ("a member of Deloitte Touche Tohmatsu Limited")
+tarafından 2018 yılı için ve Güney Bağımsız Denetim ve Serbest Muhasebeci Mali
+Müşavirlik A.Ş. ("A member firm of Emst & Young Global Limited”) tarafmdan 2019-
+2020 yılları için hazırlanan bağımsız denetim raponı, kamuya açık olan kaynaklardan
+edinilen bilgiler, talebimiz üzerine Şirket tarafından sağlanmış bilgiler ve İş Yaürım'ın
+analizlerine dayanmaktadır.
+İş Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve
+kanuni mülkiyetine ilişkin herhangi bir araştırma yapmadığı gibi' bu konularda herhangi
+bir sorumluluğu bulunmamaktadır.
+İş Yatırım Menkul Değerler A.Ş.
+MEN
+II
+===== PAGE 7 =====
+PENTA FİYAT TESPİT RAPORU NİSAN 2021
+Değerleme çalışmasına esas teşkil etmek üzere İş Yatırım'a sunulan bilgi ve belgelerin
+doğru olduğu, ticari ve hukuk olarak gizli ve beklemnedik herhangi bir durum veya
+engelin olmadığı varsayılmış, bu bilgilerin güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği, Şirket yönetiminin konusunda uzman kişilerden
+oluştuğu varsayılmıştır.
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal
+tablolar ve dipnotları) Şirket yönetiminin onayı ve bağımsız denetim firmasının
+görüşünden geçmiş olup güvenilir bir kaynak olduğu varsayılmıştır.
+Farklı tarihlerdeki finansal veriler ile değerleme yöntemleri ve ağırlıklanthrmalann
+kullanılması durumunda farklı değerlere ulaşılabilir.
+1,4.Sorum/uluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye
+Piyasası Kurulu'nun 11.04.2019 ve 2019/19 sayılı haftalık bülteninde ilan edilen
+duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki
+Değerlemelerinde Uyulacak Esaslar başlığının F maddesinin 9. Maddesi” çerçevesinde
+verdiğimiz bu beyan ile Semaye Piyasası Kurulu'nun kararında belirtilen niteliklere
+sahip olduğumuzu ve bağımsızlık İlkelerine uyduğumuzu, Şirket Değerleme Raporu'nun
+bir parçası olan bu raporda yer alan bilgilerin, sahip olduğumuz tüm bilgiler çerçevesinde,
+gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik
+bulunmaması için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+İş Yatınm Menkul Değerler A.Ş.
+12
+===== PAGE 8 =====
+PENTA FİYAT TESPİT RAPORU I NİSAN 2021
+21
+irket Hakkında Bil i
+2.1.Gene( Bakış
+Türkiye'nin önde gelen kaüna değerli B2B teknoloji distribütörlerinden biri olan Şirket,
+yurt içinde dağıtımım yürüttüğü 40'tan fazla global marka ile teknoloji sağlayıcılarımn
+ürünlerini piyasaya sunmakta ve telmoloji tedarik zincirinin bir halkasını oluşturmaktadır.
+Şirket, bunlara ek olarak, müşterilerine gelişmiş lojisük iınkânlar ve katma değerli
+hizmetler sunmaktadır. Şirket'in müşterileri, sayısı yaklaşık 9.000'i bulan bayi,
+perakende satıcı, kaüna değerli satıcı ("KDS”) ve alt dağıtıcılardan oluşmakta olup, bu
+sayı, 2020 yılında Şirket'ten alım yapmış olan 3.500'den fazla "aktif müşteri”yi
+içermektedir.
+2.2.Tarihçe
+Tablo 1 Tarihçe
+Tarih
+1990
+1997
+2001
+2003
+2005
+2008
+2011
+2012
+2013
+2013
+2014
+2014
+2015
+2015
+2016
+2017
+2016-2020
+2019
+1 2020
+2020
+Gelişme
+Penta Bilgisayar Sistemleri Ticaret Ltd. Şti. 'nin bayi olarak faaliyet göstermek üzere
+kur@uşu.
+Şenta Bilgisayar- Sistemleri Ticaret Ltd. Şti.:rnin tamamen entegre edilmiş, internet-
+erişimJj.: B2B pfatfpr:mu olan piyasaya sunu!mpğ"
+Penta Bilgisayar Sistemleri Ticaret Ltd. Şti. unvanının nevi değişikliği sonrası Penta
+PitgişğYğÇ A.Ş. olması.
+şÎtketfirt *'Merşâ Elektröriik ve. Tğkfioloji.k•ÜtünEerÂ'icaret A.ş." unvanı:.iile, Data. feknik
+'Bilgisayar Sistemled Ticaret ve .Sahayi• Afiontm -şirkeü, Mustafa Ergün; Murat Ülker,
+Özokur Ağ. Ükerta_rafğpdan. kumuşu..
+Penta Bilgisayar Sistemleri Ticaret A.Ş.'nin jik büyük distribütörlük sözleşmesinin
+imzalanması.
+penta A.ş.'nin CNBC-e. BusinesS Dergisi'öeE1.j göre geçmiş
+1110 şn hızlı: bğyüyen
+Penta Bilgisayar Sistemleri Ticaret A.ş. hisselerinin bir kısmının Yıldı Holding
+tarafından devralınması.
+*Mekâ. Elektronik ve Teknolojik Ürüri)er Ticaret A.ş. devralan şirket; konumunda oÎmak
+.üzere, -Penta Bilgisayar Sistemleriüicatet AŞ. aile bii;Ceşme (bu_ birleşmeyle: bidikte
+Şii:ketfin un„ûanüda *ŞP.entâ Dağ*tini TicareEA.•Şt” ö'larak
+-dâğişürilmiştir) Ve Şirket'in. hâsilât: açisindan Türkiye'de bilgi-te_knolojilen dağftırni;
+ıseiğörüngn. en Şüyuk firmalgqrpda•n
+Medyasoft Bilgi Sistemleri A.Ş, firmasının devralınması.
+CommonweaTth 'Fjünce -Investment LTD. firmasjnın bağli' ortaklık Olarak satın a'linmas'i..
+Ekip Elektronik Sistemleri A.Ş. ve Beyaz İletişim Sistemleri Ltd. Şti. firmasının
+devralınması.
+ŞirkEt'in -sermayesinin %54î3'üfiü-temsil eden hisselerin Gözde-_GÎtişim tarafından
+devralınması.
+Sayısal Grafik Sanayi ve Ticaret A.Ş. firmasının devralınması.
+Şirketiin Accenture tarafından gerçekleştiğileh. Dijitalleşme Endeksi. sonucünda. Bilgi ve
+iletişim Teknolöjitefi EkipmanJannin Töpünmcareti kategotiğincıeşektöfrkideri”i 6•larakı
+seçilmesi[2J.
+CAPITAL 500 tarafından *Karını En Çok Artıran Şirket" seçilmesi.
+Exper Bilgisayar Sistemleri Sanayii ve -Ticaret AŞ. firmasının deüraltnmasj. '
+Bifişim 500 Ödüllerinde Bilgisayar, Sunucu, Veri- Yedekleme, Ağ Donanımı gibi
+Xğtçgo@leçde şeçilnıesl._
+ConteXt'in düzehlediği.ÇhannelWâtch anketinde Yılın En İnovatif Distribütörü". ve *Yilın
+şn:jyü pojistik: DisÇriQütötü" seçilmesi.
+Arlington Investments B.V,'nin hisselerinin Emamının satın alınması.
+Arlifigton lövestments B.V.'nin Penta International B.V. Olarak üfivanının
+CNBC-e Business Dergisi Kasım 2008 sayısı sayfa 40.
+121
+me-endeksi-turki
+w brazzi.com 2015 11 19 accentu -
+İş Yatırım Menkul Değerler A.Ş.
+ede-en-hizli- esen-sektorl r
+NKU
+3
+===== PAGE 9 =====
+PENTA FİYAT TESPİT RAPORUINİSAN 2021
+23. Hissedarlık Yapısı
+Tablo 2 Hissedarlık Yapısı
+Hissedar
+Gözde Girişim Seğmayesi Yatırm Ortaklıği; A.Ş.
+Muştafa Ergün
+SinamGüçlü
+Mütsei;. Özçelik
+TOPLAM
+2.4.Penta'nın Ürünleri ve Tedarikçileri
+Pay
+(TL nominal)
+12.689.600,00
+4.ğ36.532yoo
+4.663.428,00
+ğ.â80;.iĞizoo
+3.277.089po
+3.277.053,00
+31.724.000,00
+Pay
+Grubu
+A
+B
+3
+B
+B
+B
+Oran
+• 4400
+1430
+1970
+10,34
+1033
+10,33
+100,00
+Şirket, çok sayıda global teknoloji üreücisinin, donamm, yazılım, veri depolama,
+aksesuar, yazıcı ve sarf ürünleri ve çevre birimleri gibi ürün kategorilerinin Türkiye
+genelinde dağıtım ve pazarlamasını yapmaktadır. Şirket, müşterilere son teknoloji
+ürünlerini ulaştırmak ve çeşitli ürün kategorilerini tek bir çatı allında toplamak amacıyla,
+ürün gamım sürekli olarak yenilemektedir.
+2„4.1. Ürün Gamı
+Şirket'in ürün gamı stratejik olarak 6 hedef ürün sınıfina ayrılmıştır. Bu sımflar, esas
+olarak aşağıdaki ürünlerden oluşmaktadır:
+Bilgisayarlar: Şirket'in bu ürün sınıfinda, çeşitli masaüstü bilgisayarlar, dizüstü
+bilgisayarlar, hepsi bir arada (all in ones, ”AiO”) ürünler, mini bilgisayarlar, iş
+istasyonları ve tabletler yer almaktadır. Penü bünyesinde bilgisayar kategorisinde Deli,
+HP, MSI ve Lenovo gibi markalar yer almaktadır.
+Çevre birimi ve aksesuarlar: Şirket'in bu sınıf altında sunduğu ürünler, çeşitli
+klavye, monitör, fare, projeksiyon cihazı, harici depolama ürünleri, USB cihazlarım
+içermektedir. Bu kategorideki markalara Viewsonic, Sandisk ve Logitech örnek olarak
+verilebilir.
+Bilgisayar bileşenleri: Bu ürün sınıfinda, ana kartlar, ekran kartları, işlemciler
+(CPU), sabit disk sürücüler (HDD) ve işletim sistemleri yer almaktadır. Bu kategoride
+Asus, Intel ve MSI gibi markalar yer almaktadır.
+Sunucu, veri depolama ve ağ ürünleri: Bu kategoride haberleşme ürünleri, ağ
+güvenlik ürünleri, veri depolama ve yedekleme ürünleri yer almaktadır. DellEMC, BM
+ve Huawei gibi markalar bu kategorideki markalara örnekÜr.
+Yazılım: Yazılım sınıfındaki ürünler, iş uygulama ürünleri, CAD yazılımları,
+içerik üretim yazılımları, eğlence yazılımları, ara katman yazılımları, geliştirici yazılım
+araçları, güvenlik yamhmları (güvenlik duvarları, saldın tespit sistemleri ve şifreleme),
+veri depolama yazılımlarını içermektedir. Adobe, Autodesk, IBM ve Microsoft gibi
+markalar bu kategoride yer almaktadır.
+Yazıcı ve sarf malzemeleri: Şirket'in sunduğu bu ürün sınıfı, yazıcı ve yazıcı
+aksesuarlarını, toner, mürekkep kartuşlarım ve fotokopi makinelerini içermektedir. OKI,
+1--W ve Xerox gibi markalar bu kategoride yer alan markalardan birkaçıdır.
+NKUL
+İş Yahnm Menkul Değerler A.Ş.
+===== PAGE 10 =====
+PENTA FİYAT TESPİT RAPORU 2021
+Tablo 3 Ürün Sınıfları
+ÜRÜN SINIFLARI
+P!lgişayar
+Çev.te: Aksesgaçlat
+Bilgisayçrqi!pşçnlşri
+Sunuğü,-Veri Depolama ve Ağ
+Ürünleri
+Yazılım
+Yaqcı• ye Sarf -Malzemeleri.
+Djğgr_
+2.42. Tedarikçiler
+2018
+Toplam
+31 Araıjk
+2019
+Toplam
+2020
+Toplam
+Hasılata Oran Hasılata Oran Hasılata Oran
+0/03646
+0/0119
+%15,6
+0/61ö,-ıI
+%1,1
+0/0
+%3432
+0/0138
+%139
+%124
+ojoıotî
+0/0030
+0/0395
+%âiiö
+%16ş
+%121.4
+0/099
+Şirket, faaliyet gösterdiği sektörde Acer, Adobe, Asus, Autodesk, Canon, DellEMC,
+Hewlett Packard Enterprise, 1--IP, Huawei, IBM, Intel, Lenovo, Logitech, Microsoft, MSI,
+OKI, SanDisk, Seagate, ViewSonic ve Xerox da dâhil olmak üzere, dünyanın birçok
+global teknoloji şirkeünin ürünlerinin dağıtımım yapmaktadır. 31 Aralık 2020 tarihi
+itibarıyla, Şirket'in Türkiye'de distribütörlüğünü yaptığı 40'ı aşkın marka bulunmaktadır-
+Şirket'in dağıtımını yaptığı bazı markaların Türkiye'de birden çok distribütörü vardır.
+Bazı markalar için ise, Şirket Türkiye'deki tek disüibütör konumundadır.
+Tek Distribütörlük
+Şirket ile tedarikçileri arasında tek distibütörlük sözleşmelerinin imzalanması, Şirket'in
+tedarikçilerin taleplerini karşılama kabiliyetine, taahhütlerini yerine getirmesine, iş
+geliştirme girişimlerine, tedarikçilerine özelleştirilmiş çözümler sunmasına ve ayrıca
+tedarikçilerinin iş statejilerine bağlıdır.
+Şirket, çeşitli markaların Türkiye'deki tek distribütörü konumundadır, Şirket'in 31 Aralık
+2020 tarihi itibarıyla, aralarında Autodesk, ViewSonic, OKI, Wacom, MSI, Logitech ve
+Xerox'un da yer aldığı 15 tedarikçi ile 22'den fazla ürün gubu için imzaladığı tek
+disfribütörlük anlaşmaları bulunmaktadır. Tek distribütörlük, ilgili markaların dağıtımma
+ilişkin olarak başka distribütörlerin rekabetinin söz konusu olmaması nedeniyle daha
+elverişli kar mağları yaratmaktadır.
+Pazarlama ve Reklam
+Şirket'in pazarlama faaliyetleri, satış ve pazarlama iletişim departmanı olarak faaliyet
+gösteren ve 5 kişiden oluşan ayrı bir ekip tarafından yürütülmektedir. Bu ekip, hem
+tedarikçilere ve iş ortaklarına kendi pazarlama aktivitelerinin planlanması ve
+gerçekleştirilmesinde destek sunmakta hem de Şirket ve/veya tedarikçileri ve/veya iş
+ortakları için/onlara yönelik pazarlanıa faaliyetlerinin gerçekleştirmesini sağlamaktadır.
+Satış ve Pazarlama İletişim ekibi, tedarikçilerin ihtiyaçlarına göre tasarlanan, B2B
+ve/veya B2C odaklı marka pazarlama faaliyetlerini tedarikçi ile birlikte ya da onun adına
+yürütmektedir. İş ortağı kanalında ise, son kullanıcıya yönelik pazarlama faaliyetlerinin
+planlamasından gerçekleştirilmesi ve raporlanmasına kadar, bayilerine uçtan uca
+operasyon desteği sunarak, tedarikçi marka satış-pazarlama stratejileriyle hizalı son
+kullanıcı aktivitelerinin hayata geçirilmesini sağlamaktadır. Bu ekibin temel görevleri
+online ve basılı medya ile yazılı-video içerik/advertorial haber planlaması, online ve basılı
+medya reklam yönetimi, içerik pazarlaması, dijital pazarlama, web sitesi ve osyal m d
+İş Yatırım Menkul Değerler A.Ş.
+5
+===== PAGE 11 =====
+PENTA FİYAT TESPİT RAPORU INİSAN 2021
+yönetimi, etkinlik ve sponsorluk yönetimi, pazar araşürması, basın ilişkilerinin yönetimi
+ve pazarlamaya ilişkin satış geliştirme (arama motoru/online/basılı reklam, radyo ve
+televizyon aracılığıyla pazarlama gibi) faaliyetleridir.
+Müşteriler ve Satış Kanalları
+Şirket'in 2020 yılındaki toplam satışlarının %26,4'ünü, Şirket'in en büyük 5 müşterisine
+yapılan satışlar oluşturmaktadır. Bununla birlikte, geçüğimiz yıllarda Şirket'in gelir
+kaynaklarının genişlemesiyle, bu 5 büyük müşterinin toplam satışlardaki payında
+aşağıdaki tabloda gösterildiği üzere düşüş yaşa.mmştır:
+Tablo 4 Müşterilerin Satışlardaki Payı
+Müşteriler (ilgili yıldaki
+satışların yüzdesine göre !
+sıralanmıştır)
+Ş'ilk müşteri••
+6 ifa 20. sıradaki müşteriler
+21 ila 100. sıradaki müşteriler
+101 ila 500. sıradaki müşteriler
+501 ila 5.000. siradaki -müşteriJer
+2018
+31 Aralık
+2019
+(Satışların 0/0 'si olarak)
+31,4
+17
+26,8
+18,2
+616
+21,6
+26,8
+17,8
+2020
+2Ği4
+25,2
+27,6
+16,4
+Şirket, ticari pazarlarda veya tüketici pazarlarında doğudan nihai kullanıcılara satış yapmamakta,
+bunun yerine satış kanallarındaki iş ortaklarıyla çalışmaktadır. Şirket ürünlerini, tedarikçilerden
+doğrudan ve yüklü miktarlarda satın almakta ve aşağıda belirtilen 4 satış kanalı aracılığıyla
+pazarlamaktadır:
+Perakende Satıcılar: Şirket'in perakende müşteri portföyü, temel olarak
+teknoloji perakende zincirleri (ömeğin Teknosa, Vatan ve MediaMarkt) ve e-ticaret
+siteleridir (ömeğin Hepsiburada). Bununla birlikte şirket alternaüfperakende zincirleriyle
+de çalışmaktadır. Ömeğin; büyük perakende satış mağazaları (ömeğin Evkur ve D&R),
+telekomünikasyon operatörleri (örneğin Turkcell) ve kitle satıcıları (ömeğin Migros ve
+Carrefour). Şirket'in bu perakende satıcılara satÜğı üriffler genellikle bilgisayarlar,
+bilgisayar bileşenleri ile çevre birimleri ve aksesuarlardan oluşturmaktadır. Bu perakende
+satıcılar, çoğu zaman distribütörlerden hızlı teslimat gibi önemli operasyonel destek talep
+edebilmektedir. Şirket'in, sektördeki bir numaralı kama değer sağlayıcı konumuna gelme
+hedefi çerçevesinde, perakende satıcılara satış sonrası takip ve operasyonel destek
+sağlamaya özgülenmiş ayrı bir ekibi bulunmaktadır. Bu perakende satıcıların birçoğunun
+ülke çapında mağazaları bulunmakta birlikte, bu mağazalar genellikle İstanbul, İmnir,
+Ankara gibi büyük kentlerde yoğunlaşmaktadır. Şirket'in, en uzak konumdakiler de dâhil
+olmak üzere, her bir perakende satış noktasına ürünlerfrıi nakledebilme imkânı,
+müşterinin yararına olmasının yanı sıra, Şirket'in hizmet kalitesinin de önemli bir
+unsurunu teşkil emmektedir. Perakende satıcılar genel olarak daha uzun vadeli finansman
+seçenekleri talep efrnektedir.
+Katma Değerli Satıcılar (KDYIer): KDS'Ier, devletle veya ticari müşterilerle iş
+yapan ve genellikle büyük kurumsal müşterilerinin merkezlerinin de yer aldığı
+Türkiye'nin büyük kentlerinde bulunan müşterilerdir. KDS'ler, ürün gamını
+müşterilerinin ihtiyaçları doğultusunda oluşturmakta olup, bu ihtiyaçlar ağırlıklı olarak
+sunucu, ağ ürünleri, veri depolama, iş istasyonu ve yancılara yöneliktir. KDS'ler genel
+olarak müşterilerine yardımcı olacak teknik personele sahip olsa da tedarik ettikleri
+ürünler çoğu zaman distribütörleıin satış öncesi yetkinliklerini de gerektirmektedir. Bu
+gereksinimleri karşılayabilmek ve Şirket'in katma değer sunan telmoloji sağlayıcısı
+konumunu sürdürebilmek için, satış öncesi ekibi bulunmaktadır. Ayrıca, Şirket'in hem
+KDS'lere hem de KDS'lerin müşterilerine yönelik kavram kanıtlama çalışmaları ve
+i
+ENKU
+İş Yatırım Menkul Değerler AŞ.
+16
+===== PAGE 12 =====
+PENTA FİYAT TESPfr RAPORU İNİSAN 2021
+tanıtım etkinliklerini gerçekleştirdiği iki ayrı teknoloji merkezi bulunmaktadır, Bu
+kaynaklar sayesinde, KDS'lerüı teknik ve satış öncesi destek personeline eğitimler
+verilmektedir.
+Müşterilerine düzenli olarak mal tedarik eden OS'ler, bir yandan da kurumsal
+müşterilerinin günlük ihtiyaçlarım karşılamak durumunda olduklarından, her müşterinin
+ihtiyaçlarım anında karşılayabilecek kadar geniş kapsamlı stok bulunduramayabilirler.
+Şirket'in sunduğu "10'dm 10'a Sevkiyat” hizmeti, KDS'lerine müşterilerinin bu
+ihtiyaçlarım yerine getirme olanağı sağlamaktadır. Ayrıca, KDS'lere yapılan bazı
+durumlarda hızlı teslimat ihtiyacı doğduğundan, bu müşterilerle çalışan şirketlerin
+düzenli olarak yüksek miktarda stok bulundurması gerekmektedir. Şirket, sunduğu
+"10'dan 10'a Sevkiyat" ve KDS'lere Şirket çatısı altında düşük maliyetli depo alanı
+sağlayan "Penta Depom" ile müşterilerine bir yandan lojistik destek sağlarken, bir yandan
+da stok yönetim giderlerini düşürmelerine yardımcı olmaktadır.
+Bayiler; Şirket tarafından halihazırda yaklaşık 3.100 bayiye hianet sağlanmakta
+olup, işbu bayiler, Şirket'in sayıca en fazla müşteri gubunu oluşturmaktadır. Bunlar,
+genel olarak bireysel ve küçük ölçekli işleünelerdir. Şirket'in sunduğu Penta Depom
+hianeti sayesinde, bayi statüsündeki Şirket müşterileri, kendilerine ait depolan
+bulunmasa bile müşteri siparişlerini bir sonraki günde teslim edebilmektedir. Bu durum
+Şirket'in geniş bir ürün ve hizmet yelpazesi içindeki müşteri ihtiyaçlarına yanıt veren "tek
+noktadan himnet” avantaj ı sunmasını sağlamaktadır. Ayrıca son dönemde gelişmekte olan
+e-ticaret sektörünün bir yansıması olarak bayi kanalının içerisinde, e-ticaret sitelerinin
+pazaryerlerinde faaliyet gösteren bir müşteri grubu oluşmuştur. Şirket'in pazaryeri
+satıcılarına sattığı ürünler genellikle bilgisayarlar, bilgisayar bileşenleri ile çevre birimleri
+ve aksesuarlardan oluşmaktadır. Şirket'in ayrıca pazaryeri müşterilerine özel teslimat ve
+depolama seçenekleri ve sistem entegrasyon çalışmaları mevcuttur.
+Şirket'in sunduğu Bayinet platformu, bayilerin işlerini yürütürken başvurduğu tüm işlem
+ve süreçlerin merkezidir. Bayinet, sürdürülebilir bir ücari deneyim için gereken tüm
+uygulama ve bilgileri bayilere sağlamaktadır. Bu sayede Bayinet, hem Şirket'in hem
+müşterilerinin personel yönetim ve altyapı giderlerini azaltnaktadır, Ayrıca Şirket,
+bayilerin eğitim ihtiyacı ve taleplerini "Penta Yayın Kuşağı” adını verdiği intemet
+seminerleriyle karşılamaktadır.
+Alt Dağıücı: Alt dağıtıcılar, distribütörlerden saün aldıkları ürünleri ağırlıklı
+olarak bayilere satan toptancı müşterilerdir. Alt dağıtıcılar tarafindan gelen ürün talepleri,
+bayi konumundaki kendi müşterilerinin talepleri doğrultusunda belirlenmektedir.
+NKULD
+İş Yatırım Menkul Değerler A.Ş.
+===== PAGE 13 =====
+PENTA FİYAT TESPİT RAPORU NİSAN 2021
+Tablo 5 Satış Kanallarının Bü üme ve Gelişimi
+31 Aralık
+2019
+Toplam
+2020
+Toplam
+Perakende satıcı
+Katma değerli: satıct (Kurumsal)
+Bayi
+Alt'dajıttcılar (Toptan) & Diğer
+Toplam
+2018
+Toplam
+Hasılata Oran
+36,1
+31,4
+16,5
+16,0
+100,0
+Hasılata Oran : Hasılata Oran
+(0/0)
+29,8
+32i4
+21,8
+16,0
+100,0
+30,0
+27,6
+25,5
+16,9
+100,0
+2.5.Maii Tablolar ve Önemli Finansal Bilgiler
+Şirket'in, 31 Aralık 2018, 31 Aralık 2019 ve 31 Aralık 2020 tarihlerinde sona eren mali
+yıllarına ilişkin ABD Doları bazında hazırlanmış konsolide finansal durum tabloları ve
+anılan dönemler itibarıyla konsolide kar veya zarar tablolarından seçilen önemli mali
+kalemler aşağıda yer almaktadır.
+Şirket operasyonlarında (alım-saüm) ağırlıklı olarak ABD Doları kullanmaktadır. ABD
+Doları ayrıca, Şirket için önemlilik arz eden durum ve olayların ekonomik temelini
+yansıtmaktadır. Şirket'in satın alma ve satış fiyatlan büyük ölçüde ABD Dolan 'na dayalı
+olarak gerçekleşmektedir. Şirket, içinde bulunduğu ekonomik ortam ve faaliyetlerini
+değerlendirerek, işlevsel para birimini TMS 21 (Kur Değişiminin Etkileri) uyarınca ABD
+Dolan olarak belirlemiştir.
+Şirket'in işlevsel para birimi ABD Dolan olmakla birlikte, sunum para birimi TL
+cinsinden ifade edilmişür.
+İşlevsel para biriminden sunum para birimine dönerken kullamlan kurlar ve yöntemler
+aşağıda belirtilmiştir.
+Konsolide finansal durum tablosu kalemleri (özkaynaklar hariç), raporlama tarihi
+itibarıyla TCN'B ABD Dolan alış kuruyla TL'ye çevrilmiştir. Özkaynak kalemleri ise
+tarihi değerleri ile gösterilmişür. Gelir ve giderler ile nakit akımları, sunulduğu her dönem
+için yıllık ortalama döviz kurundan çevrilmiştir. Bu çevrimden doğan çevrini kan/zaran,
+özkaynaldar alündaki "yabancı para çevrim farkları” hesabında yer almış ve diğer
+kapsamlı gelirin ayrı bir unsuru olarak muhasebeleştirilmişür.
+31 Aralık 20183 31 Aralık 2019 ve 31 Aralık 2020 tarihleri itibarıyla ve her bir dönem
+için dönem sonu ve yıllık ortalama ABD Dolarım kurları aşağıda belirtilmiştir:
+Tablo 6 ABD Doları / TL Kurları
+ABD DOLARI/TL KURLARI
+ABD Doları/TL - bilanço tarihi _(tjbarızla_
+ABD Dofaı:t/TL - dönemsel ortalama
+İş Yatırım Menkul Değerler A.Ş.
+2018
+5,2609
+418304
+31 Atalik
+2019
+58402
+5,6iii
+2020
+7,3405
+7,0090
+1 1:şf','"
+18
+Aş
+===== PAGE 14 =====
+PENTA FİYAT TESPİT RAPORU I NİSAN 2021
+Tablo 7 Bilanço
+VARLIKLAR
+Dönen Varlıklar
+Nakit ve' Nakit Benzerlerj.
+Finansal Yatırımlar (Kullanımı kısıtlı
+bakiy@çrğ)
+T.icari AEâcaklar'
+P(ğer Algcaklşr
+Stöklail
+Peşin Öğen„miş Çideffley
+CayiIDğriem Vergisiyle İlgili' Varlıklar
+Diğpr Pönşn
+Duran Varlıklar
+Yğtırım Ampçlı
+Madai.Duran• Varhkiar
+Kullanım Hakkı Varlıkları
+Madği' Olmayan Düran Varlıklar
+Ertelenmiş Vergi Varlığı
+AKTİF TOPLAMI
+KAYNAKLAR
+Kısa Vadeli Yükümlülükler
+K*şa Vadeli Boççİanm
+T!cari Boyçlğr
+Çalışanlaia Sağlanan Faydalar
+Kapsamipda Borçlar
+Diğer Borçlar
+Türey Araçlar
+Müşteri Sözleşmelerinden Doğan
+Yükümlülükler
+Dönem Kan Vergi: Yükümlülüğü
+Kısa Vadglğ Eğ!şthlçlqr_
+Diğer. Kişa..Vadşti Yükümjülğkler
+Uzun Vadeli Yükümlülükler
+UZynv Vadet!
+Diğer Bpyç!ğÇ
+Uiurv Vadesi Karşılıklar
+TOPLAM YÜKÜMLÜLÜKLER
+ÖZKAYNAKLAR
+Özkay_naklpy
+An? OĞğkIiğâ .Âit,' Özkayna.klar.
+Öğenmiş
+Kâr veya Zararda Yeniden
+Sınıflandıritmayacak. Birikmiş Diğee
+Ayrılan Kısıttanmış .yşğepçr
+Gçcmiş yi!lat. Kar/.@aprlaq)
+Net Dönem Karı
+TOPLAM KAYNAKLAR
+İş Yatırım Menkul Değerler A.Ş,
+2018
+ABD Doları
+174.428.298
+İ.6Sâ.oĞİ
+iöî.ğâ7:.Âj2
+11.605.233
+52.701241
+92.848
+598.7ĞÂâ
+154.865
+4.623.099
+118.297
+11198.56
+Z520.930
+784.967
+179.051.397
+2018
+ABD Doları
+54.237.965
+4.061'.444
+38.066.647
+323.020
+455.849
+4.442.521
+846.621
+4.160.421
+96.972.272
+95.940.531
+1.031.741
+151.210.237
+2018
+ABD Doları,
+27.841.160
+"27.ğî-i60
+21.301.858
+(525.546)
+2.920.312
+1,937757
+2.206.699
+179.051.397
+31 Aralık
+2019
+ABD Doları
+202.005.197
+8î24'.364
+ıİ7.9Ğ4.117
+27.504.676
+-45.144.
+318.153
+2.236.746
+12.991
+6.253.617
+118.297 ,
+ı.oöüöü ,
+1.312.372
+2.368.274
+1.454.651
+208.258.814
+31 Aralrk
+2019
+ABD Doları
+76.529.401
+622îi26
+58.573.712
+334329
+1.246.855
+8.629.396
+3.226.496.
+792.144
+3.104,343
+104.606.750
+793.239
+102.496.588
+1.316.923,
+181.136.151
+31 Aralık
+2019
+ABD Dolari
+27.122.663
+2'îii2.66î
+il.301."858
+(411.315)
+3.629.318
+(3,Ğ6i.08ğj
+6.264.851
+208.258.814
+2020
+ABD Doları
+230.637.026
+.15•105.409
+1.000.000
+133.205,733
+30.346.524_,
+4ğ.-şi9.üğ_
+305.405 ;
+55.566
+122.124
+8.877776
+118.297
+2.043.642
+2.266.821
+3.306.660
+239.514.802
+2020
+ABD Do;arı
+100.365.443
+iÂ84'.507
+85.644.329
+316.928
+1.532.840
+490,601"
+3.533.083
+â.579.227
+873.331
+2.210.597
+110.433,109
+1.401.'138
+107.731.822
+210.798.552
+2020
+ABD Doları
+28.715.250
+284716.250
+21-.501.iğ8
+(402.627)
+3.629.318
+i*GÖî5Ği
+1.684.899
+239.514.802
+KUL
+19
+===== PAGE 15 =====
+PENTA FİYAT TESPİT RAPORU INİSAN 2021
+Tablo 8 Gelir Tablosu
+KAR / ZARAR
+BRÜT KAR
+Çiderleyi_f-)_
+Pazarlam?,• Sağış„ve Dağıtım
+Eşas Zafğ_yeÇŞgden Diğer Gelirler
+Esas*aliyetlerden Diğer. Giderler
+ESAS FAALİYET KARI
+Yatırım Faaliyetlerindçn Gelirler
+FİNANSMAN GİDERİ ÖNCESİ
+FAALİYET KARI
+Finahsman Gelirleri
+Finapsman Gjğer!er.i G)
+SÜRDÜRÜLĞN FAALİYETLER VERGİ
+ÖNCESŞ KARI
+Sürdürülen fğğJ(yçğIgr yergi Gideri
+Dönem yergi:Gİdeifi
+EğelenmişNeygi
+DÖNEM KARI
+2018
+ABD Dolan
+543,015.636•
+_(507.i54.791)
+35.260.845
+(5.ii4.Ğnı;
+(ğ-.@$81ğ61)
+1.023.335
+-(15!8.716)
+20.081.730
+20.218.2io
+(15.48-5.475)
+5.032.745
+("2.826.0â6jj
+@.841.467),
+—kğğğ.57ğj
+2.206.699
+31 Araltk
+2019
+ABD Doları
+493.906,646
+53.647.440
+6.010.081)
+(5.106ü4y-
+568.403 1
+Z4.ğ07,ğ02)
+17.792.376
+. ğı.3iâ
+17.873.704
+3.740.325
+(Q.jÂ5.0!0)
+ğ.86ğ,019
+Ç2.ş04._i68)_
+(3.2âĞ.4ğĞ)
+622."3i8
+6.264.851,
+2020
+ABD Dolari
+.606;154637.
+(555.157.340)
+44.997.197
+—(9jğj.45ğ)
+_(ğ,07â5ğ?)
+245.587
+20.055.153
+33.274
+20.128.467
+.ğaö28.jiS
+(_18.şÂ6.44ğ)
+4210.334
+(2.625.455i
+1.953.794
+1.5841899
+(*) Şirket'in 2020 yılında katlandığı m Tek Seferlik Gider" tutarı olan 8.069.646 ABD Doları *ntn etkisinden
+arındırılmış 2020 yılı ABD Doları cinsinden Vergi öncesi Kar tutan 12.279.980 ABD Doları'dır.
+Tablo 9 FAVÖK Hesabı
+DÖNEM KARI
++ Sürdürülen Faaliyetler Vergi
+Gideri
++ Finansman Giderleri! Net
++ Yatıhm. Faaliyetlerinden
+GeliiIer/Giderierx net
++ Esas Faaliyetlerden Diğer
+Giderier
+- Esas Faaliyetlerden Diğer
+FVöK
+FVöK (96)
++ Amortisman ve İtfa Giderleri
+FAVÖK
+FAVÖK (96)
+İş Yatırım Menkul Değerier A.ş.
+2018
+(ABD$)
+2.206.699
+2.826.046
+15.185.475
+(136.490)
+1.218.716
+(1.023.335)
+20.277.111
+3,796
+585.548
+20.862.659
+3,896
+31 Aralık
+2019
+(ABD$)
+6.264.851
+z 604.168
+9.004.685
+(81.328)
+4.307.102
+.(568.403)
+21.531.075
+4,40/0
+1.245.20i
+22.776.277
+4,60/0
+2020
+(ABD$)
+1.584.899
+2.625.455
+15.918.133
+(73.274)
+12.355.403
+(245587)
+32.165.009
+1.231.625
+33.396.634
+5,696
+===== PAGE 16 =====
+PENTA FİYAT TESPİT RAPORU I NİSAN 2021
+3. Sektöre/ Bilgiler
+Şirket, Türkiye'de telaıoloji ürünlerinin B2B dağıtımı (distribütörlüğü) sektöründe
+faaliyet göstennektedir. Türldye'de bilgi teknolojileri ürünleri ticareti yapan çok sayıda
+ve farklı profillerde firmalar olması sebebiyle tedarikçiler disfribütörler üzerinden pazara
+açılmayı tercih etmektedirler.
+Söz konusu dağıtım modeli, müşterilere Penta gibi distribütörlerden faydalanarak
+masraflarım azaltma ve daha verimli çalışma olanağı sağlamaktadır. Distribütörler
+tarafından sağlanan bu himmetler; birden fazla üreticinin ürünlerini içeren çözümleri, ürün
+konfigürasyon imkanı, pazarlama desteği, farklı ödeme seçenekleri, teknik destek
+çözümleri, lojistik ve stok yöneümini içine alan geniş bir kapsama sahiptir.
+Şirket'in müşterileri, üzün tedariki, lojistik, finansman, pazarlama ve telmik destek
+ihtiyaçlarının önemli bir kısmım karşılayan ve satın alma maliyetlerini birden fazla
+tedarikçiye bölen Penta gibi distribütörlerin hizmetlerinden yoğun olarak
+faydalanmaktadır. Bu nedenle müşteriler, tedarikçi ile aralarında doğrudan bir ilişki
+bulunsa dahi çoğu zaman distibütörler aracılığıyla alım yapmayı tercih emıektedirler.
+Teknoloji ürünleri dağıtım sektörü, müşterilerin ve tedarikçilerin ihtiyaçlarım geniş bir
+çerçevede karşılamayı sürdürmektedir. Bazı tedarikçiler belli müşteri ve ürün segmenti
+açısından müşterilere ve nihai kullanıcılara doğudan satış yapmayı tercih etse de Şirket
+yönetimi, tedarikçilerin büyük çoğunluğunun farklı ürünleri ve müşterileri yönetme
+yetkinliğine sahip, finansal çözüm seçenekleri sunabilen, geniş bir pazara erişim imkânı
+veren, satış öncesi ve sonrası desteği sunan ve ürünleri uygun maliyetle ve etkin bir
+şekilde teslim eden distribütörlerle çalışmaya devam edeceğini düşünmektedir.
+Sektördeki Rekabet Ortamı
+IDC verilerine göre Türkiye'deki bilgi teknolojisi harcamaları (cihazlar, altyapı ve
+yazılımları dâhil, ancak himıetler hariçür) 2020 yılında yaklaşık 4,3 milyar ABD Dolan
+olarak öngörülmüştür. Bu tutarın yaklaşık 2,6 milyar ABD dolan oluşan kısmı cihazlara
+(akıllı telefonlar hariç), yaklaşık 797 milyon ABD Doları yazılıma (uygulama geliştirme
+hariç), yaklaşık 886 milyon ABD Doları oluşan kısmı ise bilgi teknolojisi altyapısına (Alt
+yapı servisleri ve telekomünikasyon ekipmanları hariç) yapılan harcamalara ilişkindir.
+IDC verilerine göre, 2020 yılındaki yaklaşık 4,3 milyar ABD dolan tutarındaki bilgi
+teknolojisi harcamasının %39'u bilgisayar, %19'u yazılım, %21 'i altyapı, %16'sı diğer
+cihazlar ve %5'inin ise çevresel donanım harcamalarından oluştuğu öngörülmüştür.
+İ
+ER Aş.
+İş Yatırım Menkul Değerler A.Ş.
+ENKU
+7
+111
+===== PAGE 17 =====
+PENTA FİYAT TESPİT RAPORU I NİSAN 2021
+2020 yılı için Ürün kategorisi olarak Şirket'in hiEp ettiği Pazar
+0/019
+%39
+Yo
+0/016
+Bilgisayar Çevresel Donanım • Diğer Cihazlar
+Kaynak: DC, Türkiye Bilişim Teknolojileri Raporu
+Altyapı
+Yazılım
+Bilgi teknolojileri harcamalarının gelişimi (milyon ABD Dolan)
+2015
+2016
+2017
+2018
+4,282
+2019
+2020
+4,314
+2021B
+'Toplam Bilgi Teknolojisi Harcaması (Hitap Edilen Pazar)
+Kaynak: IDÇ Türkiye Bilişim Teknolojileri Raporu
+Yine DC verilerine göre Türkiye'deki bilgi teknolojisi harcamalan (cihazlar, altyapı ve
+yazılımlar dahil, ancak hianetler hariç olmak üzere) 2018 yılındaki kur dalgalanması
+sebebiyle meydana gelen düşüş haricinde 2015 yılından 2020 yılına %6,6 YBBO
+yakalamışür. Özellikle son dönemde Türkiye pazarındaki tüketicilerin bilgi teknolojileri
+ürünlerüıe olan talebindeki artış ile birlikte 2019 ila 2020 yıllan arasında sektörün
+yaklaşk %31 büyüme gösterdiği öngörülmektedir. 2021 yılının da 2020 yılı ile benzer iş
+hacminde olacağı IDC tarafindan öngörülmektedir.
+İş Yatırım Menkul Değerler A.Ş.
+işy
+Aş
+7
+112
+===== PAGE 18 =====
+PENTA FİYAT TESPİT RAPORUINİSAN 2021
+4R Büyümeyi Destekleyen Unsurlar
+Şirket'in gelişen bir ekonomide dönüşüm geçiren sektör içinde ölçek ekonomisinden
+yararlanması
+Türkiye'deki mevcut ekonomik ve demogafik eğilimler, bilgi teknolojileri sektörünün
+büyümesi açısından elverişli durumdadır. Geçtiğimiz yıllar içinde büyüyen Türk
+ekonomisi, 2016 ile 2019 yıllan arasında GSYİH açısından ulaştığı %5,3 'lük YBBO ile,
+aym dönemdeki %5,3 'lük global YBBO'ya paralel ilerlemiş ve Avro Bölgesi'nde görülen
+%4.7'lik YBBO'ya kıyasla daha yüksek derecede yüksek bir GSYİH oranına erişmiştir
+(Kaynak: IMF World Economic Outlook Database).
+Aym dönem içinde Türkiye nüfusu %1 'lük bir YBBO ile artarak 84,1 milyona ulaşmış
+olup, bu oran da ilgili dönemde çoğu Avrupa Birliği ülkesine kıyasla (%0,2 YBBO)
+yüksek bir orandır (Kaynak: IMF World Economic Outlook Database, Eurostat).
+Geçtiğimiz yıllarda Türkiye genelinde harcanabilir gelir de artış göstermiş, 2016 ile 2019
+yıllan arasında hane başına düşen harcanabilir brüt gelirde %13,1 'lik bir YBBO ile artş
+görülmüştür. (anket yılı 2019 referans yıl 2018).
+Bunlara ek olarak, Türkiye'deki dijital farkındalık da artmış ve 2016 yılında %76 olan
+internet erişimine sahip hane oranı kayda değer bir artış göstererek 2020 yılında %91 'e
+ulaşmıştır (Kaynak: Türkiye İstatistik Kurumu). Türldye'de hane halkı bazında bilişim
+teknolojilerin bulunma oram bakıldığında ise, 2020 yılında masaüstü bilgisayar bulunan
+hane halkları oram taşınabilir bilgisayar bulunma oranı %36,4, tablet bilgisayar
+%22 ve akıllı televizyon bulunma oram ise %33,8 olarak gerçekleşmiştir. Taşınabilir
+diğer cihazların bulumna oranları düşük olmasına rağmen, akıllı telefon bulunan hane
+halkı oram 2020'de %99,4 olarak belirtilmiştir. (Kaynak: Türkiye İstatistik Kurumu)
+Türkiye'nin gelişen ekonomisine paralel olarak, 2018 ile 2020 yılları arasında
+Türkiye'deki bilgi teknolojileri sektöründe (bilgisayarlar, yazılım (uygulama geliştirme
+ve dağıtımı hariç) ve altyapı (altyapının servis olarak sunulması ve telekomünikasyon
+cihazları hariç)) de %15,5'lik bir YBBO ile artış öngörülmüştür. Bu büyüme, başta
+cihazlar (cep telefonları hariç) harcamaları olmak üzere yazılım (uygulama geliştirme ve
+dağıtımı hariç) ve altyapı (telekomünikasyon cihazları hariç) harcamalarının
+büyümelerine dayanmaktadır (Kaynak: DC Türkiye Bilgi Teknolojileri Sektörüne Genel
+Bakış (Overwiew of IT market in Turkey) Raporu ). DC verilerine göre, cihazlar (cep
+telefonları hariç), yazılım (uygulana geliştirme ve dağıtımı hariç) ve altyapı
+(telekomünikasyon cihazları hariç) harcamaları 2018 yılında sırasıyla 1 , 784 milyon ABD
+Doları, 706 milyon ABD Doları ve 739 milyon ABD Doları iken, 2020 yılında yine
+sırasıyla 2,599 milyon ABD Doları, 797 milyon ABD Doları ve 886 milyon ABD
+Doları'na ulaşması öngörülmüştür.
+Şirket şimdiye kadar başarılı ve istikrarlı bir şekilde büyümüş ve hem organik hem
+inorganik büyüme yoluyla ürün gamma yenilerini eklemiştir. Şirket'in yakın geçmişteki
+büyümesinin başlıca sebepleri, ürünlerinin dağıtımm sağladığı tedarikçi sayısının
+artınası, rakip dağıtımcıların sayışınm azalması ve Şirket'in mevcut tedarikçilerinin
+işlerinin genişlemesiyle birlikte ürün yelpazelerinin de büyümesi oluşturmuştur. Şirket,
+başlıca tedarikçileriyle (ömeğin Logitech, MSI, HP, Lenovo) olan ilişldlerini
+güçlendirmeye yönelik çabaları sayesinde, bu tedarikçilerin işlerindeki büyüme ve
+genişlemeden kendisi de fayda sağlamıştır. Şirket'in Logitech ile olan iş ilişkisi, aksesuar
+ürünlerinin yam sıra video konferans ürünlerini de içerecek şekilde genişletilmiştir.
+Şirket'in Lenovo ile olan iş ilişkisi başlangıçta sadece bilgisayar dağıtımından ibaretken,
+N
+RAŞ
+İş Yatırım Menkul Değerler A.Ş.
+113
+===== PAGE 19 =====
+PENTA FiYAî TESPİT RAPORU I NİSAN 2021
+zamanla Lenovo'nun Türkiye'deki sunucu işlerini de kapsayacak şekilde gelişmiş olup,
+şu anda Lenovo 'nun tüm kategorilerinde yer alan ürünlerini kapsamaktadır.
+Şirket, bunlara ek olarak şirket satın almaları ve birleşmeler yoluyla büyümüştür. Söz
+konusu satın almalar ve birleşmeler, Şirket'in sektördeki konumunu daha da
+güçlendirmiştir. Geçtiğimiz yıllarda, Penü Bilgisayar ve Mersa birleşmiş (2012) ve
+aralarmda Medyasoft (2013; Yıldız Holding ve bir diğer pay sahibinin pay sahibi olduğu
+şirket), Beyaz İleüşim ve Ekip Elektronik (2014; kendi yöneticilerinin pay sahibi olduğu
+şirketler), Sayısal Grafik (2015; Sayısal Grafik'in yöneticilerinin pay sahibi olduğu
+şirket) ve Exper Bilgisayar'ın (2017; Yıldız Holding iştiraki) da yer aldığı çeşitli
+şirketlerle birleşme ve safin almalar gerçekleştirilmiştir. Bu birleşme ve satın almalar,
+Şirket'e tamamlayıcı ve benzersiz iş olanakları sunmuş, ek sektör deneyimi ve umnanlık
+bilgisi (krıow-how) katmış ve birleşme ve devralma konusu şirketlerin portföyleri
+kanalıyla Şirket'in mevcut portföyünü destekleyecek yeni tedarikçi ve müşteri
+sözleşmeleri kazandırmıştır.
+Güçlü marka portföyü, ürün ve müşteri çeşitliliği
+Şirket'in, dünya çapındaki telmoloji liderlerinin markalarından ve geniş bir ürün
+yelpazesinden oluşan ve birtakım tedarikçilerin fiiliyatta tek distribütörlüklerini de içeren
+güçlü bir porfföyü bulunmaktadır. Şirket'in ürün yelpazesinin tedarikçileri arasında, HP,
+Lenovo, Intel, IBM ve Microsoft gibi dünya çapında markalar yer almaktadır. Şirket
+ayrıca dünya çapındaki bazı markaların tek disüibütörü olma avantajına sahiptir. Şirket'in
+31 Aralık 2020 tarihi itibarıyla, aralarında Autodesk, ViewSonic, OKI, Wacom, MSI,
+Logitech ve Xerox'un da yer aldığı 15 tedarikçi ile 22'den fazla ürün gubu için tek
+distribütörlük ilişkileri bulunmaktadır. 2020 yılında bu distribütörlükler kapsamında
+yapılan satışlar, Şirket hasılatının kayda değer bir kısmını oluşturmuştur.
+Yukandakilere ek olarak, Şirket, ürün yelpazesini piyasada yüksek talep gören
+kategorilerde geliştirebilmektedir. Bu çerçevede Şirket'in çoğunlukla bireysel ürünlerden
+oluşan, uzaktan çalışma ve eğitim ürünlerini içeren Bilgisayar, Çevre Birimleri ve
+Aksesuarlar ve Bilgisayar Bileşenleri kategorileri 2019 yılında sırasıyla %34,2, %15,6 ve
+%13,8 iken 2020 yılında sırasıyla %36,5, %17,0 ve %16,5 olmuştur. Bununla birlikte
+ürün gamındaki firsatlara benzer şekilde pazarda farklı müşteri guplarmda da büyümeler
+gerçekleşmiştir. Şirket'in müşteri guplarına özel sunduğu katına değerli himıetlerin de
+bir sonucu olacak şekilde 2019 yılında bayi kanalı, içerisinde yer alan pazaryeri kategorisi
+ile birlikte, %21,8 iken 2020 yılında %25,5'e yükselmiştir. Pazarın ana kategorilerde
+büyümesi ile birlikte gelecekte olabilecek yan kategorilerdeki büyüme fırsatlarına da
+hazırlanmaktadır.
+Şirket ayrıca belli müşteri gruplarına bağımlılığını azaltarak müşteri portföyünü daha
+dengeli bir hale getirmeyi hedeflemekte olup, en büyük 5 müşteriye yapılan satışlarm
+oram 2018 yılında %31,4 iken 2020 yılında bu oran %26,4'e düşmüştür.
+Şirket, elinde bulundurduğu marka portföyü, yaygn müşteri ağı ve tedarikçiler ile hizalı
+stratejileri sayesinde 2018 yılında IBM Ödülleri (IBM Choice Awards) kapsamında
+"Yılm Disfribütörü” ödülüne, HP tarafindan 'Kanal Ağım En Çok Büyüten Dağıtıcı” ve
+Lenovo tarafından "En Yaygın Satış Yapan Distribütör” ödüllerine layık görülmüştür.
+Ayrıca 2019 yılında Logitech tarafindan "2019 Başan Ödülü” ve Lenovo tarafından
+"Yılm En Yüksek Ciro Yapan Distribütörü” olarak ödüllendirilmiştir. 2020 yılında ise
+yine Logitech tarafindan "Yılın Dağıtıcısı-Video Konferans Çözümleri ve Huawei
+tarafından "10 Yıl — Kurumsal Çözümler Özel Katkı Ödülü" ve "En Yüksek Distribütör
+Proje Cirosu” ödüllerine layık görülmüştür.
+işy
+İş Yatırgm Menkul Değerler A.Ş.
+114
+===== PAGE 20 =====
+PENTA FİYAT TESPİT RAPORUINİSAN 2021
+Dijitalleşme sayesinde kapsamlı, yenilikçi ve entegre edilmiş hizmet sunumu
+Şirket, değer inciri sayesinde, teknoloji ürünlerinin satışının bir parçası durumundaki
+tüm taraflara entegre bir hizrnet sunmaktadır. Bazı tedarikçilerle olan çift taraflı SAP
+entegasyonu, Şirket'in otomatikleştirilmiş işlemlerinin sayısını arttırmasına ve işlemleri
+ve işlem mutabakatlarını etkin bir şekilde yerine getirmesine olanak sağlamaktadır. Şirket
+ayrıca, müşterilere sunulan dijitalleştirilmiş himmetler sayesinde müşterilerin çeşitli
+taleplerini karşılayabilmek athna esnek çözümler sunmaktadır. Bu çerçevede, ürün
+siparişleri, Şirket'in B2B platformunu oluşturan ve müşterilere hem sipariş verme hem
+siparişlerini takip eüne imkânım sunan Bayinet üzerinden yönetilmektedir. Müşterilere
+daha iyi çözümler sunabilmek amacıyla, müşteri ilişkileri Microsoft CRM üzerinden de
+izlenmektedir. Bunlara ek olarak, Şirket'in abonelik yönetim sistemi (PAY) ve teslimat
+yönetim sisteminin Bayinet'e entegre edilmesi aracılığıyla sipariş sunumlarını ve
+Şirket'in müşterileriyle nihai kullanıcıları arasındaki ödemeleri kolaylaştırmaya yönelik
+çözümler sağlanmaktadır, Bu değer zinciri entegrasyonunun ilgili tüm tarafların yararına
+olduğu düşünülmektedir. Bu sayede Şirket'in tedarikçilerine etkili bir pazar erişimi
+sağlanırken, Şirket müşterileri tek noktadan hizmet almakta, nihai kullanıcılara hızlı bir
+şekilde teslimat sağlanmakta ve Şirket'in de karlılığı artmaktadır.
+Sürdürülebilir karlılık ve operasyonel nakit akışı dönüşüm oranları
+Sektörel ortalamaya göre yüksek kâr marjlarının, operasyonel mükemmellik ve sıkı
+maliyet kontrolü sayesinde elde edildiği düşünülmektedir. Brüt kâr ve FAVÖK
+marjlarındaki a.rhş frendi sürdürülmüştür. Şirket'in 2018 yılı itibarıyla %6,5 olan brüt kâr
+marjı 2020 yılında %7,5'e çıkarken, 2018 yılında %3,8 olan FAVÖK marjı 2020 yılında
+%5,6'ya ulaşmıştır. Söz konusu büyüme sıla bir maliyet kontrolüyle de desteklenmiş
+olup, Şirket'in maliyet konüolüne yönelik çabalarıyla işletme maliyetlerinin (genel
+yönetim giderleri ve satış, dağıtım ve pazarlama giderleri) hasılata oranı 2018 yılında
+%2,8 iken 2020 yılında %2,1 'e gerilemiştir. Bunlara ek olarak Şirket'in borçluluk oram
+istikrarlı bir şekilde azaltılmış olup, 2018 yılında 4,2x olan net finansal borç /FAVÖK
+çarpanı 2020 yılında 2,1x'e gerilemiştir. Bunların sonucunda yüksek miktarda nakit
+üreten bir iş modelinin oluşturulduğu ve işlefrne faaliyetlerinden elde edilen nakit akışınm
+2018 yılında 163,6 milyon TL iken 2020 yılında 223,2 milyon TL'ye yükselmesinin de
+bunu gösterdiği düşünülmektedir. Ayrıca Şirket, bir yandan daha kârlı ürün gruplarına ve
+müşterilere yönelip, diğer yandan da halka arzın net getirisiyle düşüreceği borç tutarı
+sayesinde borçluluk oranım azaltükça, kâr marjlarının daha da artına potansiyelinin
+olduğunu düşünmektedir.
+Şirket'in yürütmekte olduğu bilgi teknolojileri ürünlerinin dağıtımı, kayda değer miktarda
+işletrne sermayesi gerektiren, dolayısıyla etkin bir işletme sermayesi yönetimini
+gerektiren bir faaliyettir. Bu çerçevede, Şirket'in işlemıe semıayesi yöneüminde
+geçtiğimiz yıllarda olumlu gelişmeler sağlanmıştır. Bu gelişmeler, hem daha etkin bir
+alacak yönetiminin yürütülmesi hem de 2018 ila 2020 yılları arasında işleüne
+sermayesi/net satış oranında sağlanan gerileme (2018 yılında %23,4 olan oran, 2020
+yılında %17 'ye gerilemiştir) sayesinde elde edilmiştir. Belirtilenlere ek olarak, stok ve
+borç seviyelerinin optimizasyonunun sürdürülmesi ile, Şirket'in nakit dönüşüm
+döngüsünün daha da iyileştirilmesi beklenmektedir.
+Şirket'in hasılat, brüt kar ve FAVÖK açısından önemli bir büyüme ortaya koyduğunu
+düşünülmektedir. Hasılat açısından, 2018 ila 2020 yıllan arasında %26,6'lık bir YBBO
+yakalanmıştır. Şirket'in büyümesi, brüt kar ve FA YÖK'te kayda değer artışlardan da
+görülmektedir. 2018 ve 2020 yıllan arasında TL bazmda brüt kar %36,1 'lik bir YBBO
+ile, FAVÖK ise bir YBBO ile artmıştır.
+İş Yatırım Menkul Değerler AŞ.
+Aş
+115

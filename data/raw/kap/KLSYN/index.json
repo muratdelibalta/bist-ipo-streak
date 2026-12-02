@@ -1,0 +1,92 @@
+{
+ "code": "KLSYN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1002953,
+   "publishDate": "18.02.2022 20:15:03",
+   "kapTitle": "KOLEKSİYON MOBİLYA SANAYİ A.Ş.",
+   "stockCodes": "KLSYN",
+   "summary": "Tasarruf Sahiplerine Satış Duyurusu Hakkında",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1002953_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7da7e96d017f0dbf2a216857",
+     "bytes": 926627
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1002955,
+   "publishDate": "18.02.2022 20:15:33",
+   "kapTitle": "KOLEKSİYON MOBİLYA SANAYİ A.Ş.",
+   "stockCodes": "KLSYN",
+   "summary": "Fiyat Tespit Raporu Hakkında",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1002955_1.pdf",
+     "name": "Fiyat Tespit Raporu_1.pdf",
+     "id": "4028328d7da7e96d017f0dcd56e96936",
+     "bytes": 4837409
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1002946,
+   "publishDate": "18.02.2022 20:13:08",
+   "kapTitle": "KOLEKSİYON MOBİLYA SANAYİ A.Ş.",
+   "stockCodes": "KLSYN",
+   "summary": "Şirketimizin SPK tarafından onaylanan izahnamesi ekleri hakkında",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1002946_1.pdf",
+     "name": "EK 1 - Şirket Esas Sözleşmesi.pdf",
+     "id": "4028328d7da7e96e017f0da783b56eca",
+     "bytes": 713962
+    },
+    {
+     "n": 2,
+     "file": "izahname_1002946_2.pdf",
+     "name": "",
+     "id": "4028328d7da7e96e017f0da784516ecb",
+     "bytes": 6134297
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1004936,
+   "publishDate": "27.02.2022 13:23:29",
+   "kapTitle": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OYA, OYYAT",
+   "summary": "Koleksiyon Mobilya Sanayi A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1004936_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328d7da7e96e017f3a6b0d641d55",
+     "bytes": 297072
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1004936_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımları.pdf",
+     "id": "4028328d7da7e96e017f3a6b0d821d56",
+     "bytes": 204636
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

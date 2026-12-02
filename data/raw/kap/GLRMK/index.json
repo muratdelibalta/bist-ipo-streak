@@ -1,0 +1,78 @@
+{
+ "code": "GLRMK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1370126,
+   "publishDate": "31.12.2024 10:22:47",
+   "kapTitle": "QNB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "GÜLERMAK AĞIR SAN. İNŞ. VE TAAH. A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1370126_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c93c3b40d01941b7b74ce3416",
+     "bytes": 845213
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1370127,
+   "publishDate": "31.12.2024 10:23:07",
+   "kapTitle": "QNB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "GÜLERMAK AĞIR SAN. İNŞ. VE TAAH. A.Ş. Fiyat Tespit Raoru (01-41)",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1370127_1.pdf",
+     "name": "Fiyat Tespit Raporu1.pdf",
+     "id": "4028328d93c3b68c019418b8282928a8",
+     "bytes": 2998980
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1370121,
+   "publishDate": "31.12.2024 10:21:36",
+   "kapTitle": "QNB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "GÜLERMAK AĞIR SAN. İNŞ. VE TAAH. A.Ş.'nin SPK Tarafından Onaylanan İzahnamesi-1 - (01-70)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1370121_1.pdf",
+     "name": "SPK Onaylı İzahname 1-70.pdf",
+     "id": "4028328c93c3b40d01941b7ffd0134bf",
+     "bytes": 5020836
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1379151,
+   "publishDate": "13.01.2025 11:33:52",
+   "kapTitle": "QNB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "GÜLERMAK AĞIR SAN. İNŞ. VE TAAH. A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1379151_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d944ba74401945ebff3527a3d",
+     "bytes": 144600
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

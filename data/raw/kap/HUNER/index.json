@@ -1,0 +1,95 @@
+{
+ "code": "HUNER",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1001238,
+   "publishDate": "11.02.2022 18:09:45",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hun Yenilenebilir Enerji Üretim A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1001238_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7da7e96d017ee91d9a811e90",
+     "bytes": 159577
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1001237,
+   "publishDate": "11.02.2022 18:08:48",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hun Yenilenebilir Enerji Üretim A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1001237_1.pdf",
+     "name": "HUNER Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7da7e96d017ee9282a6d2070",
+     "bytes": 4592703
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1001224,
+   "publishDate": "11.02.2022 17:59:07",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hun Yenilenebilir Enerji Üretim A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1001224_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328d7da7e96d017ee931ff222135",
+     "bytes": 4334082
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1001254,
+   "publishDate": "11.02.2022 18:20:57",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1002294,
+   "publishDate": "17.02.2022 09:58:30",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "HUNER Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1002294_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c7da7e73c017f067674933322",
+     "bytes": 215550
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1002294_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c7da7e73c017f0676749d3323",
+     "bytes": 131458
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,85 @@
+{
+ "code": "RGYAS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1268769,
+   "publishDate": "05.04.2024 18:20:15",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Rönesans Gayrimenkul Yatırım A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1268769_1.pdf",
+     "name": "Tasarruf Sahiplerine Satis Duyurusu.pdf",
+     "id": "4028328c8e21cef7018eaecce63428a1",
+     "bytes": 766387
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1268770,
+   "publishDate": "05.04.2024 18:20:26",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Rönesans Gayrimenkul Yatırım A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu ekte yer almaktadır.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1268770_1.pdf",
+     "name": "Ronesans Gayrimenkul - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8e21cef7018eae3a99c3141f",
+     "bytes": 2693973
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1268730,
+   "publishDate": "05.04.2024 18:13:20",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Rönesans Gayrimenkul Yatırım A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1268730_1.pdf",
+     "name": "Ronesans Gayrimenkul - İzahname - 1.Kisim.pdf",
+     "id": "4028328c8e21cef8018eaebf88cb4035",
+     "bytes": 5075520
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1275921,
+   "publishDate": "22.04.2024 11:19:02",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Rönesans Gayrimenkul Yatırım A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1275921_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c8e21cef8018f015c88a547b9",
+     "bytes": 205281
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1275921_2.pdf",
+     "name": "Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328c8e21cef8018f015c88d447ba",
+     "bytes": 144150
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

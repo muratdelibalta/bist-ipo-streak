@@ -1,0 +1,78 @@
+{
+ "code": "ARMGD",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1367809,
+   "publishDate": "23.12.2024 16:47:41",
+   "kapTitle": "ARMADA GIDA TİCARET SANAYİ A.Ş.",
+   "stockCodes": "ARMGD",
+   "summary": "Armada Gıda Ticaret Sanayi A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1367809_1.pdf",
+     "name": "Armada_Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c93c3b40d0193f388931160cf",
+     "bytes": 1659402
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1367842,
+   "publishDate": "23.12.2024 17:15:58",
+   "kapTitle": "ARMADA GIDA TİCARET SANAYİ A.Ş.",
+   "stockCodes": "ARMGD",
+   "summary": "Armada Gıda Ticaret Sanayi A.Ş.?nin SPK Tarafından Onaylanan İzahname Ekleri / Ek-9 Armada Gıda Ticaret Sanayi A.Ş. Fiyat Tespit Raporu - 1",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1367842_1.pdf",
+     "name": "Armada_FTR_1_compressed.pdf",
+     "id": "4028328d93c3b68c0193f3dd63ce51ab",
+     "bytes": 3362780
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1367805,
+   "publishDate": "23.12.2024 16:46:14",
+   "kapTitle": "ARMADA GIDA TİCARET SANAYİ A.Ş.",
+   "stockCodes": "ARMGD",
+   "summary": "Armada Gıda Ticaret Sanayi A.Ş.?nin SPK Tarafından Onaylanan İzahname 1.Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1367805_1.pdf",
+     "name": "Armada_İzahname_1.pdf",
+     "id": "4028328c93c3b40d0193f380f35b5fd2",
+     "bytes": 4390902
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1369497,
+   "publishDate": "30.12.2024 10:37:09",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "Armada Gıda Ticaret Sanayi A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1369497_1.pdf",
+     "name": "ARMGD Halka Arz Sonuçları.pdf",
+     "id": "4028328d93c3b68c0194167ca2d07571",
+     "bytes": 122601
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

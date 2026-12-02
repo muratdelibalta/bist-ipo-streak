@@ -1,0 +1,78 @@
+{
+ "code": "IMASM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1021352,
+   "publishDate": "15.04.2022 23:37:42",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "İMAŞ Makina Sanayi Anonim Şirketi Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1021352_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8029261a01802ed48ae236a6",
+     "bytes": 847207
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1021353,
+   "publishDate": "15.04.2022 23:38:47",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "İMAŞ Makina Sanayi Anonim Şirketi Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1021353_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d8029261a01802ed5bfe836d2",
+     "bytes": 3931818
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1021330,
+   "publishDate": "15.04.2022 23:16:58",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "İMAŞ Makina Sanayi Anonim Şirketi Paylarının Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1021330_1.pdf",
+     "name": "İZAHNAME-1.pdf",
+     "id": "4028328d8029261a01802ea8a37a3194",
+     "bytes": 3957156
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1023349,
+   "publishDate": "23.04.2022 22:19:45",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "İmaş Makina Sanayi A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1023349_1.pdf",
+     "name": "İmaş Makina Halka Arz Sonuçları.pdf",
+     "id": "4028328d8029261b018057db37a40bd6",
+     "bytes": 215077
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,78 @@
+{
+ "code": "SERNT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1384357,
+   "publishDate": "24.01.2025 23:00:28",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Seranit Granit Seramik Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1384357_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c949953a3019499e56ace0625",
+     "bytes": 232787
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1384356,
+   "publishDate": "24.01.2025 22:57:32",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Seranit Granit Seramik Sanayi ve Ticaret A.Ş.  paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1384356_1.pdf",
+     "name": "FİYAT TESPİT RAPORU.pdf",
+     "id": "4028328c949953a301949972348a0308",
+     "bytes": 4546246
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1384331,
+   "publishDate": "24.01.2025 22:41:55",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Seranit Granit Seramik Sanayi ve Ticaret A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1384331_1.pdf",
+     "name": "Onaylı İzahname (1. Kısım).pdf",
+     "id": "4028328c949953a3019499d3bc7e037f",
+     "bytes": 4622125
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1386111,
+   "publishDate": "30.01.2025 11:05:06",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Seranit Granit Seramik Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1386111_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328d949955a90194b60200f30d9a",
+     "bytes": 390342
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

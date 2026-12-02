@@ -1,0 +1,85 @@
+{
+ "code": "VEYAS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1644892,
+   "publishDate": "07.08.2026 01:22:53",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Türker Vangölü Enerji Yatırım A.Ş.?nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1644892_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d9f52dddd019fd9277b3110bc",
+     "bytes": 365538
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1644893,
+   "publishDate": "07.08.2026 01:28:05",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Türker Vangölü Enerji Yatırım A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1644893_1.pdf",
+     "name": "Türker Vangölü FTR_21.05.2026_.pdf",
+     "id": "4028328c9f52dc3f019fd72a36c24a92",
+     "bytes": 4937402
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1644843,
+   "publishDate": "06.08.2026 23:29:16",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Türker Vangölü Enerji Yatırım A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1644843_1.pdf",
+     "name": "İzahname 1. Kısım.pdf",
+     "id": "4028328d9f52dddc019fd89b6a9c1731",
+     "bytes": 5020475
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1650990,
+   "publishDate": "17.08.2026 09:38:53",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Türker Vangölü Enerji Yatırım A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1650990_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c9f52dc4001a00e6bfcbc2f12",
+     "bytes": 114455
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1650990_2.pdf",
+     "name": "kap-2 İçsel Bilgiye Erişim.pdf",
+     "id": "4028328c9f52dc4001a00e6bfcc12f13",
+     "bytes": 91166
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

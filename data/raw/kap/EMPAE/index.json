@@ -1,0 +1,78 @@
+{
+ "code": "EMPAE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1556703,
+   "publishDate": "13.02.2026 19:31:11",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Empa Elektronik Sanayi ve Ticaret A.Ş.?nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1556703_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328d9c4c12ca019c57cb0e3977bc",
+     "bytes": 340399
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1556704,
+   "publishDate": "13.02.2026 19:31:53",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Empa Elektronik Sanayi ve Ticaret A.Ş.?nin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1556704_1.pdf",
+     "name": "Empa_FiyatTespitRaporu.pdf",
+     "id": "4028328d9c4c12ca019c5768c50c6bb9",
+     "bytes": 3479828
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1556682,
+   "publishDate": "13.02.2026 19:20:16",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Empa Elektronik Sanayi ve Ticaret A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1556682_1.pdf",
+     "name": "Empa SPK Onayli Izahname_1-48syf.pdf",
+     "id": "4028328d9c4c12ca019c57c37177760d",
+     "bytes": 4136898
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1560102,
+   "publishDate": "23.02.2026 09:11:25",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "EMPA Elektronik Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1560102_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c9c81f417019c891bafdf0733",
+     "bytes": 390709
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,96 @@
+{
+ "code": "BKRGY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1654232,
+   "publishDate": "21.08.2026 18:51:07",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Bakırcı Gayrimenkul Yatırım Ortaklığı A.Ş.?nin Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu Hk",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1654232_1.pdf",
+     "name": "Bakırcı GYO_Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c9f52dc4001a02503655e5f08",
+     "bytes": 261078
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1654229,
+   "publishDate": "21.08.2026 18:46:14",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Bakırcı Gayrimenkul Yatırım Ortaklığı A.Ş.'nin SPK Onaylı İzahnamesinin Ekleri Hk",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1654229_1.pdf",
+     "name": "Ek 11- INM_Bakırcı GYO_Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9f52dc4001a023c1172e6172",
+     "bytes": 3675220
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1654210,
+   "publishDate": "21.08.2026 18:38:25",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Bakırcı Gayrimenkul Yatırım Ortaklığı A.Ş.?nin SPK Onaylı İzahnamesi Hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1654210_1.pdf",
+     "name": "Bakırcı_GYO_İzahname.pdf",
+     "id": "4028328c9f52dc4001a024f731955d59",
+     "bytes": 4426959
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1655263,
+   "publishDate": "27.08.2026 09:35:30",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Bakırcı Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1655263_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c9f52dc3f01a041e4e8d24dc7",
+     "bytes": 139967
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1655292,
+   "publishDate": "27.08.2026 11:35:01",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Bakırcı Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları - Düzeltme",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1655292_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c9f52dc4001a04257ce535f7b",
+     "bytes": 211209
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

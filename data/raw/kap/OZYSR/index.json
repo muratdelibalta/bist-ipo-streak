@@ -1,0 +1,88 @@
+{
+ "code": "OZYSR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1287854,
+   "publishDate": "17.05.2024 22:22:48",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "ÖZYAŞAR TEL VE GALVANİZLEME A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1287854_1.pdf",
+     "name": "SPK Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8f3f7793018f87e7f29756a9",
+     "bytes": 1032211
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1287855,
+   "publishDate": "17.05.2024 22:23:03",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "ÖZYAŞAR TEL VE GALVANİZLEME A.Ş. Fiyat Tespit Raporu (EK-1)",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1287855_1.pdf",
+     "name": "EK-9a Fiyat Tespit Raporu.pdf",
+     "id": "4028328d8f3f7793018f876528094bb1",
+     "bytes": 3308431
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1287852,
+   "publishDate": "17.05.2024 22:22:22",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "ÖZYAŞAR TEL VE GALVANİZLEME A.Ş.'nin SPK Tarafından Onaylanan İzahnamesi - (01-132)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1287852_1.pdf",
+     "name": "SPK Onaylı İzahname1.pdf",
+     "id": "4028328c8f3f759a018f87fccee93422",
+     "bytes": 4319257
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1288230,
+   "publishDate": "20.05.2024 18:11:46",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1291190,
+   "publishDate": "27.05.2024 14:50:28",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Özyaşar Tel ve Galvanizleme Sanayi A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1291190_1.pdf",
+     "name": "Halka Arz Sonucu_vF.pdf",
+     "id": "4028328c8f3f759a018fb9da715d0407",
+     "bytes": 206084
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

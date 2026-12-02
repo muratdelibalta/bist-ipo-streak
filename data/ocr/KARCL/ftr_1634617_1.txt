@@ -1,0 +1,851 @@
+===== PAGE 1 =====
+Rkardemir
+Çelik Sanayi A. $
+Kardemir Çelik Sanayi AŞ.
+FİYAT TESPİT RAPORU
+04.06.2026
+Vakıf Yatırım
+Vakıf Yolmm Menkul Değerle' AŞ,
+1
+===== PAGE 2 =====
+İçindekiler
+ı. Giriş
+4
+1.1.Raporun Amacı
+4
+1.2Froje Ekibi
+4
+ilkeler
+5
+1-4. Sınırlayıcı Şartlar
+5
+2, Şirket ye Faaliyetleri Hakkında Bilgiler
+2.1. Kuruluş ve Tarihçe
+6
+2.2. Faaliyetlere İlişkin Bilgiler
+8
+28
+3. Sektörel Bilgiler
+Finansal Veriler
+4" Bilanço
+4,2. Gelir Tablosu
+5.1.1.1.
+5+1+1+12.
+5.1.1*1 4
+5.1Msı 5
+6. Ekler
+6.1.
+6.2.
+5.
+Değerleme
+Değerleme Yöntemleri
+5.1.1
+5.1.3.
+İndirgenmiş Nakit Akımları (İMA) Yöntemi .
+Projeksiyonlar
+Net Satış Gelirleri Projeksiyonu
+Sat'şların Maliyeti Projeksiyonu
+Faaliyet Giderleri Projeksiyon
+Net İşletme Sermayesi Projeksiyonu
+Yatırım Harcamaları Projeksiyonu
+Ağırlıklı Ortalama Sermaye Maliyeti (AOSM)
+İNA Analizi Sonucu
+Çarpan Analizi
+Çarpan Analizi Sonucu
+Değerleme Sonucu
+48
+53
+59
+59
+60
+61
+61
+73
+77
+80
+81
+82
+85
+91
+92
+93
+EK- 1 - Fiyat Tespit Raporu Sorumluluk Beyanı ....
+93
+EK • 2 - Fiyat Tespit Raporu Yetkinlik Beyanı
+94
+2
+===== PAGE 3 =====
+Kısaltmalar ve Tanımlar
+ABD
+AOSM
+Ar.Ge
+AVM
+FAVÖK
+FDFAVöK
+FVöK
+GSYH
+OECD
+PWDO
+SPK
+ŞirketiKardemir çelik
+ROZ
+RES
+ROA
+TL
+Tüft
+UD5
+USD
+Vakıf Yatınm
+XMtSY
+Anonim Şirket
+Avrupa Birliği
+Amerika Birleşik Devletleri
+Ağırlıklı Ortalama Sermaye Maliyeti
+Araştırma Geliştirme
+Alışveriş Merkezi
+Blast Furnace
+Bazik Oksijen
+Elektik Ark
+HiyatVKazanç
+Vergi Öfiğğki Kâf
+: Firma DeğeriJF3iz, Amortisman, Vergi Önçeşi Kâr
+Firma OeğefflNet Satışlar
+Vergi Önceki
+Gayrisafi Yurt [çi Hasıla
+Anrtim Şifketi (Interpotated)
+İndüksiyon
+indirgenmiş Nakit Aktmlan
+Metreküp
+Milyon
+Orga.rgişation for Economic Co•opeşation and Development
+Piyasa Değeri10efter Değeri
+"ulan Malın Maliyeti
+Sermaye KWUlü
+Kardemir Çelik Sanayi
+of (Özsermaye Karlılığı)
+Rüzgar Enerjisi Santrali
+Return of Aşer Aktif Karlılı-
+Türk
+Tüketici Fiyat Endeksi
+ğ*işğjk Kurumu
+Değerleme Standartlaft
+Amerikan Dolan ILINited Stateç Dallar)
+Vakti Yatınm Menkul Oeğetlef' AŞ-
+Ve Benzeri
+315T Metal Eşya Makine End
+3
+===== PAGE 4 =====
+ı . Giriş
+Sermaye Piyasası KUFUIIU*IWI VII- 128,1 sayılı Pay Tebliği'nin 29.maddesifiifi 1 uyarınca, halka
+an edilecek paylann satış fiyatının fiyatından farklı veya nominal değerinden yÜk*k
+durumunda, söz konusu satış fiyat) ve bü fiyatın hesaplanmasında kullanılan yöntemlere ilişkhn alarak
+halka arzda satışa aracılık eden yetkili kuruluşça fiyat tespit raporu hazarla;1fi'1351 gerekmektedir,
+Sermaye piyasası mevzuatına tabi ortakkklann, sermaye piyasası kurumlarınm ve ihraççtlann,
+sermaye piyasası mevzuatt ıryarınta yaptıracaklar faaliyetlerinde kullan•lacak değerleme
+standartlarım ilişkin paslan düzenleyen Sermaye Piyasası Kurulu'nı,.ın 111-62,1 sayılı Sermaye
+Piyasasında Değerleme Standartları Hakkında Tebliğ'in 3.mBddesinifi uyarınca, sermaye
+piyasası mevzuatı uyarınca yapılan değerleme faaliyetlerinde, Türkiye Değerleme Uzmanları Birliği ve
+Türkiye Sermaye Piyasaları Birliği tarafından yayımlanan Değerleme Standartlartt'ıâ
+uyulmast zorunludur.
+Türkiye Sermaye Piyasaları Birliği'nin 23 Haziran 2017 tarih Ve 38 sayıla Genelgesi ile Uluslararası
+Değerleme Standartları Konseyi IIVSCI tarafından yayımlanan Uluslararası Değerleme Standartları
+2017 çal'şmğşı çerçevesinde, Türkiye Sermaye Piyasaları Birliği ve Türkiye Değerleme Uzmanları Birliği
+tarafından yayımlanan Değerleme Standartlan@nın güncellendiği ve Kurul'un 22.06.2017
+tarih ve 25/856 sayılı karan uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu, Kardemir Çelik AŞ. aşağ[da 'Şirket 'V
+"Kardemir çelik" olarak anılacaktrr) halka arz edilecek paylanma sattş fiyatı ve bu fiyatm
+hesaptanrnastnd.a kullanılan yöntemlere ilişkin olarak Vakti Yatınm Değerler AŞ.
+böyle aşağıda "Vakıf Yat•nm” olarak anılacaktır) tarafımdan Uluslararası Değerleme Standartları
+2011 'ye uyumlu şekilde, Kardemir Çelik ile Vakıf Yatınm arasında 14,03.2024 tarihinde imzalanmış
+olan Fiyat Tespit Raporu Sözleşmesi kapsamında, rapor tarihi itibarıyla edinilen bilgi ve veriler
+çerçevesinde, bilinen ve genel kabul görmüş değedleme yöntemleri kullanılarak hazırlanmıştın
+Kardemir Çelik ile Vakit Yatırım âtayfida çıkar çat5şmasa veya herhangi bit menfaat çat'şması
+bülufir'fiamakadır, Vakıf Yatwvm ve Kardemir çelik ataşında herhangi bir sermaye ilişkisi yoktur, Vakıf
+Yattnm•ın halka arz işlemi nedeniyle elde edeceği arattllk komisyonu haricinde doğrudan da dolayiğ
+olarak halka arzın başarısına bağlanmış bit ekonomik çıkan bulunmamaktadır.
+1.1. Raporun Amacı
+Bu rapor, Vakıf Yatınm ile Kardemir çelik 08, tarihinde imzalanmışclan Fiyat Tespit
+Raporu Sözleşmesi kapsamında, Şirket paylarının halka atanda fiyata eş,aş teşkil edecek değerin
+Sermaye Piyasası Kurulu'nun 111•62.1 sayıl' Sermaye Piyasasında, Değerleme Standartları Hakkında
+Tebliğ'i gereği Uluslararası Değerleme Standartları'na uygun Olarak belirlenmesi amattylğ
+hazırlanmıştır.
+1.2. Proje Ekibi
+Değerleme çaltşmasç Vakıf konuşunda uzman çalışma ekibi yürütülmüştür, proje
+Ekibi üyeleri, SPK mevzuatı uyarvnca hazttianan bu raporu hazırlayabilmek için gerekli bilgi birikimine
+sahiptir,
+Mehmet Doğa DOĞMUŞ, Kurumsal Finansman Birimi Müdürü, iş hayatına vergi denetimi alanında
+başlamıştır, Kurumsal Finansnan Biriminde görev yapmakta Olup* pek çok sektöre yönelik amaliz,
+değerleme ve raporlama süreci yürütmüştür, Ankara Ünjverskesi Siyasal 8[lgi1et' Fakülğgşi Çatışma
+Ekonomisi Endüstii İlişkileri bölümünden Lisans derecesine Sahip olan Doğmuş, Sermaye Piyasaşi
+Faaliyetleri Düzey 3 Lisansı, Türev Ataçlğt l-işanş' ve Kredi Derecelendirme Lisansı Sahibidir, (Sermaye
+Faaliyetleri Düzey 3 LişanşJ Belge Numarasv 924386, Türese Araçlar kişansy Belge Numarası
+927118, Kredi gerecelendirme Belge Nurnaraşl 927244, Kurumsal Yönetim Derecelendirme
+Lisanst Belge Numarası 9275421*
+Defiiz DEMİR, Kurumsal Finansınan Birimi U:unan Yardıma* P iş hayatında ağırlıklı olarak finans
+sektöründe görev almıştın Anadolu Jnjversitesi Finans alanınd i
+s derecesini tama
+an
+MEHALL A I
+4
+===== PAGE 5 =====
+Demir'in çeşitli dergilerde yayımlanmış akademik çalışmaları bulunmakladit. Kur'umsal finansınan
+alanındaki deneyimi kapsamında birçok halka arz ve borçlanma aracı ihracı projelerinde aktif rol
+almışat* Sermaye Piyaş35J Faaliyetleri Düzey 3 ile Türev Ataçlar Lj5BTh5tna sahiptir, (Sermaye
+Piyasası Faaliyetleri Düzey 3 Belge Nurnarasg 939456, Türev Araçlğt Lişanşı Belge Numarası
+9394611,
+Etik İlkeler
+1.3.
+Şirket'in işbu Fiyat Tespit Raporu'nda yet alan değerleme çalışmasının, Sermaye Piyasası Kurulu'nun
+111-62.1 Sermaye Piyasasında (Jeğerletne Standartları Hakkında Tebliğ'i ve Uluslararası Değerleme
+Standartları dikkate alınarak aşağıdaki etik ilkeler çerçevesinde hanelandtğtfii beyan ederiz,
+1.4.
+Yapılan değerleme çalişmast dÜrü5t ve dÜğnj davrantlmtş çalışınalar Şirket ve
+Şirket hissedarlarına zarar vermeyecek bir biçimdg yürütülmüştür.
+Değerleme işini alabilmek 'için bilerek yanlış, yanıltıcn ve abat'ttli beyanlarda ve
+bu Şekilde reklam yapılmamıştır.
+Bilerek aidatta, hatalı, önyargılı görüş ve anal[z içeren bir rapor hazırlanınamış ve
+bildirilmemiştir,
+Vakıf Yat•nm, önceden belirlenmiş fikirleri ve sonuçları içeren bit kabul etmemiştir.
+Değeileme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Görev, bağımsızlık ve objektiflik içinde kişisel çıkarlan gözetmeksizin yetine geğirilmiştir,
+Değerleme ücreti, aporun herhangi bir yönüne bağlı değildin
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme
+raporunda yer alan diğer bağımsız. objektif tavsiyelere bağlı değildir.
+Değerleme çaltşmasır'üa kullanılan yaklaşım ve Yöntemler değerlemenin amacına uygun
+şekilde değerlendirilmiş ve belirlenmiştin
+Sınırlayıcı Şartlar
+Değerleme çalışmasında kullanılan veriler. Şirket bağımsız denetim raporlan, kamuya açık olan
+kaynaklardan edinilen bilgilen talebimiz üzerine Şirket sağlanmış bilgiler ve Vakıf
+Yatırım'ın analizlerine ve tahminlerine dayanmaktadır. değerleme çalışması kapsamında
+Şirket'in aktiflerinin fiziki mevcudiyeti ve *Afiüfii mülkiyetine ilişkin herhangi bir araştırma yapmadığı
+gibi bu konularda herhangi bit şgrumiuluğu bulunmamaktadır.
+Vakıf Yatınm, değerleme çalışmasındaki analizlerine verilerinin doğru ve güvenilir olduğunu,
+özen ve dikkatle sorgulamakta ve araştırmaktadır. Değerleme kapsam»fidğ kullanılan geçmiş yıllara ait
+finansal bilgiler (bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) şirket
+onayından ve bağımsız denetim firmasının gd'ijşündet't geçmiş dup güvenilir bir kaynak öldüğü
+Etsayilmıştlt. Tarafımıza sunulan bilgi ve belgelerin doğru ve eksiksiz olduğu konusunda makul dikkat
+ve özen gösterilmiş ve bunwl sunulan bilgi ve belgelerin doğru Olduğu, ticari ve hukuki
+olarak gizli ve beklenmedik herhangi bit th,ırum veya enselin almadtğ[ varsayılmış ve bu çerçevede
+bilgi ve belgeletin doğruluğu aynça denetlenmemişt[r,
+VakifYattnm zaafından projeksiyon dönemine ait verilerin oluşturulmasında, Şirket'in geçmiş faaliyet
+ve finansal sonuçları Üle gelecek yıllara ilişkin beklentileri dikkate alınmışttr. Vah"' Yatınm alarak,
+Şirket'in geçmiş finansal performansı dikkate alınarak projeksiyonlarda kullanılan varsayımlar
+mümkün muhafazakâr bir bahş açtstyta değerlendirilmiştir.
+Elde edilen bilgilerin objektif ve bağımsız bir şekilde Sofiüçunda oluşturulan ve makul
+oldük13fi diüşünijten verilere göre hazırlanan bu aporda, verilerin benimsenmesinde gösterilen özene
+rağmen, şartlar ve alayların beklenildiği gibi gelişrnemesi ve gelecekte yaşanabilecek olumsuz
+gelişmeler dolayısıyla Şirket değerinin öngörülen şekilde oluşmamasr halinde V3kvf Yağınm ve
+çalışanları hiçbir şekilde soruqnLu olmayacaktır.
+5
+===== PAGE 6 =====
+Şirket ve Faaliyetleri Hakkında Bilgiler
+2,1, Kuruluş ve Tarihçe
+Şirket'in faaliyetlerinin gelişiminde önemli alaylar aşağıda özetlenmektedir:
+Kardemir çelik Sanayi Anonim Şirketi, 30. ta. 1986 tarihinde, Nevzat KARALP tarafından
+"Karay Dernir Sanayi ve Ticaret Limited Şirketi” ticaret unvanıyla Denizli Ticaret Siciline
+tescil edilerek kurulmuştur.
+Şirket'in Haçı EyiŞLğ, Denizli'de yet alan profil defnin üretim teşişi 1986 yılında
+faaliyete başlamıştır.
+1992 yılında Şirket'in ticaret unvanı, "'Kardemir Haddecilik Sanayi ve Ticaret Limited
+Şirketi" olarak değiştirilmiş ve 25,08.1992 tarihinde tescil edilmiştir.
+Kardemir Çelik lzmir Profil Üretim T esişleri • [nçp Profil Tesisi 1997 yılında
+AliağaAzmir'de faaliyete başlamıştır.
+yılında Kardemir çelik İzmir Profil Demir Üretim Tesisleri - Büyük Ebat Profil
+Üretim Tesisi AliağğFİzmit'dg faaliyete başlamıştın
+2005 yıtşnda Şirket'in merkezi Doktorlar Caddesi 501. Sakak No:1011 Denizli adresinden,
+HaçleyVıpLü Köyü İnönğ Mevkj Üçler Denizli adresine nakledilmiştin
+20084010 yıllan arasında Aliağalizmfr'de yer alan Kardemir çelik İzmir Profil Oemfr
+Üretim Tesisle" [fite Profil ütelim Tesisi revizyöfiu gerçekleştirilmiştir.
+2008 yılında Bozyaka rüzgar enerji santrali proje ve izin işlemleri yatırtma başlanmış
+olup, 2012 mart ayında geçici kabulü yapılarak 30zyaka RES Enerji üretim Tesisi
+faaliyete geçmiştir.
+2010 yılında Şirket'in gnvanı "Kardemir Haddeç'iljk ve Elektrik Üretim Sanayi ve Ticaret
+Limited Şirketi Ü' olarak değiştirilmiş ve 2014 ftlmda Şirket'in unvanı tekrar "Kardemit
+Haddecilik Sanayi Ticaret Limited Şirketi" olarak tekrar değiştirilmiştir,
+2016 Y'lltnda, Şirket KRO Irmak Enerji kurutu ortak alarak mantfida iştirak
+eğmiştin KRO Irrnak Enerji AŞ, 'nin kuruluş sermayesi 50,1YJ13 TL olup, Şirket'in iştirak
+TL'dir.
+2ü18 yılında Şirket tür değişikliği gerçekleştirmiştin 08„üL201B tarih ve 9489
+TTSGPde ilan edildiği şekliyie, şirket esas sözleşme değişikliği ile tür değişikliği yaparak
+unvanti”ii "Kardemir Haddecilik 5anayj ve Ticaret AŞ." değiştirmiştil Ayılı yıl
+şirket 10,030.000 TL'si nakden, 22.000.000 TL'si ise geçmiş karlarından
+karşılanmak suretiyle sermayesini 32. OCEI„CCIO TL artırarak 142,1330-000
+TL'ye
+yükseltmiştir (03.04.2018 tarih ve 9550 sayılı T'TSG). Aym sonunda ise şirket Kozan
+Çelik Sanayi ve Ticaret AŞ, tüm aktif ve pasifiyle birlikte devralmak suretiyle
+birleşmiş Olum bu birleşme işlemi sebebiyle Şifket setmayesi 550.011 TL arttnlmtş
+şirket sermayesi 142.550,003 TL'ye yükseltilmiştir tarih ve 9727 sayılı
+TtSGj
+2018 yılında çelikhane yatırımı proje ve izin işlemlerine başlanmış olup, Kardemir Çelik
+Aliağa Çelikhane Üretim Tesisi 2021 yılı Mayıs ayında Aliağal[zrnifde faalkyete geçerek
+üretime başlamtşttt,
+Şirket, 1019 yılı verilerine göre lişğeşiıldg 208'i ıra
+En Büyük Kuruluş listesinde 22'nci sırada yer almıştı
+6
+8
+3ş•çl'.i'
+Ege
+===== PAGE 7 =====
+2020 yılında Şir'ket KRD itmek Enerji AŞ. sermayesindeki tüm paylanm 17.03.2020
+tarihinde satmtşür. Mevcut durumda Şirket'in bu şirkette herhangi bir pay sahipliği
+bulunamamaktadır,
+Şirket* 2020 miletifie göre 60-500 listesinde '199'UfKü sırada, EBSO Ege
+Bölgesindeki En Büyük 100 Kuruluş listesinde 22'nci *rada yer atmıştır.
+2021 yılımda Şirket unvan değişikliği yapmıştın Şirket'in Kardemir Haddecilik Sanayi ve
+Ticaret A.Ş. olan unvanı, Kardemir çelik Sanayi Aş. olarak değiştfrilmiştir.
+Şirket, 2.021 yılı verilerine göre ISO-SOO listesinde 149*j.mtLi stada. EBSO Ege
+Bölgesindeki En Büyük 100 Kuruluş listesinde 15'inci sırada yer almıştır.
+Kğtdemit Çelik Aliağa Çelikhane üretim Tesis.i ile aynı lökasytjnda yet alan Hava
+Ayrıştırma Tesisi 2022 yılında faaliyete girmiştir,
+Kardemir Çelik Aliağa Çelikhane Üretim Tesisi ile aynı lokasygnd3 yer alan Karbon
+Üretim Tesisi 2022 yılında faaliyete gitmiştir.
+şirket, 2022 yılı verilerine göre 150-500 listesinde 124'üncü sırada, EB50 Ege
+Bölgesindeki En Bthyük 100 Kuruluş listesinde sırada yer almıştır.
+2012 ödenmiş sermaye 268.111.000 Tülden 333.700.000 Yükseltilmiştir,
+2023 yılında, Şirket'in Sermayesi* TL'si geçmiş yıllar
+nakden 3ŞO.OCO,CCO no.ooo.oco TL'ye
+yükseltilmiş olup, sermaye artınmı tarih ve 10859 sayılı TTK'de ilan
+edilmiştir.
+Kardemir çelik Aliağa Çelikhane üret[m Tesisi ile aynı lökasyanda 17.000 ml'lik alana
+konumlandırılan Çelik Aliağa Fjlmpşiılvg Demiri Üretim Teşişi 2023 yılı
+Mayıs ayında faaliyete geçmiştir.
+Şirket, 2023 yılı verilerine göre 150-500 listesinde I tO'uncu sırada, EBSO Ege
+Bölgesindeki En Büyük IX Kuruluş (işteşinde şitada yet almıştın.
+tarihinde ticaret siciline tescil edilen ve 07.08.2024 tarih ve 11138 saplı
+TT5G*de ilan edilen pay *hipliği değişikliği İle Şirket, Kardemir Dış Ticaret AŞ,
+sermayesindeki payiann tamamına sahip olmuş ve Kardemir O•tş Ticaret Aş. Şirket'in
+bağlı öt'taklpği kanuıtnuna gelmiştin
+Şirket, 2024 yılı verilerine ISO-500 listesinde 95'inci Ege Bölgesindeki
+Zn Büyük 100 Kurutuş listesinde 9'uncu sırada yer almtştw.
+Sermaye ve Ortakltk Yapısı
+Şirket[in işbu rapor tarihi itibanyla otlaklık yapısı aşağıda yer alan tablada gösterilmektedir.
+ŞirkeelmOnakt'lkYap•sı
+Ad' Soyadı .fT[aret
+TOPLAM
+Denetim Raporu
+Sermaye Payı I Oy Hökkı
+Pay'
+oy
+100 oo
+7
+===== PAGE 8 =====
+2.2. Faaliyetlere İlişkin Bilgiler
+şirket Esas Sözleşmesi'nin '"Amaç ve Kwıu" başlbklı 2, maddesi uyanaca Şirket'in başlıca faaliyet
+konulan;
+Demir Çelik hammadde ve mamullerinin imalatı, alımı, Satımı, ithalatı ve ihracatı,
+Elektrik enerjisi üretim tesisi kurulması, ['şletmeye kiralanması, elektrik
+gngüişi üretimi, üretilen elektrik enerjisinin vejveya kapasitenin müşterilere satışı,
+Üretiminde kullanılmak üzere, her türlü kimyasal, ferrğ31yajlar, şıvı kimyasallar
+ve madenden çıkam yakıt hammadde ve mamullerinin satımı, ithalatt ve
+ihracatt ile gerektiğinde üretimi ile ilgili işlet,
+Haddehane, çelikhane, izabe çıçaklan, dökümhane, imalathane, demir çekme
+haddeleme. konstrüksiyon tesisleri kurma, işletme, kiraya verme, satın alma, bu
+endü5tti kollarının yan sanayi te5j51erjni kurma ve işletme, yurt içi ve yurt dışında
+bunlara yönelik yatırımlar yapma,
+Kurulacak 'bu imalathane tesislerinde her kütük demir, inşaat demiri, lilmaş[n
+demiri* Sitak haddelenmiş profil demiri (köşebent, UPN, IPN, İPE, lama, kare TE Demiri
+ve benzeri diğer profil ürünleri) ile yuvarlak demir üretme, imal etme ve bunların yurt
+içi W yurt dEşfid3 vg ticaretini yapma,
+Bunların dışında demir çelik sektörüyle ilgili her türlü maden, sanayi hammaddesi, yan
+mamul maddeyi ve bü maddelerin hurdaları ile bu mamullerin ve hammaddelerin altm
+şatımı ithalat ve ihracatm yapma,
+Çelikhane tesislerinde kullanılmak üzere hammadde olarak hurda denir hem
+içeriden hem dışarıdan yapma, yine çelfkhanede üretim için gerekli yardı met
+malzeme ve tüketim malzemesi alan elektwot@ vbr vb.
+malzemelerin alımını yurt içi ve yurt d'şmdan yapma,
+Oksijen ürelim tesisi kutmak ve işletmek, okşijen üretim teşjşinde her türlü oksijen ve
+buna olarak üretilen argon. azot, oksije» üretimi yapıpyutliçi veyuftdlşl pazarda
+satma,
+Karbon üretim tesisi kurmak ve iştetrnek., karbon ütelim teşişinde het t13,rtğ karbon
+Üretimine yönelik antrasit kömürden karbon üretimini yaptp yurt içi ve yurt dişi pazara
+salma, antrasit vb. kömür ithalatlarını yaptna,
+Her tüttü atık depolama teş[şj kurma, cüruf geri kazanımlgeri dönüşüm tesisi kurma,
+işletme ve çıkan ürünlerin ticaretini yapına,
+Her türlü demir üretiminden Çikan alıktan geri dörü]ş sağlamak üzere geri dönüşüme
+yönelik üretim tesisi kurma ve buradan çıkan ürünle«i pazarlama ve işletme,
+Yürl dışında ve yurt içinde pazarlamaya yönelik her türlü depo ve mağaza
+oluşturulmasına yönelik olarak gerekli işletmeleri oluşturma,
+Demir çelik Sektötüfidg ilgi5 endiÜ5ğriyi doğrudan veya dolayk olarak ilgilendiren
+yardımcı ve tamamlayıcı sanayi tesisleri kurmak. yatay veya dikey entegrasyona giderek
+sanayisini geliştirme, bu konuda yurt İçi ve yurt dış ortaklıklar kurma, işbirlfğ$ yapma,
+Liman% limana bağlı olarak gerekli üniteleri kurma işletme ve yapma, tahmil, tahliye
+vb. işlemlere gerekli makineleri alma ve işletme,
+Het türlü lojistik ve nakliye, tahmil, tahliyeye yöneli
+alma ve işletme,
+vız.
+8
+'vja
+===== PAGE 9 =====
+Elektrik üretimi amacıyla elektrik enerjisi Üretim tesisi kurulması, işletmeye alınması,
+kiıalanmast, elektrik enerjisi üretim] ve veya üretilen elektrik enerjisinin ve veya
+kapasitelerinin müşterilere pazarlaması.
+sıralanabilin
+Kardemir Çelik Sanayi AŞ. demir-çelik üreticisi olarak faaliyet göstermektedir, Şirket profil demir,
+inşaat demiri* kütük demir ve filmaşin demir almak üzere dört ana ürün grubunda üretim
+yapmaktadır,
+Şirket'in merkezi H3Ci2yüp1ü Mah. 3075 Sok* No:1511 Metkeef2fidiJDeai21i adresinde bulunmaktadıt,
+Kardemir çelik İzmir ve Oenizl[ illerinde yer alan 5 adet demir çelik üretim tesisi. 5 adet yardtm tesfs
+ayrıştırma keşişi, 1 karbon üretim tesisi, I adet şu arıtma ve şartlarXırma tesisi, 'I
+adet şalt tesisi ve 1 adet toz toplama tesisi) ve 2 adet yenilenebilir enerji üretim tesisi İl adet rüzgâr
+enerjisi üretim ve I güneş enerjisi üretim teşişil ile faaliyet göstermektedir, 843 tesisler,
+üretim çeş[tleri yönİİt•tdüf't baktldiğtflda, Denizli ilinde bir adet sıeak haddelenmiş profil üreten profil
+demir fabrikası, İzmir ilinde şıçak haddelerunjş profil üretimi yapan iki profil demir fabrikası, bir
+adet filmaşin ve inşaat demiri üretimi yapan fabrika, yine bü fabrikalara hurdadan hammadde olarak
+kütük demir üreten ark acakl' çelikhane kütük demir üretim tesisi, bir adet hava ayrıştırma tesisi
+(Azot, Ok5ije11i Argon üretjınj ile), bir adet antrasitten karbon bir adet Şu anima ve
+şartlandırma tesisi, bit adet tapalama Şalt 'tesisi ve 19,7 MW 3ğ4'ğkğ rüzgâr enerji
+santrali ve 3,98 çat' GESEden oluşmaktadır.
+Kardernir Dış Ticaret Arş,
+Şitkgğ, tarihinde ğİçar'gt siğiline Leşçil edilgfi ve 07*08.2024 11138 şayılı TT5Gtdp
+ilan edilen pay sahipliği değişikliği He Kardemir Olş Ticaret AŞ, sermayesindeki payların tamamına
+sahip olmuştur. Kardemir Dış Ticaret AŞ- Denizli Ticaret Odası'na 357130 şiçil numaram ile kayıtlı olup,
+2014 yılında Denizli'de kwulmuştur, Kardemir Dış Ticaret Aş.. şirket ve Kardemie çelik Grubu
+bünyesinde diğer şirketlere ait ürünlerin ihracat satış ve pazarlama ve malların yurt
+dış ihraç edilmesi için gerekli operasyon ve gümrük işlemlerini gerçekleştirmektedir, Kardemir Dış
+Ticaret AŞ'nin sermayesi 5.003.000 TL olup sermayedeki payların tarnarnı Kardemir Çelik Sanayi
+A. Ş. aittir, Kardemir Dış Ticaret A.Ş„ 'nin merkez adresi Akçeşme Mah. Çiğdem Caddesi, No: I Denizli
+olup, şube adresi, Aydınlıkewier Mahallesi Cemil Meriç Caddesi No:2411 Çiğlii İmir'dir, 31,03.20Z6
+tarihi itibarıyla DIŞ Ticaret AŞ, 'nin personel 5ayvşt 16'dT 131 31,12, 2024; 17,
+31.112023: 17).
+Grup, karşılaştırmalı olarak sunulan dönemin başi itibarıyla birleşme gerçekleşmiş gibi cari ve
+karşılaşttrmal' döneme ait f[nansal tablola" düzelmiş ve sunmuştur. Kamu Gözetimi, Muhasebe ve
+Deneğim Kurumu'nun 2018-1 Sayılı "Ortak Kontrole Tabi İşletme Birleşmelerinin
+Muhasebeleştirilmesi* konulu Türkiye Finansal Raporlama 5Eandattlanmn Uygulanmasına Yönelik İlke
+Karan gereğince; TMS 8 Muhasebe Politikalan, Muhasebe Tahminlerinde Değişiklikler ve Hatalar
+Standardında yer alan şöl hükümlere uygun ortak kontrole tabi işletm.e birleşmelerinin
+muhasebeleştirilmesinde haklarm birleştirilmesi (pooling ol interest) yöntemi ile finansal tablolar
+konsolide edilmiştir,
+Tesislere ilişkin özet bilgilere aşağıda yer verilmektedir:
+Çelikhane ürştim lizmirl
+9
+===== PAGE 10 =====
+İleri teknolojiye sahip 2024 yıl] itibari ile TÜ'kiyeÛde alanında en yeni
+teknolojiye sahip üretim tesisle"inden biti olma özelliğine *hip olan Kardemir Çelikhane Üretim
+Teşişi, İvilir ili Aliağa ilçesi sınırlarında yer almakta olup, Aliağa Limanına mesafesi 2 km'dir, 30
+Ağustos Z02ffde temeli attlan Kardemit Çelikhane Üretim Tesisleri, yaklaşık 18 ay sonta 13 Mayv5
+2022'de ilk dökmünü gerçekleştirmiştir,
+Kardemir çelik Aliağa Çelikhane Üretim Tesisinde elektrikli ark ocağı ile hurdadan kütük demir üretimi
+yapılmakta olup, söz konusu üretim tesisi yıllık milyon ton üretim kapasitesine sahiptir. Şirket'in
+çelikhane teşisindg 1303130 mm ile 200x200 mm arası kütük demir üretimi ve Özel kalitelerde kapalı
+döküm kütük ürelimi yapmaktadır. Şirket'in çelikhane tesisinde üretilen gruplan, kullanılan
+Faaliyete Başlama Yılı
+Üretim KapasİİaŞiŞ
+Çalışan Sayışı;
+Ana Urun Gruplary:
+Üretim:
+e Çıkan ilikler:
+2022
+1-200,000
+60.000 mi kapalı * açık alan
+498
+130x130 ile ZWx200 kütük demir, özel kalitelerde kapalı döküm
+kütük demir
+FESCON (Furnace Energy Savifiğ System â Continuous Chareingl
+Elektrikli Afk ocağı Ton)
+Elektrikli Ark 1EAOj hazne içerisindeki hurdanm atık gaz ile t51ğılmaşl ve sürekti
+beşleme mekanizması sayesinde enerji tasarrufu
+Kapalı döküm sistemi
+Hızlı üretim yapısı
+Otomatik kimyasal beşleme şişterni
+Kapasitesinin %50 fazlasyla kunılmuş olan toz tutma sistemi
+teknolojiler ve ğZgllıklerj aşağıdaki yer almaktadır.'
+Şirketin sürdürülebilirlik vizyonu çerçeves[fide demir çelik üretim teknolojilerine yapttği geniş ölçekli
+yatifffr'ıiyla Kardemir Çelik Aliağa Çelikhane Oretim Tesisi, günwnüzde TÜrkiyeÛnin modern ve çevreci
+teknolojilere sahip üretim tesislerinden biri olarak öne Çıkmaktadır,
+Şirket'in çelikhane tesisinde, FESCON (ftırnace Enerw Saving System â Cğötifiuous Chargirg)
+sistemine sahip 100 Tonluk Elektrikli Ark Ocağı (EAOI bulunmaktadır, Iş'dan Geri Dönüşüm
+sistemi Sayesinde üretimde ile enerji tasarrufu sağlanmaktadıt,
+Tesiste bl,lll-man ark Otağı, Otağ', SÜtekli döküm ve tesisle«i (toz taylama tesisi,
+şu teşişi, hava aynştırma tesisi) teknolojik alt yapası veotomasygng sayesinde, her tür çelik kalitesini
+çevreye duyarlı olarak üretme yetisine sahiptir. Kardemir Çelikhane Tesisi ÇED imine sahip olmanın
+yanışıra. uluslararas• akredite kuruluş TÜV Austrja analığıyla karbon ayak izi hesaplamalannt
+yapt'tmış ve karbon ayak izi raporlarını almtştlf„
+Şirket'in Kurumsal Karbon Ayak İzi Raporlan; her Yil için hesaplanmakta ve akredite kuruluşlarca
+doğrulanmakladır. 2023 yılı raporlan TUV AJ5TRIA tarafından doğrulanmış olup, doğrulama sertifikası
+mevcuttur. '024 doğrulama sürecimiz de yine TUV AUSTRIA tarafınd geçtiğimiz tamamlanmış
+Olup, döğfülam.a sertifikaları ilerleyen dönemlerde tamamı t:aktw. Dü ma kapsamında; Profil
+10
+===== PAGE 11 =====
+Haddehane, Çelikhane a Filmaşlfi Haddehane tesislerinin doğrudan ve dolaylı emisyonları
+değerlendirilmekte ve hesaplama sonucu doğrulanmaktadır,
+Doğrulma Sertifikası Sonum,ıfi3 göre, Çelikhane & Filmaşin Hadde tesisi için;
+• GHG 624.344,60 t
+GHG 66.938,91 t C02e
+• [nditect GHG emişşiğTh5; 551.405,69 t C02e
+Profil Haddehane tesisi için;
+Total GHG 857.299,10 t COZe
+GHG 44.081,23
+indirect GHG 813.217,87 t C02e
+hesaplanmışar.
+Bu özellikleriyle, Kardemir Çelik Aliağa Çelikhane Üretim Tesisi Türkiye'de elektrik tüketimi ve karbon
+şalımmı düşük olan demir•çelik fabrikalarından biri olarak öne çıkmaktadır. Çevreye duyarlı iğretim
+teknolojilerine ve sistemlerine yapılan yat•nmla; alanında enedi tüketimi ve karbon sattmmt düşü*
+tesislerden biline sahip olması, Şirkete takiplerifig görg maliyet avantajı yarattığı gibi aynı zamanda
+satış yönünde de rekabet avanta* sağlamaktadtr, Şifket$in sürdürülebilirlik odaklı vizyonu sayesinde
+gerçekleştirdiği yatınmıar; çevre dostu demir çelik üretiminde öncü kuruluşlardan biti almasını
+sağlaması ve maliyetlerini azaltmasınm uluslararası rekabette avantajlı bir konuma sahip
+olmasının önünü açmaktadır.
+F.ilmğşj.n VE İnşğğt Demiri üretim Tesisi (İzmirl
+Kardemir çelik Aliağa Çelikhane Üretim Tesisi ile aynı lokasyonda 17,000 milik alana konumlandırılan
+Kardemir Çelik Aliağa Ff[maşin İnşaat Demiri Üretim Tesisi 2023 yılı Mayıs aytnda faaliyete geçt»iş
+olup, yıllık ton üretim kapasitesine sahiptir.
+Kardemfr Çelik Aliağa 7iLmaşin ve İnşaat Demiri Ütelim Teştinde şarj kütük beşleme ünitesi
+bulunmakta olup, 800 dereceye kadar sıcak kütükler çelikhaneden soğumadan 12 metrelik yürüyen
+kirişli tav gÖndefilgtek Üretim yapılabilmektedir, Sıçak şarj (hitesi, normal ünitelere göre
+%40'a varan oranda daha az doğalgaz tüketimi sağlamaktadır. Enerji tüketimi azaltılması çevresel
+şÜtdğtül.ebilirlüğe katkğ sağlarken maliyetteki tasarrufla da Şirketi rekabette daha avantajlı konuma
+getirmektedir.
+Kardemir Çelik Aliağa Filmaşin ve [nşaat Demiri Üretim Tesisi, Türkiye'nin en uzun filmaşin ve inşaat
+demiri soğutma hatlanndat't bitine sahip olup, tesiste tamamı: otomasyonla ilerleyen üretim süreci
+kadar etmektedir, Tesiste istenilen boylarda filmaşfn ve inşaat üretimi
+eerçekleştirilebiimektedir. Üretimden çıkan tüm ütünler eş zamanlı barkotlu sistemde
+etiketlenmekte ve tartılmaktadır. Tesis bünyesinde 2 ayrı Oktad torn e dik işlem tezgahlarının
+11
+===== PAGE 12 =====
+yer aldtğt metal işleme üniteleri yer almaktadır, Tüm ürünler, ürelim sürecinde ve sonrasında ileri
+teknolojili ekipmanların yer aldığı adet özel fizik ve kimya laboratuvartannda test süreçlerinden
+geçmektedir.
+Şirket'in filmaşin ve inşa* demiri Üretim tesisinde üretilen ürüh gruplan, kullanılan teknolojiler ve
+Faaliyete Başlama Yıl'
+Üretim Kapasitesi:
+ToplamA1an:'
+çalışan Sayw:
+Ane ürün Gruptan;
+Üretim Hatları;
+Öne Çıkarı Özellikten
+245
+5.5i20mm arast diliz, 6116mm ataş” ti,etvütlü filmaşia, 8140mm 313,51
+inşaat defiiir'i
+Filmaşin düz mamul (120 misn hız)
+Filmaşin nersğijrlü mamul 180 m/sn hızl
+Nervürlü inşaat çeliği (15 m/şn hız)
+Konveyör Soğutma Hatt 120 metre
+Ç.elikhat'* ile senkron üretim sayesinde %70'in üzerinde Sitak şarj oranı
+Full Otamasyöfi hadde fıtınt• Homojen tavlama teknolojisi, '120 ton kapasite, brülör
+özellikleri aşağıdaki tabloda yer almaktadtr:
+Profil Demir Üretim Tesisleri ve İzmm
+Kardemir Çelik profil denir üretimi, Den[ü5 ve İzmir'de iki ayrı lokasygnda yer alan 3 adet üretim
+teştinde gerçekleştirilmektedir, Denizli Haa Eyüplü'de 1986 yılında faaliyete başlayan Denizli *rotil
+Demir Üretim Tesisi, [zmir Aliağa'da 1997 yılında faaliyete başlayan İzmir Profil Demir Liretim
+Tesisleri'nin (ince Profil ve Büyük Ebat Profil tesisleril toplam yıllık üretim kapasitesi ton'dur,
+Şirket'in profil dejnit üretim tesislerinde, Sıcak haddelenmiş profil demir üretimi yapılmakta olup,
+istenilen ebat ve kaliteye Böre 10.Ct» kaleme VMBtt ürün çeşidi ite milimetre ifiÇ Sistemlerinde
+iğretimler yapılabilmektedir, Şirket'in profil demir tesislerinin tamamında konteynır içine yükleme
+yapılabilmekte, bunun yam trenle ve gemiyle sevkiyat için istenildiği taktirde ürünler kapalı
+ambalajlı olarak da sevk edilebilmektedir,
+Üretim Kapasitesi
+Toplam Alan
+Çalışan5ayısı
+Ütetim Hatları
+ne çıkan zelliklerı
+İZMİR FABRİKA
+1997
+40.000m kapa]' aç.k
+alan
+FABRİKA
+1986
+38,000
+12,010 ma toplam alan
+Lama Demirleri, Köşebent
+UPN, IJAC, Kate, Yuvarlak İzli Lama
+Büyük Ebatlı Lama, Kare, Köşebent
+(ferforjel demir, Köşebentler, IPN,
+ve 1E demirler olarak
+IPZAA. ve U
+haddelenmiş profil demirler,
+CHANEL, ve Güneş
+lik Profilleri ] Demiri
+Hat
+Hat
+en fazla ütün ve ebat çeşitliliğine şahip sıcak haddelenmiş profil tesislerinden bir
+tanesidir,
+12
+===== PAGE 13 =====
+Kardemir Celik İzmir Profil Demir Üretim Tesisleri - İnce Profil Üretim Tesisi ve Büyük
+Ebat Profil Üretim Testti
+Şifket'it't İzmir'deki pratil demi' üretim tesisleri, Profil ütelim Tesisi Büyük Ebat Profil Üretim
+Tesisi olmak AO,COO ml kapalı ve 25.000 ml açık alana sahip olup, Yeni Foça Yatu Üzeri 19.
+Cadde No:3 Aliağa jznıir adresinde yet almaktadır. Söz konusu üretim tesisleri Aliağ*dakb özel sektör
+limanlarına 2 km mesafede olup, Bergama' İzmir otoyoluna .5 km mesafededir.
+Ş.
+i, 1. 'Kardemir Celik İzmşr Profil Demir Üretim Tesisleri • 'İnce Ptöfil üretim Tesisi
+Kardemir Çelik İun[r İnce Profil üretim Teştinde çelikhaneden gelen 6 metrelik demirler, itmeli
+tav fırınında tavlanmakta ve üretime hazır hale getirilmektedir. Söz konusu üretim tesisinin tav
+kapasitesi 60 tgnJş33ttit. 1200 deteçgde tavlanmış kütükler kontinü hadde tesislerinde 18 adet hadde
+tezgahında tam kantinli sistemde şekillendirmeye tabi tutularak tamamen el değmeden ilgi teknoloji
+makinalarla profil demir üretilmektedir, Tesis hadde ç•kış hm maksimwn 15 metre saniyedir, Daha
+78 metrelik soğutma platformunda sağululan ürünler dağımtmaya tabi tutulmakta ve istenen
+boylarda kesilerek kullanım yerine uygun boylarda özel işleme de tabi tutulabilmektedir. Üretimi
+gerçekleştirilen ürünler, tam otomatik paketleme ünitesinde el değmeden iki ton ile beş ton arasında
+paketler şeklinde paketlenmektedir, Daha sonra sistem otomatik olarak barkodlanmakta ve
+etiketlenmektedir. Şirket'in bu tesisinde, Lama Dernirieri, Köşebent Dernirler, UPN, UAC, Kare,
+Yuvarlak ve izli Lama (ferforje) demir ile inşaat Denetiri üretilebilmektedir.
+i,2. Kardemir Çelik İzmit Profil Demir üretim Tesisler! - Pijvük Ebat Profil Üretim
+Kardemir Çelik İzmir Büyük Ebat Profil üretim Tesisinde çelikhaneden gelen kütlükler. 12 metrelik
+yürüyen tabanlı tav fırınında şekillendirmeye hazır hale get[rmek üzere tavlanmaktadır. 1200
+derecede tavlanmış kütükler hadde makinelerinde tamamen otomasycnlu ve tam kontinü bir sistemde
+17 adet hadde tezgahıyla şekillendirmeye tabi tutulmaktadır, Bu tesisin çık'ş hızı maksimum 7 metre
+saniyedir. Tesisin tav fırını kapasitesi 80 ton Tesiste bulunan 48 metrelik soğut.ma
+platformunda soğutulan mnler daha sonra istenilen kesilip Şirket'in kendi bünyesindeki AR,
+GE çalışmalan sonucu *liştirdiği oğgmağik paketleme ünitelerinde 2 ile 5 tonluk paketler
+şeklinde sevkiyata ham alarak batköllü ve etiketli şekilde Üretilmektedir, Bu leşisin ana ürünleri;
+Köşebentler, üPN, IPN, [PEAM, U CHANŞI., ve Güneş Enerjisi çelik
+Profilleri atarak sıralanmaktadır.
+Kardemir Çetik İzmir Profil Oemit Üretim Tesislerinde, '1000
+rn2 ve 500 ml'lik torna ve dik işlem
+tezgahlarının bulunduğu üniteler yer almaktadır. Bunun dışında su arıtma tesisleri ve 2 adet tesl
+laboratuvarı bulunmaktadır. Kardemir Çelik İzmir Profil Demir Üretim Tesislerinde 510 kişi
+çalışmaktadır.
+13
+===== PAGE 14 =====
+4, gardemirCelik Denizli profil Demir Uretim Vesisl
+I O KIR
+Kardemir Çelik Denizli Profil Demir Üretim Teşişi, 1986 Önda Denidi Haa Eyüplü'de '12.000 ml'lik
+alanda kurulmuştur. Kardemir Çelik Denizli Profil Degnir retim Tesisinde kütük demirler, 3 metrelik
+25 ton kapasiteli kütük fırınında tavlanarak yan kantinü sistemde î adet haddeleme
+makinalanyla şekillendirmeye tabi tutulmaktadır. Bu tesisin hadde çıkış hızı maksimum 4
+metrelşaniyedir. Tesiste üretilen ana ürün çeşitle"; Büyük üttü Lama, Kare, Köşebent ve TE
+demirler olarak sıcak haddelenmiş profil demirlerdir, Kardemir Çelik Denizli Profil Demir Ürelim
+Tesisinde 83 kişi çalışmaktadır.
+Karbon Üretim Tesisi iİzmirl
+Kardemir Çetik Aliağa Çelikhane üretim Teşti ile aynı lakasyonda yer alan Karbon Üretim 2022
+yılında faaliyete girmiş olup, yıllık 40,011 ton kapasiteye sahiptin
+çelik üretiminin önemli girdilerinden biri olan karbon üretimi; antrasit kömürün düğel gazh tünel
+fırında kurutulması ardından kırma, eleme, şınıflandırma ve paketleme işlemlerine tabi
+tutulmasıyla gerçekleştirilmektedir, Tesis, üretiminin bir bölümünü Yurtiçine satmaktadın Karbon
+üretim tesisinde 6 kişi çalışmaktadır, Tesisin
+Antrasit Kurutma Kapeşiğgşi; 160 Ton/Gün • 48,000 ToniYll
+Fatma 133,3 TonlGün — Ton
+Eleme Kapasitesi: - n.ooo
+Paketleme Kapasitesi: 16,7TMjGüa - 5.0cö
+mm Enjeksiyon Kapasitesi; 133,3
+• 3-8 mm Granül. Karbon Kğ.paşiteşf; 10 Ton/Günz3rCOlJ Ton
+14
+.1421 •
+===== PAGE 15 =====
+• 8-10 mm Granül, Karbon Kapasitesi; 16,7 TonJYJl
+Şeklindedir,
+Paketleme ünitesinde, 20-25 kg torbalar halinde paketleme yaynaktad[r. m-3&00 kW kapasiteli
+döner kurutulan karbon kınada istenen boyutlara getirilmektedit„
+sisteminde karbon kuruturken fırından çıkan tozlar, adet filtreli ve 30,000 fan kapasitesine
+sahip Toz Toplama ile tutulmaktadır, Üretim ortamda toz için elek üstü,
+kırıcı üstü ve elevatöl girişinden emiş yapan ortam filtre sistemi olarak adlandırılan 200 adet filtreye
+sahip ve 30,000 m*/h fan kapasiteli Toz Toplama sistemi bulunmaktadır. Ayna konveyör bant ile
+beslenen 35 ml xi Adet • 70 ml kapasiteli, otomatik Silobuş dolumu yapılan. 0-3 mm karbon depolama
+5ilQlğtt bulunmaktadıt+
+*ava Ayrnştırma Tesisi (İzmir)
+Kardemir çelik Aliağa Çelikhane Üretim Tesisi ile aynı lokasyonda yer atan Hava Ayrıştırma Tesisi 2022
+yılındğ faaliyete girmiş olup, Nm3ŞyıI Gaz Oksijen, Gaz Azat ve
+1 ,380.000 Nm31Wl Gaz Argan kapas[teye sahiptir. Hava Aynştyma Tesisinde kişi çalışmaktadır,
+Hava ayt'tşlwma tesisi, Nm3 havadan AfiYöjettik damıtma yöfiteffı.i ile oksijen azat ve argon
+üretebilmektedir, Tesiste, 3 adet oksijen kompresörü, 2 adet azot kunpresörü, adet ana hava
+kompresörü 13,8 MM ve 55 Yüksekliğinde m
+bulunmaktadır.
+Ba aka RES Ener i Üretim Tesisi İzmir
+ebatlarında cgld bcx üniteleri
+Şifket*ir't İzmit Aliağa mevkiinde 19,7 MW ğÜtÜfide JaZyaka RES (8czyaka Rüzgâr Enerjisi Santrali)
+bulunmaktadır. 2012'de üretime başlayan tesisin elektrik üretimi yıl a bağlı olarak değişmekle
+beraber yıllık 55 Milyarı kW elektriği yenilenebilir enerji kayna- arak ğlamaktathr.
+15
+===== PAGE 16 =====
+çatı GES Tesisi (İzrnirl
+Yeni Foça Yolu üzeri 19, Cadde No:3 Aliağa 4' imit
+adresinde bulunan "Profil çan GES tesisi" ve
+Bozköy Mh, 2. Cadde Aliğğğ İgnit
+adresinde g Çelikhane GES tesisi" 2024
+tamamlanmış olup; toplam 3,98 Mw gücüne
+sahiptir. Tesisin elektrik üretimi bağlı
+olarak değişebilmekle beraber yıllık 6,13 Gws
+elektriği yenilenebilir enerji kaynağı olarak
+sağlayabilmektedir. 2025 ytltnda çelikhane GEYİN
+kabulü yapılmış olup, Profil çat' Gü@in kabulü
+tamamlanma aşamasındadır,
+10 yıll aşkın sü:redir, Türkiye'nin ilk SCO büyük sanayi koşuluşu listesi alan 500'tle yet elan Şirket,
+yıllar itibarıyla daha üst sıralara çıkarak yükselişini sürdürmektedir, Bu kapsamda, Şirket İS0500
+listesinde 2024 ytlmda 95'inci sarada yer almış Olup, Şirket'in san 5 yılda [50•51X'deki şıralarnalanna
+ilişkin bilgiye aşağıda yer verilmiştir;
+2020 yılının verilerine göre 399'uncu,
+• 2021 verilerine göre 149'uncu.
+2022 verilerine göre 124'üncü,
+• 2023 yilınıfi verilerine göre 110'uncu,
+2024 yılının verilerine göre 95'inci olmwtur„
+Ege Bölgesi Sanayi Odasümn CEBSOJ belitlediği* Ege Bölgesindeki En Büyük Kuruluş sıralamasında
+işe Şirket'in gelişimi aşağıda sıralanmaktadır:
+2020 EBSO En Büyük 100
+2021 En Büyük 100
+2022 aşo En Büyük 100
+11. Swa
+2023 Büyük MOO 10.
+2024 En Büyük joo Kuruluş:
+ç. Sıra
+ÜRETİM
+Şirket' in üretiminde ve satışlarında başlıca ürünler profil demir, inşaat demiri, kütük demir ve filmaşin
+demirden oluşmaktadır.
+Kardemir çelik Aliağa Çelikhane Üretim Tesisinde elekvikli avkoeağt ile hurdadan kütük demir frerimi
+yapılmakta ölüp, elektrikli
+üretim tesisinde üretim akış şeması aşağşdaki grafikte yet'
+almaktadır;
+HURDA
+ARK OCAĞI
+POTA OCAĞI
+SÜREKLİ
+DÖKÜM
+16
+TAV FIRI ı
+HADDEHANE
+===== PAGE 17 =====
+Sıvı Çelik üretim Süreci:
+•Hutçlğ
+'Hurçla 5-haşvfidan hurda demirler sepetlere altmt.
+*Sepetlere hurda defi'tjrler ocağına Şarj edilin
+*Elektrik akım) ve metal elektrotlar arasındaki ark oluşumu ile sıvılaşma
+*Aşk ocağımda sıvılaşan çelik nihai kimyasal bileşimini ayarlamak için pota ocağına almtf.
+*Burada çeliğin nihal kimyasal bileşimini elde edecek elementler eklenir.
+*Pota ocağında istenen kaliteye ulaşan sıvı çelik sürekli döküm metodu ile katılaştınlarak soğuma
+ızgarasına ulaşır,
+*Izgarada soğuyan kütükler sevk edilmek üzere stok sahasına indirilir.
+Profil, Filmaşin, İnşaat Demiri Üretim Süreci:
+(lemir
+•atdkLifd,i ile haddeşe
+•Höi11e de
+şekil L2'f'll”ıeye başlar..
+*Aft knfiEü•ıü 3i%2em kütük fi"
+olarak adlandırdığımız şiı;n nihai mamul,
+aer«e
+düşecek ŞekZde hüvi yada ile Sağı.MldukE8”'
+.thğrultrn. iret,
+mşterintn istemiş sağu,k
+PAKETLEME
+*Müşterinin isteöiği çuthA Şaywnda pakett,enfrve ediiü',
+===== PAGE 18 =====
+Tedarik Zinciri Yönetimi
+'Şirket'in satışlarına üretim planlama kampanyaları ve ihtiyacı olan hurda hammadde planlaması
+yapılmaktadır, Şirket tedarik zinciri süreçleri uçtan uça entegre bir Sistem olan Canias@a geçiş için 1
+Ocak 2025 tarihinden itibaren modülleri başlatmıştı', ve devamındaki tüm modüllerin devreye
+alınmasıyla; şirketin hammadde planlama, satın alma, üretim, lojistik, finans ve muhğşgbe gibi tüm
+süreçlerin uçtan uça entegre bir şekilde yönetimi sağlanacaktır.
+Hurda, Elektrik Ark tesislerde ham çelik üretiminde kullanılan en önemli hammaddedin
+Kaliteli hurda oluşunu ve genel olarak hurda am gelişmiş ülkelerde yğğunlğşmaktadır, Gelişmiş
+ekonomilerde, tüketicilerin gelir düzeyinin yüksek kullanılan ÜfÜfilerİn çoğunlukla üni.idefini
+doldurmadan değiştirilmesi oluşan hurdanım daha kaliteli olmasam ve hurda arzının bu bölgelerde daha
+yoğwt otrrıaşıfil sığğLXr'ıâkEadit. Amca, sanayinin gelişmiş olduğu ülkelerin metal atıklarının toplandığı
+bölgelerin hurdaları daha kaliteli Olduğu için terçih edilmektedit*
+Ülkemizde ise hurda temininde [unit Şölğgşi avantajlı konumdadw„ İzmir bölsesinde yılda f milyon
+ton hurda sağlayan gemi söküm tesislerinin ve ayrıca Ege BÖlğeşi genelindeki sanayi
+kuruluşlarının bu üretim bölgesine yakın Olması yılda tiddi anlamda hurda tedariki sağlamaktadır,
+Hammğğde Planlaması ve Alımları
+Şirket, yaptığı satışlara göre ihtiyacı olan kütük hammadde ihtiyacını 13 Mayıs 2022 tarihinden beri
+kefidişj üretmektedir. Bü kütüklerin hangi kalitede üretileceği, üretim planlaması yaptım
+satışlara Böre belirlenmektedir,
+Ürünlerin kuttanım alanlarına ve müşteri taleplerine göre kütük demirlerin kalitesi belirlenmektg vg
+bu doğrultuda kütük üretimi yapılmaktadır, Üretilecek ilgili kalitedeki kütük demirler için gerekli elan
+hurda ve diğer üretime yardıma hammaddeler (elektrod, refrakter, antrasit ve kimyasal
+elementler için alım planlaması yapılır.
+şirket, bu kütükler için ihtiyati alan hurda tedariğinin %30'unu [ç piyasadan, %70'ini dış piyasadan
+(ithali karşılamaktadw.
+Hacim Bakımından En Büyük İlk 10 Yurtdışa Tedarikçi
+3023
+HACİMCE"]
+% PAYI
+14152
+2024
+TOPLAM BEDEL
+18
+HAğjMüEkİ
+12,553
+ç,4şx
+f, 303.138.231,41
+===== PAGE 19 =====
+10,582
+Tedariğçi
+Tedırikçi•
+Teduriğçi
+Tedöİt/çÛ1
+Ted5hkçGİ I
+Tedarikçi 3
+Tedarikç!5
+Te:thrthçİ9
+Tedıriğçi tü
+Toplam
+Tedwkç•i
+Tedarikti
+1.918,80
+1.125.17B,3J6.Ito
+BEDEL
+205.746.14614
+125.881.503,68
+702,75
+3,989
+T,3şg
+283.401.777,81
+365.115.093,75
+'TOPLANDA
+-HACİMDEK[
+% PAYI
+4,203
+3543
+3.543
+1,46
+19
+849, 151.116, 13
+8.374.373.221
+4.448.978 685,93
+334,10
+PAYI
+428.557.667,93
+274.474,16074
+201.615.865,00
+193.789,43533
+43
+43
+35
+33
+28,1"
+7,141
+6,913.
+5,403;
+3,131
+4.427.810.536,28
+1.339.948.847,38
+===== PAGE 20 =====
+Yurtdış Tedarikçi Hammadde Ödeme Şekilleri (2023-2024-2025)
+TOPLAM BEDEL (TL) [ TOPLAMDA HACİMDEKİ %
+s.N0
+Ürünler
+AKRED T F
+4.952.296.645,17
+11550+8899352,45
+Şirket'in demir-çelik tesislerindeki ana üretim kaleltleı•i aşağıdaki tabloda şitalanmaktad1t2
+Çelikhane Oretfm
+Ana Kalemleri
+Profil Oem$r Üretim
+Ana üretim Kalemleri
+Fijmğşin ve İnşaat Demiri
+Tesisi
+Ana Üretim Kalemleri
+Kütük Demir
+Ürünler
+Kütük Demirlet
+Yapısal çelik Profiller
+U ve C Şekilli Çelik Profiller
+ve İPE. 9,5-1, Gi,hM Enerjisi Çelik
+Profilleri
+İnşaat Derniri Üretimi
+F[lmaşin Üretimi
+Boyutlan Att ürünlü
+1503150,
+Köşebent, Ywarlak, Lama, Kare, T
+Demiri, [zii Lama (Fetfgtjel
+LI ve C Şekilli Çelik Profiller
+1.18, R", Güneş
+içerik profilleri
+8 ile 32 Mm
+5,5 ile 20Mm arast
+Kütük demirinin hammaddesi hurda demiridir. Afk dtaklatifid'a bu hurdalar eritildikten S.lVt çelik
+haline getirilmektedir. Erime sonrasında pota oçaklanna konularak burada istenilen kaliteye
+hale gelmesi için alaşımlama işlemi yapılmaktadır. Kütük Demiri istenilen kaliteye ulaşıldıktan sunra
+k«ıtfnü döküm makinelerine aktarılmaktadır, Arthndan istenilen ebatlarda yan mamül çelik kütük
+haline getirilmektedir, Bu aşamadan sonra kalite kontrole gönderilmekte ve onay swtra
+kütük demiri, Çelik ürünlerin üretilmesi için haddghğfielgtg şevk edilmektedir,
+Filmoşjn
+20

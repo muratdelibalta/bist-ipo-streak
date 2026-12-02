@@ -1,0 +1,55 @@
+===== PAGE 1 =====
+ 
+1/1 
+İstanbul Tuzla Aydınlı 1. Etap Arsa Satışı Karşılığı Gelir Paylaşımı İşi 
+İstanbul Tuzla Aydınlı 1st Stage Revenue Sharing Model İn Return for Land Sale Project's 
+ 
+No İstekli Adı 
+(Bidders) 
+MALİ TEKLİFLER 
+Arsa Satışı Karşılığı 
+Satış Toplam Geliri  
+(ASKSTG)  
+(TL) 
+(Total Sales Revenue) 
+(TRY) 
+Arsa Satışı 
+Karşılığı Şirket 
+Payı Gelir 
+Oranı 
+(ASKŞPGO) 
+(Company 
+Share Ratio) 
+(%) 
+Arsa Satışı Karşılığı 
+Şirket Payı Toplam 
+Geliri (ASKŞPTG)  
+(TL) 
+Company Share in 
+Total Revenue (TRY) 
+1 DAĞ MÜHENDİSLİK MÜT. TİC. VE SAN. A.Ş. 8.350.000.000 %30 2.505.000.000 
+2 MAKSEM YAPI TİC. A.Ş. 8.206.000.000 %30 2.461.800.000 
+3 DURMAZ OTO. PETR. ÜRÜN. İNŞ. SAN. VE TİC. A.Ş. 7.900.000.000 %30 2.370.000.000 
+4 
+AÇIKALIN ALTYAPI SAN. VE TİC. LTD. ŞTİ. 
+& KAYSERİ METAL CENTER SAN. VE TİC. 
+A.Ş. İŞ ORTAKLIĞI 
+7.850.000.000 %30 2.355.000.000 
+5 DAP GAYRİMENKUL GELİŞTİRME A.Ş. 7.500.000.000 %30 2.250.000.000 
+6 
+YÜKSEKDAĞ GAYR. YAT. A.Ş. & TONA 
+YAPI ENERJİ TAAH. SAN. VE TİC. A.Ş. İŞ 
+ORTAKLIĞI 
+6.150.000.000 %30 1.845.000.000 
+7 ÖZKILIÇ YAPI İNŞ. TAAH. VE PETR. ÜRÜN. SAN. TİC. LTD. ŞTİ. 600.000.000 %30 180.000.000 
+8 ÖZBEK İNŞ. TUR. GIDA SAN. VE TİC. LTD. ŞTİ. İHALEYE KATILMADI (UNATTENDED 2nd SESSION) 
+9 
+LEDA YAPI VE PROJE TAAH. LTD. ŞTİ. & 
+MR GRUP İNŞ. TAAH. PROJE MÜH. 
+YEMEK GIDA TEM. VE TİC. LTD. ŞTİ. İŞ 
+ORTAKLIĞI 
+İHALEYE KATILMADI 
+(UNATTENDED 2nd SESSION) 
+10 TURGUT MÜT. SAN. VE TİC. A.Ş. İHALEYE KATILMADI (UNATTENDED 2nd SESSION) 
+ 
+ 

@@ -1,0 +1,78 @@
+{
+ "code": "BORSK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1246571,
+   "publishDate": "02.02.2024 21:33:35",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Bor Şeker AŞ Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1246571_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8b2fcee7018d6ae3061513ea",
+     "bytes": 221708
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1246570,
+   "publishDate": "02.02.2024 21:32:44",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Bor Şeker AŞ Fiyat Tespit Raporu ve Sorumluluk Beyanı",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1246570_1.pdf",
+     "name": "FIYAT TESPIT RAPORU ve EKLERI.pdf",
+     "id": "4028328d8b2fcee7018d6adf7bf813bc",
+     "bytes": 2419291
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1246552,
+   "publishDate": "02.02.2024 21:24:55",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Bor Şeker AŞ İzahname Sayfa 1-60",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1246552_1.pdf",
+     "name": "IZAHNAME 1.pdf",
+     "id": "4028328c8b2fcee7018d6a6b60321ac0",
+     "bytes": 3395671
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1248751,
+   "publishDate": "12.02.2024 10:09:04",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Bor Şeker AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1248751_1.pdf",
+     "name": "BOR ŞEKER AŞ PAYLARININ HALKA ARZINA İLİŞKİN SONUÇLAR.pdf",
+     "id": "4028328d8d6db484018d9c1acbca5ba6",
+     "bytes": 445922
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

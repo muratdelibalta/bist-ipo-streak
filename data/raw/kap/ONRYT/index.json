@@ -1,0 +1,88 @@
+{
+ "code": "ONRYT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1287797,
+   "publishDate": "17.05.2024 20:54:00",
+   "kapTitle": "ONUR YÜKSEK TEKNOLOJİ A.Ş.",
+   "stockCodes": "ONRYT",
+   "summary": "ONUR YÜKSEK TEKNOLOJİ A.Ş. SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1287797_1.pdf",
+     "name": "SPK Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8f3f759b018f875220a82d7e",
+     "bytes": 1263300
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1287817,
+   "publishDate": "17.05.2024 21:12:05",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "Onur Yüksek Teknoloji A.Ş. paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1287817_1.pdf",
+     "name": "Onur Yüksek Teknoloji A.Ş. Fiyat Tespit Raporu -1.pdf",
+     "id": "4028328d8f3f7793018f872d61f92e85",
+     "bytes": 2787054
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1287724,
+   "publishDate": "17.05.2024 19:00:27",
+   "kapTitle": "ONUR YÜKSEK TEKNOLOJİ A.Ş.",
+   "stockCodes": "ONRYT",
+   "summary": "ONUR YÜKSEK TEKNOLOJİ A.Ş. SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN İZAHNAME 1.KISIM",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1287724_1.pdf",
+     "name": "SPK Onaylı İzahname - 1.pdf",
+     "id": "4028328d8f3f7792018f871c4c934dc1",
+     "bytes": 4685995
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1288232,
+   "publishDate": "20.05.2024 18:12:00",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1290590,
+   "publishDate": "24.05.2024 13:40:31",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "Onur Yüksek Teknoloji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1290590_1.pdf",
+     "name": "ONRYT Halka Arz Sonuçları.pdf",
+     "id": "4028328d8f3f7793018faa1eee3f409c",
+     "bytes": 122680
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,88 @@
+{
+ "code": "DCTTR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1314531,
+   "publishDate": "22.07.2024 22:29:38",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "DCT Trading Dış Ticaret A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1314531_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c906f3e7b0190dbd4adf57dcc",
+     "bytes": 221992
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1314532,
+   "publishDate": "22.07.2024 22:29:45",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "DCT Trading Dış Ticaret A.Ş. paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1314532_1.pdf",
+     "name": "FiyatTespitRaporu.pdf",
+     "id": "4028328c906f3e7b0190dbd722d37dfa",
+     "bytes": 2611505
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1314514,
+   "publishDate": "22.07.2024 22:11:31",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "DCT Trading Dış Ticaret A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1314514_1.pdf",
+     "name": "DCT_Izahname_1.Kisim.pdf",
+     "id": "4028328c906f3e7b0190dbcd56417d3d",
+     "bytes": 3897204
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1314760,
+   "publishDate": "23.07.2024 18:10:24",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1316260,
+   "publishDate": "29.07.2024 13:56:21",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "DCT Trading Dış Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1316260_1.pdf",
+     "name": "1-HalkaArzaIliskinSonuclar.pdf",
+     "id": "4028328d90f000450190fe150c9a1ae2",
+     "bytes": 301925
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

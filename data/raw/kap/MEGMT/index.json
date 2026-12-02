@@ -1,0 +1,78 @@
+{
+ "code": "MEGMT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1222128,
+   "publishDate": "04.12.2023 19:19:33",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Mega Metal Sanayi ve Ticaret AŞ Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1222128_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8b2fcee8018c3565b1b75914",
+     "bytes": 122688
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1222138,
+   "publishDate": "04.12.2023 19:24:09",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Mega Metal Sanayi ve Ticaret AŞ Halka Arzına İlişkin Onaylı İzahname Ek-6",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1222138_1.pdf",
+     "name": "Ek 6 - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8b2fcee8018c3579f2085c28",
+     "bytes": 3659821
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1222126,
+   "publishDate": "04.12.2023 19:18:15",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Mega Metal Sanayi ve Ticaret AŞ Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1222126_1.pdf",
+     "name": "Mega Metal Sanayi ve Ticaret AŞ Onaylı İzahname (1. Kısım).pdf",
+     "id": "4028328c8b2fcee8018c3563dc875874",
+     "bytes": 4905501
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1224246,
+   "publishDate": "09.12.2023 00:42:27",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Mega Metal Sanayi ve Ticaret AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1224246_1.pdf",
+     "name": "Mega Metal Halka Arz Sonuçları.pdf",
+     "id": "4028328c8b2fcee7018c4b5d8af217b9",
+     "bytes": 219692
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

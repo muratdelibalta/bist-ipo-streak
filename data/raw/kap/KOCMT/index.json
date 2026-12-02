@@ -1,0 +1,78 @@
+{
+ "code": "KOCMT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1281242,
+   "publishDate": "03.05.2024 18:57:15",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Koç Metalurji AŞ Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1281242_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8e21d0eb018f3f19f8c526f0",
+     "bytes": 139626
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1281253,
+   "publishDate": "03.05.2024 19:02:07",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Koç Metalurji AŞ Halka Arzına İlişkin Onaylı İzahname Ek-8",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1281253_1.pdf",
+     "name": "Ek8 Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8e21cef7018f3e7ef7170599",
+     "bytes": 2609960
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1281239,
+   "publishDate": "03.05.2024 18:55:14",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Koç Metalurji AŞ Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1281239_1.pdf",
+     "name": "İzahname-Onaylı-1.pdf",
+     "id": "4028328d8e21d0eb018f3f09a25723e4",
+     "bytes": 4808876
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1285305,
+   "publishDate": "11.05.2024 02:25:59",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Koç Metalurji AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1285305_1.pdf",
+     "name": "Koç Metalurji Halka Arz Sonuçları.pdf",
+     "id": "4028328d8f3f7792018f64d1eef907d0",
+     "bytes": 217040
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

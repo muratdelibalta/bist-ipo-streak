@@ -1,0 +1,85 @@
+{
+ "code": "HKTM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1052598,
+   "publishDate": "05.08.2022 19:37:15",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin TSSD",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1052598_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c81fdc44901826ec66a125b58",
+     "bytes": 933521
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1052612,
+   "publishDate": "05.08.2022 19:47:47",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1052612_1.pdf",
+     "name": "Ek8-Fiyat Tespit Raporu 1-20.pdf",
+     "id": "4028328c81fdc44901826ed81919609a",
+     "bytes": 4004703
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1052596,
+   "publishDate": "05.08.2022 19:35:44",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname-1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1052596_1.pdf",
+     "name": "İzahname-1-110.pdf",
+     "id": "4028328c81fdc44901826ec2d8f85a35",
+     "bytes": 4401457
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1055283,
+   "publishDate": "12.08.2022 23:31:41",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1055283_1.pdf",
+     "name": "HKTM Idari Sorumlulugu Bulunanların Alımları.pdf",
+     "id": "4028328d8288bc3d018293b75ed97d29",
+     "bytes": 187418
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1055283_2.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328d8288bc3d018293b75edf7d2a",
+     "bytes": 219310
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

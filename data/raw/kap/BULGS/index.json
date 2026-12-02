@@ -1,0 +1,85 @@
+{
+ "code": "BULGS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1391892,
+   "publishDate": "11.02.2025 17:22:11",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "Bulls Girişim Sermayesi Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1391892_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c949953a30194f555e0c4381f",
+     "bytes": 198870
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1391893,
+   "publishDate": "11.02.2025 17:26:32",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Bulls Girişim Sermayesi Yatırım Ortaklığı AŞ Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1391893_1.pdf",
+     "name": "Bulls GSYO Fiyat Tespit Raporu.pdf",
+     "id": "4028328c949953a00194e0a90c9366f4",
+     "bytes": 2389510
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1391871,
+   "publishDate": "11.02.2025 17:12:21",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "Bulls Girişim Sermayesi Yatırım Ortaklığı A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1391871_1.pdf",
+     "name": "Bulls Girişim Sermayesi Yatırım Ortaklığı A.Ş. - İzahname_Part 1.pdf",
+     "id": "4028328c949953a30194f553a01d37d5",
+     "bytes": 4231819
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1393669,
+   "publishDate": "18.02.2025 14:51:44",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "Bulls Girişim Sermayesi Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1393669_1.pdf",
+     "name": "BULGS - Halka Arz Satis Sonuclari.pdf",
+     "id": "4028328c950ba8c8019518e6038d4787",
+     "bytes": 153315
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1393669_2.pdf",
+     "name": "Idari Sorumlulgu Bulunan Kisilerin Alimi.pdf",
+     "id": "4028328c950ba8c8019518e603924788",
+     "bytes": 90500
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

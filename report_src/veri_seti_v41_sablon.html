@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPO Veri Seti v4.1</title>
+<style>
+:root{
+  --bg:#f6f4ef; --panel:#fffdf8; --ink:#1d2329; --ink2:#4a535c; --muted:#7b838b; --line:#ddd8cc; --line2:#ebe7dd;
+  --accent:#1f5f8b; --accent-soft:#e3eef6;
+  --sA2:#1d6b3a; --sA:#3f8f4f; --sBp:#2a8a8a; --sM:#5a4fa3; --sB:#b7791f; --sX:#b3261e;
+  --tA2:#dcefe2; --tA:#e8f3e6; --tBp:#e0f1f0; --tM:#ebe8f7; --tB:#fbf0da; --tX:#f8dfdc;
+  --gTan:#efece5; --gOk:#fde9d4; --gGeri:#f8dfdc; --gBas:#e9e9e9;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#15181b; --panel:#1c2024; --ink:#e7e3da; --ink2:#bcb7ad; --muted:#8d8a84; --line:#33383d; --line2:#262a2e;
+  --accent:#7db7e0; --accent-soft:#1d3342;
+  --sA2:#6fcf8f; --sA:#8fd49b; --sBp:#6cd0cf; --sM:#b0a7f0; --sB:#e6b257; --sX:#f08a80;
+  --tA2:#1d3a27; --tA:#22362a; --tBp:#1c3637; --tM:#2a2740; --tB:#3a3020; --tX:#43231f;
+  --gTan:#24272a; --gOk:#3b2b1b; --gGeri:#43231f; --gBas:#2a2a2a; color-scheme:dark }}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 var(--sans)}
+header{padding:18px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);background:var(--panel)}
+h1{font-size:20px;margin:0 0 4px;font-weight:650;letter-spacing:.2px}
+.meta{color:var(--ink2);font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta code{font-family:var(--mono);font-size:12px}
+nav{display:flex;gap:4px;margin-top:12px}
+nav button{border:1px solid var(--line);background:transparent;color:var(--ink2);padding:6px 14px;border-radius:6px 6px 0 0;cursor:pointer;font:inherit;font-weight:550}
+nav button.on{background:var(--bg);color:var(--ink);border-bottom-color:var(--bg)}
+main{padding:14px max(16px,env(safe-area-inset-right,0px)) 120px max(16px,env(safe-area-inset-left,0px))}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:10px}
+.chip{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--panel);cursor:pointer;user-select:none;font-size:12.5px}
+.chip input{margin:0}
+input[type=search]{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;padding:6px 10px;font:inherit;min-width:220px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--ink2)}
+.lg{display:inline-flex;align-items:center;gap:5px}
+.sw{width:14px;height:12px;border-radius:2px;display:inline-block;border:1px solid var(--line)}
+.tw{overflow:auto;max-height:calc(100vh - 250px);border:1px solid var(--line);background:var(--panel);border-radius:6px}
+table.ds{border-collapse:separate;border-spacing:0;font-size:12px;font-variant-numeric:tabular-nums}
+table.ds th,table.ds td{padding:3px 7px;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);white-space:nowrap}
+table.ds thead th{position:sticky;top:0;background:var(--panel);z-index:2;text-align:left;vertical-align:bottom;font-weight:600;cursor:pointer}
+table.ds thead tr.grp th{top:0;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;cursor:default}
+table.ds thead tr.lab th{top:22px;max-width:150px;white-space:normal;line-height:1.2}
+table.ds thead th .id{display:block;font-family:var(--mono);font-weight:400;font-size:10.5px;color:var(--muted)}
+table.ds td.c0,table.ds th.c0{position:sticky;left:0;background:var(--panel);z-index:1;font-weight:600}
+table.ds thead th.c0{z-index:3}
+table.ds td{text-align:right;cursor:pointer}
+table.ds td.t{text-align:left}
+td.sA2{background:var(--tA2);box-shadow:inset 3px 0 var(--sA2)} td.sA{background:var(--tA)} td.sBp{background:var(--tBp)}
+td.sM{background:var(--tM);box-shadow:inset 3px 0 var(--sM)} td.sB{background:var(--tB)} td.sX{background:var(--tX);box-shadow:inset 3px 0 var(--sX)}
+td.e-tanimsiz{background:var(--gTan);color:var(--muted);text-align:center}
+td.e-okunamadi{background:var(--gOk);text-align:center;color:var(--sB);font-weight:700}
+td.e-geri{background:var(--gGeri);text-align:center;color:var(--sX);font-weight:700}
+td.e-basili_degil{background:var(--gBas);text-align:center;color:var(--muted)}
+td.sel{outline:2px solid var(--accent);outline-offset:-2px}
+#det{position:fixed;z-index:50;left:0;right:0;bottom:0;background:var(--panel);border-top:2px solid var(--accent);padding:10px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));max-height:42vh;overflow:auto;box-shadow:0 -4px 16px rgba(0,0,0,.08);font-size:13px}
+#det h3{margin:0 0 6px;font-size:14px}
+#det .x{float:right;border:0;background:transparent;color:var(--ink2);font-size:18px;cursor:pointer}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:3px 12px}
+.kv div:nth-child(odd){color:var(--muted)}
+.note{font-family:var(--mono);font-size:11.5px;background:var(--bg);border:1px solid var(--line2);border-radius:4px;padding:6px 8px;margin:4px 0;white-space:pre-wrap;color:var(--ink2)}
+section{max-width:1180px}
+h2{font-size:17px;margin:22px 0 8px}
+p{max-width:72ch}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-width:170px}
+.card b{display:block;font-size:24px;font-weight:650}
+.card span{color:var(--ink2);font-size:12.5px}
+table.plain{border-collapse:collapse;background:var(--panel);font-size:13px;font-variant-numeric:tabular-nums}
+table.plain th,table.plain td{border:1px solid var(--line2);padding:5px 9px;text-align:left;vertical-align:top}
+table.plain td.n{text-align:right}
+.hb{height:9px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:middle;margin-right:6px}
+.cat{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:10px 14px;margin:10px 0}
+.cat.karar{border-left-color:var(--sM)} .cat.ben{border-left-color:var(--sA)}
+.cat h3{margin:0 0 4px;font-size:15px}
+.cat .who{font-size:11.5px;font-weight:650;text-transform:uppercase;letter-spacing:.5px;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.cat.karar .who{background:var(--tM);color:var(--sM)} .cat.ben .who{background:var(--tA);color:var(--sA)}
+.cat p{margin:4px 0}
+.ipo{display:inline-block;font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin:2px 3px 0 0;cursor:pointer;background:var(--bg)}
+.ipo:hover{border-color:var(--accent);color:var(--accent)}
+details summary{cursor:pointer;color:var(--accent);font-size:12.5px;margin-top:4px}
+.sbar{display:flex;height:12px;width:220px;border-radius:2px;overflow:hidden;border:1px solid var(--line)}
+.sbar i{display:block;height:100%}
+.small{font-size:12px;color:var(--ink2)}
+.ov{overflow-x:auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>Borsa İstanbul halka arzları · veri seti v4.1</h1>
+  <div class="meta" id="meta"></div>
+  <nav><button data-v="tablo" class="on">Veri seti</button><button data-v="sutun">Sütunlar</button><button data-v="eksik">Eksik analizi</button></nav>
+</header>
+<main>
+  <div id="v-tablo">
+    <div class="bar">
+      <input type="search" id="q" placeholder="Kod ya da şirket ara (ör. AHGAZ)">
+      <span id="grps"></span>
+      <label class="chip"><input type="checkbox" id="onlygap"> yalnız bekleyen boşluğu olan arzlar</label>
+    </div>
+    <div class="bar legend" id="legend"></div>
+    <div class="tw"><table class="ds" id="ds"></table></div>
+    <p class="small">Bir hücreye tıklayın: değer, durumu ve tanımı; boşsa nedeni, eksik girdi, eldeki belgeler ve ajanların sayfa notu altta açılır. Sütun başlığına tıklamak sıralar.</p>
+  </div>
+  <div id="v-sutun" hidden><section id="sutun-ic"></section></div>
+  <div id="v-eksik" hidden><section id="eksik-ic"></section></div>
+</main>
+<div id="det" hidden></div>
+<script>
+const D = /*__DATA__*/null;
+const ST = {A2:["sA2","A2","aynı tutar iki belgede (fiyat tespit raporu ve denetim raporu)"],A:["sA","A","iki bağımsız okuma aynı"],
+  "B+":["sBp","B+","tek sayfa; metin katmanı ya da ikinci OCR okuması doğruluyor"],M:["sM","M","elle girildi: belge ve sayfa kayıtlı (data/manual)"],
+  B:["sB","B","tek okuma"],X:["sX","X","geri çekildi (çelişki ya da olağan dışı)"]};
+const EK = {tanimsiz:["e-tanimsiz","·","tanım gereği yok"],okunamadi:["e-okunamadi","?","belgede basılı, okunamadı ya da karar bekliyor"],
+  geri:["e-geri","×","kontrolde geri çekildi"],basili_degil:["e-basili_degil","–","eldeki belgelerde basılı değil"]};
+const GN = {kimlik:"Kimlik",etiket:"Etiket",O:"O · arz koşulları",C:"C · şirket ve değerleme",D:"D · talep ve dağıtım",R:"R · piyasa ortamı",x:"x · ham girdiler"};
+const ON = {kimlik:true,etiket:true,O:true,C:true,D:true,R:false,x:false};
+const nf0 = new Intl.NumberFormat("tr-TR",{maximumFractionDigits:0});
+const nf2 = new Intl.NumberFormat("tr-TR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const nf3 = new Intl.NumberFormat("tr-TR",{maximumFractionDigits:3});
+const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CI = Object.fromEntries(D.cols.map((c,i)=>[c.id,i]));
+function fmt(v,c){
+  if(v===null||v===undefined||v==="") return "";
+  const x = Number(v);
+  if(v!=="" && !isNaN(x) && !/^\d{4}-\d{2}/.test(v)){
+    if(Math.abs(x)>=10000) return nf0.format(x);
+    if(Number.isInteger(x)) return String(x);
+    if(Math.abs(x)<1) return nf3.format(x);
+    return nf2.format(x);
+  }
+  return String(v);
+}
+// header
+document.getElementById("meta").innerHTML =
+  `<span>${D.rows.length} halka arz · ${D.cols.length-1} sütun (kod hariç)</span><span>anlık kopya <code>${esc(D.snap)}</code></span>`+
+  `<span>dataset_v4.csv sha256 <code>${D.sha.slice(0,16)}…</code></span><span>model sütunlarında boş hücre: ${D.n_empty} (tanım gereği ${D.n_tanimsiz})</span>`;
+// legend
+document.getElementById("legend").innerHTML = "<b>Durum:</b>"+Object.values(ST).map(s=>`<span class="lg"><span class="sw" style="background:var(--t${s[0].slice(1)});border-left:3px solid var(--s${s[0].slice(1)})"></span>${s[1]}: ${s[2]}</span>`).join("")+
+  " <b>Boş:</b>"+Object.values(EK).map(e=>`<span class="lg"><span class="sw ${e[0]}" style="background:var(--g${{"e-tanimsiz":"Tan","e-okunamadi":"Ok","e-geri":"Geri","e-basili_degil":"Bas"}[e[0]]})"></span>${e[1]} ${e[2]}</span>`).join("");
+// group toggles
+const gEl = document.getElementById("grps");
+gEl.innerHTML = Object.entries(GN).map(([g,n])=>`<label class="chip"><input type="checkbox" data-g="${g}" ${ON[g]?"checked":""}> ${n}</label>`).join("");
+gEl.addEventListener("change",e=>{ON[e.target.dataset.g]=e.target.checked;render()});
+let sortCol=null, sortDir=1, q="", onlyGap=false, sel=null;
+document.getElementById("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
+document.getElementById("onlygap").addEventListener("change",e=>{onlyGap=e.target.checked;render()});
+function visCols(){return D.cols.map((c,i)=>[c,i]).filter(([c,i])=>i===0||ON[c.g])}
+function render(){
+  const vc = visCols();
+  let rows = D.rows.map((r,i)=>[r,i]);
+  if(q) rows = rows.filter(([r])=> (r.v[0]+" "+(r.v[1]||"")).toLowerCase().includes(q));
+  if(onlyGap) rows = rows.filter(([r])=>Object.values(r.g).some(g=>g.k!=="tanimsiz"));
+  if(sortCol!==null){rows.sort((a,b)=>{const x=a[0].v[sortCol],y=b[0].v[sortCol];
+    if(x===null) return 1; if(y===null) return -1; const nx=Number(x),ny=Number(y);
+    return (isNaN(nx)||isNaN(ny)? String(x).localeCompare(String(y),"tr"): nx-ny)*sortDir;});}
+  let h = "<thead><tr class='grp'>";
+  let last=null, span=0, gh="";
+  vc.forEach(([c],k)=>{ if(c.g!==last){ if(last!==null) gh+=`<th colspan="${span}"${k===span?" class='c0'":""}>${esc(GN[last]||"")}</th>`; last=c.g; span=1;} else span++; });
+  gh+=`<th colspan="${span}">${esc(GN[last]||"")}</th>`;
+  h += gh+"</tr><tr class='lab'>"+vc.map(([c,i])=>`<th data-i="${i}" class="${i===0?"c0":""}" title="${esc(c.def)}">${esc(c.l)}<span class="id">${esc(c.id)}${sortCol===i?(sortDir>0?" ▲":" ▼"):""}</span></th>`).join("")+"</tr></thead><tbody>";
+  for(const [r,ri] of rows){
+    h += "<tr>"+vc.map(([c,i])=>{
+      const v=r.v[i], s=r.s[i], g=r.g[c.id];
+      if(i===0) return `<td class="c0 t" data-r="${ri}" data-i="0">${esc(v)}</td>`;
+      if((v===null||v==="") && g){const e=EK[g.k]||EK.okunamadi; return `<td class="${e[0]}" data-r="${ri}" data-i="${i}" title="${esc(g.c)}">${e[1]}</td>`;}
+      const cls = (ST[s]?ST[s][0]:"") + (isNaN(Number(v))||v===null?" t":"");
+      return `<td class="${cls}" data-r="${ri}" data-i="${i}">${esc(fmt(v,c))}</td>`;}).join("")+"</tr>";
+  }
+  h += "</tbody>";
+  const t=document.getElementById("ds"); t.innerHTML=h;
+}
+document.getElementById("ds").addEventListener("click",e=>{
+  const th=e.target.closest("th[data-i]");
+  if(th){const i=+th.dataset.i; if(sortCol===i) sortDir=-sortDir; else {sortCol=i;sortDir=1;} render(); return;}
+  const td=e.target.closest("td[data-r]"); if(!td) return;
+  document.querySelectorAll("td.sel").forEach(x=>x.classList.remove("sel")); td.classList.add("sel");
+  showCell(+td.dataset.r,+td.dataset.i);
+});
+function showCell(ri,i){
+  const r=D.rows[ri], c=D.cols[i], v=r.v[i], s=r.s[i], g=r.g[c.id];
+  let h=`<button class="x" onclick="document.getElementById('det').hidden=true">×</button><h3>${esc(r.v[0])} · ${esc(r.v[1]||"")} — ${esc(c.l)} <span class="small">(${esc(c.id)})</span></h3><div class="kv">`;
+  h+=`<div>Değer</div><div>${v===null?"<i>boş</i>":esc(fmt(v,c))+(c.u?" "+esc(c.u):"")}${v!==null&&String(v)!==fmt(v,c)?` <span class="small">(${esc(v)})</span>`:""}</div>`;
+  if(s) h+=`<div>Durum</div><div>${esc(s)}: ${esc((ST[s]||["","",""])[2])}</div>`;
+  if(c.def) h+=`<div>Tanım</div><div>${esc(c.def)}</div>`;
+  if(c.src) h+=`<div>Kaynak</div><div>${esc(c.src)}</div>`;
+  if(g){
+    h+=`<div>Neden boş</div><div><b>${esc(g.c)}</b></div>`;
+    if(g.i&&g.i!=="?") h+=`<div>Eksik girdi</div><div>${esc(g.i)}</div>`;
+    if(g.cat){const k=D.cats.find(x=>x.k===g.cat); h+=`<div>Kategori</div><div>${esc(k.k)} · ${esc(k.t)} — öneri: ${esc(k.p)}</div>`;}
+    if(g.docs) h+=`<div>Eldeki belgeler</div><div>${esc(g.docs)}${g.u?` · okunmamış sayfa ${esc(g.u)}`:""}</div>`;
+  }
+  h+="</div>";
+  if(g&&g.n&&g.n.length) h+=`<div class="small" style="margin-top:6px">Eksik ajanlarının notu (sayfa görüntüsünden, İngilizce):</div>`+g.n.map(n=>`<div class="note">${esc(n)}</div>`).join("");
+  const pp=r.p.filter(p=>true);
+  if(pp.length) h+=`<details><summary>Bu arzın sorun listesi (${pp.length})</summary>`+pp.map(p=>`<div class="note">${esc(p[0])}: ${esc(p[1])}</div>`).join("")+"</details>";
+  const det=document.getElementById("det"); det.innerHTML=h; det.hidden=false;
+}
+// tabs
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x===b));
+  for(const v of ["tablo","sutun","eksik"]) document.getElementById("v-"+v).hidden = (v!==b.dataset.v);
+  document.getElementById("det").hidden=true;
+}));
+function goIPO(code){
+  document.querySelector('nav button[data-v="tablo"]').click();
+  const qi=document.getElementById("q"); qi.value=code; q=code.toLowerCase(); render();
+}
+// columns view
+(function(){
+  const n=D.rows.length;
+  let h=`<h2>Model sütunları: doluluk ve durum</h2><p>Her model sütunu için dolu hücre sayısı ve değerlerin hangi doğrulamadan geçtiği. Renk çubuğu soldan sağa: A2, A, B+, M, B, X.</p><div class="ov"><table class="plain"><tr><th>Sütun</th><th>Blok</th><th>Birim</th><th>Dolu</th><th>Durum dağılımı</th><th>A2</th><th>A</th><th>B+</th><th>M</th><th>B</th><th>X</th><th>Tanım</th></tr>`;
+  for(const c of D.cov){
+    const tot=Math.max(1,c.A2+c.A+c.Bp+c.M+c.B+c.X);
+    const seg=[["A2",c.A2],["A",c.A],["Bp",c.Bp],["M",c.M],["B",c.B],["X",c.X]].map(([k,x])=>`<i style="width:${100*x/tot}%;background:var(--s${k})"></i>`).join("");
+    h+=`<tr><td><b>${esc(c.l)}</b><br><span class="small" style="font-family:var(--mono)">${esc(c.id)}</span></td><td>${c.b}</td><td>${esc(c.u)}</td><td class="n">${c.f} / ${n}</td><td><div class="sbar">${seg}</div></td>`+
+       `<td class="n">${c.A2}</td><td class="n">${c.A}</td><td class="n">${c.Bp}</td><td class="n">${c.M}</td><td class="n">${c.B}</td><td class="n">${c.X}</td><td class="small">${esc(c.def)}</td></tr>`;
+  }
+  h+="</table></div>";
+  h+=`<h2>Diğer sütunlar</h2><p>Kimlik ve etiket sütunları, R bloğu (t0 ve t1 anındaki piyasa ortamı: son arzların tavan serileri, endeks getirisi ve oynaklığı) ve x_ ile başlayan ham girdiler (oranların payı ve paydası, dönemler, kaynak belge). R bloğunda yalnız ISKPL'de 32 hücre boş: veri setinin ilk arzı, öncesinde arz yok.</p>`;
+  document.getElementById("sutun-ic").innerHTML=h;
+})();
+// gap analysis view
+(function(){
+  const byCat=D.cats, bekleyen=byCat.reduce((a,c)=>a+c.n,0);
+  let h=`<h2>Özet</h2><div class="cards">`+
+    `<div class="card"><b>${D.n_empty}</b><span>model sütunlarında boş hücre (232 × 30)</span></div>`+
+    `<div class="card"><b>${D.n_tanimsiz}</b><span>tanım gereği yok: hesaplanamaz, eksik değil</span></div>`+
+    `<div class="card"><b>${bekleyen}</b><span>belgede var ya da çelişkili: karar ya da ek okuma bekliyor</span></div>`+
+    `<div class="card"><b>${byCat.filter(c=>c.who==="ben").reduce((a,c)=>a+c.n,0)}</b><span>bunların içinde benim ek kontrolle çözmeyi deneyebileceklerim</span></div></div>`;
+  const mx=Math.max(...D.causes.map(c=>c[1]));
+  h+=`<h2>Boş hücrelerin nedeni</h2><div class="ov"><table class="plain"><tr><th>Neden</th><th>Hücre</th></tr>`+
+     D.causes.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n" style="min-width:220px;text-align:left"><span class="hb" style="width:${150*v/mx}px"></span>${v}</td></tr>`).join("")+`</table></div>`;
+  h+=`<h2>Bekleyen boşluklar: neyin engellediği</h2><p>Tanım gereği olmayan her boş hücre, eksik ajanlarının sayfa notlarına göre aşağıdaki gruplardan birine girer. <b style="color:var(--sM)">KARAR</b>: bir tanım seçimi gerekiyor, sizin kararınız. <b style="color:var(--sA)">BEN</b>: kanıtla (blok toplamı, üçüncü kodlayıcı, sayfa kontrolü) çözmeyi deneyebilirim. Arz koduna tıklamak tabloda o arzı açar.</p>`;
+  for(const c of byCat){
+    h+=`<div class="cat ${c.who}"><h3>${c.k} · ${esc(c.t)} <span class="who">${c.who==="ben"?"ben":"karar"}</span> <span class="small">${c.n} hücre · ${c.ipos.length} arz</span></h3>`+
+       `<p>${esc(c.w)}</p><p><b>Önerim:</b> ${esc(c.p)}</p><div>${c.ipos.map(x=>`<span class="ipo" data-c="${x}">${x}</span>`).join("")}</div>`+
+       `<details><summary>hücreler</summary><div class="small">${c.cells.map(([a,b])=>`${a} · ${b}`).join(" &nbsp;|&nbsp; ")}</div></details></div>`;
+  }
+  h+=`<h2>Tek okumaya dayanan değerler</h2><p>Boş hücreler kadar önemli bir zayıf nokta: kimi sütunlarda değerlerin çoğu tek bir okumaya dayanıyor (durum B). Bunlar yanlış olabilir ve hiçbir kontrol yakalamamıştır. En çok tek okumalı sütunlar:</p><div class="ov"><table class="plain"><tr><th>Sütun</th><th>Tek okuma (B)</th><th>Dolu</th><th>Pay</th></tr>`+
+     D.cov.filter(c=>c.B>0).sort((a,b)=>b.B-a.B).slice(0,10).map(c=>`<tr><td>${esc(c.l)} <span class="small">${esc(c.id)}</span></td><td class="n">${c.B}</td><td class="n">${c.f}</td><td class="n">%${Math.round(100*c.B/Math.max(1,c.f))}</td></tr>`).join("")+`</table></div>`+
+     `<p><b>Önerim:</b> bu sütunlardan rastgele 20'şer hücreyi kör ikinci okuyucuya okutup hata oranını ölçmek (o_has_additional_sale, o_price_stabilisation, d_demand_multiple, c_firm_age_years, o_valuation_discount_pct). Hata çıkarsa sütunun tamamı ikinci okumadan geçer.</p>`;
+  h+=`<h2>Küçük tutarlılık noktaları</h2><ul>`+
+     `<li>Payların tamamı mevcut ortaktan satılan 13 arzda (ör. MTRKS, AKFYE, KTSKR) <code>x_new_shares_nominal</code> boş; doğru değer 0. Model sütunlarını etkilemiyor, ama KTSKR'de gerçekleşen yeni pay da boş kaldığı için arz sonrası F/K ve PD/DD hesaplanmamış: sermaye artışı yoksa gerçekleşen yeni pay kesin olarak 0'dır. Bu hesaplanabilir.</li>`+
+     `<li>R bloğunda ISKPL'nin 32 hücresi boş: ilk arz, öncesinde arz yok (tanım gereği).</li>`+
+     `<li><code>x_participants_retail_high</code> 189 arzda boş: yüksek gelirli bireysel dilimi yalnız bazı arzlarda var; eksik değil.</li>`+
+     `<li><code>x_applicants</code> 48 arzda boş: başvuru sayısı her sonuç duyurusunda yazmıyor; model sütunu değil.</li>`+
+     `<li>Fiyat aralıklı 4 arz (BIOEN, AYDEM, MERCN, HTTBT): nihai fiyatın t0'da bilinip bilinmediği sizin kararınıza bırakılmıştı; AYDEM'in iskontosu bu yüzden boş.</li></ul>`;
+  const el=document.getElementById("eksik-ic"); el.innerHTML=h;
+  el.addEventListener("click",e=>{const s=e.target.closest(".ipo"); if(s) goIPO(s.dataset.c);});
+})();
+render();
+const hv = location.hash.slice(1); if(["sutun","eksik"].includes(hv)) document.querySelector(`nav button[data-v="${hv}"]`).click();
+</script>
+</body>
+</html>

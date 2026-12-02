@@ -1,0 +1,49 @@
+{
+ "code": "CEMZY",
+ "disclosures": [
+  {
+   "kind": "izahname",
+   "index": 1327507,
+   "publishDate": "24.08.2024 19:17:59",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "Cem Zeytin A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1327507_1.pdf",
+     "name": "Izahname Parca1.pdf",
+     "id": "4028328c916b969e019184ab54a61b64",
+     "bytes": 4186422
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1330159,
+   "publishDate": "04.09.2024 16:41:55",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "CEMZY Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1330159_1.pdf",
+     "name": "Cem Zeytin Halka Arz Satis Sonuclari.pdf",
+     "id": "4028328d919f184a0191bd2bd50f6e3a",
+     "bytes": 115805
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1330159_2.pdf",
+     "name": "Idari Sorumlulugu Bulunan Kisilerin Alimi.pdf",
+     "id": "4028328d919f184a0191bd2bd5146e3b",
+     "bytes": 92015
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

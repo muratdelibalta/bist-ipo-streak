@@ -1,0 +1,85 @@
+{
+ "code": "KLSER",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1172860,
+   "publishDate": "17.07.2023 22:18:43",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Kaleseramik, Çanakkale Kalebodur Seramik Sanayi A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1172860_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f018964d73e983b6e",
+     "bytes": 157025
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1172861,
+   "publishDate": "17.07.2023 22:19:24",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Kaleseramik, Çanakkale Kalebodur Seramik Sanayi A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1172861_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c89555baa018965277f4b39be",
+     "bytes": 2171259
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1172844,
+   "publishDate": "17.07.2023 22:00:08",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Kaleseramik, Çanakkale Kalebodur Seramik Sanayi A.Ş. İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1172844_1.pdf",
+     "name": "İzahname - 1. kısım.pdf",
+     "id": "4028328d89555d7f018964c670f8382d",
+     "bytes": 4657252
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1174431,
+   "publishDate": "24.07.2023 09:30:21",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Kaleseramik, Çanakkale Kalebodur Seramik Sanayi Anonim Şirketi Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1174431_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d89555d7f0189869466096d04",
+     "bytes": 394399
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1174431_2.pdf",
+     "name": "Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328d89555d7f0189869466116d05",
+     "bytes": 367154
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

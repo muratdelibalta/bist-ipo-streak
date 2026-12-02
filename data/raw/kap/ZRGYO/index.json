@@ -1,0 +1,85 @@
+{
+ "code": "ZRGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 930759,
+   "publishDate": "23.04.2021 20:50:13",
+   "kapTitle": "ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "ZRGYO",
+   "summary": "ZRGYO_Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_930759_1.pdf",
+     "name": "ZRGYO_Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7850aacb0178ffd6b2a07534",
+     "bytes": 3089484
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 930760,
+   "publishDate": "23.04.2021 20:50:47",
+   "kapTitle": "ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "ZRGYO",
+   "summary": "ZRGYO_Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_930760_1.pdf",
+     "name": "ZRGYO_Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7850aacb0178ffd841be7569",
+     "bytes": 2154383
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 930683,
+   "publishDate": "23.04.2021 17:37:48",
+   "kapTitle": "ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "ZRGYO",
+   "summary": "İzahname 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_930683_1.pdf",
+     "name": "ZRGYO_İzahname 1.pdf",
+     "id": "4028328d7850aacb0178feca30676301",
+     "bytes": 5208857
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 933977,
+   "publishDate": "03.05.2021 08:20:08",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Ziraat Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_933977_1.pdf",
+     "name": "ZRGYO-İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328d7902c2a2017930a8c9d903b2",
+     "bytes": 478446
+    },
+    {
+     "n": 2,
+     "file": "sonuc_933977_2.pdf",
+     "name": "ZRYGYO-Halka Arz Sonuçları.pdf",
+     "id": "4028328d7902c2a2017930a8c9ea03b3",
+     "bytes": 495662
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

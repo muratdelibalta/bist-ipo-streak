@@ -1,0 +1,1144 @@
+===== PAGE 1 =====
+YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ ANONİM ŞİRKETİ
+FİYAT TESPİT RAPORU
+25.06.2021
+QGLOBAL
+MENKUL D EĞERLER
+LER A.ş.
+===== PAGE 2 =====
+İçindekiler
+Kısaltma ve Tanımlar........ ..
+Yönetici Özeti... ... ..
+I. Şirket ve Faaliyetleri Hakkında Bilgiler.....
+1.1. Faaliyet Gösterilen
+. ...12
+... ... 22
+.....24
+1.1.1
+1.1.2
+1.1.3
+1.1.4
+1.1.5
+1.1.6
+7
+Mühendislik Çözümleri
+Elektrifikasyon Çözümleri
+Otomasyon Çözümleri ve Endüstriyel Yazılım-Kontrol Sistemleri
+Dijitalizayon, 10T ve Haberleşme Çözümleri....................
+Güç Sistemleri Çözümleri .........
+Güneş Enerjisi Santralleri Yapımı
+Elektrik, Kontrol ve Otomasyon Panolarının Üretimi
+Enerji ve Proses Endüstrilerine Teknolojik Ürün Satışı
+1.1.8
+1.2.
+1.3.
+2.
+2.1.
+2.2.
+2.3.
+3.
+3.1.
+Kilometre Taşları
+Ortaklık Yapısı
+Büyüme Stratejisi.................
+Mevcut Pazar ve Sektörlerde Büyüme
+Yeni Pazar ve Sektörlerde Büyüme......
+Yeni İş Modelleri Oluşturulması
+Finansal Veriler.
+3.1. Gelir Tablosu.. .
+I.
+3.1.2.
+3.1.3.
+3.1.4.
+3.1.5.
+3.1.6.
+Hasılat
+Satılan Malın Maliyeti (”SMM”)
+Faaliyet Giderleri
+Esas Faaliyetlerden Diğer Gelirler/Giderler....
+Yatırım Faaliyetlerinden Gelirler/GiderIer
+Kârlılık
+3.2. Bilanço
+3.2.1.
+3.2.1.1.
+3.2.1.2.
+3.2.1.3.
+Aktif Büyüklük
+Nakit ve benzerleri'
+Ticari Alacaklar •
+Diğer Alacaklar•
+10
+10
+.10
+. ...11
+11
+12
+13
+13
+15
+16
+... 16
+16
+17
+... 19
+19
+19
+20
+21
+23
+. 26
+28
+. 28
+28
+29
+MEN U
+• ĞER
+===== PAGE 3 =====
+Stoklar:
+Duran Varlıklar
+Mali Yapı Oranları
+Net Borç ...
+Likidite Oranları
+İşletme Sermayesi
+4. Değerleme....
+4.1. Değerleme Yöntemleri
+4.1.1.
+3.2.1.4.
+3.2.1.5.
+3.2.2.
+3.2.3.
+3.2.4.
+31
+3.2.5.
+....32
+.........32
+32
+Piyasa Çarpanları Analizi
+İndirgenmiş Nakit Akımları Analizi (INA)...
+4.2. Değerlemeye İlişkin Önemli Hususlar
+4.3. Çarpan Analizi Yöntemine Göre Şirket Değeri
+4.4. İndirgenmiş Nakit Akımları Analizi (İNA) Yöntemine Göre Şirket Değeri....... .
+4.4.1.
+4.4.1.1.
+4.4.1.3.
+4.4.1.4.
+4.4.1.5.
+Varsayımlar
+Satış Projeksiyonları: ... .. .. ....
+İşletme Sermayesi
+Yatırım Harcamaları.........
+Değerleme Parametreleri
+İndirgenmiş Nakit Akımları
+5. Sonuç .
+29
+29
+29
+.30
+31
+32
+33
+34
+36
+36
+36
+39
+40
+.41
+43
+44
+MEN
+===== PAGE 4 =====
+Kısaltma ve Tanımlar
+A.ş.
+ABB
+AFİ)
+AIS
+AOSM
+AR-GE
+Azerenerji - Azerenergy
+Azersu
+Biyogaz
+Biyokütle
+Blokzincir - Blockchain
+Bloomberg
+Borsa, Borsa İstanbul, BİST
+Covid-19
+DCS
+Demineralizasyon
+Desalinasyon
+DEWA
+Dijital Dönüşüm
+Dijitalizasyon
+DMS
+Anonim Şirket
+ASEA Brown Boveri
+Fransa Kalkınma Ajansı
+Hava İzoleli Trafo Merkezi
+Ağırlıklı Ortalama Sermaye Maliyeti
+Araştırma ve geliştirme
+Azerbaycan Ulusal Enerji Şirketi
+Azerbaycan Ulusal Su Otoritesi
+Organik atıklardan elde edilen gaz
+Yaşayan ya da yakın zamanda
+yaşamış canlılardan elde edilen
+fosille memi bi olo'ik malzeme
+Güvenin, merkezi bir sunucu veya
+güvenilir bir otorite yerine internet
+ortamında ve dağıtılmış bir şekilde
+sunulmasına
+onaylama
+yarayan
+sistemidir
+Finansal hizmet sektöründeki ve diğer
+endüstrilerdeki
+profesyonellerin,
+kullanıcıların gerçek zamanlı finansal
+piyasa verilerini
+izleyip analiz
+edebilmelerini sağlayan veri dağıtım
+irketinin adı
+Borsa İstanbul Anonim Şirketi
+Koronavirus Salgını
+Dağıtık Yönetim Sistemi
+Su içerisindeki minerallerin yani
+katyon ve
+iyonlarının
+anyon
+iderilmesi
+Suyun tuzdan arındırılması
+Dubai Elektrik ve Su Otoritesi
+Bilgi teknolojilerinin yoğun kullanımı
+ile iş süreçlerinin ve bilgilerin hızla,
+para ve zaman tasarrufu sağlayarak
+di'ital (elektronik) ortama taşınması
+Analog verileri
+dijital forma
+dönüştürme ile daha iyi hizmet, daha
+fazla değer ve daha iyi bir müşteri
+deneyimi sunmak için teknolojiyi
+kullanarak mevcut iş modellerini
+de iştirme süreci
+Enerji Dağıtımı Yönetim Sistemi
+4
+(Şii
+===== PAGE 5 =====
+EIB
+Elektrifikasyon
+EMS
+EPC
+ERİ'
+Euro, Avro
+FAVÖK
+GİŞ
+Global Menkul,
+Değerler, Aracı
+Kuruluş
+GMS
+GUD
+IFRS
+10T
+İNA
+Jeneratör
+Jeotermal
+KAP
+Kompanzasyon
+LTD
+MCC
+MES
+nıW
+NIWp
+Off-Shore
+On-Shore
+PLC
+PLM
+Global
+Kurum,
+Menkul
+Yetkili
+Avrupa Yatırım Bankası
+Elektrik enerjisini endüstri, ulaşım ve
+gündelik yaşam gibi her alana
+u ulayarak kullanılır hale etirme
+Enerji Yönetim Sistemi
+Mühendislik, Tedarik ve İnşaat
+Kurumsal Kaynak Planlaması
+Avrupa Birliği Ortak Para Birimi
+Faiz, Amortisman ve Vergi Öncesi
+Kar
+Firma Değeri
+Gaz İzoleli Trafo Merkezi
+Global Menkul Değerler A.ş.
+Enerji Üretimi Yönetim Sistemi
+Gerçeğe Uygun Farkı
+Uluslararası Finansal Raporlama
+Sistemi
+Nesnelerin İnterneti
+İndirgenmiş Nakit Akımları
+Mekanik enerjinin elektrik enerjisine
+evrimini sÜ la an eki man
+Yerkabuğunun çeşitli derinliklerinde
+birikmi ısı
+Kamuyu Aydınlatma Platformu
+İndüktif ve kapasitif etki neticesinde
+oluşan voltaj ve akım arasındaki faz
+ka maşını sıfıra akın tutma işlemi
+Limited Şirketi
+Motor kontrol panosu
+Üretim Yürütme Sistemi
+Milyon
+Elektrik güç birimi mega-wattın
+sim esi
+Elektrik güç birimi megawatt peak
+simgesi; güneş enerjisi sistemlerinin
+ideal koşullar altındaki ücü
+Açık deniz
+Karada
+Programlanabilir Lojik Kontrolcü
+Ürün Yaşam Döngüsü Yönetimi
+Fotovoltaik, güneş hücreleri ya da
+5
+===== PAGE 6 =====
+Rafineri
+Röle
+RTU
+SCADA
+SMM
+SOCAR
+SPK, Kurul
+SPKn
+TL
+Topraklama
+Transformatör
+USD
+vb.
+Veri Analitiği
+VR
+VUK
+YEO, şirket
+Yenilenebilir Enerji
+ı.ç.
+güneş panelleri sayesinde Güneş'ten
+elektrik elde etme önlemi
+Ham veya yarı mamül malzemelerin
+i lendiği tesis
+Arızayı çok kısa bir sürede tespit
+etmek için kullanılan elektriksel
+eki man
+Uzak Kontrol Birimi
+Entegre Veri Tabanlı Kontrol ve
+İzleme Sistemi
+Satılan Malın Maliyeti
+Azerbaycan Ulusal Petrol Şirketi
+Sermaye Piyasası Kurulu
+6362 sayılı Sermaye Piyasası Kanunu
+Türk Lirası
+Kaçak akımın bir iletkenle toprağa
+verilmesini sa layan sistem
+İki veya daha fazla devre arasındaki
+elektrik
+enerjisi
+aktarımını
+elektromanyetik
+indüksiyonla
+sa layan elektiriksel eki man
+Amerikan Doları
+Ve benzeri
+Ham verileri analiz ederek sonuç
+çıkartma
+Sanal Gerçeklik
+Vergi Usul Kanunu
+YEO Teknoloji Enerji ve Endüstri
+Sürekli
+devam eden
+doğal
+süreçlerdeki var olan enerji akışından
+elde edilen ener'i
+Birinci Çeyrek
+6
+===== PAGE 7 =====
+Yönetici Özeti
+Sermaye Piyasası Kurulu'nun VII-128.1 sayılı Pay Tebliği'nin 29. maddesinin l. fıkrası uyarınca
+halka arz edilecek payların satış fiyatının borsa fiyatından farklı veya nominal değerinden yüksek
+olması durumunda söz konusu satış fiyatı ve bu fiyatın hesaplanmasında kullanılan yöntemlere
+ilişkin olarak halka arzda satış aracılık eden yetkili kuruluşça fiyat tespit raporu hazırlanması
+gerekmektedir.
+Bu kapsamda; 25.06.2021 tarihli işbu rapor, Esentepe Mah. Kelebek Sok. Marmara Kule Sitesi,
+B Blok, No.2/ l, İç Kapı No.1, Kartal/İstanbul/Türkiye adresinde mukim YEO Teknoloji Enerji
+ve Endüstri A.Ş. ("YED” ve/veya 'Şirket”) ile Yeşilce Mahallesi, Eski Büyükdere Caddesi, No:
+65 Kat: I Kağıthane/istanbul adresinde mukim Global Menkul Değerler A.Ş. ("Global Menkul")
+arasında 18.02.2021 tarihinde imzalanmış olan Halka Arz Aracılık Sözleşmesi gereği Şirket'in
+özsermaye değeri ve beher pay değerinin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye
+Piyasasında Değerleme Standartları Hakkında Tebliği” gereği Uluslararası Değerleme
+Standartları'na uygun olarak tespiti amacıyla hazırlanmıştır.
+Şirket ile halka arza aracılık eden Global Menkul arasında çıkar çatışması veya herhangi bir
+menfaat çatışması bulunmamaktadır. Global Menkul ve Şirket arasında herhangi bir sermaye
+ilişkisi yoktur. Global Menkul'un halka arz işlemi nedeniyle elde edeceği aracılık komisyonu
+haricinde doğrudan ya da dolaylı olarak halka arzın başarısına bağlanmış bir ekonomik çıkarı
+bulunmamaktadır.
+Şirket Özeti:
+YEO; 17 yıllık tecrübesiyle, 3 kıtada 25 farklı ülkede gerçekleştirdiği 200'den fazla projeyle,
+Türkiye'de ve dünyada Elektrifikasyon, Otomasyon, Dijitalizasyon ve Mühendislik çözümleri
+sunan bir şirkettir. Enerji, su, petrol ve gaz, madencilik ve çimento gibi sektörleri yenilenebilir
+enerji, elektrifikasyon ve otomasyonla buluştururken; sunduğu lider dijital teknolojilerle de
+karbon emisyonunun azaltılmasına katkı sağlamakta, sürdürülebilir bir enerji ve endüstri için
+çalışmalarını yürütmektedir.
+Proje Ekibi:
+Değerleme çalışması, Global Menkul Değerler A.Ş. Kurumsal Finansman Direktörü ve Sermaye
+Piyasası Faaliyetleri Düzey 3 Lisansı (Belge No: 206996) ve Türev Araçlar Lisansı'na (Belge
+No: 303457) sahip Kadir Berkay Aytekin tarafından hazırlanmıştır. SPK mevzuatları uyarınca
+hazırlanan bu raporu tarafsız, yansız ve profesyonelce hazırlayabilmek için gerekli bilgi birikimi
+ve deneyimine sahiptir.
+Değerleme Çalışması Sırasında Uygulanan Etik ilkeler ve sınırlamalar:
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket
+ve Şirket hissedarlarına zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda
+bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve
+bi Idiri Imemiştir.
+7
+===== PAGE 8 =====
+Global Menkul, önceden belirlenmiş fikirleri ve sonuçları içeren bir görevi kabul
+etmemiştir. Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Görev, bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine
+getiri İmiştir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme
+raporunda yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Değerleme çalışmasında kullanılan yaklaşım ve yöntemler değerlemenin amacına uygun
+şekilde değerlendirilmiş ve belirlenmiştir.
+Global Menkul, değerlemede kullanılan analiz verilerinin doğru ve güvenilir olduğunu
+özen ve dikkatle sorgulamakta ve araştırmaktadır. Kullanılan geçmiş yıllara ait finansal
+bilgiler (Bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin
+ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak olduğu
+varsayılmıştır. Bilgi ve belgeler makul ölçüde değerlendirildiğinde bariz şekilde gerçeğe
+aykırı olduğuna ilişkin bir şüpheye ulaşılmamıştır; bununla birlikte, Global Menkul elde
+edilmiş olan bilgi ve belgelerin doğru olduğunu ve ticari ve hukuki olarak gizli ve
+beklenmedik herhangi bir durum veya engelin olmadığını taahhüt edememektedir. Global
+Menkul tarafından projeksiyon dönemine ait verilerin oluşturulmasında, Şirket'in geçmiş
+faaliyet ve finansal sonuçları ile gelecek yıllara ilişkin beklentileri dikkate alınmıştır.
+Global Menkul olarak, Şirket'in geçmiş finansal performansı da dikkate alınarak
+projeksiyonlarda kullanılan varsayımlar mümkün olduğunca muhafazakâr bir bakış
+açısıyla değerlendirilmiştir.
+I. Şirket ve Faaliyetleri Hakkında Bilgiler
+1.1.Faaliyet Gösterilen Alanlar
+3 kıtada 25 farklı ülkede 200'den fazla projede görev alan Şirket, yenilenebilir enerji santralleri,
+enerji iletim ve dağıtım şebekeleri, su & atıksu tesisleri, maden & çimento tesisleri, petrol & gaz
+tesisleri ve proses endüstrileri sektörlerinde mühendislik, elektrifikasyon, otomasyon,
+dijitalizasyon, 10T ve haberleşme çözümleri, güç sistemleri, güneş enerjisi santralleri yapımı,
+enerji ve proses endüstrilerine yönelik teknolojik ürün satışı, elektrik, kontrol ve otomasyon
+panolarının üretimi konularında hizmet vermektedir. Kaliteyi ön planda tutan, projelere değer
+katan ve yatırım maliyetlerini düşüren, tasarımdan montaj ve devreye almaya, yüksek gerilimden
+otomasyon ve dijitalizasyona kadar uçtan uca çözümler sunmaktadır.
+Projelerin gerektirdiği tasarım, mühendislik, yazılım, üretim, montaj ve devreye alma gibi
+hizmetlerin tamamı Şirket'in bünyesinde bulunan kendi
+ekipleri
+tarafından
+gerçekleştirilmektedir. Şirket; enerji ve proses otomasyonu tarafında uzun yıllardır edinmiş
+olduğu tecrübeleri, dijitalizasyon ve 10T çözümleri ile de birleştirerek, enerji üretim, iletim,
+dağıtım proseslerinde ve endüstriyel tesislerde, yapay zeka uygulamalarından yararlanarak
+verimliliği artırmaya yönelik çözümler de üretmektedir.
+Şirket'in sunduğu hizmetler aşağıda verilmiştir:
+I. Mühendislik Çözümleri
+2. Elektrifikasyon Çözümleri
+3. Otomasyon Çözümleri ve Endüstriyel Yazılım-Kontrol Sistemleri
+8
+===== PAGE 9 =====
+4. Dijitalizayon, 10T ve Haberleşme Çözümleri
+5. Güç Sistemleri Çözümleri
+6. Güneş Enerji Santralleri Yapımı
+7. Enerji ve Proses Endüstrilerine Teknolojik Ürün Satışı
+8. Elektrik, Otomasyon, Koruma ve Kontrol Panolarının Üretimi
+Şirket aşağıdaki sektörlerde faaliyet göstermektedir:
+1, Yenilenebilir Enerji Santralleri
+• Güneş Enerjisi Santralleri
+• Rüzgar Enerjisi Santralleri
+• Biyokütle & Biyogaz Enerjisi Santralleri
+o Jeotermal Enerji Santralleri
+2. Enerji İletim ve Dağıtım Şebekesi
+• Yüksek Gerilim Trafo Merkezleri (Substations)
+a. Hava İzoleli Trafo Merkezleri (AIS)
+b. Gaz İzoleli Trafo Merkezleri (GIS)
+c. Mobil Trafo Merkezleri
+d. Dijital Trafo Merkezleri
+Enerji Şebekesi Kontrol Sistemleri (EMS, GNIS, DMS, SCADA vb.)
+Enerji Dağıtım Şebekesi Çözümleri
+3. Su ve Atıksu Tesisleri
+Su İletim ve Dağıtım Şebekeleri
+Atıksu Arıtma Tesisleri
+İçmesuyu Arıtma Tesisleri
+Desalinasyon ve Demineralizasyon Tesisleri
+Pompa İstasyonları
+Sulama Sistemleri
+4. Maden ve Çimento Tesisleri
+• Altın Madenleri
+• Bakır Madenleri
+o Bor Madenleri
+o Çimento Fabrikaları
+5. Petrol ve Gaz Tesisleri
+o On-shore Platformlar
+o Off-shore Platformlar
+o Rafineriler ve Petrokimya Tesisleri
+o Depolama Tesisleri, Tank Çiftlikleri
+9
+D-
+===== PAGE 10 =====
+6. Proses Endüstrisi
+Kimya
+Gıda
+• İlaç
+o Kağıt & Karton
+1.1.1 Mühendislik Çözümleri
+Şirket; başta enerji (üretim, iletim & dağıtım) olmak üzere, su & atıksu, petrol & gaz,
+maden & çimento ve proses endüstrisi sektörlerinde mühendislik hizmetleri vermektedir.
+Sistem tasarımları
+Analiz ve hesaplamalar
+Projelendirme
+Otomasyon
+Enstrümantasyon seçimleri ve projelendirme
+Endüstriyel 10T sistemlerinin tasarımı
+Güneş ve enerjisi santrallerinin tasarımı (fizibilite, dizayn, enerji üretim hesapları vb..)
+1.1.2 Elektrifikasyon Çözümleri
+Elektrifikasyon; tüketici noktada gerekli orta gerilim ekipmanları, trafo, jeneratör, elektrik
+dağıtım, tesis içi tüm kablolama, aydınlatma, topraklama, paratoner ve yangın, data, telefon
+gibi tüm zayıf akım sistemlerini içermektedir. Tesis elektriğinin şebeke ile
+entegrasyonunun sağlanması ve tesis içerisine uygun şekilde dağıtılması için gerekli olan
+altyapılardır. Şirket faaliyet gösterdiği sektörlerdeki tüm elektrifikasyon çözümlerini kendi
+bünyesindeki ekiplerle sunabilmektedir. Elektrifikasyonda gerekli olan mühendislik,
+dizayn ve projelendirme işlerinin tamamı da yine Şirket'in bünyesindeki ekipler tarafından
+yapılmaktadır.
+1.1.3 Otomasyon Çözümleri ve Endüstriyel Yazılım-Kontrol Sistemleri
+Otomasyon çözümleri ve endüstriyel yazılım-kontrol sistemleri, enerji (üretim, iletim &
+dağıtım), su & atıksu, petrol & gaz, maden & çimento ve proses endüstrisi sektörlerinde,
+tesislerin işleyişini sağlayan orta gerilim paneller, MCC paneller, transformatörler,
+jeneratörler, yüksek gerilim röle, orta gerilim röle, yüksek gerilim kesici vb. gibi elektriksel
+ekipmanlar ile akış, basınç, seviye, sıcaklık ölçer vb. gibi enstrümanlar, vanalar,
+aktüatörler, pompalar, tüm bu ekipmanlardan gelen verileri veya bu ekipmanları kontrol
+etmek için gerekli olan sinyalleri taşımak için iletişim altyapısı (Ethernet switchler, seri
+dönüştürücüler, fiber optik switchler, routcrlar vb.), tüm sistemin otomatik olarak
+izlenmesini ve kontrol edilmesini sağlayan SCADA (Supervisory Control and Data
+Acquisition System), DCS (Distributed Control System), PLC (Programmable Logic
+Controller), MES (Manufacturing Execution System), PLM (Product Lifecycle
+Management), ERP (Enterprise Resource Planning) gibi bileşenlerden meydana gelir.
+10
+===== PAGE 11 =====
+Şirket, tesis içerisinde çok önemli bir paya sahip ve verimliliği ciddi anlamda etkileyen
+otomasyon çözümleri ve endüstriyel yazılım-kontrol sistemleri alanında faaliyet
+göstermektedir.
+1.1.4 Dijitalizayon, 10T ve Haberleşme Çözümleri
+Affan endüstriyel otomasyon talebi, varlıkların merkezileştirilmiş olarak izlenmesine ve
+kestirimci bakıma duyulan ihtiyacın büyümesi, artan sayıda akıllı cihaz ve sensörlerden
+toplanan verilere daha güvenli, hızlı ve lokasyondan bağımsız ulaşabilme gerekliliği gibi
+faktörler dijitalizasyon ve 10T sektörünün büyümesini yönlendiren ana faktörler olarak
+yazılabilir.
+Dijitalizasyon ve 10T altyapısı aşağıdaki ana bileşenlerden oluşmaktadır:
+• Bulut bilişim platformları
+o Endüstriyel 10T
+o Artırılmış gerçeklik
+o Sanallaştırma
+İleri düzey veri analitiği
+Şirket; dijitalizasyon ve 10T alanında Hitachi, ABB, Huawei, P TC gibi küresel liderler ile
+partnerlikler yapmaktadır. Söz konusu teknoloji şirketleri
+ile birlikte sunduğu
+çözümleriyle; proses endüstrileri ve enerji yatırımları için gerçek zamanlı performans
+yönetimini sağlayabilmekte, böylelikle duruş sürelerini azaltmakta, maliyetleri düşürmekte,
+herşeyden önemlisi üretim proseslerinin ve enerjinin sürdürülebilirliğini ve güvenilirliğini
+en yüksek seviyede tutmaktadır.
+1.1.5 Güç Sistemleri Çözümleri
+Güç sistemleri elektrik gücünü üretmek, iletmek ve kullanmak için teknolojik
+ekipmanlardan oluşan bir elektrik bileşenleri ağıdır. Elektrik şebekesi, genel olarak gücü
+sağlayan jeneratörlere, elektrik üretim merkezlerinden yük merkezlerine taşıyan iletim
+sistemine ve gücü yakındaki evlere ve endüstrilere besleyen dağıtım sistemine bölünebilir.
+Trafo merkezleri, enerji iletim ve dağıtım hatları, Enerji Yönetim Sistemleri (Energy
+Management Systems — EMS), Şebeke Yönetim Sistemi (Distribution Management System
+— DMS), Jeneratör Yönetim Sistemi (Generator Management System— GMS), Network
+Manager SCADA (Supervisory Control and Data Acquisition) güç sistemlerinin önemli
+bileşenleridir.
+Şirket'in güç sistemlerinde sunmuş olduğu hizmetler aşağıdaki gibidir:
+• Hava İzoleli (AIS), Gaz İzoleli (GIS) Yüksek Gerilim Trafo Merkezleri Tasarımı ve
+Yapımı
+• Mobil ve Dijital Trafo Merkezleri Tasarımı ve Yapımı,
+Enerji Şebekesi Kontrol Sistemleri (EMS, GMS, DMS, SCADA v.b.)
+o Enerji Dağıtım Şebekesi Çözümleri
+11
+===== PAGE 12 =====
+YEO; güç sistemlerinde mühendislik, projelendirme, montaj ve devreye alma dahil anahtar
+teslim çözümler sunmaktadır. Yurt içi ve yurt dışında çok sayıda proje tamamlamış ve
+halihazırda çok sayıda projede görev almaktadır.
+1.1.6 Güneş Enerjisi Santralleri Yapımı
+Güneş enerjisi yeryüzünde en yaygın bulunan yenilenebilir enerji kaynaklarından biridir.
+Son dönemde gerçekleştirilen güneş enerjisi üretim ve depolama teknolojilerindeki
+ilerleme ile birlikte maliyetlerin hızlı bir şekilde düşmesi bu alandaki yatırımların sayısını
+artırmaktadır.
+Hızlı bir şekilde büyüyen güneş enerjisi sektörü, devletlerin tüketicilere tanıdığı kendi
+enerjilerini üretme olanağı ve şebekelere bağlı olmayan ancak enerji ihtiyacı olan
+lokasyonlardaki şebeke dışı (off grid) güneş enerjisi santralleri yatırımları pazarm itici
+güçleridir.
+Şirket:
+o Keşif, analiz ve fizibilite
+• Mühendislik ve tasarım
+• Finans çözümleri
+o Tedarik,
+• Kurulum ve devreye alma
+• İşletme ve bakım
+süreçlerini kapsayan, gerek arazi tipi gerekse çatı üstü güneş enerjisi sistemlerini anahtar
+teslimi gerçekleştirmektedir.
+Şirket sektörde EPC olarak konumlanmaktadır.
+Yurt içi ve yurt dışında çok sayıda güneş enerjisi santrali projesi tamamlayan YEO,
+özellikle yürürlüğe giren çatı ve hibrit mevzuatları neticesinde güneş enerjisi santrali
+yatırımlarında oluşan potansiyeli değerlendirmek için ciddi pazarlama ve iş geliştime
+çalışmaları yapmakta ve faaliyetlerini yoğun bir şekilde devam ettirmektedir.
+1.1.7 Elektrik, Kontrol ve Otomasyon Panolarının Üretimi
+Şirket'in alçak gerilim panolarım ürettiği bir pano üretim tesisi vardır.
+o Ana Dağıtım Panoları
+• Kompanzasyon Panoları,
+MCC Panoları
+pır, DCS, RTU Panoları,
+o Koruma & Kumanda Panoları
+Üstlendiği tüm projelelerdeki elektrik ve otomasyon panolarını kendi ekipleriyle tasarlayıp
+bu tesiste üretmektedir.
+12
+===== PAGE 13 =====
+ABB'nin resmi pano partneri olan Şirket, tip test sertifikalı alçak gerilim panolarının
+imalatlarını yapabilmektedir.
+1.1.8 Enerji ve Proses Endüstrilerine Teknolojik Ürün Satışı
+Şirket; ABB, Hitachi, Schneider, Rockwell, Huawei, P TC gibi dünya çapında sektöründe
+lider firmalarla uzun süreli çözüm ortaklıkları kurmuştur. Söz konusu şirketlerin proses
+entrümanları, frekans konvertörleri, PLC, haberleşme cihazları, R TU, SCADA ve benzeri
+teknolojik donanım ve yazılımlarının satışını gerçekleştirmektedir.
+1.2.Kilometre Taşları
+Şirket, Yılmaz Elektrik Otomasyon Makine İnşaat Sanayi ve Ticaret Anonim Şirketi unvanıyla
+06.08.2004 tarihinde 50.000 TL sermaye ile İstanbul Tuzla'da kurulmuştur.
+Sermayesini 10.07.2009 tarihinde 500.000 TL'ye çıkarmıştır.
+2009 yılında sektörün önde gelen elektrik firmalarından İsviçre merkezli ABB firması ile hem
+Türkiye hem de küresel bazda iş ortaklığı sözleşmesi imzalamıştır.
+Şirket "YEO” ismini ve logosunu 18.03.2010 tarihinde marka olarak tescil ettirmiştir.
+Sermayesini 17.07.2012 tarihinde 910.000 TL'ye çıkarmıştır,
+Şirket'in enerji alanına girişi Devlet Havalimanı İşletmeleri Adana Havalimanı Müdürlüğü'nden
+2012 yılında ihale ile aldığı Alçak Gerilim & Orta Gerilim SCADA Kontrol Sistemleri Projesi ile
+olmuştur.
+Şirket, aynı yıl içerisinde Türkiye Petrolleri Anonim Ortaklığı'nın Batman Gülbaraj Pompa
+İstasyonu Elektrifikasyon ve Otomasyon Projesi'ni başarı ile tamamlamıştır.
+Şirket, 2012 yılı içerisinde Türkmenistan Aşkaabat Ruhabat Tekstil Fabrikası'nın atıksu arıtma
+tesisinin elektrifikasyonu ve otomasyonunu tamamlamış böylelikle yurt dışında proje yönetimi
+becerilerini geliştirmiştir.
+Şirket, 2013 yılında Azerbaycan'da başlattığı iş geliştirme çalışmaları sonucunda; 2014 yılında
+Azerbaycan Ulusal Petrol Şirketi SOCAR'dan Açık Deniz Petrol Platformları'nın
+otomasyonunu, 2015 yılında Ulusal Su Otoritesi olan Azersu'nun Qabala Atıksu Arıtma Tesisi
+elektrik otomasyon işlerini, 2016 yılında da Azerbaycan Ulusal Enerji Şirketi Azerenergy'den
+Yüksek Gerilim Trafo Merkezleri'nin otomasyonu işlerini almıştır. İlerleyen yıllarda
+Azerbaycan'da petrol, su ve enerji alanlarında çok sayıda değerli projeye imza atmıştır.
+2015 yılı itibarıyla artan anahtar teslimi hizmet taleplerine cevap vermek adına kurumsal
+organizasyon yapısını güncelleyen Şirket, teknik faaliyetlerini Mühendislik Çözümleri,
+Elektrifikasyon Çözümleri, Otomasyon Çözümleri ve Endüstriyel Yazılım - Kontrol Sistemleri,
+Dijitalizasyon, 10T ve Haberleşme Çözümleri, Güç Sistemleri Çözümleri, Güneş Enerji
+Santralleri, Elektrik, Kontrol ve Otomasyon Panolarının Üretimi olmak üzere 7 (yedi) bölüme
+ayırmış ve böylece sistematik çalışma yapısını kuvvetlendirmiştir.
+13
+===== PAGE 14 =====
+Şirket, 2016 yılında Etiyopya Şeker Birliği tarafından ihale edilmiş olan ve toplam kurulu gücü
+yaklaşık 30 M W olan Wolkayit Sulaması Projesi kapsamında bulunan tüm elektrik otomasyon
+işlerinin yapılması için V ANSAN Makina Sanayi ve Ticaret A.Ş. ile sözleşme imzalamıştır. Bu
+proje Şirket'in Afrika kıtasındaki ilk projesi olma özelliğini taşımaktadır.
+Şirket, 2016 yılında solar sektöründeki ilk projeleri olan Konya'da llMWp ve Antalya'da
+6MWp güneş enerjisi santrali projelerini tamamlamıştır,
+YEO, Avrupa Yatırım Bankası (EIB) ve Fransa Kalkınma Ajansı (AFD) tarafından ortaklaşa
+finanse edilen Ürdün'deki Wadi Arab Su Temin Sistemi Faz-II Projesi kapsamındaki tüm
+elektrik otomasyon işlerinin yapımına 2017 yılında başlamıştır. Dört adet orta gerilim pompa
+istasyonu ve bir adet içmesuyu arıtma tesisinden oluşan ve 60 M W kurulu güce sahip olan bu
+tesisler ile 1.700.000 kişinin su ihtiyacı karşılanmıştır. Söz konusu proje Ürdün ve Filistin
+pazarları için önemli bir adım olmuştur.
+Şirket, sermayesini 06.04.2018 tarihinde 5.000.000 TL'ye çıkarmıştır.
+YEO, Yılmaz Elektrik Otomasyon Makine İnşaat Sanayi ve Ticaret Anonim Şirketi olan
+unvanını 04.06.2018 tarihinde YEO Elektrik Otomasyon Anonim Şirketi olarak değiştirmiş ve
+tescil ettirmiştir.
+YEO, 2019 yılında Avrupa Ukrayna Enerji Ajansı'na ve Türk İngiliz Ticaret ve Sanayi Odası'na
+üye olmuştur.
+Şirket, yine 2019 yılı içerisinde Azerbaycan'ın enerji güvenliğini sağlayacak olan ve yine
+günümüz trendlerinden dijitalizasyon, veri analitiği, ileri düzey raporlama içeren Ulusal Yük
+Tevzi Merkezi Projesi için Azerenerji ile sözleşme imzalamıştır. Söz konusu proje kapsamında
+21 Enerji Santrali & 72 Trafo Merkezi & 249 Dağıtım Merkezi için Enerji Şebekesi İzleme ve
+Kontrol Sistemi teşkil edilmektedir. Yük Tevzi Merkezi, Yedek Kontrol Merkezi, 7 ayrı
+Bölgesel Kontrol Merkezi ile 342 lokasyondan oluşan projede kontrol, kumanda ve veri toplama
+sistemi (SCADA), Enerji Yönetim Sistemi (EMS), Jeneratör Kontrol Sistemi (GMS) tesis
+edilmiş olup tüm detay mühendislik, tedarik, montaj, test, devreye alma, eğitim, işletme ve
+bakım faaliyetleri Şirket tarafından gerçekleştirilmiştir.
+YEO, 2019 yılında otomasyon ve enformasyon teknolojileri konusunda dünyanın önde gelen
+şirketlerinden olan Amerika merkezli Rockwell fımıası ile hem Türkiye hem de küresel bazda
+sistem entegratörlüğü sözleşmesi imzalamıştır.
+şirket; sermayesini 01.07.2020 tarihinde 11.670.299 TL'ye, 29.12.2020 tarihinde ise 20.000.000
+TL'ye çıkarmıştır.
+Şirket, 2020 yılında DEWA Dubai Elektrik ve Su Otoritesinden Palmiye Adası Su Arıtma
+Tesisi'nin otomasyonunu ihale ile alarak Birleşik Arap Emirlikleri'ndeki ilk projesini de
+tamamlamıştır.
+Şirket, YEO Elektrik Otomasyon Anonim Şirketi olan unvanını 19.04.2021 tarihinde YEO
+Teknoloji Enerji ve Endüstri Otomasyon Anonim Şirketi olarak değiştirmiş ve tescil ettirmiştir.
+===== PAGE 15 =====
+1.3.0rtaklık Yapısı
+Halka Arz Öncesi
+Halka Arz Sonrası
+Ek satış
+G rubu
+C GRUBU
+B GRUBU
+A GRUBU
+B GRUBU
+A GRUBU
+B GRUBU
+B GRUBU
+B GRUBU
+B GRUBU
+B GRUBU
+B GRUBU
+Toplam
+Ortaklar
+Tolunay Yıldız
+Tolunay Yıldız
+Orhan Yıldız
+Orhan Yıldız
+Özbey Yıldız
+Özbey Yıldız
+Barış Esen
+Sinan Karahan
+Yasin Düven
+Caner Karataş
+Halka Açık
+Toplam
+(TL)
+2.164.000
+2.200.000
+2.164.000
+2.200.000
+2.162.000
+2.200.000
+2.000.000
+2.000.000
+2.000.000
+910.000
+20.000.000
+Sermaye
+Oranı (%)
+10,82
+11,00
+10,82
+11,00
+10,81
+11,00
+10,00
+10,00
+10,00
+4,55
+100,00
+Toplam
+(TL)
+2.164.000
+1.981.800
+2.164.000
+1.981.800
+2.162.000
+1.981.900
+ı .900.ooo
+ı *900.000
+ı *900.000
+864.500
+5.000.000
+24.000.000
+Sermaye
+Oranı (0/0)
+9,02
+8,26
+9,02
+8,26
+9,01
+8,26
+7,92
+7,92
+7,92
+3,60
+20,83
+100,00
+Toplam
+(TL)
+2.164.000
+ı .763.600
+2.164.000
+1.763.600
+2.162.000
+1.763.800
+1.800.000
+ı .800.ooo
+1300.000
+819.000
+6.000.000
+24.000.000
+Sermaye
+Oranı (%)
+9,02
+7,35
+9,02
+7,35
+9,01
+7,35
+7,50
+7,50
+7,50
+3,41
+25,00
+100,00
+Şirket'in çıkarılmış sermayesi 20.000.000 (Yirmi Milyon) Türk Lirası değerindedir. Bu sermaye
+her biri 1,00 (Bir) Türk Lirası değerinde 20.000.000 adet paya ayrılmıştır. Sermayenin tamamı
+muvazaadan ari olarak ödenmiştir. Bu sermaye, her biri I (bir) Türk Lirası değerinde 20.000.000
+adet paya ayrılmış olup, bunlardan 4.326.000 adet (A) Grubu nama, 13.510.000 adet (B) Grubu
+hamiline, 2.164.000 adet (C) Grubu nama yazılı paylardır. (C) Grubu payların yönetim kuruluna
+aday gösterme ve genel kurul toplantılarında oy hakkında imtiyazı bulunmaktadır. (A) Grubu
+payların ise genel kurul toplantılarında oy hakkında imtiyazı bulunmaktadır. (B) Grubu payların
+hiçbir imtiyazı yoktur.
+15
+===== PAGE 16 =====
+2. Büyüme Stratejisi
+YEO'nun büyüme stratejisi üç ayrı kategoride değerlendirilmektedir:
+2.1.Mevcut Pazar ve Sektörlerde Büyüme
+a.
+b.
+c.
+d.
+e.
+İş yaptığı pazar ve sektörlerde derinleşmeye ve iş hacmini artırmaya
+çalışmaktadır. Şirket; halihazırda aktif olduğu ve iş yaptığı sektörlerde bilgi
+birikimini, tecrübesini, bu alanlarda elde etmiş olduğu iş deneyim belgelerini ve
+referanslarım kullanarak bu sektörlerde daha da derinleşmeyi, daha nitelikli,
+yüksek hacimli ve karlılığı yüksek işler yapmayı hedeflemektedir.
+İş birliği temelli ortaklıklarının sayısını artırmaya çalışmaktadır. Dünya çapında
+sektöründe lider firmalarla uzun süreli çözüm ortaklıkları kurmuş olan Şirket, iş
+yaptığı coğrafyalarda etkinliğini artırabilmek adına güçlü yerel firmalarla da iş
+birlikleri yapmaktadır. Ayrıca proje bazlı olmak üzere alanında uzman ve
+yeterliliklere sahip bazı yüklenici firmalarla çeşitli iş geliştirme faaaliyetleri
+gerçekleştirmekte ve uygun olan ihalelere iş ortaklığı şeklinde katılmaktadır. İş
+birliği temelli ortaklıklar yaparak bölgesel ve küresel yeni oyuncularla da
+pazardaki etkinliğini artırmayı amaçlamaktadır.
+Yeni teknolojileri takip ederek kendisini sürekli geliştirmeve ve sunmuş olduğu
+hizmetlerde en güncel teknolojileri kullanmaya çalışmaktadır. Nesnelerin interneti
+(10T), yazılım ve kontrol sistemleri sektörleri günümüz endüstri trendini
+oluşturmaktadır. Değişim ve gelişimlere ayak uydurmak, müşterilerine en yeni
+teknolojik çözümleri sunmak adına sürekli iyileştirme ve AR-GE çalışmaları
+yapmayı, çeşitli partnerlikler kurmayı, çözümlerini çeşitlendirmeyi ve mevcut iş
+kapasitesini artırmayı hedeflemektedir.
+Mevcut iş kapasitesini artırmayı hedeflemektedir. Gelişen ve büyüyen iş
+kapasitesini karşılayabilmek adına insan kaynağını güçlendirmeyi, üretim alanının
+kapasitesini artırmayı, gerekli makine teçhizat envanterini büyütmeyi ve
+faaliyetlerini yeni teknolojilerle destekleyerek hizmet çeşitliliğini artırmaya
+çalışmaktadır.
+Hizmet kalitesini artırmaya ve maliyetlerini düşürmeye çalışmaktadır. YEO'nun
+hedefi en uygun maliyetle en doğru çözümü sunmaktır. Bunun için müşterilerin
+ihtiyaçlarını analiz edip olası çözümleri müşterilere önermek ve bu doğrultuda her
+türlü desteği sağlamaktadır. Maliyetleri düşürmek için en önemli etken olan
+kaynak planlamasına önem vermektedir.
+2.2.Yeni Pazar ve Sektörlerde Büyüme
+a. Yeni ve gelişen pazarlara yönelik iş geliştirme faaliyetlerinin artırılmasını
+hedeflemektedir. Son yıllarda uluslararası iş geliştirme faaliyetlerine ağırlık veren
+YEO; bu süre içerisinde 25'ten fazla ülkede projeler yürütmüş ve başta
+Azerbaycan, Etiyopya, Ukrayna, Birleşik Arap Emirlikleri, Afganistan, Kosova,
+Ürdün ve Filistin gibi ülkelerde iş birliktelikleri kurmuş ve önemli projeler
+16
+===== PAGE 17 =====
+b.
+c.
+gerçekleştirmiştir. Önümüzdeki dönemde benzer strateji ile Balkan Ülkeleri, Orta
+Asya Ülkeleri, Doğu Afrika Ülkeleri, Körfez Ülkeleri, Libya ve Irak gibi hızla
+gelişen pazar ve ülkelerde de yoğun iş geliştirme ve pazarlama faaliyetleri
+yürüterek güçlü lokal iş birlikleri kurmayı ve bu pazarlarda da büyümeyi
+hedeflemektedir.
+Yeni ve gelişmekte olan sektörlere girmeyi hedeflemektedir. Şirket faaliyet
+alanlarını genişletmek, iş hacmini büyütmek, karlılığını ve sürdürülebilirliğini
+desteklemek amacıyla yeni sektörlere ulaşmayı ve yeni çözümler sunmayı
+planlamaktadır. Bu amaçla dijitalizasyon uygulamaları, enerji depolama
+çözümleri, hibrit enerji santrali çözümleri, mobil güç sistem çözümleri, dijital
+trafo merkezi çözümleri, elektrikli araç şarj sistemleri çözümleri ve açık deniz off
+shore enerji çözümleri alanlarında teknik ve ticari faaliyetlerde bulunmayı
+hedeflemektedir.
+• Enerji Depolama Çözümleri
+o Hibrit Enerji Santralleri Çözümleri
+o Mobil Güç Sistemleri Çözümleri:
+• Dijital Trafo Merkezleri:
+o Elektrikli Araç Şarj Sistemleri Çözümleri:
+o Açık Deniz Off Shore Enerji Çözümleri:
+irke AR-GE alı maları ve atırımları İle uluslararası standartlara u un
+yenilikçi, çevreye duyarlı ve yeni teknolojiler & hizmetler geliştirerek rekabet
+gücünü ve karlılığını artırmavı, sürdürebilirliğini güçlendirmevi hedeflemektedir.
+Öncelikli olarak enerji depolama ünitelerinin geliştirilmesi ve şebekeye
+entegrasyonu, elektrikli araç şarj teknolojileri ve endüstriyel 10T çözümleri
+alanlarında yürüttüğü faaliyetlerin geliştirilmesi planlanmıştır.
+Bununla birlikte, AR-GE faaliyetleri kapsamında yetkin personel sayısını
+artırmayı, pazar ihtiyaçlarına yönelik olarak yeni ürünlerin geliştirilmesini, pazara
+sunulmasını ve beklentiler doğrultusunda teknolojik ürünlerin iyileştirilmesini
+hedeflemektedir.
+2.3.Yeni İş Modelleri Oluşturulması
+YEO, şirket gelirlerini sürdürülebilir kılmak, gelir kalemlerini çeşitlendirmek, finansal yapısını
+güçlendirmek ve global bir oyuncu olmak için yeni iş modelleri geliştirmeyi hedeflemektedir.
+a. Yenilenebilir Enerji Santralleri İzleme ve Yönetim Çözümleri: Ülkemizde ve
+dünyada çok sayıda yenilenebilir enerji santralleri bulunmaktadır ve her geçen
+gün sayıları hızla artmaktadır. Birçok yatırımcının da birden fazla yenilenebilir
+enerji santrali vardır. Tüm bu enerji santrallerinin uzaktan izlenmesine ve
+yönetilmesine ve kestirimci bakım faaliyetlerinin planlanmasına imkan
+sağlayacak uzaktan izleme ve yönetim çözümlerine ihtiyaç bulunmaktadır. YEO,
+bu çözümleri geliştirmeyi, bakım ve işletme safhalarını içerecek şekilde
+17
+===== PAGE 18 =====
+b.
+yatırımcıların hizmetine sunmayı planlamaktadır. YEO; yapay zeka tabanlı,
+performans ölçüm hesaplamaları yapan, web ve mobil uygulama altyapısına ve
+uluslararası haberleşme protokollerine uygun bu çözümlerle Şirket'e sürekli gelir
+sağlamayı ve müşteri memnuniyetini artırmayı hedeflemektedir.
+Yenilenebilir Enerji Proje Lisanslarının Geliştirilmesi ve Bu Alanda Yatırımların
+Finansmanı: Şirket, %100 hissesine sahip olduğu bağlı ortaklığı YEO Enerji
+Yatırımları A.Ş. üzerinden farklı gelir kaynakları elde etmek, sürdürülebilirliğini
+desteklemek ve daha karlı işler yapabilmek amaçları ile yurt içi ve yurt dışında
+yenilenebilir enerji projeleri lisansları geliştirmek ve yatırımcılara anahtar teslimi
+yapımını da üstlenerek, proje lisansları ile birlikte hazır projeler sunmak, şartlar
+dahilinde bu projelerin bir kısmında belli oranlarda yatırımcı olmak amacıyla
+sermaye aktarımı sağlamak ve şartlar dahilinde farklı kaynaklarca geliştirilen
+uygulanabilir & krediye uygun yenilenebilir enerji projelerine yatırım yapmayı
+planlamaktadır.
+o Girişim Sermayesi Oluşturulması: Şirket halka arz gelirinin bir
+kısmını Enerji, Otomasyon, 10T (internet of Things), Büyük Veri,
+Makine Öğrenmesi, Endüstri 4.0, Dijital Dönüşüm, Veri Analitiği,
+Blokzincir, Artırılmış Gerçeklik (AR), Sanal Gerçeklik (VR)
+alanlarında faaliyet gösterecek yenilikçi girişim, şirket ve iş
+modellerine yatırım yapmak amacı ile kurulması planlanan "YEO
+Ventures A.Ş.” nin sermayesi olarak kullanmayı planlamaktadır.
+YEO Ventures A.Ş. ile global ölçekte rekabet edebilecek,
+teknolojinin gücünden yararlanarak yenilikçi iş modelleri üreten
+erken aşama teknoloji girişimlerine yatırım yapmak ve yüksek
+çıkış getirileri elde etmek hedeflenmektedir.
+18
+===== PAGE 19 =====
+tablosu aşağıdadır:
+GELİR TABLOSU (TL)
+Hasılat
+Satışların Maliyeti (-)
+Ticari Faaliyetlerden Brüt Kar / (Zarar)
+Brüt Kâr / (Zarar)
+Pazarlama, Salış ve Dağıtım Giderleri (-)
+Genel Yönetim Giderleri (-)
+Araştırma ve Geliştirme Giderleri (-)
+Esas Faaliyetlerden Diğer Gelirler
+Esas Faaliyetlerden Diğer Giderler (-)
+Esas Faaliyet Karı / (Zararı)
+Özkaynak Yöntemiyle Değerlenen
+Yatırımların Kar / Zararlarındaki Pa lar
+Yatırım Faaliyetlerinden Gelirler
+Yatırım Faaliyetlerinden Giderler (-)
+Finansman Gelir Gideri Öncesi Faaliyet
+Karı/Zararı
+Finansal Gelirler
+Finansal Giderler (-)
+Sürdürülen Faaliyetler Vergi Öncesi Karı
+/ Zararı
+Sürdürülen Faaliyetler Vergi Gelir /
+G ideri
+- Dönem Vergi Gelir / (Gideri)
+- Ertelenmiş Vergi Gelir / (Gideri)
+Sürdürülen Faaliyetler Dönem Karı /
+(Zararı
+Dönem Karı / (Zararı)
+Kaynak' Şrket Bağımsı: Denetim Raporları
+3.1.1. Hasılat
+3. Finansal Veriler
+3.1.Gelir Tablosu
+31.12.2018, 31.12.2019, 31.12.2020, 31.03.2020, 31,032021 bağımsız denetimden geçmiş gelir
+31.03.2020 31.03.2021
+31.12.2018
+88.168.919
+(7 1.354.497)
+16.814.422
+16.814.422
+(3.870.487)
+(2.554.921)
+11.016.701
+(12.219.242)
+9.186.473
+243.843
+9.430.316
+(3.450.660)
+5.979.656
+(1.107.440)
+(395.577)
+(711.863)
+4.872.216
+4.872.216
+31.12.2019
+208.350.208
+(154.448.196)
+53.902.012
+53.902.012
+(22.408.169)
+(3.575.103)
+5.559.960
+(7.459.932)
+26.018.768
+1.345.512
+( ı .049.636)
+26.314.644
+(3.302.099)
+23.012.545
+(5.323.893)
+(846.818)
+(4.477.075)
+17.688.652
+17.688.652
+31.12.2020
+253.465.754
+(168+6.666)
+84.909.088
+84.909.088
+(37.798.236)
+(3.780.381)
+3 1.440.728
+(25.680.591)
+49.090.608
+2.175.962
+(1.794.567)
+49.472.003
+(11.787653)
+37.684.349
+(7.772.057)
+(1.927.269)
+(5.844 788)
+29.912.293
+29.912.293
+37.040.257
+(26.178.943)
+10.861.314
+10.861.314
+(4.440.234)
+(818.764)
+4.103.040
+(7.142.853)
+2.562.503
+550.795
+(270.285)
+2.843.013
+(766.225)
+2.076.788
+30.912
+(225.628)
+256.540
+2.107.700
+2.107.700
+103.321.926
+(65.658.632)
+37.663.294
+37.663.294
+(15.004.029)
+(1.805.187)
+7.463.474
+(7.103.415)
+21.214.137
+(1.555)
+6,861.840
+(135.360)
+27.939.062
+(3.638.009)
+24.301.053
+(7.840.128)
+(2.113.569)
+(5.726,559)
+16.460.925
+16.460.925
+Şirket'in satış hasılatı, hem müşteri sayısındaki artış hem de alınan işlerin büyüklüğünün
+artmasına bağlı olarak her yıl artış göstermiştir. Satışların %70' inin yabancı para cinsinden
+olmasının da TL cinsi olarak satış hasılatının artışına etkisi olmuştur. Satışlar 2019'da %136,3,
+2020'de ise %21,7 artmıştır.
+2021 yılında ilk çeyreğinin satışları 103.321.926 TL olarak gerçekleşmiştir. Böylece 2021 yılının
+ilk çeyreğinde 2020 yılının ilk çeyreğine göre %178,9 oranında bir artış gerçekleşmiştir. Bu artış
+hem geçen yıldan devam eden projelerin tamamlanmaları hem de 2021 ilk çeyreği içinde yeni
+alınan projelerden kaynaklanmıştır. 2021 ilk çeyreğinde yeni alınan projelerin toplam tutarları
+173,8 milyon TL'dir.
+19
+===== PAGE 20 =====
+Şirket'in 2018 yılında net satış gelirlerinin yaklaşık %60'ı yurt içi gelirlerden oluşurken, yurt dışı
+gelirlerin payı ise %40 civarında gerçekleşmiştir. 2019 yılında yurt içi gelirlerinin net
+satışlardaki payı %58'e düşmüş ve 2020 yılında ise %27 olarak hesaplanmıştır. Yurt dışı gelirler
+2020 yılında yıllık bazda %101 artmıştır. 2021 yılı ilk çeyrek finansalları incelendiğinde yurt dışı
+satışların toplam satışlara oranı yaklaşık %88 olarak gerçekleşmiştir. Yurt dışı satışların artması,
+Şirket'i kur riskine ve volatiliteye karşı daha korunaklı hale getirmektedir.
+NET SATIŞ KIRILIMLARI
+Yurt İçi Satışlar
+Yurt Dışı Satışlar
+Diğer Gelirler
+Satıştan İadeler
+Yurt içi
+Yurt Dışı
+Net Satışlar
+Değişim Y,/Y
+31.12.2018
+53.489.206
+35,117.113
+237.269
+(674,669)
+(674,669)
+88.168.919
+31.12.2019
+122.010.194
+91.456.899
+62.994
+(5.179.879)
+(729.027)
+(4 450R52)
+208.350.208
+%136
+31.12.2020
+70.390.187
+183.807.364
+417.087
+(1.148.884)
+(883.869)
+(265015)
+253.465.754
+%22
+31.03.2020
+11.686.501
+25.262.393
+121.086
+(29.723)
+(29.723)
+37.040.257
+31.03.2021
+12.057.943
+91.022.990
+258.091
+(17.098)
+(17.098)
+103.321.926
+%179
+Kaynak: Şirkel Bağımsı: Denetim Raporları
+3.1.2. Satılan Malın Maliyeti (”SMM”)
+Şirket'in 2020 yılında satılan malın maliyeti 168,56 milyon TL olarak gerçekleşmiştir. Şirket'in
+iş hacmindeki %22 artışa karşın, satılan malın maliyeti aym dönemde %9,13 artış kaydetmiştir.
+Bu gösterge doğrultusunda, satışların maliyetinin net satışlara oranı bir önceki yıla kıyasla 7
+puanlık düşüşle %67 olarak gerçekleşmiştir (2019 senesinde %74). Söz konusu düşüş hem brüt
+karı hem de FAVÖK'ü pozitif yönde etkilemiştir.
+2021 senesinin denetimden geçmiş ilk çeyrek finansalları incelendiğinde düşüş trendinin devam
+ettiği, bir önceki yılın aynı döneminde %71 seviyesinde olan oranın, %64'e gerilediği
+görülmüştür. Söz konusu trendin sene boyunca devam edeceği, özsermaye değeri hesaplanırken
+kullanılan geleceğe dönük hedeflerin konjonktürde herhangi bir olumsuzluk yaşanmadıkça
+tutturulabileceği düşünülmektedir.
+SMM
+Net Satışlar
+SMM
+SiWM Değişim YY
+31.12.2018
+88.168.919
+71.354.497
+31.12.2019
+208.350.208
+154.448.196
+31.12.2020
+253.465.754
+168.556.666
+31.03.2020
+37.040.257
+26.178.943
+31.03.2021
+103.321.926
+65.658.632
+Kaynak: Şirket Bağımsız Denenm Raporları
+20

@@ -1,0 +1,85 @@
+{
+ "code": "GENIL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 950539,
+   "publishDate": "13.07.2021 10:17:19",
+   "kapTitle": "GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "GENIL",
+   "summary": "GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.  TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_950539_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7a4e423c017a9ba1ba154cb2",
+     "bytes": 1344690
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 950538,
+   "publishDate": "13.07.2021 10:17:02",
+   "kapTitle": "GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "GENIL",
+   "summary": "GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.  FİYAT TESPİT RAPORU",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_950538_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7a4e423c017a9b9fd0184c82",
+     "bytes": 3499434
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 950530,
+   "publishDate": "13.07.2021 10:13:45",
+   "kapTitle": "GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "GENIL",
+   "summary": "GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.  SPK TARAFINDAN ONAYLANAN İZAHNAMESİ HAKKINDA",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_950530_1.pdf",
+     "name": "SPK Onaylı İzahname_1.Kısım_1-50.pdf",
+     "id": "4028328d7a4e446d017a9b92ca8d49ed",
+     "bytes": 4875570
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 954020,
+   "publishDate": "01.08.2021 20:28:30",
+   "kapTitle": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OYA, OYYAT",
+   "summary": "Gen İlaç ve Sağlık Ürünleri Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_954020_1.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımları.pdf",
+     "id": "4028328c7afb2947017b02ba9dc4145e",
+     "bytes": 198341
+    },
+    {
+     "n": 2,
+     "file": "sonuc_954020_2.pdf",
+     "name": "KAP Açıklaması.pdf",
+     "id": "4028328c7afb2947017b02ba9dcd145f",
+     "bytes": 225118
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

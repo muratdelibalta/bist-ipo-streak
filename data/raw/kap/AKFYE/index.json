@@ -1,0 +1,78 @@
+{
+ "code": "AKFYE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1120095,
+   "publishDate": "03.03.2023 20:11:01",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Akfen Yenilenebilir Enerji Anonim Şirketi Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1120095_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d868461830186a872dd906f40",
+     "bytes": 860534
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1120085,
+   "publishDate": "03.03.2023 20:07:11",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Akfen Yenilenebilir Enerji Anonim Şirketi Paylarının Halka Arzına İlişkin Hazırlanan Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1120085_1.pdf",
+     "name": "Akfen Enerji_Fiyat Tespit Raporu .pdf",
+     "id": "4028328d868461830186a857d3bd6b01",
+     "bytes": 3139332
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1120056,
+   "publishDate": "03.03.2023 19:50:02",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Akfen Yenilenebilir Enerji Anonim Şirketi Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1120056_1.pdf",
+     "name": "İzahname 03.03.2023 - 1-100.pdf",
+     "id": "4028328d868461830186a8205a876321",
+     "bytes": 4687370
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1123410,
+   "publishDate": "13.03.2023 13:36:11",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Akfen Yenilenebilir Enerji A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1123410_1.pdf",
+     "name": "AKFYE Halka Arz Sonucu.pdf",
+     "id": "4028328c86d231ff0186da797c121f18",
+     "bytes": 473690
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

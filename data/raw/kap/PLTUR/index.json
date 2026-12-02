@@ -1,0 +1,95 @@
+{
+ "code": "PLTUR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1084563,
+   "publishDate": "05.12.2022 23:57:25",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Platform Turizm Taşımacılık Gıda İnşaat Temizlik Hizmetleri Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1084563_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d84686d110184e40e8cfa1b6f",
+     "bytes": 453481
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1084564,
+   "publishDate": "05.12.2022 23:57:36",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Platform Turizm Taşımacılık Gıda İnşaat Temizlik Hizmetleri Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1084564_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d84686d100184e2833971782f",
+     "bytes": 4607223
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1084556,
+   "publishDate": "05.12.2022 23:54:34",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Platform Turizm Taşımacılık Gıda İnşaat Temizlik Hizmetleri Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1084556_1.pdf",
+     "name": "İzahname_1. Bölüm.pdf",
+     "id": "4028328d84686d110184e40a46cc1a7c",
+     "bytes": 4132782
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1084954,
+   "publishDate": "06.12.2022 18:17:33",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1086587,
+   "publishDate": "12.12.2022 12:18:59",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "PLTUR Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1086587_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d84686d100185059db75b3053",
+     "bytes": 117603
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1086587_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d84686d100185059db7603054",
+     "bytes": 126248
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

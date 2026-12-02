@@ -1,0 +1,78 @@
+{
+ "code": "ALTNY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1281311,
+   "publishDate": "03.05.2024 20:44:28",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Altınay Savunma Teknolojileri A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1281311_1.pdf",
+     "name": "TSSD Tarihli.pdf",
+     "id": "4028328c8f3f759a018f3f78b0d0007b",
+     "bytes": 263799
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1281313,
+   "publishDate": "03.05.2024 20:46:19",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Altınay Savunma Teknolojileri A.Ş.  Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1281313_1.pdf",
+     "name": "Ek-7 Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8f3f759a018f3f8384b1020f",
+     "bytes": 3433362
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1281303,
+   "publishDate": "03.05.2024 20:41:38",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Altınay Savunma Teknolojileri A.Ş.'nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1281303_1.pdf",
+     "name": "Altınay İzahname-1.pdf",
+     "id": "4028328d8e21d0ec018f3f5478e12743",
+     "bytes": 4174278
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1285381,
+   "publishDate": "13.05.2024 10:37:20",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Altınay Savunma Teknolojileri A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1285381_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c8f3f759b018f70d629a9023d",
+     "bytes": 125345
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,78 @@
+{
+ "code": "TKNKA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1645150,
+   "publishDate": "07.08.2026 14:45:31",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Teknika Plast Teknik Kalıp Plastik Sanayi Ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1645150_1.pdf",
+     "name": "Onaylı TSSD.pdf",
+     "id": "4028328c9f52dc40019fdbfdff465357",
+     "bytes": 272792
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1645144,
+   "publishDate": "07.08.2026 14:44:38",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Teknika Plast Teknik Kalıp Plastik Sanayi Ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1645144_1.pdf",
+     "name": "Teknika Plast Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9f52dc40019fdbf7315f51c9",
+     "bytes": 3971252
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1645124,
+   "publishDate": "07.08.2026 14:40:12",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Teknika Plast Teknik Kalıp Plastik Sanayi Ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1645124_1.pdf",
+     "name": "Onaylı İzahname.pdf",
+     "id": "4028328d9f52dddd019fdbb9f42242a2",
+     "bytes": 7442014
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1651025,
+   "publishDate": "17.08.2026 10:53:27",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Teknika Plast Teknik Kalıp Plastik Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1651025_1.pdf",
+     "name": "Teknika Plast Satış Sonuçları.pdf",
+     "id": "4028328c9f52dc4001a00ea85add33ec",
+     "bytes": 239043
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

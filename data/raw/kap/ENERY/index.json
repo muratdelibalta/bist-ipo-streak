@@ -1,0 +1,78 @@
+{
+ "code": "ENERY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1184082,
+   "publishDate": "10.08.2023 19:32:44",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Enerya Enerji A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1184082_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu. pdf.pdf",
+     "id": "4028328c89555ba90189dffb5d574c7b",
+     "bytes": 1216259
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1184122,
+   "publishDate": "10.08.2023 20:17:13",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Enerya Enerji A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1184122_1.pdf",
+     "name": "Enerya_Fiyat_Tespit_Raporu_1.Kısım.pdf",
+     "id": "4028328d89555d7f0189e06cdb98027d",
+     "bytes": 4754302
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1184071,
+   "publishDate": "10.08.2023 19:28:43",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Enerya Enerji A.Ş.?nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi- (01-30)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1184071_1.pdf",
+     "name": "İzahname_1-30.pdf",
+     "id": "4028328d89555d7f0189e02cf4e6454c",
+     "bytes": 3015474
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1186369,
+   "publishDate": "17.08.2023 15:05:55",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Enerya Enerji A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1186369_1.pdf",
+     "name": "ENERY Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c89555baa018a033aad972cc7",
+     "bytes": 219385
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

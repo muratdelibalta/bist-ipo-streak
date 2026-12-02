@@ -1,0 +1,88 @@
+{
+ "code": "EUREN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1033059,
+   "publishDate": "27.05.2022 18:30:19",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Europen Endüstri İnşaat Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1033059_1.pdf",
+     "name": "EUREN - TSSD.pdf",
+     "id": "4028328c80e9178f01810602ccb01dc6",
+     "bytes": 834910
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1033061,
+   "publishDate": "27.05.2022 18:30:32",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Europen Endüstri İnşaat Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1033061_1.pdf",
+     "name": "Europen Endüstri - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c80e9178f018106120daa2020",
+     "bytes": 4086901
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1033032,
+   "publishDate": "27.05.2022 18:21:01",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Europen Endüstri İnşaat Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1033032_1.pdf",
+     "name": "İZAHNAME_1.pdf",
+     "id": "4028328c80e9178f018105d5ee3818eb",
+     "bytes": 5044361
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1033396,
+   "publishDate": "30.05.2022 18:03:44",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1034812,
+   "publishDate": "06.06.2022 12:59:43",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Europen Endüstri İnşaat Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1034812_1.pdf",
+     "name": "Europen Endüstri Halka Arz Sonuçları.pdf",
+     "id": "4028328c812b714b01813868996b0efc",
+     "bytes": 599865
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

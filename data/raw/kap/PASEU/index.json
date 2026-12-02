@@ -1,0 +1,78 @@
+{
+ "code": "PASEU",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1155869,
+   "publishDate": "02.06.2023 20:17:24",
+   "kapTitle": "PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.",
+   "stockCodes": "PASEU",
+   "summary": "Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1155869_1.pdf",
+     "name": "SPK ONAYLI TSSD.pdf",
+     "id": "4028328c887d111a01887d1cbdba00cf",
+     "bytes": 1142064
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1155850,
+   "publishDate": "02.06.2023 19:31:32",
+   "kapTitle": "PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.",
+   "stockCodes": "PASEU",
+   "summary": "Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1155850_1.pdf",
+     "name": "Pasifik Eurasia_FTR.pdf",
+     "id": "4028328d86d233be01887cf29d900055",
+     "bytes": 3566366
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1155830,
+   "publishDate": "02.06.2023 18:49:34",
+   "kapTitle": "PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.",
+   "stockCodes": "PASEU",
+   "summary": "İzahname-1.Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1155830_1.pdf",
+     "name": "",
+     "id": "4028328d86d233be01887cc90b0a7db4",
+     "bytes": 4030860
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1157128,
+   "publishDate": "08.06.2023 12:26:24",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Eurasia Lojistik Dış Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1157128_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları_EK.pdf",
+     "id": "4028328d887d12f901889a3fc1b7010c",
+     "bytes": 395498
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

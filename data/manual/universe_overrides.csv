@@ -1,0 +1,2 @@
+code,decision,reason,tssd_index,ftr_index,izahname_index,birincil_index,sonuc_index,name_kap
+KGYO,exclude,"Koray GYO: new code on 2021-07-01 is a market transfer; the name-token match (0.67) pointed to Ziraat GYO documents, not to a Koray GYO offering",,,,,,

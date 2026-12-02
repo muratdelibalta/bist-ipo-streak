@@ -1,0 +1,1990 @@
+===== PAGE 1 =====
+05.08-:201.7-:
+HİDROPAR HAREKET KONTROL TEKNOLOJİLERİ MERKEZİ
+SANAYİ VE TİCARET A.ş.
+bahname
+Bu bahname, Sermaye Piyasası Kurulu (Kurul)'nca OL..m../2022 tarihinde
+onaylanmıştır.
+Ortaklığımızın çıkarılmış sermayesinin 25.000.000 TL'den 35.000.000 TL'ye çıkarılması
+nedeniyle artırılacak 10.000.000 TL nominal değerli (B) grubu pay ve mevcut ortaklardan
+Atıf Tunç ATIL91n sahip olduğu 1.100.000 TL nominal değerli (B) grubu pay, Nilüfer
+ATIL' m sahip olduğu 500.000 TL nominal değerli (B) grubu pay, İlham ÇELEBİ'nin sahip
+olduğu 400.000 TL nominal değerli (B) grubu pay olmak üzere toplam 12.000.000 TL
+nominal değerli (B) grubu paylarm halka arzına ilişkin izabnamedir.
+bahnamenin onaylanması, izahnamede yer alan bilgilerin doğru olduğunun Kurulca
+tekeffülü anlamma gelmeyeceği gibi, paylara ilişkim bir tavsiye olarak da kabul edilemez
+Ayrıca halka arz edilecek payların fiyatınm belirlenmesinde Kuruyun herhangi bir takdir
+ya da onay yetkisi yoktur.
+Halka arz edilecek paylara ilişkin yatırım kararları izahnamenin bir bütün olarak
+değerIendirilmesi sonucu verilmelidir.
+Bu bahname, ortaklığımızın (www.hktm.com.tr) ve halka arzda satışa aracılık edecek AI
+Capital Yatırım Menkul Değerler AŞ'nin (www.alcapital.com.tr) adresli internet siteleri
+ile Kamuyu Aydmlatma Platformu (KAP)'nda (www.kap.org.tr) yayımlanmıştır. Ayrıca
+başvuru yerlerinde incelemeye açık tutulmaktadır.
+Sermaye Piyasası Kanunu (SPKn)'nun IWuncu maddesi uyarınca, izahnamede ve
+izahnamenin eklerinde yer alan yanlış, yanıltıcı ve eksik bilgilerden kaynaklanan
+zararlardan ihraççı sorumludur. Zararın ihraççıdan tazmin edilememesi veya
+edilemeyeceğinin açıkça belli olması halinde; halka arz edenler, ihraca aracılik eden lider
+yetkili kuruluş, varsa garantör ve İhraççı'nın yönetim kurulu üyeleri kusurlarına ve
+durumun gereklerine göre zararlar kendilerine yükletilebildiği ölçüde sorumludur. Anca
+izahnamenin di-er kısımları ile birlikte okundu- takdirde özetin anıltıcı hatalı
+tutarsız olması durumu hari olmak üzere sadece özete balı olarak il ililere herh i ir
+hukuki sorumluluk yüklenemez. Bağımsız denetim, derecelendirme ve de
+kuruluşları gibi bahnameyi oluşturan belgelerde yer almak üzere hazırlanan
+hazırlayan kişi ve kurumlar da hazırladıkları raporlarda yer alam yanlış, yanıltıcı eksik*9E
+bilgilerden SPKn hükümleri çerçevesinde sorumludur.
+1 CA AL YAT RİM
+DEĞERL RA.ş.
+N'
+t .yĞanSk öeybl GİZ laza
+1-
+• 388 004 3521 Tic $
+270189
+t%la
+: 0015
+İDROPAR
+EKEY
+TEK LO İ
+umötıriyeyd,
+No:3
+İlya
+VD. 462 038 5252
+el: 444480 Fax: Z 643 8414
+===== PAGE 2 =====
+GELECEĞE YÖNELİK AÇIKLAMALAR
+"planlanmaktadır”,
+"hedeflenmektedir",
+Bu izahname, "düşünülmektedir”,
+edilmektedir”, "beklenmektedir” gibi kelimelerle ifade edilen geleceğe yönelik açıkl
+içermektedir. Bu tür açıklamalar belirsizlik ve risk içermekte olup, sadece izahnamenin i ayınki—
+tarihindeki öngörüleri ve beklentileri göstermektedir. Birçok faktör, ihraççının geleceğe y ıİğliW.-
+açıklamalarının öngörülenden çok d
+ı CAPİTAL YATIR
+M NKU Ğ LER Ş.
+ö Sk eeyb P13
+ANB
+D: 5-6 Maslak.S
+M sıa VD.: 3521
+wvyw.aıcapkl. m.lf
+Eis W: 03804 100015
+arklı sonuçlanmasına yol açabilecektir.
+TEKNOLOJİ R
+ONT L
+;asükciterosacu ı
+İnönü MtLG •
+2 038
+zelK AELI İlyasbey V.
+No; 31
+Tef: 4 580 Fax: 626264 414
+Ü 5 2022
+2
+===== PAGE 3 =====
+Bölüm
+ı
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+İÇİNDEKİLER
+Bölüm Adı
+İZAHNANIENİN SORUMLULUĞUNU YÜKLENEN KİŞİLER
+ÖZET
+BAĞIMSIZ DENETÇİLER
+SEÇİLMİŞ FİNANSAL BİLGİLER
+RİSK FAKTÖRLERİ
+İHRAÇÇI HAKKINDA BİLGİLER
+FAALİYETLER HAKKINDA GENEL BİLGİLER
+GRUP HAKKINDA BİLGİLER
+MADDİ VE MADDİ OLMAYAN DURAN VARLIKLAR HAKKNDA
+BİLGİLER
+FAALİYETLERE VE FİNANSAL DURUMA İLİŞKİN
+DEĞERLENDİRMELER
+İHRAÇÇININ FON KAYNAKLARI
+ARAŞTIRMA VE GELİŞTİRME, PATENT VE LİSANSLAR
+EĞİLha BİLGİLERİ
+KAR TAHMÜNLERİ VE
+İDARİ YAPI, YÖNETİM ORGANLAQI VE ÜST DÜZEY YÖNETİCİLER
+ÜCRET VE BENZERİ MENFAATLER
+YÖNETİM KURULU UYGULAMALARI
+PERSONEL HAKKINDA BİLGİLER
+ANA PAY SAHİPLERİ
+İLİŞKİLİ TARAFLAR VE İLİŞKİLİ TARAFLARLA YAPILAN
+İŞLEMLER HAKKINDA BİLGİLER
+DİĞER BİLGİLER
+ÖNEMLİ SÖZLEŞMELER
+h-IRAÇÇININ FİNANSAL DURUMU VE FAALİYET SONUÇLARI
+HAKKINDA BİLGİLER
+İHRAÇ VE HALKA ARZ EDİLECEK PAYLARA İLİŞKİN BİLGİLER
+HALKA ARZA İLİŞKh,J HUSUSLAR
+BORSADA İŞLEM GÖRMEYE İLİŞKİN BİLGİLER
+MEVCUT PAYLARIN SATIŞINA İLİŞıdN BOGİLER İLE
+TAAHHÜTLER
+HALKA ARZ GELİRİ VE MAALİYETLERİ
+SULANMA ETKİSİ
+UZMAN RAPORLARI VE ÜÇÜNCÜ KİŞİLERDEN ALINAN BİLGİLER
+İŞTİRAKLER HAKKfflDA BİLGİLER
+PAYLAR İLE İLGİLİ VERGİLENDİRME ESASLARI
+İHRAÇÇI VEYA HALKA ARZ EDEN TARAFINDAN VERİLEN izhN
+HAKKINDA BİLGİ
+İNCELEMEYE AÇIK BELG ER
+EKLER
+Sayfa
+8
+11
+31
+31
+33
+48
+55
+90
+92
+98
+116
+121
+121
+122
+123
+128
+129
+131
+132
+134
+135
+143
+149
+152
+161
+197
+198
+201
+203
+204
+205
+207
+217
+218
+218
+Al c 'TAL YAT!RI
+WEN' LDEö LER
+seyğan Sk P a
+ANBUL
+ak D • 3521 c St.No:27017C
+mıw.alcapııai.
+0386004 7100015
+3
+5 2022
+TEK L
+Cuınhurye d.
+,Gebze Plastikcil
+• 31 G KOCAELİ Sb V.D.K038 ;
+643 84 14
+ı: 444 Faz
+===== PAGE 4 =====
+KISALTMA VE TANIMLAR
+KISALTMALAR
+AB
+ABD
+ABD Doları, USD
+Aracı Kurum, AI Capital, Yetkili Kuruluş,
+Konsorsi um Lideri
+Aracılık Sözleşmesi
+Ar-Ge
+Avro, Euro
+A.ş.
+BişT, BiAş,
+BSMV
+CNC
+Covid:19
+DİMDEG
+EFT
+FAVÖK
+GVK
+Borsa, Borsa İstanbul
+Halka Arz Edenler
+Halka Arz Eden Pay Sahipleri
+HKSM
+ISIN
+İhraççı, HKTM, Şirket, Ortaklık
+İNA
+İşlem Günü
+KVK
+ıçvıaç
+LCM
+Ltd. Şti.
+Makers AŞ.
+MET A.ş.
+MFDC
+MKK
+AL TIRIM
+M NKI DEĞE I
+M Sk Beybl
+, * .TANBUL
+:2 J. 5.43 Maslak.Sai
+Masta V. . 338 004 3521 TI Sic-No:270189
+• vw.aıcapııal.
+0338004 1015
+TANIMLAR
+Avrupa Birliği
+Amerika Birleşik Devletleri
+Amerika Birleşik Devletleri Doları
+AI Capital Yatırım Menkul Değerler A.Ş.
+19.07.2022 tarihinde Al capitaı ile şirket ve Halka
+Arz Eden Pay Sahipleri arasında imzalanan Halka
+Arza Aracılık Sözle mesi
+Araştırına ve Geliştirme
+Avrupa Birliği para -birimi
+Anonim Şirket
+Borsa İstanbul A.Ş.
+Banka ve Sigorta Muameleleri Vergisi
+Bilgisayarlı Nümerik Kontrol / Computer Numerical
+Control
+Koronavirüs hastalığı
+Denizde İkmal Muharebe Destek Gemisi
+Elektronik Fon Transferi
+Faiz, Amortisman ve Vergi Öncesi Kar
+193 sayılı Gelir Vergisi Kanunu
+Şirket ve Halka Arz Eden Pay Sahipleri
+Atıf Tunç ATIL, Nilüfer ve ilham ÇELEBİ
+Hareket Kontrol Servis Merkezi Sanayi ve İnşaat
+Taahhüt Ticaret A.
+Menkul Kıymet Tanımlama Numarası
+Hidropar Hareket Kontrol Teknolojileri Merkezi
+Sana i ve Ticaret A.
+İndirgenmiş Nakit Akım Analizi
+İlgili düzenlemeler çerçevesinde Borsa İstanbul A.Ş.
+nezdindeki Pay Piyasası'nın işlem yapılmak üzere
+a Ik oldu ilan edilen ündür
+Kamuyu Aydınlatma Platformu
+5520 sayılı Kurumlar Vergisi Kanunu
+6698 sayılı Kişisel Verilerin Korunması Kanunu
+Landing Craft Mechanized / Mekanize Çık
+Aracı
+Limited Şirket
+Makers Makine Ekipmanları Robotik Sist
+Sana i ve Ticaret A.
+Modül Modern Eğitim Teknolojileri A.Ş.
+Orta Frekans Direnç Kaynak Teknolojisi
+Merkezi Kayıt Kuruluşu A.Ş.
+Organize Sanayi öl esi
+HİDROP HAREK TKO
+4
+TEKNOLOJİ İ
+hönü Mh.Geb
+5 Ağustos 2022
+huriyet Cd.
+No: 31
+. 462 0385K
+CAELI İlyasbey
+• 44 4580 Fax: 0262 8414
+===== PAGE 5 =====
+SEM Aş.
+SMMM
+Sermaye Piyasası Mevzuatı
+SPK, Kurul
+SPKn
+Takasbank
+TCMB
+TERS
+TMS
+TL
+TSE
+TSPB
+TTK
+TTSG
+TÜiK
+vb.
+VUK
+YMM
+5746 Sayılı Kanun
+Al PiTA YATI IM
+KUL DEĞ LE
+Meydan Sk Beyl
+erilSTANBUL
+NT K.2 D. 5-6 Masbk-
+VD.: 338 352
+vwx,alcaptaı. m. U
+No: 0388004 52100015
+SFM Makine sanayi Ticaret ve A.ş.
+Serbest Muhasebeci Mali Müşavir
+6362 sayılı Sermaye Piyasası Kanunu ile Kurul ve
+BİAŞ tarafından çıkarılan tüm tebliğler,
+önetmelikler, ilke kararları ve sair ikincil mevzuat
+Sermaye Piyasası Kurulu
+Sermaye Piyasası Kanunu
+İstanbul Takas ve Saklama Bankası A.Ş.
+Türkiye Cumhuriyeti
+Türkiye Cumhuriyet Merkez Bankası
+Türkiye Finansal Raporlama Standartları
+Türkiye Muhasebe Standartları
+Türk Lirası
+Türk Standartları Enstitüsü
+Türkiye Sermaye Piyasaları Birliği
+6102 sayılı Türk Ticaret Kanunu
+Türkiye Ticaret Sicili Gazetesi
+Türkiye İstatistik Kurumu
+ve benzeri
+213 sayılı Vergi Usul Kanunu
+Yeminli Mali Müşavirlik
+5746 sayılı Araştırma, Geliştirme
+23
+Faali etlerinin Desteklenmesi Hakkında ...p; 2022
+HID PA
+TEKN O ı
+KE S
+Qbze PlastikcijQf O
+Geb IKOCAEÜ ijyasb V , 462 OJ8 5252
+444 4580 Fax: 02 2
+8414
+5
+===== PAGE 6 =====
+ı. BORSA GÖRÜŞÜ:
+Borsa İstanbul A.Ş.'nin 06.07.2022 tarih ve E-18454353-100.06-9931 sayılı yazısında;
+"l. Kotasyon Yönergesi 'nin 8'inci maddesinin 1'inci fıkrasında yer alan şartlardan (b)
+bendindeki "Halka arz edilen payların piyasa değeri” ve "Halka arz edilen payların nominal
+değerinin sermayeye oranı " şartlarını halka arzdan sonra sağlaması koşuluyla Şirket paylarının
+Ana Pazar'da işlem görebileceği,
+2. Şirket hakkindathazırlanan hukukçu raporunun izahnamenin ekinde yer alması,
+3. Türkiye Katılım Bankaları Birliği Damşma Kurulu tarafindan oluşturulan "Pay Senedi ihracı
+ve Alım-Satım Standardı” ile "Katılım Finans İlkelerine Uygun Faaliyet Gösteren Şirketlerin
+Belirlenmesinde Esas Alınacak Rehber" dayanak almarak oluşturulmuş olan ve Şirket
+tarafından 31/12/2021 tarihli finansal tablo verilerine göre doldundan 'Katılım Finans İlkeleri
+Bilgi Formu "nda tarafından verilen bilgiler dikkate alındığında Şirketin Borsa İstanbul 'da işlem
+görmeye başladığı tarihte BİST Katılım Tüm Endeksinde yer alma şartlarını sağladığının
+değerlendirildiğinin, endeks değerleme dönemlerinde de söz konusu şartları sağlaması halinde
+ilgili katılım endekslerine dahil edilebileceğinin izahnamede, Formun izahname ekinde
+yayımlanması, diğer taraftan Şirketin Borsamızda işlem görmeye başlaması öncesinde
+30/06/2022 tarihli finansal tablolarının yayımlanması durumunda Şirketin Formu tebar
+doldurması ve Formun yeniden değerlendirilmesi gerektiği,
+4.Borsa görüşünde, "İşbu Borsa Istanbul AŞ. Görüşü, Borsa İstanbul AŞ 'nin vereceği kararına
+dönük herhangi bir taahhüt ya da bağlayıcılık oluşturmamak şartıyla, sadece SPK'nın görüş
+talebine cevap vermek amacıyla sınırlı olmak üzere mevcut bilgi ve belgeler dikkate alınarak
+hazırlanmıştır, İşbu Borsa İstanbul A.Ş. görüşüne dayanılarak alınacak kararlar sonucu
+doğabilecek zararlar nedeniyle Borsa İstanbul A.Ş. 'nin herhangi bir sorumluluğu
+bulunmamaktadır: " ifadesinin yer alması
+hususlarının Şirketin halka arz izahnamesinde yer alacak Borsa görüşü olarak Kurulunuza
+iletilmesine karar verilmiştir. 9'
+denilmiştir.
+ı AL ATIR
+ENKU DEĞ LER .Ş
+nşk » z Pa
+T QBUL
+Mas V. t3B3004 3521 1 *Sic.No.270189
+o: 0388004 IOW15
+HİD p r
+ET N
+TEKNO
+ERK
+, bzş Ph$CikcJIer
+Cuml)tuet
+No:
+ab KOCAELC e VD. 462 0385
+4444580 Fax: 6 6438414
+6
+===== PAGE 7 =====
+11. DİĞER KURUMLARDAN ALINAN GÖRÜŞ VE ONAYLAR:
+Şirket 'in paylarım halka arz etmesi için Kurul ve Borsa İstanbul AŞ.
+kurumdan görüş veya onay alınması ge
+e ektedir.
+A ALY TERİM
+DEĞER ER A. .
+M - an Sk 8eybı G
+p',NBUL
+No:1 K. D: 5-6
+VD.: 388 004 3521 Tic. İĞ.N3.2701
+www-aıcaptıal.co(l) r
+Me 's No: 038043521 0015
+7
+dışında erhanAbir
+HID
+TEKNO
+İnönü
+TK İğ
+S
+e Plastikçiler OS umhuriyet Cd.
+KOCAELİ İlyas v.D. 462
+643 8414
+: 444 4580 Fax: O
+===== PAGE 8 =====
+ı. İZAHNAMENİN SORUMLULUĞUNU YÜKLENEN KİŞİLER
+Bu bahname ve eklerinde yer alan bilgilerin, sahip olduğumuz tüm bilgiler çerçevesinde,
+gerçeğe uygum olduğunu ve izahnamede bu bilgilerin anlammı değiştirecek nitelikte bir
+eksiklik bulunmaması için her türlü makul özenin gösterilmiş olduğunu beyan ederiz.
+İhraççı
+Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve
+Adı:
+Soyadı:
+Görevi:
+İmza:
+Tarih:
+Adı:
+Soyadı:
+Görevi:
+İmza:
+Tarih:
+Ticaret AŞ.
+Atıf Tunç
+ATIL
+Yönetim Kurulu Başkam
+HİDR
+01/08/2022 TEKNOLOJ (.e
+KET KONTROL
+KEZİ SANVE Tic. Aş.
+İlham
+ÇELEBİ
+İnönü Mh,Gebze Flaşt
+lietöSS mıturiy Cd.
+No: 31 Gebze! KOCAELİ İlyasbey
+2
+5252
+Tel: 444 4580 Fax: 026
+384
+Yönetim Kuıulu Başkan Vekili
+01/08/2022
+Halka Arz Eden
+Atıf Tunç ATIL
+Adı: Atıf Tunç
+Soyadı: AN
+Görevi: Yönetim Kurulu Başkanı
+İmza:
+Tarih: 01/08/2022
+Halka Arz Eden
+Nilüfer ATIL
+Adı: Nilüfer
+Soyadı: ATIL
+Görevi: Yönetim Kurulu Üyesi
+İmza:
+Tarih: 01/08/2022
+CA TALY TIRI
+ür Sk
+No- K 2 .ÇSIANBUL
+M 'L 004 3521 cNo.270189
+a 1 carxta: com
+Sorumlu Olduğu
+Kısım
+İZAHNAMENİN
+TAMAMI
+Sorumlu Olduğu
+Kısım
+İZAHNAMENF*T
+TAMAMI
+Sorumlu Olduğu
+Kısım
+8
+===== PAGE 9 =====
+Halka Arz Eden
+ilham ÇELEBİ
+Adı: İlham
+Soyadı: ÇELEBİ
+Görevi: Yönetim Kurulu Başkan Vekili
+İmza:
+Tarih: 01/08/2022
+Adı:
+Soyadı:
+Görevi:
+İmza:
+Tarih:
+Adı:
+Soyadı:
+Görevi:
+İmza:
+Tarih:
+Halka Arza Aracılık Eden Yetkili Kuruluş
+AI Capital Yatırım Menkul Değerler A.Ş.
+Ahmet Hulusi
+KONUK
+Genel Müdür Yardımcısı
+01/08/2022
+Mehmet Murat
+DÖNAEZ
+Al c İTAL YATIRIM
+MENKU DEĞERLER A.ş,
+Meydan 'k eeyL* Giz Plaza
+No:1 D- 5.6 Maslak-Sa ıyer/iSTANBUL
+Masıak UD : 383 3521 Tic Scc.No:270189
+www aıcapııa .com.tr
+. 03H04352100015
+Sorumlu Olduğu
+Kısım
+İZAHNAMENİN
+TAMAMI
+Sorumlu Olduğu
+Kısım
+İZAHNAMENİN
+*Ağyslos
+Genel Müdür Yardımcı
+01/08/2022
+9
+===== PAGE 10 =====
+bahnamenin bir parçası olan bu raporda yer alan bilgilerin, sahip olduğumuz tüm bilgiler
+çerçevesinde, gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir
+eksiklik bulunmaması için her türlü makul özenin gösterilmiş olduğunu beyan ederiz.
+İmzalı sorumluluk beyanları izahname ekinde yer almaktadır.
+İlgili Bağımsız Denetim Raporlarını Hazırlayan
+Kuruluş
+Durak ÇELİK
+Note Office Uluslararası Bağımsız Denetim
+Danışmanlık ve YTvffv'1 A.Ş,
+Sorumlu Denet i
+İlgili Değerleme Raporlarım Hazırlayan
+Kuruluş
+TSKB Gayrimenkul Değerleme A.Ş.
+Ece KADIOĞLU Lisans No: 403562-
+Sorumlu Değerleme Uzmanı
+ozan KOLCUOĞLU Lisans No: 402293-
+Sorumlu Değerleme Uzmam
+Sorumlu Olduğu Kısım
+2019, 2020, 2021 Yılları ile 01.01.2022-
+31.03.2022 Dönemi Finansal Tablolarına
+İlişkin Özel Bağımsız Denetim Raporları
+Sorumlu Olduğu Kısım
+Değerleme Raporları
+Tarih: 04.03.2022 Rapor No: 2022A37
+Tarih: 11.03.2022 No: 2022MAKA33
+İbrahim İLHAN Lisans No: 919701
+Değerleme Uzmanı
+Ügili Bağımsız Hukukçu Raporunu Hazırlayan
+Kuruluş
+BALIOGLU HUKUK BÜROSU
+Ad/Soyad
+Unvan
+vergi Dai.
+Vergi No
+Adres
+Av. Dilek BALİOĞLU
+Balioğlu Hukuk Bürosu
+Hitit V.D.
+33358426420
+Cinnah Cad. No:31/16
+06690, Çankaya, An
+Sorumlu Olduğu Kısım
+Bağımsız Hukukçu Rap
+ı CA TAI. YATIRI
+ENKU DEĞE LER Ş.
+. n Sk Beybl
+ANBUL
+:ı D: 5-3
+.D.: 3521T No:270180
+www alcapifal.co
+M ıs 03804 00015
+TEKNOL J
+İnönü ,
+No: 31
+KON
+hur;yet
+KOCAELİ Jiyasbey .
+462 032 5252
+44520 Fu: 0262 4 8414
+===== PAGE 11 =====
+2. ÖZET
+A.l
+B.3
+Başlık
+Giriş ve uyarılar
+A—GIRIŞ VE UYARILAR
+Açıklama Yükümlülüğü
+Bu özet izahnameye giriş olarak okunmalıdır.
+Sermaye piyasası araçlarına ilişkin yatırım kararları
+izahnamenin bir bütün olarak değerlendirilmesi sonucu
+verilmelidir.
+İzahnamede yer alan bilgilere ilişkin iddiaların mahkemeye
+taşınması durumunda, davacı yatırımcı, halka arzm
+gerçekleştiği ülkenin yasal düzenlemeleri çerçevesinde,
+izahnamenin çevirisine ilişkin maliyetlere yasal süreçler
+başlatılmadan önce katlanmak zorunda kalabilir.
+Özete bağlı olarak (çevirisi dahil olmak üzere) ilgililerin
+hukuki sorumluluğuna ancak özetin izahnamenin diğer
+kısımları ile birlikte okunduğu takdirde yanıltıcı, hatalı
+veya tutarsız olması veya yatırımcıların yatırım kararmı
+vermesine yardımcı olacak önemli bilgileri sağlamaması
+durumunda gidilir.
+zabnamenin
+sonraki
+kullanımına ilişkin bilgi
+İhraççının ticaret unvam ve
+i letme adı
+ihraççının hukulü statüsü,
+tabi
+olduğu
+mevzuat,
+kurulduğu ülke ve adresi
+Ana
+ürün/hizmet
+kategorilerini de içerecek
+şekilde ihraççının mevcut
+faaliyetlerinin ve faaliyetlerine
+etki eden önemli faktörlerin
+tanımı ile faaliyet gösterilen
+sektörler/pazarlar hakkında
+bilgi
+İzahname sonradan tekrar kullanılmayacaktır.
+B—IHRAÇÇI
+Hidropar Hareket Kontrol Teknolojileri Merkezi Sanayi ve
+Ticaret A.
+Hukuki Statüsü: Anonim Şirket
+Tabi Olunan Mevzuat: T.C. Kanunları
+Kurulduğu Ülke: Türkiye
+Adresi: Gebze Plastikçiler OSB. İnönü Mah. Cumhuriyet Cd.
+No:31 41400- Gebze / KOCAELİ
+Şirket esas sözleşmesinin 3'üncü maddesi uyarınca Şirket'in
+başlıca faaliyet konuları; her nevi hidrolik pnömatik ve
+elektronik konularla ilgili, komple tesisleri, donanımları,
+malzemeleri, parça ve komponentleri ve bu konuların elektrik,
+elektronik ve mekanik aksamlarını, bağlantı ve birleştirme
+paçalarını ayrı ayrı kısmen veya komple imal etmek veya
+ettirmek, hidrolik güç üniteleri, hidrolik valf blok ve standtları,
+hidrolik akuplajlar, hidrolik akü/azot standları, hidrolik
+filtreleme/soğutma üniteleri, otomatik yağlama üniteleri ve
+hidrolik silindirler, hidrolik rotay aktüatörler, pnömatik
+kumanda panoları ve pnömatik silindirler ve elektronik
+otomasyon sistemleri, kartezyen robot sistemleri kurmak,
+imalatını, dahili ticaretini, ithalat ve ihracatını yapmak veya
+yaptırmaktır.
+EK TM'nin faaliyetleri bölümler altında kategorize edildiğinde
+Mekanik Otomasyon & Robotik Bölümü ile Hidromekanik
+Sistemler Bölümü olarak sınıflandırılmaktadır. Mekanik
+NQtomasyon & Robotik Bölümü faaliyetleri kapsamında Şirket
+ktör özelinde geliştirdiği ya da uyguladığı çözümler ile
+•şterilerinin taleplerini optimum şekilde karşılayacak
+J.ıtünleşik sistemler üretmektedir. Şirket ayrıca endüstriyel
+Kareket üzerine kurulu sistemleri oluşturan tüm mekanik ve
+otomasyon ürünlerini temsilcisi olduğu markalar ile tek
+kaynaktan sunabilmektedir. Hidromekanik Sistemler Bölümü
+faaliyetleri kapsamında Şirket müşterileri için anahtar teslim
+romekanik sistemler üretmekte olu , mü terilerin tale
+HIDR AR H
+KON
+C YATIRI
+L DEĞE LER Ş.
+leydan Sk Beyti Tiz Plaza
+( NBUL
+N 21 K- D- 5-6 Maslak-Sa
+388004 3521T .
+www alcaptt3k-co
+NÜ. 0338004 00015
+TEKNOL i
+s
+İnönü Mh,ç
+OSB
+2 KOCAELİ leyasbey .
+l: 44 4580 0262
+hüfjyet C4
+462 038 1262
+84 14
+===== PAGE 12 =====
+ettiği hidromekanik temelli projelerin tamamı 1--KIWI proje
+mühendisleri tarafından yapılmaktadır.
+Mekanik Otomasyon & Robotik Bölümü altında Şirket'in
+faaliyetleri 4 alt kategoride sınıflandırılmaktadır:
+A. Robotik Sistemler: Sistem tasarımı, sistemi oluşturan
+elemanların imalatı ve kullanılacak ürünlerin tedariği
+konusunda Şirket, uzmanlaşmış mühendis ekibiyle birçok
+sektöre robotik sistemler konusunda geniş bir yelpazede
+hizmet vermektedir. Bu himmetler sıralandığında:
+Aşı. Parça İşleme ve Kesme: Şirket tarafından ihtiyaca
+yönelik özel yazılımlarla karmaşık parçalar dahil olmak üzere
+birçok kesme ve işleme işlemini uygulayabilen robotik
+çözümler üretilmektedir.
+A.2. Paletleme: Robotlu veya otomasyona dayalı paletleme
+işlemlerinin beslemeden taşımaya her evresinde işe ve ihtiyaca
+özel projeler sunulmaktadır.
+AB. Gıda Paketleme Uygulamaları: Yüksek hijyen
+gerektiren gıda üretim hatlarında Şirket tarafından robotik ve
+diğer uzınanlıklar kullanılarak özel üretilen sistemlerle tam
+otomatik paketleme mümkün kılınmaktadır.
+A.4. Yapıştırma Hatları: Bütün tolerans aralıklarında hassas
+şekilde uygulanan tek veya çift komponent farklı telmik
+özelliklerdeki yapıştırıcılar ile ihtiyaçlara özel çözümler
+üretilmektedir.
+A.5. Taşıma Paketleme: Şirket tarafından bütün sektörlere
+yönelik taşıma ve paketleme işlemleri için ayarlanabilir,
+ekonomik ve güvenilir robotik sistem çözümleri
+sunulmaktadır.
+A.6. Özel Çözümler: Şirket tarafından mekanik otomasyon ve
+robotik sistemlerde makina ve hat çözümleriyle ekonomik ve
+güvenilir anahtar teslim sistemler üretilmektedir.
+B. Otomasyon Sistemleri: Şirket, hareket ve kontrol
+teknolojileri alanında müşterilerin kurmak isteyebileceği tüm
+hareketli sistemlerin temel otomasyon ürünlerini gerek
+komponent bazında gerekse kurulumu yapılmış olarak devreye
+alınacak şekilde sunabilmektedir. Bu hizmetler sıralandığında:
+Bol. MFDC Direnç Kaynak Uygulamaları: Beyaz eşyadan
+otomotiv yan sanayine MFDC kaynak teknolojisini kullanarak
+ürethnin kalitesini arttırıp; düşük enerji sarfiyatı ile üretim
+maliyetini azaltan özel sistemler kurulmaktadır.
+B.2. Lineer Modüller: Şirket tarafından trigerli, krameyerli ve
+vidalı kompakt çözümler ile hıza, yüke ve stroğa göre
+çözümler üretilmektedir.
+B.3. Transfer Sistemleri: KRŞ serisi robotlar, Bosch
+Rexroth'un dinamik servo motorları ve Şirket'in kalite konfrol
+uygulamalarındaki uzmanlığı ile Şirket tarafından her koşulda
+l, qunsuz çalışan transfer sistemleri yapılmaktadır.
+Montaj Hattı Uygulamaları: Şirket MTPRO yazılımı ile
+4/ da.şt#n sona bir montaj hattı tasarlayabilmektedir. Şirket
+İpsar ını yaptığı hatların kurulumunu en kısa sürede
+üm kayıp verimlilik amacı yüksek olan hatları kurmaktadır.
+'Ü5,jMega Kartezyen Robotlar: Şirket farklı ihtiyaçlar için
+'ö"lleştiriiebilen mega kartezyen robot çözümleriyle üretim
+aerimliliğini arttırmaktadır.
+B.6. Elektrikli Silindirler: Şirket elektromekanik silindirler
+nömatik ve hidrolik silindirlere öre daha
+ek
+ME DEĞERLER A. .
+Sk Beyt.MG4 Plaza
+D: 5.6 Maslak-San İST U
+. 70189
+388 004 3521 Tic.
+www-aıcaoitai-c«n.
+NÜ. 03880043521 015
+12
+TK
+TEKNOL İ
+İnönü
+kciferO umhudy C
+No: 31
+OCAELI İlyas
+.D. 462 03852 2
+Tel Fax: O
+643 8414
+===== PAGE 13 =====
+performanslı bir altematif ve enerji verimliliği
+sunâbilmektedir.
+C Mekanik Ürünler: Şirket, endüstriyel hareket üzerine
+kurulan sistemlerin tümümün ihtiyaç duyacağı temel mekanik
+ürünleri sunabilmektedir. Bu ürünler sıralandığında:
+CI. Silikon Dozajlama Sistemleri: Sil'ikon dozajlama
+sistemleri -otomotiv sektöründen, inşaata,
+savunma
+sanayiinden elektronik komponent üretimine kadar oldukça
+geniş ve farklı sektörlerde kullanılmaktadır.
+C.2. Güç Aktarım Sistemleri: Kaplin, güç aktarım istemleri
+için elzem bir elemandır. Şirket, mühendislikteki tüm
+uygulamalar için gerekli güç aktarımını çeşitli özelliklerdeki
+kaplinlerle sağlayabilmektedir.
+C.3. Güvenlik Kilit Sistemleri: Tahrikli ve pnömatik tahrikli
+güvenlik kilit sistemlerinde ürün tipine göre 1 tondan 85 tona
+kadar geniş ürün yelpazesi ile Şirket müşterilerine çözümler
+sunabilmektedir.
+C.4. Doğrusal Hareket Sistemleri: Düz bir hat üzerinde sabit
+değişken hız ile hareket eden sistemlerdir. Şirket bu alanda
+montaj masası, transfer hatları ve aksesuar grupları ile
+çözümler sunmaktadır.
+C.5. Yağlama Sistemleri: Şirket'in stoklarında bulundurduğu
+geniş ürün yelpazesinden birisi de temsilcisi olduğu Gracdnun
+otomatik yağlama sistemleridir. Şirket, uygun projelerde
+kullanılmak üzere müşterilerine bu ürünün tedarikini
+sağlamaktadır.
+C.6. Redüktörler: Şirket tarafından her sektörün özelliğine
+uygun ve her tahrik çıkış arabirimi, tasarımı, kurulumu için
+uygun redüktörler müşterilerine sunulmaktadır.
+C.7. Montaj Sistemleri: Şirket tarafmdan müşterilerine
+alüminyum profil sistemlerinden oluşan montaj masası,
+transfer hatları ve aksesuar grupları
+ile çözümler
+sunulmaktadır.
+D. Otomasyon Ürünleri: Şirket tarafından hidrolik mekanik ve
+robotik teknolojiler için ihtiyaç duyulan temel otomasyon
+ürünleri için komponentden kuruluma kadar tek kaynaktan
+himet sunulabilmektedir.
+D.ı. PLC Otomasyon Sistemleri: şirket, wC 61313-3
+standardına sahip, piyasada tanınan marka PLC'lerin tedariği
+ve satış sonrası himnetlerinin yanı sıra, en yaygın protokollere
+(Profinet, Profibus, EtherCat, Ethemet/IP ve Sercoslll) sahip
+herhangi marka bir PLC ile, tüm ürünlerin -haberleşmesini
+sağlamaktadır.
+D.2. Pnömatik Ürünler: Şirket, robotik sistemlerden fabrika
+üretim bantlarına projeden üretime; üretimden parça tedarikine
+nömatik ürünlerin hızlı tedarikini sağlamaktadır.
+. Vidalayıcı ve Sıkıcı Sistemler: Şirket, tedarik ettiği
+*öte rikli vidalama üniteleri ve sıkma aletleri ile geniş bir
+j:' "kull ım alanına hitap etmektedir. Vidalayıcı üniteleri, yaygın
+*rot ollerde haberleşme desteği verirken, genişletilebilir el
+leri seçenekleri
+ile her sektöre uygun çözümler
+s ' abilmektedir.
+A. Servo Motor Sürücü Sistemleri & Bakımı: Şirket,
+teknik bilgisi yüksek personeli ve tecrübeli tedarikçileri ile
+1 ALY TIRI
+EĞER RA
+NK
+M an w,'biGi "l
+-1 72 : 5.6
+004 3521 Tic., ic.No;270189
+V,alcapital.can,
+0015
+mü terileri
+i in u
+servo sürücü ve servo
+HİDR AR H
+EKNOL j
+İnönü Mh.G
+asükçüer
+z KOCAELİ İlyas
+44 4580 Fax: ö
+moto
+s
+umJwriyeV
+Y 462 0385252
+43 84
+===== PAGE 14 =====
+uygulamalarında çözüm üretmekte ve servo motorarın bakımı
+konusunda hizmet vermektedir.
+D.5. Direnç Kaynak Teknolojileri: Yoğun olarak otomotiv
+ve otomotiv yan sanayisinde kullanılan direnç kaynak
+sistemleri, beyaz eşya sektöründe de yaygınlaşmıştır. Şirket bu
+alanda AC ve MFDC (orta frekans) direnç kaynak üniteleri ve
+trafolarının tedariki, devreye alınması ve satış sonrası destek
+hizmetleri sunmaktadır.
+D.6. Hareket Kontrol Uygulamaları: Şirket tarafından, sac
+sürme, sac açıcı, uçar makas sistemlerinin yanı sıra; dilme,
+transfer, guplama, yazıcı, markalama, kaynak işlemlerinde
+yüksek performanslı çözümler sunulmaktadır.
+Hidromekanik Sistemler Bölümü altında Şirket'in faaliyetleri
+aşağıda açıklanan alt kategorilerde sınıflandırılmaktadır:
+A. Hidrolik Otomasyon: Şirket, kurduğu hidrolik sistemlerin
+tamamlayıcısı otomasyonunu da yaparak özel çözümlerle
+müşterilerine tek kaynaktan kesintisiz hizmet sağlamaktadır.
+B. SVP Uygulamaları: Şirket tarafından sunulan SVP (Servo
+değişken pompa tahrik sistemi) uygulamaları ile dinamik
+performans ve kapalı döngü doğruluğun yam sıra basınç, debi,
+pozisyon kontrol ve kuvvet kontrolü yapılabilmektedir.
+C. Valf Kontrol Blokları: Şirket tarafından, genel olarak
+kontrol elemanının yön, hız ve basınç ayarlarının yapıldığı,
+valf gruplarım birleştiren ve malzemesi GGG40 sfero ya da
+alüminyum olan hidrolik kontrol blokları 4.000 kg'a kadar
+dizayn ve imal edilmektedir.
+D. Valf Standları: Şirket'in proje mühendisleri tarafından
+oluşturulan ve tasarım ekibi tarafmdan detaylandırılan,
+içerisinde sistemin taleplerine uygun valf kontrol bloklarını
+barındıran valf standları yapılmaktadır,
+E. Filtrasyon & Sirkülasyon Gruplan: Şirket tarafından
+hidrolik sistemlerde yağm temizliğini, sıcaklığını kontrol
+etmek için sirkülasyon pompaları, online filtreler, filtre ve
+soğutucuların seri bağlanarak kullanıldığı guplar için
+uygulama odaklı çözümler üretilmektedir.
+F. Yük Platformları: Şirket tarafından müşteri beklentileriyle
+özelleştirilmiş yük platformlarının anahtar teslim
+projelendirme ve imalatı yapılmaktadır.
+G. Otomasyon Panoları: Şirket, kurulumunu yaptığı
+hidromekanik ve otomasyon sistemlerinin otomasyon
+panolarının projelendirmesini ve montajını da yapmaktadır.
+H. Hidrolik Silindirler: Şirket 20 yılı aşkın süredir hidrolik
+silindirler ve uygulama alanları konusunda edindiği know-how
+ve saha deneyimini fabrikasındaki imalat ve test hatlarıyla
+rmanlayarak müşteriye özel hidrolik silindir imalatı
+Nyâppaktadır.
+İ. drolik Güç Üniteleri: Şirket, müşterilerinin talep ettiği
+kiste gereksinimleri döğrultusunda proje mühendisleri
+ğara dan detaylandırılan ve 20 litreden 40.000 litreye kadar
+de hacmine sahip hidrolik güç üniteleri üremektedir.
+3/ • est Sistemleri: Şirket, hidrolik valflerin fonksiyon, basınç,
+sızıntı yanında, pozisyon kontrol testleri de gerçekleştirebilen
+sistemler tasarlamakta ve imal etmektedir.
+K. Akü — Azot Standlan: Şirket, pistonlu aküler ile azot
+tü leri a da balo u hidrolik aküleri kollektörlerin ni
+ı C piTAL ATÇR
+DEĞE LER
+eydan Sk BeybL "z P
+TANBU-
+M.ı D: mzslak-S
+: 388 3621 T, .Si»W.270189
+asi
+x.alcapttal.co.
+: 038800435 100015
+elersis
+HİDR
+TEKNOL
+İnönü M
+KON
+hudyet Cd,
+tiktiler
+KOCAELİ .482 038
+4580 Fax: 0266 6 38414
+===== PAGE 15 =====
+B.4a
+ihraççıyı ve faaliyet gösterdiği
+sektörü etkileyen önemli en
+son eğilimler hakkında bilgi
+İhraççının dahil olduğu grup
+ve grup içindeki yeri
+ihtiyaçlarında kullanmak için biriktirmek amacıyla kullamlan
+sistemler imal etmektedir.
+L. Özel Hidrolik Presler: Müşteriler tarafından talep edilen
+uygulama ve sektöre göre detaylandırılmış ve genel olarak iki
+tondan on tona kadar tasarladığı özel hidrolik presler
+konusunda Şirket müşterilerine çözümler sunmaktadır.
+M. Öze) Çözümler: Şirket, sahip olduğu teknik altyapı,
+tecrübe ve uzman kadrosu ile hareket kontrol sistemlerinin
+gerektirdiği her alanda müşteri talebine göre yeni çözüm ve
+ürünler üretebilmektedir.
+Şirketi ve faaliyet gösterdiği sektörü etkileyen önemli en son
+eğilimler;
+• Rusya — Ukrayna savaşının enerji fiyatlarında
+meydana getirdiği artış ile üretim ve navlun
+maliyetlerinde yarattığı belirsizlik ortamı,
+• Kurdaki dalgalanmaların,
+dövize
+duyarlı
+hammaddelerin temininde meydana getirebileceği
+öngörülemezlikler,
+• Covid-19 pandemisi nedeniyle üretim ve ticari
+faaliyetlerde gecikme ve aksaklıklar,
+olarak ifade edilebilir.
+Şirket'in SPKn'nun 26'ncı maddesi çerçevesinde yönetim
+kontrolü, sahip olduğu (A) ve (B) grubu paylar ile Şirket'in oy
+haklarının yarısından fazlasına sahip olan Atıf Tunç ATL'a
+aittir. Atıf Tunç ATL Şirket sermayesinde 3.850.000 TL
+nominal değerli (A) gubu imtiyazlı paya, 9900.000 TL
+nominal değerli (B) grubu imtiyazsız paya sahiptir. Atıf Tunç
+A TL'm Şirket'in sermayesinde ve toplam oy haklarında %55
+oranında payı bulunmaktadır.
+Şirket'in izahname tarihi itibarıyla sermayesinde pay sahibi
+olduğu ve konsolidasyon kapsamında olmayan ortaklıklar
+hakkında bil iler a daki tabloda er almaktadır:
+HarekefKonİrÖl ServÎğ Mükeİİ- Sanayi lâşaât ticaret
+Faaliyet Konusu
+Adresi
+Ticaret Sicil Müdürlüğü /
+No'su
+Serma esi
+EKTM'nin Serma e Pa I
+ı-MTM'nin Serma ePa ı %
+HKTM'ninO Hakkı %
+ı-KTM Olan ilişkisi
+Hidrolik,
+Pnomatik, Mekanik
+Elektrik ve Otomasyon konularında
+servis hizmeti vermek
+TOSB Otomotiv OSB Mahallesi I.
+Cadde No:8B/12 a ırova/Kocae1i
+Getm / 20545
+3.000.000 Th
+300.000 TL
+%10
+HKTM'nin üretmiş olduğu ürünlere
+satış sonrası servis hizmetleri
+vermektedir.
+Modül Moderh E itim' Teknolo'ilerŞ A;_ .
+91iyet Konusu
+ŞAdr i
+'t ret Sicil Müdürlüğü /
+o'su
+Serma esi
+HKTM'nin Serma e Pa I
+HKTM'nin Serma e Pa ı /6
+TAL ATI
+L DEĞ LER
+M
+'fdan Sk eeyUi
+za
+Maslak* yertlSTANBUL
+No:1
+38 004 3521 Ti •.Sic.No:270189
+M lak
+alca*tal-co
+100016
+Organizasyonlara mesleki ve teknik
+eğitim vermekte, üretim, Pazarlama
+ve iş süreçlerinde danışmanlık
+a maktadır.
+Güzelyurt Mahallesi 5746 Sokak E
+A t. No:614 A Yunusemre/Manisa
+Manisa/ 19226
+100.000 TL
+10.000 TL
+HİDR
+TEKNOL J
+İnönü
+nfıuriyet
+No KOCAğ11 V .462 038 5252
+Te. 'I'1 4581) Pax:
+===== PAGE 16 =====
+ı-MTM'ninO Hakkı %
+HKTM ile ilişkisi
+HKTM müşteri ve çalışanları için
+eğitim hizmeti verme amacıyla
+kurulmu tur.
+Mâkâyş Makide Ökjpmpnlarj RpbQtik 'Şiştemlşr Sanaj'İi ve. - Ticaret
+Faaliyet Konusu
+Adresi
+Ticaret Sicil Müdürlüğü /
+No'su
+Serma esi
+MüMtnin Serma e Pa 1
+HKTM'nin Serma ePa I %
+EKTM'DinO Hakkı %
+HKTM ile Olan ilişkisi
+Beyaz eşya, cam ve otomotiv
+sektörlerinde
+derinleşerek,
+otomasyon sistemleri ve robotik
+hatlar kurmak
+Mollafenarj Mah. 4010. Sk No:30
+Gebze / KOCAELİ
+36416
+10.000.000 TL
+6.700.000 TL
+00
+HKTM'nin ürettiği veya ticari mal
+nitelğindeki ürünlerini kurduğu
+sistemlerde kullanabilmesi.
+SFM Mükine Sand fiçâret• Vp•A.
+Faaliyet Konusu
+Adresi
+Ticaret Sicil Müdürlüğü /
+No'su
+Serma esi
+I-KTM'nin Serma e Pa 1
+Serma ePa I %
+1-RTM'ninO Hakkı %
+HKTM ile Olan ilişkisi
+Hidrolik makineler,
+hidrolik
+sistemler, hidrolik güç üniteleri,
+hidrolik silindirler ve akışkan gücü
+işe çalışan ekipmanlar için her türlü
+metalden tank ve kapak imalatı
+yapmak, bu ürünlerin alım satımını,
+ithalat ihracatı ile dahili ticaretini
+a mak
+Karadenizliler Mah. Türkmen Sk.
+İmalathane-B Blok No: 28/3
+Ba iskele / Kocaeli
+Kocaeli / 32874
+5.000.000 TL
+4.000.000 TL
+%80,00
+%80,00
+HKTM'nin tedarik etmekte olduğu
+metalden tank ve kapaklarını temin
+etmek,
+Kocaeli Savunma Sana 'i _vŞTit.aret
+Faali et Konusu
+Adresi
+Ticaret Sicil Müdürlüğü /
+o'su
+'nin Serma e Pa
+'nin Serma %
+'ninO Hakkı %
+MK ile Olan ilişkisi
+Savunma Sana i
+Karabaş Mahallesi Sanayi Fuarı 2.
+Cad. No:4 41040 İzmiffKoçae1i
+Kocaeli / 29024
+6.350.000 TL
+200,000 TL
+%3 15
+%3 15
+Ortaklık ilişkisi dışında ticari bir
+ilişkisi bulunmamaktadır. Ancak
+savunma sanayi için Kocaeli
+Savunma Sanayi ve Ticaret AŞ'nin
+alacağı ihalelerin mekanik ve robotik
+üretiınlerine katkı verilmesi amacıyla
+ortaklık a ılını tr.
+Sermayedeki veya toplam oy
+hakkı içindeki paylan
+doğrudan veya dolayh olarak
+%5 ve fazlası olan IdşiJerin
+isi ri/unvanları
+ile
+Şirket'in çıkarılmış sermayesinin izahname tarihi itibarıyla
+ortakları
+arasındaki
+gösterilmektedir.
+6
+dağılımı
+aşağıdaki tabloda
+No:1
+DEĞ LER .Ş.
+Bey Giz
+ANBUL
+: 5-6
+388004352$ • . ic.No•.270189
+m.ü
+0100015
+rsıc
+TEKNOLOJ
+İnönü Mh. e
+No; 31
+Tel:
+kCltor OS
+OCAEĞ.I Iryasb
+.462 038 5252
+Fax: 02
+.43 84 14
+===== PAGE 17 =====
+Soyadı
+AtEfTUNÇ ATIL
+Nilüfer ATIL
+ilham ÇELEBİ
+TOPLAM
+B.7
+birinin pay sahipliği hakkında
+bilgi
+İhraççınm hakim ortaklarının
+farklı oy haklarına sahip olup
+olmadıkları hakkında bilgi
+Varsa doğrudan veya dolaylı
+olarak ihraççının yönetim
+hakimiyetine sahip olanların
+ya da ihraççıyı kontrol
+edenlerin isimleri/unvanları
+ile bu kontrolün kaynağı
+hakkında bilgi
+Seçilmiş finansal bilgiler ile
+ihraççının
+finansal
+durumunda
+faaliyet
+ve
+sonuçlarında meydana gelen
+önemli değişiklikler
+P-aj
+Ğ•mbu
+B
+B
+B
+Sernİqye tayı
+5.600.000
+8.150.000
+6.250.000
+ı .400.ooo
+3.600.000
+25.000.000
+Sem Payı,
+55,00
+25 00
+20,00
+100 oo
+Şirket sermayesinde ve toplam oy haklarında dolaylı olarak %5
+ve üzerinde pay sahibi olan herhangi bir gerçek veya tüzel kişi
+bulunmamaktadır.
+Şirket'in halka arz öncesinde mevcut çıkarılmış sermayesi
+25.000.000 TL olup, bu sermaye her biri I TL nominal değerde
+7.000.000 adet (A) grubu nama ve 18.000.000 adet (B) grubu
+hamiline olmak üzere toplam 25.000.000 adet paydan
+oluşmaktadır.
+Şirket esas sözleşmesinin 7'nci maddesi uyarınca, (A) grubu
+pay sahipleri yönetim kurulu üyeliğine aday gösterme
+konusunda imtiyaz sahibidir. Şirket'in 6 üyeden oluşan
+yönetim kurulunun 3 üyesi (A) grubu pay sahiplerinin
+çoğunluğu tarafmdan belirlenecek adaylar arasından Genel
+Kurul tarafından seçilir. (A) Grubu pay sahipleri tarafından
+aday gösterilecek üyelerin tamamı bağımsız üyeler dışındaki
+üyelerden oluşur. Diğer Yönetim Kurulu üyeleri ise Genel
+Kurul tarafından genel hükümlere göre belirlenir.
+Ayrıca, Şirket esas sözleşmesinin 10'uncu maddesi uyarınca,
+olağan ve olağanüstü genel kurul toplantılarında (A) gubu her
+bir payın beş oy hakkı, (B) grubu her bir payın ise bir oy hakkı
+vardır.
+Şirket Esas sözleşmesinde (B) grubu paylara tanınmış herhangi
+bir imtiyaz bulunmaınaktadır.
+Şirket'in SPKn'nun 26'ncı maddesi çerçevesinde yönetim
+kontrolü, sahip olduğu (A) ve (B) grubu paylar ile Şirket'in oy
+haklarının yarısından fazlasına sahip olan Atıf Tunç ATL'a
+aittir. Atıf Tunç ATL Şirket sennayesinde 5.600.000 TL
+nominal değerli (A) grubu imtiyazlı paya, 8.150.000 TL
+nominal de- erli
+ubu imti azsız a a sahi tir.
+Şirket'in izahnamede yer alması gereken finansal tablo
+dönemleri
+itibarıyla finansal durum tablosu ve gelir
+tablosundan seçilmiş bilgilere aşağıda yer verilmiştir.
+Dönen Varlıklar
+Nakit ve Nakit Benzerleri:
+Şirket'in izahnamede yer alması gereken finansal tablo
+dönemlerini kapsayan 31.12.2019* 1.03.2022 dönemleri
+arasında nakit ve nakit benzerlerinde meydana gelen artışın en
+önemli unsuru yabancı para cinsinden vadeli ve vadesiz
+mevduatlardaki artış olup, bu artışın başlıca nedeni ise söz
+DEĞE ER
+EN
+TAN8UL
+:2 : 5-6 Maslak -Sal
+• 388 004 3521 Tı Sic.No:270189
+w.alcapıtai.
+03880043 100015
+nusu dönemde döviz kurlarında meydana gelen anış
+ucunda yabancı para cinsinden mevduatların TL
+ka ılığının artış göstermesidir.
+3., İtr
+Ti. ' ri Alacaklar:
+amede yer alması gereken finansal tablo dönemleri
+j arıyla Şirket'in ticari alacakları Şirket'in artan ticari
+t' z' faaliyetleri paralelinde artış göstermiş olup, 31.03.2022 tarihli
+finansal tablolar itibarıyla Şirket'in ticari alacaklarının tamamı
+ilişkili olmayan taraflardan olan ticari alacaklardan
+u maktadır.
+TEKNOLOJİ Ri
+İnönü Mh. eb e
+m ıurjyet Cd.
+No: 31 G
+OCAELj ffyaşbey
+.462 038 5252
+1:44 4$80 Far. 026
+84 14
+===== PAGE 18 =====
+Diğer Alacaklar:
+Şirket'in diğer alacaklarında 2021 yılında meydana gelen
+8.510.386 TL tutarındaki artışın başlıca nedenleri ilişkili
+olmayan taraflardan diğer alacaklarda, ortaklardan alacaklarda
+ve verilen depozito ve teminatlarda meydana gelen artış
+olmuştur. 2021 yılında ilişkili olmayan taraflardan diğer
+alacaklarda meydana gelen 2.839.785 TL tutarındaki artışın
+nedeni Gebze İhtisas Vergi Dairesinden alınması beklenen
+KDV iadesi alacağı tutarıdır. 2021 yılında ortaklardan
+alacaklarda meydana gelen 2.392.565 Th tutarındaki artış ile
+2022 yılının ilk 3 aylık döneminde ortaklardan alacaklarda
+meydana gelen 556.098 TL tutarındaki artışın nedeni
+işletmeden
+aldıkları nakit paralardan
+ortakların
+kaynaklanmaktadır. Verilen depozito ve teminatlarda meydana
+gelen 3.078,804 TL tutarındaki artış mal alımında
+kullanılmasından ileri gelmektedir. Kalan 199.232 TL'lik artışı
+ise personelden alacaklar oluşturmaktadır. 2022 yılının ilk 3
+aylık döneminde diğer alacaklarda meydana gelen artışın
+başlıca sebebi personelden alacaklarda meydan gelen
+1.143.168 TL tutarındaki artış olup, bu artışın başlıca nedeni
+Şirket personeline verilen 1.075.000 TL'lik avanslardan
+oluşmaktadır. bahname tarihi itibariyle 500.000 TL'lik kısmı
+kapanmıştır. Kalan kısmının ise en geç 2022 yılının 3.
+çeyreğinin sonu itibarıyla kapanması planlanmaktadır.
+Stoklar:
+İzahnamede yer alan finansal tablo dönemleri İtibariyle
+stoklarda görülen artışın temel sebebi, Şirket'in hammadde
+maliyetlerinin önemli ölçüde döviz kurlarına bağımlı olması,
+faaliyetlerdeki artışın yarı mamül stoklarına yansıması ve
+önümüzdeki dönümlerde faaliyetlerde artış olabileceği
+hammadde
+beklentisiyle
+stoğu yapılmasından
+kaynaklanmaktadxr.
+Peşin Ödenmiş Giderler:
+İzahnamede yer alan finansal tablo dönemleri itibariyle peşin
+ödenmiş giderlerde görülen artışın temel sebebi, Şirket'in
+satışım yaptığı sistemler için gerek duyulan ürün ve
+malzemelerin tedariği İçin verilen avanslar ile SAP prograrnı
+için yapılan avans ödemelerinden kaynaklanmaktadır.
+Duran Varlıklar
+Finansal Yatırımlar:
+Şirket'in izahnamede yer. alması gereken finansal tablo
+dönemleri itibarıyla 200.000 TL tutarındaki duran varlıklar
+altında sınıflandırılan finansal yatırımları Şirket'in Kocaeli
+Savunma Sanayi ve Ticaret A.Ş. sermayesinde sahip olduğu
+%3,15 oranındaki paylardan oluşmakta olup, söz konusu
+Raylar maliyet bedeli ile finansal tablolarda izlemnektedir.
+zkaynak Yöntemiyle DeğerIenen Yatırımlar:
+ket'in özkaynak yöntemiyle değerlenen yatırımları HKSM,
+T A.Ş., Makers AŞ. ve SFM A.Ş. sermayesinde sahip
+olu an paylardan oluşmaktadır.
+. 'M di Duran Varlıklar:
+İ amede yer alması gereken finansal tablo dönemleri
+arıyla maddi duran varlıklarda görülen artışın temel sebebi,
+3
+maddi duran varlıkların yeniden değerleme farklarıdır. Şirket,
+TSKB Gayrimenkul Değerleme Anonim Şirketi'nin
+04.03.2022 tarih 2022A37 sayılı ve 11.03.2022 tarih
+2MAKA33 sa ılı deve eme ra ru ile maddi duran
+Al c TA
+MEN DEĞ RLER
+Sk Bey p
+• STAMBUL
+-.2 D- 5.6
+la v.D:. 388 004352 Tıc.Sic.No:270189
+w.•rn.a1CMita com.tT
+038 352100015
+HIDR A H K 'KO
+18
+TEKNOL
+İnönü M
+No: ehz KOCAELİ .462038 5252
+4580 Fax: 026, 438414
+OS mhurip C
+===== PAGE 19 =====
+varlıklarını gerçeğe uygun değerler ile tespit ettirmiştir.
+Değerleme raporuna göre Binalar, Tesis Makine ve Cihazlar
+ile Taşıtlar hesap kalemi yeniden değerlemeye tabi tutulmuş,
+Şirket 31.12.2021 tarihi itibarıyla geçerli olmak üzere söz
+konusu değerleme tutarlarını TMS 16 Maddi Duran Varlıklar
+Standardma uygun olarak finansal tablolara yansıtmıştır.
+Maddi duran varlıklar arasında yer alan kullanım hakkı
+varlıkları; Şirket'in uzun süreli araç filo kiralama
+sözleşmelerine istinaden TFRS-16 Kiralamalar Standardı
+hükümleri doğrultusunda finansal tablolara alınmıştır.
+Şirket'in maddi duran varlıkları içinde binalar üzerinde
+Alternatifbank A.Ş. lehine 30.000.000 TL tutarında ipotek
+tesisi mevcut olup, Tesis Makine Cihazlar üzerinde T.C. Ziraat
+Bankası A.Ş. lehine İVME kredisi kapsamında kullanılan kredi
+tutarına karşılık 1.613.050 TL tutarında rehin bulunmaktadır.
+Tesis Makine Cihazlar üzerindeki rehin 3 adet talaş konveyörü
+ve 3 adet CNC Toma Tezgahı üzerinde bulunmaktadır.
+Maddi Olmayan Duran Varlıklar:
+Şirketin maddi olmayan duran varlıklarına baktığımızda
+önemli iki' kalem yer almaktadır. Toplam maddi olmayan
+duran varlık tutarı 2021 yılsonu itibariyle 19.178.264 TL'dir.
+Bu tutarın 6.832.765 TL tutarı 2021 yıl içindeki ilavelerden
+kaynaklanmaktadır. 2021 yılı içinde program ve yazılım
+kaleminden 12.459 TL çıkış olmuştur. Maddi olmayan duran
+varlık kalemlerinin 16.774.931 TL'si aktifleştirilen Geliştirme
+maliyetlerine ilişkindir. HKTM, Türkiye'nin 854.Arge
+Merkezidir. Bu kapsamda yapılan Ar-Ge harcamaları şirketin
+gelişimine ve hasılatına olumlu katkı sağlamaktadır. 2021
+yılında yapılan Geliştirme harcamaları ise 5.119.895 TL'dir.
+Ayrıca 2021 yılında 1.712.870 TL tutarında program ve
+yazılım alımı yapılmıştır. 2022 yılının ilk çeyrek döneminde
+de 1.667.553 TL tutarında aktifleştirilen Gelişürme harcaması
+bulunmakta ve 233.496 TL program ve yazılım harcaması
+yapılmıştır.
+Kısa Vadeli Yükümlülükler
+Kısa Vadeli Borçlanmalar, Uzun Vadeli Borçlanmaların
+Kısa Vadeli Kısımları:
+Şirket'in kısa vadeli borçlanmaları ve uzun vadeli
+borçlanmaların kısa vadeli kısımları toplamı kullanılmış olan
+banka kredilerinin 1 yıla kadar olan vadedeki geri
+ödemelerinden oluşmaktadır. Şirket'in 2019 yılında
+30.292.884 TL olan kısa vadeli borçlanmaları ve uzun vadeli
+borçlanmaların kısa vadeli kısımları toplamı, 2020 yılında
+%23,31 oranında artarak 37.355.354 TL, 2021 yılında ise
+%24,62 oranında artarak 46.550.708 TL olarak
+erçekleşmiştir. 2022 yılının ilk 3 aylık döneminde ise
+37
+et'in kısa vadeli borçlanmaları ve uzun vadeli
+7 . bo lanmaların kısa vadeli kısımları toplamı, 2021 yılı sonuna
+%12,28 oranında artarak 52.268.548 TL olarak
+frket'in 2019 yılında 35.673.142 TL olan ticari borçları 2020
+yılında %9,14 oranında azalarak 32.412.711 TL, 2021 yılında
+İse %55,82 oranında artarak 50.505.444 TL olarak
+gerçekleşmiştir. 2022 yılının ilk 3 aylık döneminde ise
+No:
+UL Ğ LER
+k Beyb i;'
+, STANBUL
+5-6 Maslak.S
+• 383 ocu 3521
+her. No. 03330042 2100015
+irket'in ticari bo ları 2021 ılı sagi
+TEKNOLOJİL ir
+İnönü Affı,
+A
+No: 31 Gebzay
+İlyasbey V.
+.444 530 Far 026264
+2 0385262
+414
+===== PAGE 20 =====
+APİ YA RİM
+artarak 70.920.072 TL olarak gerçekleşmiştir. 31.03.2022
+itibarıyla Şirket'in ticari borçlarının 65.135.504 TL tutarındaki
+kısmı ilişkili olmayan taraflara, 5.784.568 TL tutarındaki kısmı
+ise ilişkili taraflara ticari borçlardan oluşmaktadır. İlişkili
+taraflara ticari borçlar bakiyesi Şirket'in üretıniş olduğu
+ürünlere satış sonrası hizıneti veren ve Şirket'in özkaynak
+yöntemiyle değerIenen yatırımı olan Hareket Kontrol Servis
+Merkezi Sanayi ve İnşaat Taahhüt Ticaret A.Ş.'ye olan
+borçlardan oluşmaktadır.
+Ertelenmiş Gelirler:
+2021 yılı ile 2022 yılının ilk 3 aylık döneminde eıtelenmiş
+gelirlerde görülen artışın temel sebebi, dâvam eden projeler ve
+sistem kurulumları için alınan sipariş avanslarında meydana
+gelen artış oluşturmakta olup, alınan sipariş avanslarının
+tamamı ilişkili olmayan taraflardandır.
+Uzun Vadeli Yükümlülükler
+Uzun Vadeli Borçlanmalar:
+Şirket'in uzun vadeli borçlanmaları kullanılmış olan banka
+kredilerinin 1 yılı aşan vadedeki geri ödemelerinden
+oluşmaktadır. Şirket'in 2019 yılında 11.191.117 TL olan uzun
+vadeli borçlanmaları 2020 yılında oranında artarak
+19.204.110 TL, 2021 yılında ise %53,17 oranında azalarak
+8.993.047 TL olarak gerçekleşmiştir. 2022 yılının ilk 3 aylık
+döneminde ise Şirket'in uzun vadeli borçlanmaları 2021 yılı
+sonuna göre %8,86 oranında artarak 9.789.801 TL olarak
+gerçekleşmiştir.
+Diğer Finansal Yükümlülükler:
+Şirket'in uzun vadeli diğer finansal yükümlülükleri, kullanun
+hakkı varlıklarına (Şirket'in uzun süreli araç filo kiralama
+sözleşmelerine istinaden TFRS-16 Kiralamalar Standardı
+hükümleri doğrultusunda finansal tablolara alınan varlıklar)
+ilişkin yükümlülüklerden oluşmaktadır. Şirket'in diğer
+finansal yükümlülüklerinin uzun vadeli yükümlülükler
+içindeki payı 2019 yılında %15,29, 2020 yılında %4,86, 2021
+yılında %1,21, 2022 yılının ilk 3 aylık döneminde ise %0,73
+olarak gerçekleşmiştir.
+Özkavnaklar
+Şirket'in 2019 yılında 14.424.197 TL olan özkaynakharı;
+Maddi duran varlıkların yeniden değerlemelerinde
+görülen 33.626.609 TL artış,
+Tanımlanmış fayda planları yeniden ölçüm kazançları
+hesabında görülen I .044.100 TL tutarındaki artış,
+Kardan ayrılan kısıtlanmış yedeklerde görülen
+2.677.663 TL artış,
+Geçmiş yıl karlarında görülen 35.089.292 TL artış,
+2022 yılınm ilk 3 aylık döneminde gerçekleşen
+1.759.445 TL tutarındaki net dönem karı,
+tarihinde gerçekleştirilen 4.000.000 TL
+ti rındaki içkaynaklardan sermaye artışına kaynak
+ran 499.767 TL tutarındaki özel fonlar ve
+3.5 0.233 TL tutarındaki geçmiş yıllar karı,
+j 13! 0.2021 tarihinde gerçekleştirilen 13.000.000 TL
+û 5 Iğslos20î..
+tındaki içkaynaklardan sermaye artışına kaynak
+uşturan 13.000.000 TL tutarındaki geçmiş yıllar
+karı,
+ile 86.871.093 TL artarak 31.03.2022 tarihi itibarıyla
+1.295.290TL' euı mı tır.
+I Sk Bey
+• 'İSTANBUL
+N -2 D: 5-6 Maslak*
+k ı.D.•, 388 004 352 İc.Siç.M270189
+vnrwalcapital nm.ır
+iş No-. 0338004 52100015
+20
+HAR
+TEKNOLOJİL
+İnönü Mh.
+No: 31 Geb
+ANİ: f
+mhunye
+AELİ İfyasbey
+. 462 038 5252
+4 580 Fax: 0262 .3 84 14
+===== PAGE 21 =====
+U 5 2022
+A YAT!
+ş.
+DE
+şo-ı •.2 D: 5-6 t,RasıakS „yeç/iSTANBUL
+M la VD.: 388004 3521 c-Sic.No:27018û
+www.aıcapiıai. m. ır
+ersis No: 03880043 100015
+Şirket'in gelir tablosunda yer alan kalemler incelendiğinde;
+Şirket'in hasılatı hidromekanik sistemler, mekanik otomasyon
+sistemler, robotik ürünler, hidrolik ürünler, satış sonrası hizmet
+ve yedek parça hizmeti ile ticari mal satışı faaliyetlerinden elde
+edilen gelirlerden oluşmaktadır.
+Şirket'in 2019 yılında 90.970.270 TL olan toplam hasılatı 2020
+yılında %41,67 oranında artarak 128.877.245 TL, 2021 yılında
+ise %41,04 oranında artarak 181.765.004 TL olarak
+gerçekleşmiştir. 2022 yıkının ilk 3 aylık döneminde ise
+Şirket'in toplam hasılatı 2021 yılının aym dönemine göre
+%18,50 oranında artarak 43.598.560 TL olarak
+gerçekleşmiştir.
+2020 yılında toplam hasılatta meydana gelen anışın büyük
+bölümünü (2020 yılı hasılatında meydana gelen artışın
+%80,52'si) hidromekanik sistemler satışında meydana gelen
+30.524.343 TL tutarındaki artıştan kaynaklanmıştır. 2021
+yılında toplam hasılatta meydana gelen artışın büyük
+bölümünü mekanik otomasyon sistemler satışında meydana
+gelen 17.482.286 TL tutarındaki artış (2021 yılı hasılatında
+meydana gelen artışın %33,06'sı) ile hidrolik ürünler satışında
+meydana gelen 17.503.862 TL tutarındaki artış (2021 yılı
+hasılatında meydana gelen artışın oluştumuştur.
+2022 yılının ilk 3 aylık döneminde toplam satış hasılatında
+2021 yılının aynı dönemine göre meydan gelen 6.805.999 TL
+tutarındaki artışın başlıca unsurları hidromekanik sistemler
+satışları ile ticari mal satışları oluştumuştur.
+Şirket'in 2019 yılında 71.225.815 TL olan satışların maliyeti
+2020 yılında oranında artarak 95.453.163 TL, 2021
+yılında ise %28,05 oranında artarak 122.230.110 TL olarak
+gerçekleşmiştir. 2022 yılının ilk 3 aylık döneminde ise
+satışların maliyeti 2021 yılının aynı dönemine göre %16,90
+oranında artarak 34.583.820 TL olarak gerçekleşmiştir. Bu
+kapsamda Şirket'in 2019 yılında %21,70 olan brüt kar marjı,
+2020 yılında %25,93, 2021 yılında ise olarak
+gerçekleşmiştir. Brüt kar marjı 2021 ve 2022 yıllarınm ilk 3
+aylık dönemlerinde ise sırasıyla %19,60 ve %20,68 olarak
+gerçekleşmiştir.
+bahnamede yer alan fmansal tablo dönemleri itibarıyla
+Şirket'in genel yönetim giderlerinin en önemli unsuru personel
+giderleri olmuştur. Bu kapsamda, Frsonel giderlerinin genel
+yönetim giderleri içindeki payı 2019 yılında %49,73, 2020
+yılında %52,35, 2021 yılında ise %54,65 olarak
+gerçekleşmiştir. Personel giderlerinin genel yönetim giderleri
+içindeki payı 2021 ve 2022 yıllarının ilk 3 aylık dönemlerinde
+ise sırasıyla %53,61 ve %58,42 olarak gerçekleşmiştir.
+ahnamede yer alan finansal tablo dönemleri itibarıyla
+Şıiket'in pazarlama, satış ve dağıtım giderlerinin en önemli
+"iıns%şyu personel giderleri olmuştur. Bu kapsamda, personel
+7
+ZideH&rinin pazarlama, satış ve dağıtım giderleri içindeki payı
+2019fyııında 2020 yılında 2021 yılında ise
+366128 olarak gerçekleşmiştir. Personel giderlerinin
+PğArlama, satış ve dağıtım giderleri içindeki payı 2021 ve
+1622 yıllarının ilk 3 aylık dönemlerinde ise sırasıyla %69,18
+ve %55,56 olarak gerçekleşmiştir,
+bahnamede yer alması gereken finansal tablo dönemleri
+itibarıyla Şirket'in esas faaliyetlerden diğer gelirlerinin başlıca
+unsurları reeskont faiz elirkeri
+FIŞîiJVe de
+LOJtLER ER
+SAN.VE T'
+İnönü Mh,Gebz
+BC h
+No: 31 Gebze'
+ELİ İlyasbey V.
+38 5252
+44 80 Faz: 0262643 4
+===== PAGE 22 =====
+farkı gelirlerinden oluşmaktadır. İzahnamede yer alması
+gereken finansal tablo dönemleri itibarıyla Şirket'in esas
+faaliyetlerden diğer giderlerinin başlıca unsurları reeskont faiz
+giderleri ve ticari kur farkı giderlerinden oluşmaktadır.
+Yukarıda detaylandırılan faaliyetler sonucunda, Şirket' in 2019
+yılında 4.326.016 TL olan net dönem karı 2020 yılında 2019
+yılına kıyasla %92,86 artışla 8.343.145 TL olarak, 2021 yılında
+ise 2020 yılma kıyasla artışla 41.598.027 TL olarak
+gerçekleşmiştir. 2022 yılının ilk 3 aylık döneminde ise net
+dönem karı 2021 yılının aynı dönemine göre %68,61 oranında
+azalarak 1.759.445 TL olarak er ekle mi tir.
+B.8
+B.9
+B.ıo
+B.ıı
+c.2
+c.3
+C.4
+Seçilmiş önemli proforma
+finansal bil iler
+Kar tahmini ve beklentileri
+izahnamede yer alan finansal
+tablolara
+ilişkin denetim
+raporlarındaki olumlu görüş
+dl ındaki hususların i eri - i
+Yoktur.
+Yoktur.
+İzahname'de yer
+alan
+olumlu görüş verilmiştir.
+finansal tabloların tamamına
+İhraççının
+sermayesinin
+yükümlülüklerini
+karşılayamaması
+işletme
+mevcut
+İhraççının işletme sermayesi izahname tarihine müteakip en az
+12 ay içinde ortaya çıkacak yükümlülüklerini karşılamaya
+yeterlidir. Şirket'in izahnamede yer alması gereken finansal
+tablo dönemleri itibariyle net işletme sermayesi aşağıdaki
+tabloda er almaktadır.
+31.032022
+Dönen Varlıklar
+189.915.792
+Kısa Vadeli
+159.061.063
+Yükümlülükler
+Net İşletme
+30.854.729
+Sermayesi
+31,12.2021,
+1551116867
+124.025.241
+31.091.626
+31.12.2020
+93.683.509
+80-914.583
+12.768.926
+31.122019
+78.683.608
+80.736.258
+-2.052.650
+C—SERMAYE PİYASASI ARACI
+İhraç edilecek ve/veya borsada
+işlem görecek sermaye
+piyasası aracının menkul
+kıymet tanımlama numarası
+(ISIN) dahil tür ve gruplarına
+il • kin bil i
+Sermaye piyasası aracının
+ihra edilecüi ara birimi
+İhraç edilmiş ve bedelleri
+tamamen ödenmiş pay sayısı
+varsa bedeli
+ile
+tam
+ödenmemiş pay sayısı
+Her bir a n nominal de eri
+Sermaye piyasası aracının
+sağladığı haklar
+bilgi
+—hak4Qda
+İşbu izahname kapsamında 12.000.000 TL nominal değerli (B)
+grubu Şirket payları halka arz edilecek ve Borsa İstanbul'da
+işlem görecek olup, söz konusu paylara ilişkin İSN kodu işbu
+izahname tarihi itibarıyla belirlenmemiştir.
+Paylar Türk Lirası cinsinden satışa sunulacaktır.
+İhraççı'nın çıkarılmış sermayesi 25.000.000 TL olup, bu
+sermaye her biri k TL nominal değerde 7.000.000 adet (A)
+grubu nama ve 18.000.000 adet (B) grubu hamiline olmak
+üzere toplam 25.000.000 adet paydan oluşmaktadır. Bu
+sermayenin tamamı ödenmiştir.
+Her bir a ın nominal de eri 1,00 TL'dir.
+İhraç edilecek paylar ilgili mevzuat uyarınca pay sahiplerine
+aşağıdaki hakları sağlamaktadır:
+• -Kardan Pay Alma Hakkı (SPKn madde 19, Kar Payı Tebliği
+şeri -No 11-1941, TIK md.507)
+rtakllktan Ayrılma Hakkı (SPKn madde 24, Önemli
+itelikteki İşlemler ve Ayrılma Hakkı Tebliği H-23.3)
+rtaklıktan Çıkarma ve Satma Hakkı (SPKn md 27,
+Prtaklıktan Çıkarma ve Satma Hakları Tebliği 11-27,2)
+A -Tasfiyeden Pay Alma Hakkı (TTK madde 507)
+„ -Bedelsiz Pay Edinme Hakkı (SPKn madde 19, Pay Tebliği
+VII-128.1
+Al c PİT YATÇR
+.ş.
+MEN L DE R
+[dan Sk Bey
+yealSTANBUL
+N 1 K:2 D: Maslak"..
+MD.: 388 004 3521 ic.Sic.No;270189
+wwyş.alcapital, m.t;
+HİDROP H R
+ONTR
+TEKNOLOJİ
+İnöno Mh.Gebz
+sti çiler OS3 Cum 'yet Cd.
+CAELi İlyasbeyV.D* 038 5262
+No: 31 G
+4580 Fax: 0262 14
+===== PAGE 23 =====
+c.5
+C.6
+C.7
+Sermaye piyasası aracının
+devir ve tedavülünü kısıtlayıcı
+hususlar hakkında bil i
+Halka arz edilen sermaye
+piyasası araçlarının borsada
+İşlem gömesi İçin başvuru
+yapılıp yapılmadığı veya
+yapılıp yapılmayacağı hususu
+İle İşlem görülecek pazara
+ili kin bil i
+Kar
+dağıtım
+hakkında bilgi
+politikası
+ihraççıya, faaliyetlerine ve
+içinde bulunduğu sektöre
+ilişkin önemli risk faktörleri
+hakkında bilgi
+74 j
+1
+IT L YAT IM
+EN L DE ERİ
+/ğan Sk ee
+kaza
+. D: 5-6 Maslak
+YENİSTANBUL
+M, ı UD.: 383 sıc.Nc•2701e9
+w•aw aıcppila! om tr
+-Yeni Pay Alma Hakkı (TTK madde 461, kayıtlı sermaye
+sistemdeki ortaklıklar için SPKn madde 18, Kayıtlı Sermaye
+Sistemi Tebliği, 11-18.1, vu-128.1 sayılı Pay Tebliği)
+-Genel Kurula Davet ve Katılma Hakkı (SPKn madde 29,30,
+Vekâleten Oy Kullanması ve Çağrı Yoluyla Vekâlet
+11-30,1, TTK Madde 414, 415, 419, 425, 1527)
+-Genel Kurulda Müzakerelere Katışma Hakkı (TTK md 407,
+409, 417)
+-oy Hakkı (SPKn md.30, TTK md 432, 4349 436)
+-Bilgi Alma ve İnceleme Hakkı (SPKn md 14, Sermaye
+Piyasasında Finansal Raporlamaya İlişkin Esaslar Tebliği II-
+14.1, TTK md 437)
+-iptal Davası Açma Hdd,ı (TTK md 445-451, SPKn md 18/6,
+20/2)
+-Azınlık Hakları (TTK md 411, 412, 420, 439, 531, 559)
+-özel Denetim İsteme Hakkı 438 439
+Halka arz edilecek paylar üzerinde, payların devir ve
+tedavülünü kısıtlayıcı veya pay sahibinin haklarmı
+kullanmasına engel olacak ka it bulunmamaktadır.
+Halka arz edilecek payların BİST Ana Pazar'da işlem görmesi
+için 03/06/2022 tarihinde BİAŞ'a başvuruda bulunulmuştur.
+Şirket'in kar dağıtım esasları, esas sözleşmenin "Karın Tespiti
+ve Dağıtımı” başlıklı 13. maddesinde düzenlenmiştir. Buna
+göre, Şirket'in karı, Türk Ticaret Kanunu, sermaye piyasası
+mevzuatı ve genel kabul gören muhasebe ilkelerine göre tespit
+edilir. Kar dağıtım esasları Şirket paylarının Borsa İstanbul'da
+işlem görmeye başlaması sonrasında yapılacak ilk genel
+kurulda pay sahiplerinin onayına sunulacak kar dağıtım
+politikası çerçevesinde belirlenecektir. Bununla birlikte,
+Şirket'in 01.08.2022 tarihli Yönetim Kurulu toplantısında,
+Şirket paylarının halka arzı sonrasında, 2022, 2023, 2024, 2025
+ve 2026 yıllarına ilişkin net dağıtılabilir dönem karının asgari
+%50'sinin nakden ortaklara dağıtılmasına ilişkin olarak genel
+kurula öneride bulunulacağı hususunda taahhüt verilmesine
+karar verilmi tir.
+D—RISKLER
+ihraççıya ve Faaliyetlerine İlişkin Riskler:
+• Kalifiye personel bulma güçlüğü ve olası kilit personel
+kayıpları Şirket faaliyetlerini olumsuz etkileyebilir.
+Şirket'in üstlendiği projelerdeki mevcut ve gelecekteki
+taahhütlerini yerine getirememesi söz konusu olabilir.
+Şirket'in faaliyetlerinin ağırlıklı olarak proje bazlı olması
+pedeniyle satış hasılatında dalgalanmalar görülebilir.
+irket'in faaliyetlerinin gerektirdiği teknolojik gelişimi ve
+aştırma-geliştirme çalışmalarını yerine getirememesi
+halinde büyüme potansiyeli sınırlı kalabilir.
+Alacakların tahsilatında problemler yaşanması veya
+müşterilerin ödeme güçlüğüne girmesi Şirket'in
+faaliyetlerini ve finansal durumunu olumsuz etkileyebilir.
+• Şirket'in müşteri yapısında yoğunlaşma riski söz konusu
+olabilir, önemli bü üklükte ticaret hac i olan mü teri rin
+HİDROPr HARE E ONT
+TEKNOLOJİ
+İnönü Mh.Gebz
+der
+ur et Cd,
+No:31 el CAEü İlyasbey .D 462 038 5262—"
+84 14
+4580 Fax; 026
+===== PAGE 24 =====
+'f/" B.3 Sermaye piyasası
+ilişkin önemli risk
+.Ş I hakkında bilgi
+Al AP(TAL ATI
+MEN UL DEĞE LER
+Meydan Sk
+D: 5-6 IASTANBUL
+Ma v.D.: 383 004 3521 T
+ww.alcapttal,con tr
+No. 0382004352 0015
+aracına
+faktörleri
+kaybı Şirket'in faaliyetlerini ve finansal durumunu
+olumsuz etkileyebilir,
+Hamınadde, malzeme, ekipman temininde yaşanabilecek
+maliyet artışları ile enerji fiyatlarında meydana gelen
+artışlar Şirket'in faaliyetlerini ve finansal durumunu
+olumsuz etkileyebilir.
+Şirket'in faaliyet gösterdiği projelerde tedarikçi, iş
+ortakları, çözüm ortakları vb. proje taraflarının
+yükümlülüklerini yerine getirmemesi halinde Şirket'in
+faaliyetleri olumsuz etkilenebilir.
+İhraççı, karlılığın sürekliliği konusunda herhangi bir
+garanti verememektedir.
+İhraççı faaliyetleri ile ilgili olarak çeşitli hukuki davalara
+taraf olabilir, davaların Şirket aleyhine sonuçlanması
+halinde Şirketin faaliyetleri olumsuz etkilenebilir,
+tazminat ödeme yükümlülüğü doğabilir.
+Stokların etkin şekilde yönetilememesi Şirket'in
+karlılığını azaltabilir.
+Operasyonel riskler Üraççı'nın faaliyetlerini olumsuz
+etkileyebilir.
+Şirket faaliyetleri sel, deprem, yangın gibi doğal afetlere;
+virus, salgın hastalık, savaş vb. gelişmelere maruz
+kalabilir.
+ihraççının yaptırdığı veya yaptıracağı sigorta poliçelerinin
+yeterli teminat olmaması riski söz konusu olabilir.
+Dış kaynak ihtiyacının ortaya çıkması ve finansman
+maliyetlerinin artması halinde İhraççının finansal durumu
+olumsuz etkilenebilir.
+İhraççının iş hacminin artması ile idari ve mali zorluklar
+yaşanabilir, İhraççı'nın yönetimsel başarısı azalabilir.
+Genel ekonomik daralma veya tahmin edilemeyen
+olumsuz ekonoınik gelişmeler İhraççının finansal durumu
+ile faaliyet sonuçlarını olumsuz yönde etkileyebilir.
+ihraççının kurumsallığa uyum sağlayamama riski söz
+konusu olabilir.
+İhraççının içinde bulunduğu sektöre ilişkin riskler:
+Kalifiye personel eksikliği sektördeki firmaların
+faaliyetlerini olumsuz etkileyebilir.
+Şirket'in faaliyet gösterdiği sektör yüksek teknolojik
+gelişim ve araştırma-geliştirme çalışmaları gerektirmekte
+olup, sektörde bu gelişim ve çalışmaları yerine
+getiremeyen firmaların faaliyetleri sınırlı kalabilir.
+Vergi uygulamalarında veya vergi oranlarında olası
+değişikliklerin sektörel cirolara yansımasınıh sonuçları
+Şirket'i etkileyebilir.
+Türkiye ekonomisi ve global ekonomi ile faaliyet
+gösterilen sektörde daralmalar yaşanabilir.
+Yasal mevzuatta meydana gelebilecek değişiklikler
+kapsamında riskler oluşabilir.
+Sektöre yeni firmaların girmesi ve rekabetin artması
+sektördeki firmaların karlılı-
+ı olumsuz etkile ebilir.
+İhraç edilecek paylara ilişkin riskler:
+• İhraççının payları ilk kez halka açık bir piyasada işlem
+göreceğinden fiyat ve hacim dalgalanması yaşanabilir.
+• Halka Arz Edilen Paylar dışında sermayeyi temsil eden
+iver irket a la ını halka arz. ka s
+2
+zisp. ev-
+TEKNOLO e ir
+aştikciler
+İnönü Mh,G
+462
+KOCAELİ İlyas
+Ne:
+643 8414
+Fex; Q
+===== PAGE 25 =====
+dolaşımdaki pay miktarını artırmamaya dönük taahhütlere
+ilişkin sürenin dolmasının ardından büyük miktarlarda
+satılması veya bu tür satışların gerçekleşebileceği olasılığı,
+Halka Arz Edilen Payların piyasa fiyatı üzerinde önemli
+ve olumsuz etkiye neden olabilir.
+Ihraççı'nın mevcut ortakları halka arz sonrasında Şirket
+sermayesinin önemli bir bölümüne sahip olmaya devam
+edecektir ve bu pay sahiplerinin menfaatleri diğer pay
+sahiplerinin menfaatlerinden farklı olabilir.
+ihraççı'mn kar edememesi veya geçmiş yıl zararlarının
+bulunması halinde pay sahiplerine kar payı
+ödeyemeyebilir, Şirket'in kar dağıtımına ilişkin taahhüdü
+halka açıldıktan 5 yıl sonraki sürede yenilenmeyebilir,
+Şirket'in mevcut ortaklarının kar dağıtım önerisinin
+görüşüleceği genel kurul toplantısında oy çoğunluğunu
+sağlayamaması halinde ise kar dağıtımı genel kurul
+toplantısında onaylanamayabilir.
+Şirket'in halka açıklık oranı sınırlıdır ve payların likiditesi
+ve pay fiyatı üzerinde bunun olumsuz etkisi olabilir.
+Fiyat tespit raporundaki varsayımların gerçekleşmemesi
+Şirket'in pay fiyatım olumsuz etkileyebilir.
+Şirket payları Türk Lirası üzerinden işlem görecek olup,
+Türk Lirası'nın değerindeki dalgalanmalar Şirket
+paylarının değerinde dalgalanmaya sebep olabilir,
+Halka arz edilecek paylar tüm yatırımcılar için uygun bir
+atırım olma abilir.
+E—HALKA ARZ
+Şirket'in, halka arzdan toplam brüt 110.000.000 TL (net
+I Ol .220.687 TL) gelir elde etmesi beklenmektedir.
+Paylarını halka arz eden otlaklardan Atıf Tunç A TL'm halka
+arzdan brüt 12.100.000 TL (net 11.330.477 TL), Nilüfer
+ATIL'ın halka arzdan brüt 5.500.000 TL (net 5.*150.217 TL),
+İlham ÇELEBİ'nin halka arzdan brüt 4.400.000 TL (net
+4.120.174 TL) gelir elde etmesi beklenmektedir.
+Halka arza ilişkin toplam maliyetin 10.178.445 TL, pay başına
+mali etin ise 0,8482 TL olaca ı tahmin edilmektedir.
+Halka
+ilişkin
+arza
+ihraççmm/halka arz edenin
+elde edeceği net gelir ile
+katlanacağı tahmini toplam
+maliyet ve talepte bulunan
+yatırımcılardan talep edilecek
+tahmini maliyetler hakkında
+bilgi
+44
+Al APiTA YATIR
+.ş.
+M ULDEĞ L
+Piaza
+P.•leydâlt Sk Bey
+MasZk-S IYGf/iSTANBUL
+383 3521 ıcSE.No-.270t8
+. tr
+www.al caoilal.t-
+03330043 2$00015
+Tahmini
+Halk2,Arz
+Mali eti
+SPK Kurul
+Ücreti
+BiAş Kota
+Alma Ücreti
+rvKK Üyelik
+Ücreti
+Aracılık ve
+Kon»rsiyum
+Komi onu
+Bağımsız
+aDenetİm
+ilki
+Dah manhk
+Halk
+nı anlısı
+eklaşh ve
+• Pazarhtıa
+fe»bet
+KĞul Ücreti
+bi er
+Toplam
+Mali et
+5
+şirket
+85.000
+21.437,5
+36.750
+6.924.225
+123.900
+59.000
+1.225.000
+250.000
+4.000
+50.000
+8.779.313
+Atıf Tunç
+ATIL
+5.500
+2.358,1
+0
+761.665
+0
+0
+0
+769.523
+Nilüfer
+ATIL
+2.500
+1.071,9
+o
+346.211
+349.783
+Ûlbam
+Toplam (TL)
+ÇELEBİ
+2.000
+857,5
+0
+276.969
+0
+279.827
+95.000
+25.725
+36.750
+8.309.070
+123.900
+1225.wo
+250-000
+4,000
+50.000
+10.178.445
+HİDRO R H*EKET KO
+TEKNOLO
+mhuciyet
+cNer O
+İnönü M Ge
+KOCAELİ İlyas y -û. 462 038
+No: 31 G
+643 84 14
+ı: 44520 Fax:o

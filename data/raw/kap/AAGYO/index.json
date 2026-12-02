@@ -1,0 +1,85 @@
+{
+ "code": "AAGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1577768,
+   "publishDate": "27.03.2026 19:28:57",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Ağaoğlu Avrasya Gayrimenkul Yatırım Ortaklığı A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1577768_1.pdf",
+     "name": "AAGYO - TSSD.pdf",
+     "id": "4028328c9cc9d175019d3017e81c7c21",
+     "bytes": 379997
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1577785,
+   "publishDate": "27.03.2026 19:49:59",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Ağaoğlu Avrasya Gayrimenkul Yatırım Ortaklığı A.Ş.?nin paylarının halka arzına ilişkin Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1577785_1.pdf",
+     "name": "EK-9 Fiyat Tespit Raporu 1.Kısım.pdf",
+     "id": "4028328d9cc9d32b019d2f4b460f673a",
+     "bytes": 4386799
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1577758,
+   "publishDate": "27.03.2026 19:25:07",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Ağaoğlu Avrasya Gayrimenkul Yatırım Ortaklığı A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1577758_1.pdf",
+     "name": "AAGYO - İzahname-1-60.pdf",
+     "id": "4028328c9cc9d175019d300a49917a8f",
+     "bytes": 4157853
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1584185,
+   "publishDate": "06.04.2026 08:51:20",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Ağaoğlu Avrasya Gayrimenkul Yatırım Ortaklığı A.Ş. Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1584185_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c9d4a029c019d61555d085ea1",
+     "bytes": 118594
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1584185_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c9d4a029c019d61555d0d5ea2",
+     "bytes": 165100
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

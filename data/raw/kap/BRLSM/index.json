@@ -1,0 +1,85 @@
+{
+ "code": "BRLSM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 955383,
+   "publishDate": "06.08.2021 16:59:48",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Birleşim Mühendislik Isıtma Soğutma Havalandırma Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_955383_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7afb2946017b1b9c400f5a35",
+     "bytes": 752378
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 955409,
+   "publishDate": "06.08.2021 17:27:46",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Birleşim Mühendislik Isıtma Soğutma Havalandırma Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu (Part-1)",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_955409_1.pdf",
+     "name": "Birleşim Muhendislik - FTR_Part1.pdf",
+     "id": "4028328c7afb2946017b1bcd2c626277",
+     "bytes": 4551524
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 955394,
+   "publishDate": "06.08.2021 17:04:15",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Birleşim Mühendislik Isıtma Soğutma Havalandırma Sanayi ve Ticaret A.Ş. Esas Sözleşme",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_955394_1.pdf",
+     "name": "Ek 1 Esas Sözleşme.pdf",
+     "id": "4028328c7afb2946017b1bbafc396017",
+     "bytes": 3700915
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 958198,
+   "publishDate": "16.08.2021 10:02:08",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Birleşim Mühendislik Isıtma Soğutma Havalandırma Sanayi ve Ticaret  A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_958198_1.pdf",
+     "name": "KAP Halka Arz Sonuçları.pdf",
+     "id": "4028328c7afb2946017b4db89638555a",
+     "bytes": 123563
+    },
+    {
+     "n": 2,
+     "file": "sonuc_958198_2.pdf",
+     "name": "KAP Ortaklıkta İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c7afb2946017b4db89640555b",
+     "bytes": 87957
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,1814 @@
+===== PAGE 1 =====
+@ALVES KABLOS
+ENERJİNİN HAREKET NOKTASI
+Alves Kablo Sanayi ve Ticaret A.Ş.
+Fiyat Tespit Raporu
+6 şubat 2024
+AL VES KABLO
+INFO
+UL DEĞERLER Aş.
+YATIR M
+Saray •
+Tel:
+Mersi: NO.•ı •
+===== PAGE 2 =====
+ALVES KABLOS
+İçindekiler
+o Kısaltmalar
+o Raporun Amacı & Etik İlkeler
+o Yönetici özeti
+o Temel Yatırım Unsurları
+o Riskler
+Şirket Profili
+• Finansal Analiz
+Değerleme Yöntemleri
+o
+o İndirgenmiş Nakit Akışı
+0 Piyasa Çarpanları
+Nihai Değer
+o Sektör
+2
+Info Yatırım Kurumsal Finansman
+Sayfa
+3
+4
+6
+9
+10
+32
+90
+30
+31
+42
+46
+47
+No:
+ERLER A.ş.
+I 27 : 081
+===== PAGE 3 =====
+ALVES KABLOS
+KISALTMALAR
+KM itma
+AŞ.
+A.B.D.
+ABD Doları, USD
+AOSM
+ARGE
+öBDR
+alşT
+CEO
+CRR
+EBITDA
+EBIT
+EVA
+FVFM
+GSYH
+İNA
+Info Yatırım
+Kurul, SPK
+KKO
+ROA
+ROE
+SGK
+SMM
+TL
+YBBO
+Info Yatırım Kurumsal Finansman
+Anonim Şirket
+Awupa Bidiği
+Amerika Birleşik Devletleri
+Amerika Birleşik Devletleri'nin resmi para birimi
+Ağırlıklı ortalama sermaye maliyeti
+Araştırma geliştirme
+özel Bağımsız Denetim Raporu
+Borsa İstanbul
+icra Komitesi Başkanıi
+Sermaye Yeterlilik Oranı (Toplam Yatınm/Satış)
+FAVÖK-Faiz Vergi Amortisman Öncesi Kar
+Esas Faaliyet Karı
+Fina Değeri
+Ekonomik Katma Değer
+Finansal Varlıkları Fiyatlama Modeli
+Gayri Safi Yurtiçi Has ila
+indirgenmiş nakim akımları
+Info Yatırım Menkul Değerler A.Ş.
+Sermaye Piyasası Kurulu
+Kapasite Kullanım Oranı
+Mevcut Değil
+AKtif Karlılık
+Özkaynak Getirisi
+Sosyal Güvenlik Kurumu
+Satılan Malın Maliyeti
+Türk Lirası
+Yıllık Bileşik Büyüme Oranı
+3
+2 75
+===== PAGE 4 =====
+ALVES KABLOS
+RAPOR ÖZETİ
+Raporun Amacı
+info Yatırım Kurumsal Finansman
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Alves Kablo Sanayi ve Ticaret A.Ş. (Şirket) arasında 03.08.2023
+tarihinde imzalanıp 12.12.2023 tarihinde revize edilen halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka arzında
+fiyata esas teşkil edecek değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları
+Hakkında Tebliğ"i gereği Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+İşbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ'i uyarınca Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler
+çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan diğer bağımsız ve objektif
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Karar Bağımsız Denetim A.Ş. (2020-2021-2022-2023109) tarafından hazırlanan
+bağımsız denetim raporuna, kamuya açık olan kaynaklardan elde edilen bilgilere, Bloomberg-Finnet-Rasyonet veri tabanına,
+talebimiz üzerine Şirket tarafından sağlanmış bilgilere ve diğer verilere dayanmaktadır.
+Info Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir
+araştırma yapmamıştır.
+Değerleme çalışmasına esas teşkil etmek üzere İnfo Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli
+ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmıştır.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullan ilan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıklandırmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca Şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır.
+4
+YATIRI!
+Mereks No:
+INFO
+12 75
+78 787
+1 ;csc.No: 271081
+===== PAGE 5 =====
+ALVES KABLOS
+Değerleme Tarihi & Rapor Tarihi
+Değerleme tarihi 9 Ocak 2024 olup rapor tarihi 6 Şubat 2024'tür.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak Türk Lirası kullanılmıştır.
+Değer Esası
+Info Yatınm Kurumsal Finansman
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda,
+istekli bir satıcı ve istekli bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibarıyla el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin sahip
+olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik bulunmaması
+için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Fiyat Tespit Raporunun Hazırlanışı
+işbu fiyat tespit raporu Geniş Yetkili Aracı Kurum yetki belgesine sahip İnfo Yatırım Menkul Değerler A.Ş. tarafından hazırlanmıştır.
+Ayrı bir kurumsal finansman bölümüne sahip olan, halka arza aracılık ve yatırım danışmanlığı faaliyetlerinde bulunma izinlerinin her
+ikisine birlikte sahip olan İnfo Yatırım Menkul Değerler A.Ş. Sermaye Piyasası Kurulu'nun ilgili kararına istinaden gayrimenkul
+dışındaki varlıklara ilişkin değerleme hizmeti verebilmektedir. Sermaye Piyasası Kurulu'nun 06/10/2022 tarih ve 58/1477 sayılı
+kararında açıklandığı üzere Gayrimenkul Dışındaki Varlıkları Değerlemeye Yetkili Kuruluşlar listesinde yer almaktadır. İşbu
+değerleme raporu Türkiye Değerleme Uzmanları Birliği üyelerinin birbirleri ve müşterileri ile olan iş ve diğer ilişkilerinde uyacakları
+meslek kuralları ve etik ilkeleri belirleyen Türkiye Değerleme Uzmanları Birliği Meslek Kuralları'nda belirtilen etik ilkelere uygun olarak
+hazırlanmıştır. Fiyat tespit raporunu hazırlayan Info Yatırım Menkul Değerler A.Ş. değerlemeyi tarafsız, yansız ve profesyonelce
+gerçekleştirebilmek için gerekli niteliklere, kabiliyete ve deneyime sahip personeli istihdam etmektedir. İşbu fiyat tespit raporunu
+hazırlayan ekip 15 yılın üzerinde kurumsal finansman ve danışmanlık tecrübesine ve Sermaye Piyasası Faaliyetleri Düzey 3 ve türev
+lisansına sahibi Info Yatırım Menkul Değerler A.Ş. kurumsal finansman yöneticileri Hüseyin Güler ve Temur Kayhan tarafından
+yönetilmiştir. Ekip liderleri değerlemeyi tarafsız, yansız ve profesyonelce gerçekleştirmek için gerekli niteliklere, kabiliyete ve
+deneyime sahiptir.
+5
+YATIRI
+Saray V,?
+INFO
+RLER A.ş.
+Ceseag
+787
+ı 271081
+===== PAGE 6 =====
+NFO YATIRIM DÇÇER!-ER AS,
+ALVES KABLO FİYAT TESPİT RAPORU
+O
+O
+O
+Kapasite Artışı ve Solar Potansiyeli Öne Çıkmakta
+2016 yılında kuruldu. Şirket, Ankara Ticaret Sicil Müdürlüğü'ne kayıtlı
+olarak 01.11.2016 tarihinde "Alves Bakır Sanayi ve Dış Ticaret A.Ş.”
+unvanı kurulmuş olup Şirket unvanı 16.02.2023 tarihinde tescil;
+16.02.2023 tarih ve 10771 sayılı TTSG ile ilan olunduğu üzere "Alves
+Kablo Sanayi ve Ticaret A.Ş.” olarak değiştirilmiştir. Şirket'in ana
+faaliyet konusu, elektrik sektöründe kullanılan tesisat ve enerji
+kablolarının üretimi ve mamul madde olarak satımıdır. Şirket'in
+faaliyet gösterdiği ana sektör, elektrikli ve elektronik kontrol aletleri,
+elektronik devre elemanları, iletken, yarı iletken ve entegre devre
+elemanları, mikroçipler ve bunların birleştirme elemanlarıdır. Şirket,
+faaliyetlerini Ankara Ili Kahramankazan İlçesindeki mülkiyeti kendisine
+ait, 2020 yılında seri üretime başlayan, 10.000 m2'si kapalı, toplam
+15.000 m2 alana sahip Ankara üretim tesislerinde aylık 1.000 ton bakır,
+500 ton alüminyum, 1.500 ton PVC işleme kapasitesine sahip
+fabrikasında gerçekleştirmektedir.
+GES'Ier için kablo üretimi. 2022 yılından itibaren depolamalı
+santraller, hibrit santraller, öz tüketim yatırımları ve elektrikli araç
+şarj ağı faaliyetleri gibi yenilenebilir enerji teknolojilerinin artan
+seviyede kullanılmasına olanak sağlayacak yeni yatırım alanları
+özellikle GES yatırımlarına olan ilginin artmasını sağlamaktadır. Bu
+nedenle Şirket 2022 yılında Solar güneş enerji sistemlerine (Solar
+GES) uygun olarak fotovoltaik kablo (PV) üretimine başlamıştır.
+Fotovoltaik kablonun işlevi, güneş enerji santralleri tarafından üretilen
+enerjinin kablo aracılığıyla nakledilmesi ve depolanmasıdır. Temiz
+enerji üretimi bağlamında GES'Iere olan talebin yıllar itibari ile artıyor
+olması özellikle solar güneş enerji sistemlerine (Solar GES) uygun
+olarak fotovoltaik kablo (PV) üretebilen Şirket için gelecek dönemlerde
+önemli bir fırsat sunmaktadır. Şirketin 2023 yılında EPDK'nın onaylı
+tedarikçisi olması söz konusu potansiyel için önemli bir adımdır.
+Bayilik sistemine geçiş ve kapasite artışı. Şirket öncesinde
+satışlarını perakende olarak gerçekleştirirken 2023 yılı ile birlikte bayilik
+sistemine geçmiştir. Bayilik sistemine geçisin satışları 2023 yılında
+olumlu etkilediği görülmekle birlikte ilerleyen yıllarda söz konusu etkinin
+kendini daha çok göstermesi beklenmektedir. Ek olarak yeni fabrika
+kurulumu 2023ün ikinci yarısında gerçekleşmiştir. Yeni fabrikanın
+devreye girmesi ile toplam kapasite yıllık 21 milyon ton'dan 35 milyon
+tona yükselmiştir. Kapasitenin artması sonrası Maraş depremi ve
+kentsel dönüşüm nedeniyle ile artması beklenen inşaat ve alt yapı
+yatırımları ve yenilebilir enerji yatırımlarından kaynaklanacak talep
+artışının karşılanması hedeflenmektedir. Şirket'in 2023 yılında Emlak
+Konut GYO'un tedarik standartlarım sağlayan listeye girmesi söz
+konusu potansiyel için önemli bir adımdır.
+Değerleme. Şirket değerlemesi için İNA ve piyasa çarpanları
+yaklaşımları kullanılmış ve 2.334 mn TL halka arz değeri tespit
+edilmiştir. Belirlenen değer 2023/09 gerçekleşen EBITDA ve net kar
+rakamlarına göre 10,7x EV/EBITDA ve 12,4x F/K çarpanlarına işaret
+etmektedir. 2024 ve 2025 yıllarındaki EBITDA için Şirket'in ortakları
+taahhütte bulunmuş olup 2024 EBITDA taahhüdüne göre EV/EBITDA
+çarpanı 5x olarak hesaplanmaktadır. 2024 yılında kapasite artışı,
+Maraş depremi ve kentsel dönüşüm nedeniyle artması beklenen
+talep, 2022 yılından itibaren solar santrallere kablo üretilebiliyor
+olması, ortalama döviz kurlarındaki artış temel yatırım unsurları
+olarak görülmektedir. 2025 yılı EBITDA beklentisine göre halka arz
+değeri EV/EBITDA çarpanı 3,4x olarak hesaplanmıştır.
+Değer
+Piya* Değeri
+Net Borç (Nakit) (30.09.2023)
+Firma Değeri
+Bilanço (mTL)
+Dön. Varlıklar
+Duran Varlıklar
+Aktifler
+Vad. Borç.
+Uzun Vad.Borç.
+Özkaynak
+Finan*l Borç
+Değer Çarpanları
+EV/EBITDA 2023/09
+FIK 2023/09
+PD/DD 2023109
+EV/Saüş 2023/09
+Net BorçlEBlTDA 2023/09
+Piyasa Çarpanları
+BİST Benzer
+Metal Ana Endeks
+Yurtdış Çarpanlar
+Türk Prygnian Kablo
+Piyasa Çarpanları
+BİST Benzer
+Metal Ana Endeks
+Yurtdış Çarpanlar
+Türk Prygnian Kablo
+mTL
+579
+2.912
+30.09.2023
+855,9
+430,5
+ı .286,4
+852,6
+77,6
+356,2
+584,0
+10,7x
+12,4x
+6,0x
+1,3x
+EV/EBlTDA2023/09
+14, IX
+13, IX
+8,8x
+15,9x
+FIK 2023/09
+14,3x
+14,9x
+17,2x
+48,8x
+Deniz
+KARAMERCAN
+Gelir Tablosu (mTL) 2022G
+Net Satışlar
+EBffDA
+EBTTDA Marjı
+Net Kar
+808,6
+94,8
+11,70/0
+44,0
+2023T
+2.555,3
+368,7
+14,40/0
+m.d.
+2024T
+4.949,9
+580,2
+m.d.
+2025T
+7.190,8
+845,7
+11,80/0
+m.d.
+Ort. Yapısı (2023/09)
+%50
+Hikmet
+ALABICAK
+INFO
+===== PAGE 7 =====
+ALVES KABLOS
+Yatırım Tezi
+Grafikl: 2023 yılında %15,2 olması beklenen brüt marjın 2024'te
+öngörülen yüksek gelir büyürnesini desteklemek adına %11,7' ye
+gerilemesi beklenirken sonraki yıllarda kademeli artışla %12,4
+seviyesine yükselmesi beklenrnektedir.
+Info Yatırım Kurumsal Finansman
+EBffDA Marjının 2023 yılında %14,4 olacağı tahmin edilirken 2024
+yılında %11,7'ye gerileyeceği ve sonraki yıllarda kademeli artşla %12,4
+seviyesine yükseleceği öngörülnpktedir.
+16.000
+14.000
+12.000
+10.000
+8.000
+6.000
+4.000
+2.000
+152/0
+12,226
+11870/0
+7,90/0
+2020
+16,00/0 1.800
+12,40/0
+1.600
+12,00/0 1.400
+1.200
+1.000
+800
+6,00/0
+600
+4,00/0
+400
+200
+0,094
+95
+EBffDA & EBffDA
+14,46/0
+369
+2021
+20 22
+2023T 2024T
+Net Satış, mTL
+119/0 12,226
+2025T 2026T
+Brüt Marj
+7,40/0
+12
+2020
+45
+2021
+2024T
+846
+2025T
+12,126
+1.145
+2026T
+12,30/0
+ı .425
+2027T
+16,00/0
+14,00/0
+12,00/0
+8,00/0
+4,00/0
+2,00/0
+0,00/0
+233
+2023T
+2027T
+73
+2026T
+2028T
+89
+2027T
+2022
+2023T
+EBITDA (ml L)
+EB!TDA Marjı
+Kaynak: Şirket & Info Y9trnmTahminieri
+Şirket'in yatınmlannı büyük oranda tamamlaması nedeniyle
+projeksiyonda idame yatırımlan modellenmiştir.
+YATIRIM & SATIŞ PAYI
+250
+200
+150
+100
+Kaynak: Şirket & Info YatmmTahminleri
+Dünya standartlarında üretim serüfikasına sahip olunması ihracat için
+henüz gerçekleşmemiş önemli bir potansiyele işaret etmekte.
+İhracat Payı (%)
+7.191
+4.950
+25
+2020
+2021
+75
+2022
+38
+2024T
+167
+2025T
+160/0
+14.00/0
+6,00/0
+Z 00/0
+o,wo
+3 166
+2020
+Kaynak Şirket
+25 423
+2021
+809
+133
+2022
+2555
+43
+2023
+547
+2024
+830
+2025
+1.104
+2026
+12,40/0
+1.704
+2028T
+ı ı .622
+1.344
+2027
+Yatınm (mTL)
+Kaynak- Şirket & Info Yatırım Tahminlen
+Satış Payı
+Yurtdışı Gelir (m TL)
+Toplam Gelir (mTL)
+Grafik 5: Brüt kar marjının %12-13 bandında stabilize olması
+beklenirken satışların artması ile faaliyet giderlerinin satışa
+oranının azalması beklenmekte...
+Performans Göstergeleri
+Halka arz değeri ve Şirket'in 2023 - 2024 - 2025 EBITDA rakamlarına
+göre EV/EBITDA çarpanları
+15,2
+11,7
+12,2
+11,9
+12,2
+2,3
+18
+16
+14
+12,3
+12
+10
+8
+8
+4
+2
+— Medyan: 13,6x
+14, t
+-13,1
+10,1
+6,0
+7,9
+2020
+4,2
+2021
+Referans EV/EBITDA
+10,7
+V,erşs
+5.0
+3,2
+2023T
+2,4
+2022
+Brüt Kar Marjı (%)
+2024T 2025T 2026T 2027T
+Faaliyet Gideri/SatışIar (%)
+Kaynak: Bk»mberg 8 Finnet
+7
+INFO
+DGĞr-Pl AŞ.
+75
+===== PAGE 8 =====
+@ALVES KABLOS
+Değerleme
+Halka arz iskontosu öncesi 2.917
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+sonrası 2.334 mn TL değere
+ulaşılmış ve pay başı fiyat 19,45
+TL olarak belirlenmiştir.
+İNA'dan hesaplanan değere %50;
+BİST benzerler, BİST Metaı
+endeksi ve yurtdışı benzer şirket
+çarpanlarından gelen değere
+sırasıyla %20, %20 ve %10 ağırlık
+verilmiştir.
+Halka arz fiyatı ile belirlenen
+şirket değeri, 2023/09'da
+gerçekleşen EBITDA ve net kar
+verilerine göre 10, 7x EV/EBITDA
+ve 12,4x F/K çarpanlarına işaret
+etmektedir.
+2024 EBITDA beklentisine göre
+EV/EBITDA 5,ox olarak
+ölçülmektedir„
+Info Yatırım Kurumsal Finansman
+Değerleme Özeti
+%20 halka arz iskontosu. Nihai değerde şirket dinamiklerini daha iyi yansıttığını
+düşündüğümüz INA'ya %50 ağırlık verilirken piyasa davranış modelini değerde
+dikkate almak adına piyasa çarpanlarına %50 ağırlık verilmiştir. Şirket'in ana faaliyeü
+gereği benzer iş modeline sahip Borsa İstanbul'da işlem gören şirketlerin yurtiçi fiyat
+davranışlarını bünyesinde barındırması nedeniyle %20 ağırlık alırken BİST Metal
+Endeks çarpanlarına %20 ve yurtdışı benzerlere %10 ağırlık verilmiştir. Şirket 28
+Aralık 2023 tarihinde sermayesini 30 milyon TL nakdi olarak artırmış olup halka arz
+iskontosu öncesi hesaplanan değere 30 milyon TL eklenerek düzeltilmiş iskonto
+öncesi değer hesaplanmıştır. Geleneksel değerleme metodolojilerine göre pay
+değerini belirlerken elde edilen değere %20 halka arz iskontosu uygulanm Iştır. Şirket
+için halka arz iskonfosu sonrası 2.334 mn TL piyasa değeri ve pay başı 19,45
+TL değer tespit edilmiştir. Bununla birlikte Şirket'in 2024 yılı için önemli bir büyüme
+potansiyeli barındırması ve 2024 & 2025 EBITDA tahminleri için taahhüt verilmiş
+olması çarpanı öne çıkarmaktadır. 2023 yılında tamamlanan yatırımın 2024'te tam
+yıl devrede olacak olması, 2023 yılında yurtiçinde sağlanan büyüme
+dinamiğinin devam edeceği beklentisi, artan kapasite ve kurlarda yaşanan
+normalizasyon sonrası karmığı artan ihracat pazarlarına odaklanılacak olması
+neticesinde 2024 yılında önemli bir büyüme beklentisi bulunmaktadır.
+Değerlenp Özeti
+Metodolojiler
+BİST Benzer Şirketler
+BİST Endeksi
+Yurtdşı Benzerler
+Iskonto Öncesi Değer
+Nakdi Serrrup Atınm
+Düzeltilnüş Değer
+Halka Arz Iskontosu
+Halka Arz Piyasa Değeri
+Değer Çarpanları
+EV/EBTDA
+EV/Net satış
+PD/DD
+Duyarlılık Analizi
+Değer (mTL)
+2.856
+2.860
+2.783
+3.304
+2.887 '
+2.917
+2334
+2023/09
+10,7
+12,4
+Kırlık
+10,00/0
+1000/0
+2023T
+m.d.
+m.d.
+Pay Başı
+Deöer T!
+23,80
+23,84
+23,19
+27,53
+24,06
+19,45
+2024T
+m.d.
+0,5
+m.d.
+Piyasa çarpanları ve İNA yaklaşımı için iyimser ve kötümser senaryolar simüle
+edilmeye çalışılmış, değerin oynaklığı ortaya konulmuştur. Baz senaryoda İNA
+değerinin yaklaşık %25'i projeksiyon dönemindeki beklentilerden kaynaklanırken, İNA
+modeli en iyimser ve iyi kötümser senaryolarda 2.369-3.774 mn TL bandında hareket
+etmektedir. Tüm değer senaryoları ise 2.114 mn TL ve 4.028 mn TL bandında hareket
+etmektedir.
+Halka Arz Değeri Duyarlılık Analizi, m TL
+Firma Değeri Kınlımı
+Projeksiyon
+Mnemi
+25,20/0
+Devam Eden
+Değer
+74,80/0
+İNA - Uç Değer
+İNA -AOSM
+İNA - EBITDA
+Yurtdış I
+BİST Benzer
+BİST Metaı
+2.369
+2.1695
+2.114
+2.5801
+2.230
+2.169
+3.774
+3.822
+3.599
+3.599
+YATIRIM
+3.490
+3.398
+3.400
+1 .400
+8
+2.400
+4.400
+5.400
+===== PAGE 9 =====
+@ALVES KABLOS
+Temel Yatırım
+Unsurları
+Kablo sektörü birden fazla sektör
+için mal üretmekte ve bu durum
+sürdürülebilir gelire işaret etmekte
+Maraş depremi ve kentsel dönüşüm
+projeleri ile olası inşa yatırımlarının
+sektörü olumlu etkilemesi
+beklenmekte
+Anlaşılabilir sade bilanço ve faaliyet
+yapısı
+Kar marjları son üç yıl içerisinde
+düzenli olarak iyileşmekte
+GES yatırımları Şirket için önemli bir
+potansiyel
+Info Yatınm Kurumsal Finansman
+Değerleme görüşü. Gelişen telekom ve intemet endüstrisi, akıllı şebeke ağının
+benimsenmesi, büyüyen altyapı yatırımları ve birden fazla sektöre ürün veren sektör
+yapısı, deprem ve kentsel dönüşüm nedeniyle artması beklenen kablo talebi, küresel
+ölçekte enflasyon üzerinde toplam gelir büyümesi sektörü ön plana çıkarırken GES'lere
+özel kablo üretebilme yeteneği, görece düşük ilişkili taraf işlem hacmi ve sade bilanço
+yapısı, enflasyon üzerinde satış büyümesi, 2024 ve 2025 EBITDA büyümesi için
+ortakların yatırımcılara taahhütte bulunması, artan karlılık, uçtan uca üretim ve 2023
+yılının ikinci yarısında devreye girmiş 2. tesisin 2024 yılında tam yıl etkisi Şirket'i yatırım
+için ön plana çıkarmaktadır.
+Farklı sektörlere hitap eden sürdürülebilir gelir yapısı. Kablo sektörü, elektrik
+iletimi, iletişim, enerji dağıtımı ve endüstriyel uygulamalar gibi birçok farklı alanı
+kapsayan geniş bir sektördür. Kablo sektörü, farklı uygulamalar için çeşitli türde
+kabloların üretildiği birçok alt sektöre aynımıştır. Bu alt sektörler arasında enerji iletimi
+için yüksek gerilim kabloları, haberleşme için fiber optik kablolar, endüstriyel
+otomasyon için kablolar ve veri iletimi için kablolar gibi farklı türler bulunur. Özetle kablo
+sektörün birden çok sektöre hitap ediyor olması gelirlerin sürdürülebilirliği anlamında
+oldukça olumludur. Bir sektörde daralma meydana gelmesi durumunda diğer bir
+sektörde satışlara ağırlık verilerek açık kapatılabilmektedir. Dolayısıyla sistemik
+olmayan risklere karşı sektörün dirençli olduğu söylenebilir.
+Deprem ve kentsel dönüşüm nedeniyle talebin artması beklenmekte. 06.02.2023
+tarihinde ülkenin yaşamış olduğu deprem birden fazla ilde önemli oranda yıkıma
+sebebiyet vermiştir. Binalar yıkıldığı gibi alt yapı önemli oranda hasar görmüştür.
+Binaların ve alt yapının yeniden inşasının sektörde önemli oranda talep artısı
+sağlaması beklenmektedir. Özellikle elektrik, telekomünikasyon ve veri iletimi için
+geniş kapsamlı kablo ve tel gerekeceği öngörülmektedir. Ek olarak devreye alınan
+düşük faiz destekli birçok kentsel dönüşüm projesi de sektörü desteklemektedir.
+Düşük ilişkili taraf işlem hacmi sade bilanço yapısı. Düşük ilişkili taraf işlem hacmi
+ve bağlı ortaklıklardaki sahiplik oranının %100 olması sade ve anlaşılır bir bilanço
+yapısına işaret ederken Şirket'in Net Borç/EBlTDA rasyosu 2023/09 itibari ile 2, IX ile
+kritik seviye olan 4,0x'in altındadır. Bu durum olası yatırım fırsatları için Şirket'in hali
+hazırda borçlanma kapasitesi olduğu anlamına gelmektedir. Özellikle halka arz sonrası
+Şirket'in elde edeceği gelir borçlanma oranını azaltacağından Şirket olası yatırım ve
+satış fırsatları için ekstra borçlanma kabiliyetine kavuşacaktır.
+Enflasyon üzerinde satış büyümesi. Şirket'in gelirleri 2020 yılında 165,9 mn TL
+seviyesinden 2023/09 4Ç itibari ile 1.971 ,7 mn TL seviyesine yükselmiştir. Söz konusu
+gelir büyümesi yıllık %146 büyümeye işaret etmektedir. Söz konusu oran ifade edilen
+dönemdeki ortalama enflasyonun üzerindedir. Bu durum Şirket gelirlerinde reel
+büyümeye işaret etmektedir.
+Artan verimlilik. Şirket'in EBlTDA'sı 2020 yılında 12,2 mn TL seviyesinden 2023/09
+4Ç itibari ile 269,6 mn TL seviyesine yükselmiştir. Söz konusu EBITDA büyümesi
+%208,1 yıllık büyümeye işaret etmektedir. İlgili oran ifade edilen dönemdeki ortalama
+enflasyonun üzerindedir. EBITDA marjı ise 2020 yılında %7,4 seviyesinde iken 2021
+yılında %10,5, 2022 yılında %11,7 ve 2023/09 döneminde ise %13,8 seviyesine
+yükselmiştir. Şirket'in üretime yeni başladığı 2020 yılından sonra her yıl verimliliğini
+artırdığını görmekteyiz.
+GES yatırımlarından kaynaklı kablo talepleri önemli bir potansiyel. Şirket 2022
+yılında solar güneş enerji sistemlerine (Solar GES) uygun olarak fotovoltaik kablo (PV)
+üretimine başlamıştır. Fotovoltaik kablonun işlevi, güneş enerji santralleri tarafından
+üretilen enerjinin kablo aracılığıyla nakledilmesi ve depolanmasıdır. Temiz enerji
+üretimi bağlamında GES'Iere olan talebin yıllar itibari ile artıyor olması özellikle güneş
+enerji sistemlerine (Solar GES) uygun olarak fotovoltaik kablo (PV) üretebilen Şirket
+için gelecek dönemlerde önemli bir fırsat sunmaktadır.
+9
+'INFO
+ı'. /IOBI
+===== PAGE 10 =====
+@ALVES KABLOS
+Temel Yatırım
+Unsurları
+Sektör büyümesi enflasyonun üzerinde
+bir büyümeye işaret etmekte
+Standartla uygun üretim ihracat için
+önemli bir potansiyel
+Kapasite artışı ile üretim kapasitesinin
+21.869 ton'dan 35.000 tona yükseltilmesi
+hedeflenmekte
+Info Yatınm Kurumsal Finansman
+Sektörde enflasyon üzeri büyüme. Küresel tel ve kablo endüstrisinde talep, öncelikle
+gelişen tüketici elektroniği pazarındaki talebin yanı sıra alt yapı ve geliştirme
+faaliyetlerinde meydana gelen itici güçten kaynaklanmaktadır. Ayrıca, otomotiv ve diğer
+imalat sektörlerinde artan yatırımların yanı sıra BT ve telekomünikasyon
+uygulamalarındaki hızlı artış da ürün talebini yükseltmektedir. Ekonomilerdeki mevcut
+elektrik altyapısının iyileştirilmesi ve değiştirilmesine yönelik eğilim de olumlu bir iş
+senaryosu oluşturmuştur. Tel ve kablo endüstrisi, hükümetlerin yenilenebilir enerji
+üretimi hedeflerine ulaşmaya yönelik çabalarının yanı sıra bina altyapılarının hızlı
+internet hizmetlerine bağlamaya yönelik iddialı planları nedeniyle hızlı bir şekilde
+büyümeye devam etmektedir. İfade edilen etkenler tel ve kablo endüstrisinin birden
+fazla ve büyüme potansiyeli yüksek olan sektörlere hitap ettiği anlamına gelmektedir.
+Söz konusu etkenlerin etkisi ile küresel çapta sektör büyüklüğü 2019 yılında 195,9
+milyar USD'den 2022 yılında 216,1 milyar TL seviyesine yükselmiş; 2023 yılında ise
+240,3 milyar USD seviyesine ulaşması beklenmektedir. İfade edilen tutarlar USD bazlı
+yıllık %5,2 YBBO'ya işaret etmektedir. Bu oran söz konusu dönemde sektörde
+büyümenin gerçekleşen enflasyon oranlarının üzerinde olduğunu gösterirken aynı
+zamanda önemli oranda reel büyüme olduğuna işaret etmektedir.
+PVC'nin bünyede üretilmesi önemli bir katma değer. Alves Kablo'nun üretim
+süreçlerinde kullanılan PVC granül, Şirket'in bağlı ortaklığı Alves Plastik tarafından
+üretilmekte olup Alves Plastik 2.100 ton PVC granül işleme kapasitesine (Kaynak:
+Ankara Sanayi Odasından alınan 16.01.2023 tarihli 2023/12 sayılı kapasite raporu)
+sahiptir. PVC'nin bünyede üretilebiliyor olması olası PVC tedarik risklerine karşı Şirket'i
+bağışık kılmaktadır. Bu durum özellikle bünyede PVC üretemeyen kablo şirketlerine
+göre Şirket için önemli oranda bir katma değeri bünyede tuttuğu anlamına gelmektedir.
+İhracat potansiyeli. Şirket'in üretim portföyünde müşteri talepleri doğrultusunda,
+dünya kablo standartlarına (TSE, IEC, HAR, BASEC, VOE) uygun 300/500 V bina içi
+bakır tesisat kabloları, 750/100 V bina dışı enerji bakır ve alüminyum alçak gerilim
+kabloları, 1000/3000 V enerji nakil, trafo tesisi ve ana iletim hattı bakır ve alüminyum
+iletkenli enerji kabloları, enerji iletim hattında kullanılan 3000 V alüminyum iletkenleri,
+temel topraklama, paratoner ve araç şarj istasyonlarında kullanılan bakır som ve örgülü
+iletkenleri, solar enerji sistemlerinde kullanılan 1000 V DC solar enerji kabloları,
+yenilenebilir enerji hatlarının trafo merkezlerine enerji iletimini sağlayan 1000/3000 V
+alüminyum iletkenli ve yenilenebilir enerji kabloları olmak üzere 15.000 farklı türde kablo
+üretimi gerçekleştirilebilmektedir. Dünya standartlarına uygun üretim olası ihracat
+fırsatlarını gerçekleştirebilme anlamında Şirket için önemli bir avantajdır.
+Kapasite artışı. Şirket yaptığı yatırımlar ile kapasitesini %50'nin üzerinde artırmayı
+hedeflemektedir. Ankara, Kahramankazan ilçesindeki fabrikasında ek kapasite
+yatırımları sonucunda 2023 yılında 21.869 ton olan üretim kapasitesinin 2024 yılında
+%50'den fazla artarak 35.000 tona yükseltilmesi hedeflenmektedir. Artan kapasite ile
+Maraş depremi, kentsel dönüşüm, GES yatırımları ve ihracat potansiyeli ile artması
+öngörülen talebe karşılık verilebilmesi hedeflenmektedir. 2. fabrikanın 2023 yılının ikinci
+yarısında devreye girmesi 2024 yılı için önemli bir potansiyel anlamına gelmektedir.
+Bayilik sistemine geçiş ve müşteri sipariş yazılım yatırımı. Öncesinde Şirket
+satışlarını perakende olarak gerçekleştirirken 2023 yılında bayilik sistemine geçilmiştir.
+2023 yılında satışlarda görülen artışta bayilik sistemine geçiş ve verimliliği artıran
+müşteri sipariş yazılım yatırımı etkili olmuştur. 2020 yılında üretime başlayan ve
+2022'de GES pazarına giren ve 2023 yılında 2. tesisini de açan Şirket her geçen yıl
+sektörde tecrübe kazanarak satış yeteneğini artırmıştır.
+10
+===== PAGE 11 =====
+ALVES KABLOS
+Info Yatırım Kurumsal Finansman
+Riskler
+2025 EBITDA büyüme beklentisi. Şirket'in 2025 yılında EBITDA beklentisi bir önceki
+yıla göre %51 olarak modellenirken ilgili yılda düşmesi beklenen genel enflasyon
+dikkate alındığında önemli bir büyüme olarak dikkat çekmektedir. Şirket ilgili dönemde
+ihracat ve yurtiçinde solar tarafinda büyüme ile önemli bir büyüme hikayesi beklerken
+ilgili büyümenin gerçekleşmemesi halinde özellikle İNA yaklaşımından gelen değer
+İşletme sermayesi ihtiyacı temel risk
+risk altında olacaktır. Bu minvalde Şirket ortakları 2024 yılına ek olarak 2025 yılı
+EBITDA beklentisi için de taahhütte bulunmuşlardır.
+Kur ve tedarik riski. Hammaddenin ithal edilmesi nedeniyle döviz cinsi olması olası
+kur artışlarında fiyatları yukarı çektiğinden tüketim ve karlılık olumsuz etkilenebilir.
+Şirket'in kullandığı ana hammaddelerin temininde tedarikçilerinin ithalata bağımlı
+olduğu dikkate alındığında, hammadde ve ara ürünlerin temininde yaşanabilecek
+aksaklıklar velveya maliyet artışları gibi durumlar Şirket'in faaliyetlerini ve finansal
+2025 yılında EBITDA
+performansını olumsuz etkileyebilir.
+büyümesinin gerçekleşmemesi İNA
+değeri tehdit edebilir
+Yüksek işletme sermayesi ihtiyacı. Şirket'in faaliyetleri önemli büyüklükte işletme
+sermayesi gerektirmektedir. Şirket, işletme sermayesi ihtiyacını karşılayacak
+finansmanı temin edemeyebilir. Şirket'in yatırımlarını yapabilmesi, satın alımlarını
+gerçekleştirebilmesi için finansman bulması gerekebilir. Şirket'in büyüyebilmesi
+işletme sermayesi yatırımına ihtiyaç duyduğu için finansmanda yaşanabilecek
+zorluklar büyümeyi etkileyebilir.
+Düşük ihracat oranı. Şirket'in faaliyetlerinin yoğun olarak yurt içi satışlardan
+kaynaklanıyor olması satışları yurt içi talebe duyarlı hale getirmektedir. Bu nedenle,
+yurt içi pazarda oluşabilecek genel ekonomik bozulmalar, ürün taleplerindeki düşüş,
+siyasi ve toplumsal değişiklikler ile kamu ve özel sektör kaynaklı olumsuz etkiler, söz
+konusu satışların hacmini düşürebilecek veya tahsilatları olumsuz etkileyebilecektir.
+Şirket ihracat payını artırabilmek için belgelendirme yatınmları yapmış ve kapasitesini
+2023'te artırmıştır.
+Müşteri ve tedarik yoğunlaşma riski. Şirket'in satış gerçekleştirdiği ilk 3 müşterisinin
+toplam hasılat tutarı içerisindeki payı 2020, 2021, 2022 yılları ve 01.01.2023-
+30.09.2023 ara dönemi için sırasıyla %18,5, %32,9, %34,6 ve %54,4 olup yoğunlaşma
+riski söz konusudur. Bununla birlikte Şirket'in alım gerçekleştirdiği ilk 3 tedarikçisinin
+toplam alış tutarı içerisindeki payı 2020, 2021 , 2022 yılları ve 01 .oı .2023-30.09.2023
+ara dönemi için sırasıyla %49,2, %45,0, %38,0 ve %49,6 olup yoğunlaşma riski söz
+r r; *1081
+konusudur.
+11
+INFO
+75
+===== PAGE 12 =====
+Grup'un işk şirketi oran
+Alveş gcktrİk, Alveş
+Me dya Turizm Seyahat
+Reklam Organizasyon
+Bilgisayar Yazılım
+Yayıncılık Matbaa A -Ş.
+Ortak lar
+Kararrercan
+Hlm•et Alabcak
+Toplam
+ALVES KABLOS
+Şirket Profili
+Grup 2014 yılında sektörde
+faaliyetlere başlarken Alves
+Kablo ticaret şirketi olarak 2016
+yılında kurulmuş ve 2020'de
+üretime başlamıştır.
+2019 yılında Alves Kablo,
+Türkiye Odalar ve Borsalar
+Birliği tarafından düzenlenen
+2018 yılı verilerine göre
+Türkiye'nin En Hızlı Büyüyen
+Şirketleri adlı yarışmada 100
+firma arasından 6. firma olma
+'v; 1 ' 7710111
+başarısı göstermiştir*
+Info Yatırım Kurumsal Finansman
+2014'te faaliyetlere başlandı. Grup'un ilk şirketi olan halihazırda Şirket'in bağlı
+ortaklığı Alves Elektrik; Alves Medya Turizm Seyahat Reklam Organizasyon Bilgisayar
+Yazılım Yayıncılık Matbaacılık A.Ş. unvanıyla 2014 yılında kurulmuştur. Alves Elektrik,
+kablo ticareti faaliyetinde bulunmak üzere kurulmuştur. Grup'un ilk şirketi, Şirket'in
+faaliyetlerinin başlangıcı bakımından önemlidir. Şirket, Alves Bakır Sanayi ve Dış
+Ticaret A.Ş. unvanıyla 01.11.2016 tarihinde kurulmuştur. Şirket faaliyetlerine
+Yenimahalle/Ankara'da kiralık olan 400 m2 kapalı alanda, tesisat kabloları ticareti
+faaliyeti ile başlamıştır. 2018 yılında Şirket unvanı Alves Enerji Kablo Üretim Sanayi
+ve Dış Ticaret A.Ş. olarak ve 2023 yılında Alves Kablo Sanayi ve Ticaret A.Ş. olarak
+değiştirilmiştir. Aynı zamanda ticaretini yaptığı kabloların müşteri talebine uygun olarak
+ebatlanması faaliyetini yerine getirmiş, Alves Elektrik'e depolama hizmeti vermiştir.
+şirket faaliyetleri, 21.03.2018 tarihine kadar esas olarak tesisat kabloları ticareti
+faaliyetinden oluşmakta iken 2020 yılında üretim faaliyetlerine başlanmıştır. Ayrıca
+Şirket'in mevcut ortakları hali hazırda Şirket'in bağlı ortaklığı konumundaki grubun ilk
+şirketi olarak 2014 yılında kurulmuş olan Alves Elektrik bünyesinde yine 2014 yılında
+Ankara Ostim'deki satış mağazasını kurarak ticari faaliyetlerine başlamıştır. Şirket'in
+ana ürün ve faaliyetleri; tesisat kabloları, alçak gerilim kabloları, yenilenebilir enerji
+kabloları ve alüminyum ile bakır iletkenler olmak üzere 4 ana kategori altında
+sınıflandırılmaktadır. Şirket bünyesinde Tesisat Kabloları, PVC ve XLPE İzoleli Alçak
+Gerilim Kabloları, Zırhlı Kablolar, Halojen Free Kablolar (Alev İletmeyen Kablolar),
+Özel Kabloların ilk seri kablo üretimine başlanmış ve kalite kontrol bölümü kurulmuştur.
+Ankara ili Kahramankazan ilçesinde mülkiyeti kendisine ait olan ve içerisinde yönetim
+ofislerinin de yer aldığı 7.751 m2'si kapalı toplamda 10.351 rn2 alana sahip ve yıllık
+10.400 ton bakır, 6.200 ton alüminyum ve 2.100 ton PVC granül işleme kapasitesine
+(Kaynak: Ankara Sanayi Odasından alınan 16.01.2023 tarihli 2023/12 sayılı kapasite
+raporu) sahip üretim tesisleri ile 2020 yılından günümüze tesisat ve enerji kabloları
+üretimini gerçekleştirmektedir.
+Ortaklık Yapısı. İşbu Fiyat Tespit Raporu tarihi itibarıyla Şirket sermayesi
+120.000.000 TL olup bu tutarın %50'si Deniz Karamercan'a, %50'si Hikmet Alabıcak'a
+aittir. Sermaye, A ve B grubu paylara ayrılmış olup toplam sermayenin 24.000.000
+TL'lik kısmı A grubu paylardan oluşmaktadır. A grubu payların 12.000.000 TL'lik kısmı
+Deniz Karamercan'a, 12.000.000 TL'lik kısmı Hikmet Alabıcak'a aittir.
+Alı.'eş; Kablo,
+Alveş Bakr
+Sanayi ve Dış
+Ticaret A.Ş.
+unvanıyla
+kuruldu.
+Alves Elektrik, global
+kablo üretici
+firmalarından biri Olan
+Nexans Türkiye
+Endüstri ve Ticaret
+A.Ş.'nİn tüm ürünlerinin
+Türkiye yctkjtj
+satıcılığını aldı.
+Şirket unvanı
+Alves Enerji
+Kablo Üretim
+Sanayi vc Dış
+Ticaret AŞ.
+olarak degiştirdi_
+Şirket. merkezinl daha
+büyük bir alana sahip
+olup aynı zamanda
+satış hacmini artırmak
+alnacıile depo olarak
+kullanacağı atana,
+Kahramankazan•a
+taşıdı.
+Üretim süreci için
+ihtiyacı olan makinc
+parkuru salın ahndt.
+TOBB tarafından
+düzenlenen 2018 yılı
+verilerine göre
+Türkiye'nin En Hızlı
+Büyüyen Şirketleri adlı
+yarışmada 100 firma
+arasından G. Kırma olma
+Makine ekipman ahmı
+Ve bina modernizasyon
+yatırımı için T.C. Sanayi
+ve Teknoloji
+Bakanlığı'ndan 136675
+numaralı yatırım teşvik
+belgesi alındı.
+2.772 m2'lik arsa,ek fabrika
+binası yatırımı için satın alında
+ve 21.2 mn TL tutarında fabrika
+binası modernizasyonu ve
+makinelerinin altmı
+gerçekleştirilerek kapasite 13,4
+bin kg/yffa çıkarıldı.
+Ek fabrika binası için yatırım
+tutarı 91 mn TL Olan yeni
+yatırım teşvik belgesi alınmıştır.
+Solar uygun olarak
+fotovoltaik kablo (PV)
+(iletimine başlandı.
+Alves Elektrik'in paylarının
+%100'ü satın atındı.
+2023
+2022
+Ankara
+KahramankazaNd3ki
+mevcut üretimin devam
+etliyi fabrika binası satın
+ahnmış ve Şirket merkezi
+bu adrese taşınmıştır.
+4.990 İN 6 mm' ve altı
+bakır İletkenli kablo, 5.136
+TN 10 mmz üstü bakır
+İletkenli kablo 3.278TN 10
+mm' alüminyum iletkenli
+kablo ilc toplam 13.404TN
+yıllık üretim kapasiteli
+üretim tesisi için
+çalışmalara hız verildi.
+Oran
+Şirket bünyesinde ilk
+seri üretim
+ge rçeklcş tirildi ve
+akabinde ilk ihracat
+Kosova'ya
+(XS yatırımı için
+y3tırım teşvik belgesi
+alınmış ve 1.000.050
+Kwlh kapasiteye sahip
+3.9 mn TL'lik makine
+ekipmanı alındı.
+Şirket'in unvanı "Alves
+Kablo San. ve Dış Tic.
+AŞ.” olarak değiştirildi.
+Alves Plastik San. ve
+Diş Tic. Aş Kuruldu.
+Üretim tesisine bakır
+inceltme makinesi
+alınınış Olup bu
+yatugn 0/20 oranında
+hammadde maliyet
+avantajı sağlayacaktır.
+Şirket'in bağb ortaklığı
+Alves Plastik
+devralındı.
+Şirket unvanı Alves
+Kablo Sanayi ve Ticaret
+AŞ. olarak değişti' ildi.
+Kapasite artırımı
+amacyla büküm ve
+paketleme makineleri
+satın a
+Solar uygun
+olarak üretilen
+fotovoltaik kablo ürünü
+için Solar Belgesi alındı.
+Alves Elektrik kurucu
+ortağı Öznur
+Karamcrcan paylarını
+Deniz Karamercanve
+Hikmet Alabıcak'a eşit
+olarak devretti.
+Şirket'in unvanı
+"Alves Kablo Medya
+Otomotiv San. ve Dış
+Tic. AŞ." olarak
+değiştirildi
+Ortaklık Yapmı
+Pay Grubu
+Sermaye Tutarı, TL
+12.000.000
+48.000.000
+12.000.000
+48.000.000
+120.000.000
+50,00/0
+50,00/0
+100%
+12
+Alves Kablo Sanayi ve Ticaret A.Ş.
+Ortaklık Ya ısı
+Deniz Karaınercan
+Hikmet Alabıcak
+% 50
+Alves Elektrik Malzemeleri Satış ve
+Pazarlama A.Ş.
+Ortaklık Yapısı
+Alves Kablo San. ve Tic. A.ş. %100
+Alves Plastik Sanayi ve Dış Ticaret AŞ.
+Ortaklık Yapısı
+Kablo San. ve Tic. A.ş. %100
+* httos://turkivel 00.tQğğ.QQ, (r4şzşnşn!ar-2019.html
+===== PAGE 13 =====
+ALVES KABLOS
+Şirket Profili
+30.09.2023 itibarıyla 115 çalışan
+2020 yılında seri üretime
+başlayan Alves Kablo, 7.751
+m2'si kapalı, toplamda 10.351 m2
+alana sahip üretim tesisinde,
+yıllık 10.400 ton bakır, 6.200 ton
+alüminyum ve 2.100 ton PVC
+granül işleme kapasitesine
+sahiptir
+2023'ün ikinci yarısında ikinci
+fabrika faaliyete geçti
+Personelşayısı
+Info Yatınm Kurumsal Finansman
+Personel sayısı. Grup'un 2020 yılsonunda 90 olan personel sayısı, 2021 yılında
+2020 yılına göre %4,4 artarak 94'e ulaşmış, 2022 yılsonunda da 2022 yılsonuna göre
+%13,8 artışla 107'ye yükselmiştir. 30.09.2023 tarihi itibarıyla da 2022 yılsonuna göre
+%7 artışla 115'e yükselmiştir. Personel sayısında dönemler itibarıyla artış görülmüş
+olup artışın nedeni; artan iş hacmi ile birlikte üretim, idari, pazarlama, satış ve dağıtım
+personel sayısındaki artışından kaynaklanmaktadır.
+Alves Grup. Alves Elektrik, Alves Medya Turizm Seyahat Reklam Organizasyon
+Bilgisayar Yazılım Yayıncılık Matbaacılık Anonim Şirketi unvanı ile 22.05.2014
+tarihinde Ankara Ticaret Sicil Müdürlüğü'ne tescil edilmiştir. Kuruluş 27.05.2014 tarih
+ve 8577 sayılı TTSG'de ilan edilmiştir. Kurucu pay sahibi Öznur KARAMERCAN'dır.
+Öznur KARAMERCAN, 26.10.2015 tarihinde yapılan pay devirleri ile paylarını Deniz
+KARAMERCAN ve Hikmet ALABICAK'a devretmiştir. Alves Kablo, Alves Elektrik
+paylarının tamamını Deniz KARAMERCAN ve Hikmet ALABlCAK'tan 31.12.2021
+tarihinde devralmıştır. Alves Plastik, 08.06.2020 tarihinde kurulmuştur. Kuruluş
+işlemleri, 10.06.2020 tarih ve 10094 sayılı TTSG'de ilan edilmiştir. Kurucular Fatih
+ALPAR ve Tarık KAYA'dır. 27.01.2021 tarihinde imzalanan Hisse Satış Sözleşmesi
+ile gerçek kişi ortaklar hisselerini Şirket'e devretmiştir. TTK m.338 hükmü uyarınca
+tek pay sahibi Alves Kablo olarak 18.02.2021 tarihinde ticaret siciline tescil,
+19.02.2021 tarih 10271 sayılı TTSG'de ilan edilmiştir. Alves Plastik, Şirket'in PVC'nin
+hammadde tedariki kapsamında dışa bağımlılığını %85 oranında azaltarak finansal
+açıdan menfaat sağlamaktadır.
+Üretim tesisleri. Şirket, üretim faaliyetlerinj Kahramankazan/Ankara'da mülkiyeti
+kendisine ait 10.351 m2 toplam alanlı arsaya kurulu sahada bulunan 7.751 m2 kapalı
+alana sahip üretim fabrikasında sürdürmektedir. Şirket'in üretim portföyünde müşteri
+talepleri doğrultusunda, dünya kablo standartlarına (TSE, IEC, HAR, BASEC, VOE)
+uygun; 300/500 V bina içi bakır tesisat kabloları, 750/100 V bina dışı enerji bakır ve
+alüminyum alçak gerilim kabloları, 1000/3000 V enerji nakil, trafo tesisi ve ana iletim
+hattı bakır ve alüminyum iletkenli enerji kabloları, enerji iletim hattında kullanılan 3000
+V alüminyum iletkenleri, temel topraklama, paratoner ve araç şarj istasyonlarında
+kullanılan bakır som ve örgülü iletkenleri, solar enerji sistemlerinde kullanılan 1000 V
+DC solar enerji kabloları, yenilenebilir enerji hatlarının trafo merkezlerine enerji
+iletimini sağlayan 1000/3000 V alüminyum iletkenli ve yenilenebilir enerji kabloları
+olmak üzere 15.000 farkla türde kablo üretimi yapabilmektedir. %80'i yerli alüminyum
+ve bakır tel çekme makine parkı, 7 adet ekstruder hattı, 1.000 mm2'ye kadar bakır ve
+alüminyum iletken bükümü yapabilen 61 tel rijit hattı, 10-35 mm2'ye kadar bakır ve
+alüminyum iletken ile izole büküm yapabilen buncher (büküm makinası) büküm
+hatları, tam otomatik aktarma makinaları ve alanında uzman kadrosu ile Alves Kablo,
+sahip olduğu ISO:9001, ISO:14001 sertifikaları ile enerji kablolarını üretebilmektedir.
+Yine Şirket, üretimini yapmış olduğu tüm kabloların testlerini, kendi bünyesinde kalite
+kontrol laboratuvarında gerçekleştirmektedir.
+Birimler Bazmda Personel Kınlımı (2023/09)
+5
+21
+31.12.2020
+94
+10
+75
+31.121021
+Alves Atvos Elektrik
+107
+96
+31.12.212
+Mes Phstlk
+115
+6
+3009.213
+To*m
+Ticaret Unvanı
+Alws Elektrik
+Malzemeleri Satış ive
+Pazarlama AŞ.
+Altes Plastik Sanayi t-,e
+Diş Ticaret A.ş.
+Kurulduğu Ülke
+I Merkez 1
+Faalim Konusu
+Kurutuş Yılı
+Türkiye, Ankara, Elektrik malzemeleri
+2014
+toptan ticareti
+Kablolamada
+Türkiye, Ankara,
+kullanılan gereçlerin
+2020
+imalatı
+Alvos Kablo l*jmk
+Payı (H
+100
+100
+13
+Semaye
+Tuhn
+16.500.000
+1.200.000
+Özkaynak .Tuün
+n .(3ü09.2023)
+29.586.453
+3.069.126
+Pazarlama, Satış
+ve Dağıtım
+70/9
+Net Dönem
+Karlarar TL
+(30.09.2023)
+14.293.642
+1.417.643
+75
+1 2/1081
+===== PAGE 14 =====
+@ALVES KABLOS
+H07V-C(M'A)
+N2XY
+NA2XY
+8 mm Bahr Fümaşin
+mm Alüminyum Fllmnşln
+Şirket Profili
+NAYY
+il
+noŞVV-F(TTR)
+NA2XH
+lifli
+Bükülü Bakır İletkeu
+Bükülü Alüminyum iletken
+Info Yatmm Kurumsal Finansman
+Ürünler. Şirket'in ana ürün ve faaliyetleri; tesisat kabloları, alçak gerilim kabloları,
+yenilenebilir enerji kabloları ve alüminyum ile bakır iletkenler olmak üzere 4 ana
+kategori altında sınıflandırılmaktadır. Üretilen ürün grupları ise 1000 V'a kadar olan
+tesisat kabloları, 1000/3000 V alçak gerilim kabloları, Solar ve yenilenebilir enerji
+kabloları, Bakır ve alüminyum iletkenlerdir.
+1000 V'a kadar olan tesisat kabloları. Kablonun içinde kullanılacak bakır ve
+alüminyum iletkenler, kablonun istenilen kesitine uygun olarak Şirket bünyesinde
+üretilmektedir. Bu teller, kablonun içinde elektrik akımını ileten bölümlerdir. İletken
+telleri, yalıtım malzemesi ile kaplanır. Bu yalıtım malzemesi ürünün cinsine göre PVC,
+PE, LSOH (düşük duman yoğunluklu, alevi iletmeyen, halojenden arındırılmış ve
+yangına dayanıklı) gibi plastik malzemelerdir. izolasyon (yalıtkan); iletkenin elektriksel
+olarak çevre şartlarından yalıtılmasını sağlar.
+1000/3000 V alçak gerilim kabloları. Kablonun içinde kullanılacak bakır ve
+alüminyum iletkenler, kablonun istenilen kesitine uygun olarak Şirket bünyesinde
+üretilmektedir. Bu teller, kablonun içinde elektrik akımını ileten bölümlerdir. İletken
+telleri, yalıtım malzemesi ile kaplanır. Bu yalıtım malzemesi ürünün cinsine göre PVC,
+XLPE, HFFR (Halogen Free Flame Retardant) gibi plastik malzemelerdir. Tesisat
+kablolarından farklı olarak, bu kabloların yalıtım et kalınlıkları daha fazladır. Kabloların
+kesitlerinin yüksek olmasından dolayı üretimler büyük makaralarda gerçekleşir. Bu
+malzemeler ekstruder adı verilen makinalarda, çeşitli yardımcı ekipmanlar ile
+malzemenin fiziksel durumuna bağlı olarak, farklı sıcaklıklarda, kaplanır. Belirli
+standartlara göre renklendirme işlemi yapılır. Çok damarlı kablolarda izole işleminden
+sonra; sırasıyla damar büküm, dolgu ve kılıflama işlemi yapılır. Damar büküm işlemi
+buncher büküm veya drum twister makinalarında damarları demet halinde bir araya
+getirir. Dolgu ve kılıflama işlemi; ekstruderlerde malzemenin teknik özelliklerine bağlı
+olarak farklı sıcaklıklarda yalıtım işlemi gerçekleştirilir. Üretilen kablolar, çeşitli testlere
+tabi tutulur ve kalite kontrol sürecinden geçer. Bu testler, elektriksel özelliklerin,
+yalıtım kalitesinin ve mekanik dayanıklılığın uygunluğunu doğrulamayı amaçlar.
+Üretilen kablolar istenilen uzunluklarda, otomatik kablo sarım makinalarında kesilir ve
+rulolar halinde paketlenir. Müşteri talebine bağlı olarak ahşap makaralara sarılarak
+sevk edilmeye hazır hale gelir.
+Solar ve yenilenebilir enerji kabloları. Solar kabloların iletken telleri, genel olarak
+kalay kaplı bakırdan oluşur, solar kabloya özel olarak üretilmiş yalıtım malzemesi ile
+kaplanır. Bu yalıtım malzemesi HFFR (Halogen Free Flame Retardant) gibi yüksek
+kaliteli yalıtımlı plastik malzemelerdir. Bu malzemelere uygun olarak yapılmış farklı
+ekstruder makinalarında, 2 defa yalıtım işlemi yapılır. Standartlara göre renklendirme
+işlemi yapılır. Üretilen kablolar, çeşitli testlere tabi tutülur ve kalite kontrol sürecinden
+geçer. Bu testler, elektriksel özelliklerin, yalıtım kalitesinin ve mekanik dayanıklılığın
+uygunluğunu doğrulamayı amaçlar. Üretilen kablolar istenilen uzunluklarda, otomatik
+kablo sarım makinalarında kesilir ve rulolar halinde paketlenir. Müşteri talebine bağlı
+olarak ahşap ya da kontrplak makaralara sarılarak sevk edilmeye hazır hale gelir.
+Yenilenebilir enerji kabloları, güneş, rüzgâr, hidroelektrik veya diğer yenilenebilir
+enerji kaynaklarını iletmek veya bağlamak için özel olarak tasarlanmış kablolardır. Bu
+tip kabloların iletken telleri genel olarak bakırdan oluşur. Bu tip kablolar tek iletkenden
+oluşur. lietken telleri, ekstruder makinaların yalıtım malzemesi izole ve kılıflama işlemi
+ile kaplanır. Bu yalıtım malzemesi ürünün cinsine göre PVC, XLPE, HFFR gibi plastik
+malzemelerdir. Standartlara göre renklendirme işlemi yapılır. Üretilen kablolar, çeşitli
+testlere tabi tutulur ve kalite kontrol sürecinden geçer. Bu testler, elektriksel
+özelliklerin, yalıtım kalitesinin ve mekanik dayanıklılığın uygunluğunu doğrulamayı
+amaçlar. Müşteri talebine bağlı olarak ahşap makaralara sarılarak sevk edilmeye
+hazır hale gelir.
+Bakır ve alüminyum iletkenler. Bakır iletken üretiminde kullanılan hammadde 8 mm
+bakır filmaşin olarak adlandırılır. Bakır, en çok kullanılan iletken malzemedir. Fiziksel
+özellikleri arasında yüksek elektriksel ve termal iletkenlik, yumuşaklık ve
+lehimlenebilirlik, yüksek erime noktası, korozyona, yıpranmaya ve yorulmaya karşı
+yüksek direnç vardır. Özellikle elektrik alanında kabloların yapımında kullanılır ve en
+eski metal olma özelliğini taşır. Alüminyum iletken üretiminde kullanılan hammadde;
+9,5 mm alüminyum filmaşin olarak adlandırılır. 9,5 mm filmaşin'e, alüminyum tel
+çekme makinesinde 4,50-1 mm çapları arasında haddelemelinceltme işlemi
+yapılır. İnceltilen alüminyum tel, makinada çekme — haddeleme işlemine tabi
+tutularak, iletkenin istenilen çapa ulaşılması gerçekleşir.
+14
+YATIRI •
+ı • 271081
+===== PAGE 15 =====
+@ALVES KABLOS
+ENERJİNİN HAREXFT NOKTASI
+Deniz
+Karamercan
+YK Başkanı
+CEO
+Hikmet
+Alabıcak YK
+Başkan Vekili I
+Genel Müdür
+Nejat Namık
+Bocnak
+YK Üyesi / Mali
+Bölüm Başkanı
+Selda Mert
+YK Uyesi I
+Finans Müdürü
+Mustafa Uğur
+Şimşek
+Bağımsız YK
+Üyesi
+Soyhan
+Tavusbay
+Bağımsız YK
+Üyesi
+Ortaklth YapA18
+Info Yatırım Kurumsal Finansman
+Yönetim Kurulu
+1984 doğumludur. Gazi Üniversitesi Maliye ve Ekonomi Bölümü mezunu olan Deniz KARAMERCAN, üniversite 3. sınıftayken elektrik, enerji
+ve kablo sektörüne girmiş, sektörün önde gelen firmalarında genel müdür yardımcılığı ve genel müdür pozisyonlarında yöneticilik yapmıştır.
+Sahip olduğu başarı ve tecrübe ile genç yaşta Alves Kablo'yu kurmuş, halen Alves Şirketler Grubu'nda Yönetim Kurulu Başkanı olarak görevini
+sürdürmektedir. Sektörel ve ulusal birpk dergi, gazete ve web sitelerinde inovasyon, finansal özgürlük, ihracat, yönetim şekilleri üzerine
+makaleler yazmaktadır.
+1978 doğumludur. Aktepe Teknik Endüstri Meslek Lisesi'nden mezun olduktan sonra York University İşletme Bölümü'nden mezun olmuştur.
+1999 yılında kendi kurmuş olduğu Armada Yapı Elektrik Taahhüt Sanayi ve Ticaret Ltd. Şti. ile ticaret hayatına başlamıştır. 2014 yılında Alves
+Kablo'yu kurarak sektörün gelişimine katkı sağlamıştır. Sivil toplum kuruluşlarına önem veren ve kuruluşlarda aktif rol oynayan Hikmet Alabıcak,
+Beşiktaşlı Sanayici iş İnsanları ve Yatırımcıları Derneği (BESİYAD) Yönetim Kurulu Üyesidir.
+1965 doğumludur. Lisans eğiümini İstanbul Üniversitesi İktisat Fakültesi'nde tamamlamış, ardından Toronto School of Business'ta bilgi yönetim
+sistemleri, tasarım ve programlama dilleri üzerine eğitim almıştır. Dominion Spring, Osmanlı Bankası, Tekstilbank, ICI, Zeneca Türkiye,
+Syngenta, ITD, Kürüm Holding kuruluşlannda mali işler, finansman, insan kaynakları ve idari işler bölümlerinde üst düzey yöneticilik yapan
+Nejat Namık BOCNAK, İngilizce bilmektedir.
+1979 yılında Nevşehir'de doğmuştur. İlk, orta ve lise öğrenimini Nevşehir'de, Lisans eğitimini Eskişehir Anadolu Üniversitesi, Bankacılık ve
+Sigortacılık Bölümü'nü bitirerek tamamlamıştır. Çalışma hayatına 2011 ve 2012 yılları arasında Turkcell'de Müşteri Temsilcisi olarak
+başlamıştır. 2012 yılında Seval Kablo'da Sekreterlik ve ön Muhasebe alanlarında tecrübe edinip 2013-2015 yılları arasında ise görevine
+Tahsilat ve İstihbarat Sorumlusu olarak devam etmiştir. Atves Kablo kurulduktan sonra Finans Sorumlusu olarak bşladlğl vüfesini şu an da
+şirketin Yönetim Kurulu Uyesi ve Finans Müdürü olarak yürütmektedir.
+1985 yılı Ankara doğumlu olan Mustafa Uğur ŞİMŞEK, ilk öğrenimini Karabük'te, orta ve lise öğrenimini Bolu'da, Üniversite öğrenimini
+Karaelmas Üniversitesi Elektrik - Elektronik Mühendisliği bölümünde tamamlamıştır. 2012 yılında iş hayatına atılan Mustafa Uğur ŞİMŞEK,
+kendi şirketini yönetmektedir. Yenilenebilir enerji sistemleri (kerine yürüttüğü ticari yaşamına elektrik taahhüt projelerini de ekleyerek devam
+etmektedir.
+1983'te NiğdeTde dğan TAVUSBAY, ilkokul, ortaokul ve lise eğitimimi Kültür Koleji'nde, lisans eğitimimi ise Kültür Üniversitesi'nde İletişim
+Fakültesi'nde tamamlamıştır. Üniversite mezuniyetinin ardından aile firması olan Orbak Metal San. ve Tic. A.Ş.'de İç Denetim Kurutu üyesi ve
+Satış ve Pazarlama'dan Sorumlu Yönetici olarak iş hayatına başlamıştır. 2015 yılında Gebze/Kocaeli'nde bulunan Aslan Bakır Sanayi ve
+Ticaret A.Ş.'yi Kurucu Ortak olarak kuran ve kısa sürede Türkiye'nin 4. üretim kapasitesine sahip fabrikası haline gelerek, Türkiye'nin en büyük
+ikinci 500 üreticisi listesine girme başarısını göstermiştir. 2021 yılından itibaren Tunçhan Metal ve Turizm San. Tic. AŞ.'de ortaklığı da bulunan
+Soyhan TAVSUBAY, toptan metal ticareti alanında faaliyetlerine devam etmiştir. Söz konusu şirket, Türkiye'nin en büyük 500 şirketinin
+sıralandığı "2022 Yılı Fortune 500 Türkiye" listesinde 321. sırada yer almıştır. Halen Orbak Metal San. ve Tic. A.Ş., Aslan Bakır Sanayi ve
+Ticaret A.Ş., Tunçhan Metal ve Turizm San. Tic. A.Ş.'de Üst Düzey Yöneticilik ve Denetim Komitesi Başkanlığı görevlerine devam etmektedir.
+FAALİYET ÖZETİ
+thniz Karanwcan
+Hicret Alabcak
+50,00/0
+Kuruluş; 2016
+Ana Gün tütegwileri & MaH VorHor
+I Şirket'in Ana Ürün Kategorileri
+- Tesisat Kabloları
+- Alçak Gerüim Kablobrı
+- YenNenebiIir Enerji Kabloları
+- Alüminyum ve Bakr Iktkenbr
+Faaliyet Alam: Kabb (ketini ve Satşı
+Merkez: Kahranznkazan I Ankara
+Çalış an Sayısı: 115
+Mali Veriler
+tkt Satışlar
+31TDA
+tkt Kar
+Özleynak
+Akifler
+2023/09 4Ç
+1.971,7 mn
+269,6 m n
+186,5 mn
+356,2 m n
+1.465,4
+4Ç: Son 4 Çeyrek Yıllıklandınlmş Veri
+2023T
+2.555 mTL
+369 mTL
+m.d.
+15
+Sektör
+Küresel tel ve kablo endüstrĞi, öncelikk, gelişen tüketici eEKroniği pazarmdakj
+tabbin yanı sra an yapı ve geüştirre faaliyetlerinde Mdana gekn itici güçten
+kaynaklanazktadr. Ayrca, otomotiv ve diğer irm[at sehörbrinde artan yatrrdarn
+yanısra BT ve telekorrünikasyon uygulanzlarndaki hzll artş da ürün talebini
+artrrraldadr. 3wji ve telekomünilasyon sektörü, 2020 ydnda hafif bY düşüşe
+tank olmuştur. Küresel tel ve kabb pazarı büyüklüğü 2022 yinda 216.072 'TiVon
+USD bijyükffiğe ulaşm olup GW sektör raporlarnda 2023 ydnda tahrrini %11
+art* 240.315 nilyon üşüye uhşacağı tahrrin BüyüMük bakrrmdan
+pazarı dorine eden bölge Asya Msifik bölgesidir. Türkiye'de sektörü, enerji
+talebinin artmsı ve endüstriyel faağyetlerin genişlemesi gibi faktörlere süreWi
+obrak büyünektedir. Özelikb altyapı projeleri, inşaat sektörü ve enerji seMörü bu
+büyüneye katkı sağlarmktadr. TürKye, kabb ve tel ürünleriıi ihraç eden bir ülke
+konurmndadr. Yerel üreticiler, Orta thğu, Avrupa ve diğer uluslararası pazarlara
+kabb ürünleri ihraç etrrektedirler. Türkiye tel ve kablo pazan büyüküğü 2022
+ydnda 674 mVon USD büyüklüğe ulaşım olup GM seKör raporlarnda 2023
+ydnda tahnini %6,3 artşla 717 nityon USDye ulaşacağı tahnin edihişür.
+Kaynak: GMI
+===== PAGE 16 =====
+ALVES KABLOS
+340/0
+YBBO
+2020 - 2024T
+Î 550/0
+166
+2020
+Net Satış, milyon TL
+YBBO
+2020 - 2024T
+2020
+EBITDA, TL
+Info Yatınm Kurumsal Finansman
+940/0
+423
+2021
+45
+2021
+2160/0
+809
+2022
+95
+2022
+2.555
+2023T
+369
+2023T
+4.950
+2024T
+580
+2024T
+ALVES KABLO
+16
+===== PAGE 17 =====
+@ALVES KABLO?
+Satışlar
+Şirket, satışlarını yurt içinde bayiler
+vasıtasıyla, yurt dışı satışlarını ise
+doğrudan satışla gerçekleştirmektedir
+Info Yatırım Kurumsal Finansman
+Müşteriler ve satış kanalları. Şirket'in ana ürün ve faaliyetleri; tesisat kabloları, alçak
+gerilim kabloları, solar ve yenilenebilir enerji kabloları ve bakır ve alüminyum iletkenler
+olmak üzere 4 ana kategori altında sınıflandırılmaktadır. Şirket, satışlarını yurt içinde
+bayiler vasıtasıyla, yurt dışı satışlarını ise doğrudan satışla gerçekleştirmektedir.
+Şirket'in ana faaliyet alanı, kablo üretimidir. Alves Kablo bünyesinde Türkiye (iç piyasa)
+tüm yılın satış planlaması, gold bayilik sistemi ile ön siparişler alınarak
+gerçekleştirilmektedir. Fiilen bayi olarak çalışılan yetkili satıcıları ile her yılın
+başlangıcında önümüzdeki yıla ilişkin tüm ayları kapsayan bir projeksiyon
+oluşturulmaktadır. Sonra her ay başı müşteriden gelen taleplere göre revizyon yapılıp
+o aya ilişkin sipariş formu oluşturulur ve karşılıklı olarak imzalanır. İmzalanan aylık
+sipariş formuna istinaden belirlenen tutar ve vadeye göre çekler tahsil edilmektedir.
+Aylık olarak onaylanan siparişler onaylı "Satış Sipariş Formu" ile ERP sistemine girilir.
+Açılan siparişteki ürünler ve miktarlar mamul depodan kontrol edilir. Yapılan kontrol
+neticesinde siparişin depodan karşılanıp karşılanamayacağına karar verilir. Mamul,
+depoda yeterli ürün bulunmaması durumunda "Satış Sipariş Formu" imalat planlama
+bölümüne iletilir. imalat planlama bölümü "Satış Sipariş Formu"'na göre hammadde
+ihtiyaç listesi oluşturur ve satın alma birimine listeyi iletir. Satın alma birimi gelen listeyi
+hammadde deposundaki stoklarla karşılaştırır ve ihtiyaca göre tedarikçilere satın alma
+taleplerini açar. Tedarikçilerden aldığı termin tarihlerini üretip planlamaya iletir. Üretim
+planlama birimi satın alma biriminden aldığı hammadde termin tarihlerine göre üretimi
+planlar ve satış birimine üretim tarihi verir. Satın alma siparişlerine göre gelmeye
+başlayan hammaddeler, numune alınarak kalite kontrol birimine gönderilir. Kalite
+kontrol birimi girdi kontrolü neticesinde uygunluk verdiği ürünler hammadde stok
+deposuna alınır. Üretim planlama bölümü satın almadan aldığı bilgiler doğrultusunda
+toplu siparişlere göre iş emirleri oluşturur ve formları üretim birimine iletir. Üretim birimi
+imalat planlama biriminden aldığı iş emirlerine göre üretim sürecini başlatır. Üretimi
+gerçekleştirilen ürünlerin kalite kontrolleri yapılır, uygunluk verilen ürünler paketlenmek
+üzere sevkiyat birimine aktarılır. Ürünlerin sevki, parçalı ya da tamamen Şirket ya da
+müşteri yükümlülüğünde yapılır.
+Hvır
+17
+===== PAGE 18 =====
+@ALVES KABLO*
+Satışlar
+Şirket net satışlarının 2020-2023/09
+yıllık bileşik büyüme oranı %146
+Kapasitenin iç pazara ayrılması, yüksek
+iç talep ve kurun enflasyonun altında
+artması 2023'te ihracatı negatif
+etkilemiştir
+Finansal tablo dönemleri itibarıyla satış
+miktarları bazında 1000/3000 V alçak
+gerilim kabloları ortalamada %59'luk
+pay, 1000 V'a kadar olan tesisat
+kabloları da ortalamada %40'Iık pay
+INFO
+Ürün «ubu
+almıştır
+Info Yatmm Kurumsal Finansman
+Satışların gelişimi. Alçak gerilim kabloları üretimi finansal tablo dönemleri itibarıyla
+net satışların ortalama oluştururken tesisat kabloları bakır ve
+alüminyum iletkenler ile solar ve yenilenebilir enerji kabloları ise %1,8'ini
+oluşturmuştur. 2020 yılında 165,9 milyon TL olan hasılat, 2020 yılının ilk çeyreğinin
+sonlarında üretime geçilmesi, fabrikanın yeni kurulmuş olması ve pandemi gibi
+nedenlerden ötürü 2021 yılında baz etkisiyle yıllık %155,1 artışla 423,3 milyon TL'ye
+yükselmiştir. Şirket, 2022 yılında siparişlerini online platform üzerinden organize etmek
+amacıyla Alves Biz ERP sistemiyle sipariş almaya başlamış ve sipariş & satış sürecini
+daha verimli hale getirmiştir. 2022 yılında yüksek enflasyonun yarattığı satın alma
+gücünün birden düşmesi ile yurtiçi satışlar miktarsal olarak daralırken önceki yıllara
+göre ihracata odaklanılması ihracatta önemli miktarsal büyümeyi beraberinde getirmiş
+ve yurtiçi birim fiyat artışının da etkisiyle satış tutarı %91 artış göstererek 808,6 milyon
+TL'ye yükselmiştir. Şirket, 2023 yılında satış stratejisinde değişikliğe giderek yaklaşık
+600 bayi portföyünden mevcutta 11 (8'i Gold, 3'ü normal bayii) bayinin bulunduğu Gold
+bayilik sistemine geçmiştir. Gold bayilik sisteminde müşteriler, bölge bayisi olmakla
+birlikte daha montanlı alımlar yaparak alt bayilerine satmaktadır. Bayilik sistemine
+geçiş ve Alves BIZ sipariş yazılım yatırımının verimliliği artırması, yükselen enflasyona
+paralel tüketicilerin de maaş artışları ile satın alma gücünün artmaya başlaması,
+kentsel dönüşüm ve deprem yurtiçi talebi artırmıştır. 2023 yılının önemli bir kısmında
+yüksek enflasyona rağmen dövizin yeteri kadar artmaması ve yüksek iç talep
+nedeniyle mevcut kapasitenin iç talebe ayrılması ihracata miktarsal satış adetini aşağı
+çekmiştir. Kurun son dönemde artması ve Şirket'in yılın ikinci yarısında ikinci tesis ile
+kapasitesini artırması gelecek yıllarda ihracat payını artırmak içindir. 2023'ün ilk 9
+ayında satışlar %219,9 artarak 1.692 mn TL seviyesine yükselirken son 4 çeyrek ne
+satışlar ise yaklaşık 2 milyar TL'ye ulaşmıştır. Şirket,2020 yılında toplamda 5.188 ton
+ürün satışı yapmış olup 2021 'de yeni fabrikanın da etkisiyle satış miktarı %59,2 artışla
+8.261 tona yükselmiştir. 2022 yılında ise satış miktarı sınırlı bir artış göstermiştir. Gold
+bayilik sistemine geçilmesiyle satış miktarları da ciddi bir artış göstermiş olup
+30.09.2023 döneminde satış miktarları, 2022'nin aynı dönemine göre toplamda
+%116,2 oranında artış göstermiştir.
+Sat4tarm Ürün Gubu BazmdD Mhtathrt (KG
+1000 Va Kadar Olan Tesisat Kabloları
+1000/3000 V Alçak Gerilim Kabloları
+Bakır ve Alüminyum İletkenler
+Solar Yenilenebilir Enerji Kablolan
+Yurt İçi & Yurt Dışı
+Yurt içi Satışlar
+Yurt Dışı Satışlar
+Toplam
+Değişim
+Ürün eubu
+1000 Va Kadar aan Tesisat Kabloları
+1000/3000 V Açak Kabloları
+Bakır Alümirwm İletkenler
+Solar Yenilenebilir Enerji Kabloları
+Yurt İçi & Yurt DÇI
+Yurt İçi Satışlar
+Yurt Dışı Satışlar
+satışlar
+Değişim
+Kaynak: Şirket
+Net Satışlar
+31.12.2020
+ı .657259
+3.521.060
+10.065
+4.991.429
+196.955
+5.188.384
+31.122021
+3281.537
+4.788.101
+191.607
+6.548.556
+1.712.689
+8.261245
+31.12.2022'
+3473.935İ
+4.600.353İ
+207.540İ
+128.688İ
+6.316.226!
+2.094.289!
+8.410.5151
+1,80/0 !
+8atwhrm Bunda ki & YIKI şûrünı İTLİ
+31.122020
+47549493
+112270390
+6.111667
+162624.407
+3307.144
+165.931551
+529
+30.09.2022
+2.378.746
+3.107.722
+206.066
+65.520
+4.212.917
+1.545.136
+5.758053
+30.092022
+244.640.520
+259.143.914
+14.668.418
+10.396.836
+450.716.053
+92.371.670
+528.849.689
+30-09-2023:
+5.624.928İ
+6.791.198İ
+5B97i
+27.926İ
+ı ı .964.754!
+ı
+485.195.
+12.449949!
+30.09.2023,
+758.0275021
+926.015.753 İ
+1.788.119i
+6.185.471:
+ı .671.520.781 :
+38.843.193.'
+1.692016.844i
+31.12.2021
+177.580436
+238.694.971
+7.069.966
+398.732.011
+24.613.363
+423.345.374
+1.692
+3019.2023
+31.12.2022
+364.086$74
+408.625668
+15.392565
+20A59.369
+675.708.451
+132855826
+808564277
+sut 4Ç!
+877.473.6561
+1.075.497.507İ
+2.512.266İ
+16.248.004:
+1.896.513.179:
+79.327.349:
+1.971.731.432İ
+5.188
+12A
+31.122020
+1.972
+son 4Ç
+setq M*tnrhn (Bin KG)
+12150
+31.122022
+5.758
+31.12.2Q1
+809
+31.12.2022
+31.122021
+Wa Kadar Olan Tesisat Kabloları
+V Alçak Gerilim Kabloları
+18
+Bakr ve Alüminyum hetkenler
+Solar ve Yenilenebilir Erwrjl Kabloları
+YBBO
+66,40/0
+a.d.
+45,80/0
+YBBO
+188,726
+8.d.
+1240
+»09.2023
+Net satışlar
+===== PAGE 19 =====
+ALVES KABLOS
+Satışlar
+İhracatta 2020-2023/09 arası %83 yıllık
+büyüme
+31.122020 Pay, %
+Info Yatırım Kurumsal Finansman
+İhracatın ülke bazlı kınlımı. Şirket, Avrupa, Afrika ve Asya ülkelerine (Hırvatistan,
+Sırbistan, Bosna Hersek Yunanistan, Polonya, Gine, Nijerya ve Dubai) ihracat
+gerçekleştiren bir sanayi kuruluşudur. 30.09.2023 döneminde Şirket'in yurt dışı
+satışlarının %30,9'u Gine'ye, %21'i Hırvatistan'a, %14, 1'i Dubai'ye, %13,6'sı
+Sırbistan'a gerçekleşmiştir.. 2023 yılının önemli bir kısmında yüksek enflasyona
+rağmen dövizin yeteri kadar artmaması ve yüksek iç talep nedeniyle mevcut
+kapasitenin iç talebe ayrılması ihracata miktarsal satış adetini aşağı çekmiştir.
+Kurun son dönemde artması ve Şirket'in yılın ikinci yarısında ikinci tesis ile
+kapasitesini artırması gelecek yıllarda ihracat payını artırmak içindir.
+Yurt 1 Satqlann Ülke Bazlı Kmjrnj (TL)
+ülke
+Gine
+Hırwüstan
+Dubai
+S ırbistan
+Yunanistan
+Burkina Faso
+Suriye
+Karadağ
+Irak
+Katar
+Çek Cumhuriyeti
+Türkmenistan
+Bosna Hersek
+Mganistan
+Nijerya
+Polonya
+Toplam
+Kaynak: Şirket
+Hırvaü8tan
+31.12.2021
+31.12.2022 Pay, % 30.092022 Pay, %
+30.09.2023 Pay, %
+o
+I
+395.570
+o
+o
+380.951
+Û2267.577
+263.045
+00 Ü
+2.892.990
+5.037283
+0,0
+E34.813.957
+0,0
+11,5
+68,6
+8,0
+11,8
+20,5
+60,2
+14.689.434
+64.495421
+14.823265
+5.492.421
+19.190.692
+0
+o
+3.165.964
+11,1 |
+4.091.708
+48,5 45.274.614
+1121
+9.371.965
+LI ı .992.722
+I
+o
+0
+3307.144
+00 1
+100,0
+0
+0
+1.753.915
+115216
+513.363
+0071
+8202.427
+2.077.178
+545.163
+173.861
+8321855.826
+100,0
+14,4
+0,0
+6,2
+0,4
+0,1
+3.408293
+18.581724
+o
+3.165.964
+5.681200
+2.077.178
+545.163
+173.861
+490 r
+10,1
+ı
+ı
+20,1
+0,0
+6,2
+2,2
+8.176.475
+5.459.607
+5.271.644
+3.514.845
+2.695.025
+1.732.875
+o
+o
+o
+o
+100,0 Eği371.670
+100,0 Eij8.843.193
+Yurt Dışı Satışların Ülke Bazlı Kınlımı, 2023i09 - 4 Çeyrek Yıllıklandınlmış (mn TL)
+22,6
+Gine
+10,9
+Dubai
+74
+Sırbistan
+Yunanistan
+Burkina Faso
+Suriye
+2,5
+Bosna Hersek
+30,9
+21,0
+14,1
+13,6
+9,0
+6,9
+0,0
+100,0
+79.3
+Toplam
+===== PAGE 20 =====
+O ALVES KABLO*
+Finansal Analiz
+2023/09'da aktif toplamın
+nakit ve benzerlerinden oluşmakta
+2023/09'da 1,3 milyar TL aktif
+büyüklük
+Aktifleri dönen varlıkların domine
+etmesi likit bir varlık porfföyü
+anlamına gelmekte
+Döviz bazlı alacaklardaki artış ve
+kurlardaki yükseliş, satış büyümesi
+ve enflasyon ticari alacakları etkiledi
+Info Yatırım Kurumsal Finansman
+Genel görünüm. Şirket'in varlıkları, 31.12.2020, 31.12.2021, 31.12.2022 ve
+30.09.2023 tarihleri itibarıyla sırasıyla 138,9 milyon TL, 342,2 milyon TL, 774,0 milyon
+TL ve 1.286,4 milyon TL olarak gerçekleşmiştir. Şirket'in toplam varlıkları 2021
+yılsonunda 2020 yılsonuna göre %146,4 oranında, 2022 yılsonunda 2021 yılsonuna
+göre %126,2 oranında, 30.09.2023 tarihi itibarıyla da 2022 yılsonuna göre %66,2 artış
+göstermiştir. Söz konusu artış temel olarak, ticari alacaklar, stoklar, peşin ödenmiş
+giderler ve maddi duran varlıklardaki artışa bağlı olarak görülmüştür. Şirket'in dönen
+varlıkları, temel olarak ticari alacaklar, stoklar ve peşin ödenmiş giderlerden
+oluşmaktadır. Şirket'in dönen varlıkları 31.12.2020, 31.12.2021, 31.12.2022 ve
+30.09.2023 tarihleri itibarıyla sırasıyla 95,7 milyon TL, 294,0 milyon TL, 519,1 milyon
+TL ve 855,9 milyon TL olarak gerçekleşmiştir. Dönen varlıklar, 2021 ve 2022
+yılsonlarında ticari alacaklar ve stoklardaki artışa bağlı olarak bir önceki döneme göre
+sırasıyla %207,3 ve %76,5 oranlarında artmış olup 30.09.2023 tarihi itibarıyla da ticari
+alacaklar, stoklar ve peşin ödenmiş giderlerdeki artışa bağlı olarak 2022 yılsonuna
+göre %64,9 oranında artış göstermiştir. Dönen varlıklar 2020, 2021, 2022 yıl sonları
+ve 30.09.2023 tarihi itibarıyla toplam varlıkların sırasıyla %68,9, %85,9, %67,1 ve
+%66,5'ini oluşturmaktadır.
+Nakit ve benzerleri. Şirket'in nakit ve nakit benzerleri; kasa, bankalar, kredi kartları,
+vadeli ve vadesiz mevduatlar ve diğer hazır değerlerden oluşmaktadır. Şirket'in nakit
+ve nakit benzerleri bakiyesi 2020, 2021, 2022 yılsonlarında ve 30.09.2023 tarihi
+itibarıyla sırasıyla 1,8 milyon TL, 3,9 milyon TL, 16,0 milyon TL, 18,3 milyon TL olarak
+gerçekleşmiştir. Şirket'in nakit ve nakit benzerleri tutarları 2021 yılsonunda 2020 yıl
+sonuna göre 2022 yıl sonunda 2021 yıl sonuna göre 30.09.2023
+tarihi itibarıyla da 2022 yıl sonuna göre artış %14,0 artış göstermiştir. Cari dönemde
+elde edilen yüksek kara rağmen geçmişin üzerinde gerçekleşen maddi duran varlık ve
+işleme sermayesi yatırımı nakit ve benzerlerini aşağı yönlü baskılamış ve borçluluk
+artışını beraberinde getirmiştir. 30.09.2023 tarihi itibarıyla, Grup'un banka mevduatları,
+temel olarak vadesiz hesaplardan oluşmakta olup ilgili mevduatlar üzerinde blokaj
+bulunmamaktadır. Nakit ve benzerlerindeki rakam geçmişte kısmen döviz içerse de
+cari durumda neredeyse tamamen TL'dir.
+Ticari alacaklar. Şirket'in ticari alacakları 2020, 2021 ve 2022 yılsonlarında ve
+30.09.2023 tarihi itibarıyla sırasıyla 61 milyon TL, 130,6 milyon TL, 250,1 milyon TL
+ve 426,3 milyon TL olarak gerçekleşmiştir. Şirket'in ticari alacakları 2021 yılsonunda
+2020 yılsonuna göre %111,4, 2022 yılsonunda 2021 yılsonuna göre %9115 oranında
+artış gösterirken 30.09.2023 tarihi itibarıyla da 2022 yılsonuna göre artış %70,5 artış
+göstermiştir. Şirket'in ticari alacaklarının dönen varlıklara oranı 2020, 2021 ve 2022
+yılsonlarında ve 30.09.2023 tarihi itibarıyla sırasıyla %64,6, %44,4, %48,2 ve %49,8
+olarak gerçekleşmiştir. Şirket'in ticari alacaklarının toplam varlıklara oranı ise 2020,
+2021 ve 2022 yılsonlarında ve 30.09.2023 tarihi itibarıyla sırasıyla %44,5, %38,2,
+%32,3 ve %33,1 olarak gerçekleşmiştir. Ticari alacaklar, Şirketlin önemli performans
+göstergeleri arasında olan işletme sermayesinin unsurlarından biridir. Şirket, 2020 yılı
+başından itibaren yaşanan pandemi dönemi boyunca alacakların vadesini kısaltmayı
+amaçlamış ve sonraki dönemde vadeler yıllara sari azalmıştır. Vadelerin kısalmasına
+rağmen ticari alacakların 30.09.2023 tarihi itibarıyla 2022 yılsonuna göre artmasımn
+ana nedeni hasılat büyümesi ve yüksek enflasyondur. 2022 yılsonu itibarıyla tüm yılda
+808,6 milyon TL olan hasılat, 30.09.2023 tarihinde 9 aylık dönemde 1,7 milyar TL'ye
+yükselmiştir. Şirket yurt içi satışlarını çek ve bankkart başak güvenceli tedarik sistemi
+ile yapmaktadır. Yurt dışı satışlarını ise akreditif veya peşin olarak
+gerçekleştirmektedir. Şüpheli alacakların brüt ticari alacaklara oranı cari dönemde
+%0,5 gibi düşük bir seviyede kaydedilmiştir. 2020 ve 2021 'de alacakların tamamına
+yakını TL bazlı gerçekleşirken 2022 ve 2023/09'da döviz bazlı ticari alacakların toplam
+ticari alacaklara oranı sırasıyla %1 ve %1 olarak kaydedilmiş ve kurlardaki yükseliş
+de alacak artışını desteklemiştir.
+20

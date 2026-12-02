@@ -1,0 +1,1260 @@
+===== PAGE 1 =====
+ATP FİYAT TESPİT RAPORU IMAYIS 2021
+AT P Ticari Bilgisayar Ağı ve Elektrik Güç
+Kaynakları Üretim Pazarlama ve Ticaret AŞ
+Fiyat Tespit Raporu
+Mayıs 2021
+İS YATIRIM
+İş Yatırım Menkul Değerler A.Ş.
+EN
+4/7,1/7
+t: 12
+uleçeri
+Ş
+4. Le İSTANBUL
+Tel: 0 212 35010 00 Fu: 0 212 350 20 01
+Boğaziçi Kummlar V. D. 481 009 6394
+===== PAGE 2 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+ÖNEMLİ
+Sermaye Piyasası Kurulu'nun VII-128.1 sayılı Pay Tebl iği'nin 29. maddesinin l.
+fıkrası uyarınca halka arz edilecek payların satış fiyatının borsa fiyatından farklı
+veya nominal değerinden yüksek olması durumunda, söz konusu satış fiyatı ve bu
+fiyatın hesaplanmasında kullanılan yöntemlere ilişkin olarak halka arzda satışa
+aracılık eden yetkili kuruluşça fiyat tespit raporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortaklıklann, sermaye piyasası kurumlannın ve
+ihraççıların, sermaye piyasası mevzuatı uyarınca yaptıracakları değerleme
+faaliyetlerinde kullanılacak değerleme standartlarına ilişkin esasları düzenleyen
+Sermaye Piyasası Kurulu'nun 111-62.1 sayılı Semaye Piyasasında Değerleme
+Standartları Hakkında Tebliği'nin 3. Maddesinin l. fıkrası uyannca Sermaye
+Piyasası Mevzuatı uyarınca yapılan değerleme faaliyetlerinde, Türkiye Değerleme
+Uzmanları Birliği ve Türkiye Sermaye Piyasaları Birliği tarafindan yayımlanan
+Uluslararası Değerleme Standartlarına uyulması zorunludur.
+Türkiye Sermaye Piyasaları Birliği'nin 23 Haziran 2017 tarih ve 38 sayılı Genelgesi
+ile Uluslararası Değerleme Standartları Konseyi (IVSC) tarafindan yayımlanan
+Uluslararası Değerleme Standartları 2017 çalışmasının Kurul'un 22.06.2017 tarih
+ve 25/856 sayılı karan ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu A TP Ticari Bilgisayar Ağı ve Elektrik Güç
+Kaynaklan Üretim Pazarlama ve Ticaret A.Ş. 'nin halka arz edilecek paylarının satış
+fiyatı ve bu fiyatın hesaplanmasında kullanılan yöntemlere ilişkin olarak İş Yatırım
+Menkul Değerler A.Ş. tarafından Uluslararası Değerleme Standartları 2017' ye
+uyumlu şekilde, A TP ile İş Yatınm arasında 12.04.2021 tarihinde imzalanmış olan
+Halka Arz Aracılık Yetki Sözleşmesi kapsamında, rapor tarihi itibarıyla edinilen
+bilgi ve veriler çerçevesinde, bilinen ve genel kabul görmüş değerleme yöntemleri
+kullanılarak hazırlanmıştır.
+İŞ Y
+Iş
+lati Kule-
+4.Le 134330 B
+STANBUL
+Tel: 021235020 Fu: 0 212 350 20 01
+Boğaziçi Kurunlar V. D. 481 009 6394
+İş Yatırım Menkul Değerler A.Ş.
+===== PAGE 3 =====
+ATP FİYAT TESPİT RAPORU IMAYIS 2021
+İçindekiler
+Rapor özeti
+1.
+1.1. Raporun Amacı
+1.2. Etik İlkeler
+1.3. Sınırlayıcı Şartlar
+1,4. Sorumluluk Beyanı
+2.
+Şirket Hakkında Bilgi
+2.1. Genel Bakış
+2.2. Tarihçe
+2.3. Hissedarlık Yapısı
+2.4. Ana Faaliyet Alanları
+2.5. Mali Tablolar ve Önemli Finansal Bilgiler
+3.
+Sektörel Bilgiler ve Büyümeyi Destekleyen Unsurlar
+3.1. Büyümeyi Destekleyen Unsurlar
+Değerleme
+4.
+4.1. İndirgenmiş Nakit Akışları Analizi (İNAA) Yöntemi
+4.1.1. ATP için İNAA Çalışması
+4.2. Çarpan Analizi Yöntemi
+4.2.1. ATP için Çarpan Analizi Çalışması
+5. Sonuçlar ve Görüş
+6. Ekler
+ENKU
+!eleri
+2
+2
+2
+2
+2
+3
+3
+3
+4
+4
+6
+10
+11
+14
+14
+16
+24
+24
+30
+31
+: 12
+4. ent34330 ş aş, İSTANBUL
+Tel: 0212 35020 Fu: 0212 350 2001
+Boğaziçi V. D, 481 009 8394
+İş Yatırım Menkul Değerler A.Ş.
+===== PAGE 4 =====
+ATP FİYAT TESPİT RAPORUIMAYIS 2021
+Tablolar
+Tablo I Şirket Markaları ve Faaliyet Alanları
+Tablo 2 Tarihçe
+Tablo 3 Hissedarlık Yapısı
+Tablo 4 Tradesoft Yazılım Ciro Dağılımı (2020)
+Tablo 5 Zenia Restoran Çözümleri
+Tablo 6 ATP Digital Bilgi Teknoloji Bazında Satışları
+Tablo 7 Bilanço
+Tablo 8 Gelir Tablosu
+Tablo 9 FAVÖK Hesabı
+Tablo 10 Büyümeyi Destekleyen Unsurlar
+Tablo I I Zenia - Restoran Sayısı Projeksiyonlan
+Tablo 12 Kur ve Enflasyon Tahminleri
+Tablo 13 ATP Digital Ciro Büyüme tahminleri
+Tablo 14 Net Satış Projeksiyonları
+Tablo 15 A TP Digital Diğer Gelir/Giderler
+Tablo 16 Gider Büyüme Oranlan
+Tablo 17 SMM ve Faaliyet Giderleri Projeksiyonlan
+Tablo 18 Esas Faaliyetlerden Diğer Gelir Giderler
+Tablo 19 Yatırım ve Amortisman Harcamaları
+Tablo 20 TL Mevduat Faizi Oranlan
+Tablo 21 Finansal Getir Gider
+Tablo 22 Gelir Tablosu Projeksiyonlan (TL)
+Tablo 23 Net İşletme Sermayesi Projeksiyonları
+Tablo 24 Sermaye Maliyeti Hesaplaması
+Tablo 25 Net Borç Tablosu (2020)
+Tablo 26 İNA Analizi Sonuçlan
+Tablo 27 İNA Analizi Hassasiyet Çalışması
+Tablo 28 A TP Benzer Şirket Listesi Türkiye
+Tablo 29 A TP Benzer Şirket Listesi - Yurtdışı
+Tablo 30 AT P Veriler (Azınlık Payı Hariç)
+Tablo 31 Benzer Şirketler FD/FAVÖK Çarpanları - Türkiye
+İş Yatırım Menkul Değerler A.Ş.
+iş
+3
+3
+4
+4
+5
+6
+7
+8
+8
+13
+16
+16
+17
+17
+18
+18
+18
+19
+19
+19
+20
+20
+21
+22
+22
+23
+23
+24
+25
+26
+KUL
+eteri Kut
+7te enr3433
+Tel: 021235020 Fu: 0212 3502001
+BoğazÇi Kurum r V. D. 481 009
+===== PAGE 5 =====
+ATP FİYAT TESPİT RAPORU IMAYIS 2021
+Tablo 32 Benzer Şirketler FD/FAVÖK Çarpanları - Yurtdışı
+Tablo 33 Benzer Şirketler F/K Çarpanlan - Türkiye
+Tablo 34 Benzer Şirketler F/K Çarpanları - Yurtdışı
+Tablo 35 ATP FD/FAVÖK ve FK Çarpanına Göre Özsermayc Değeri Hesaplaması
+Tablo 36 Çarpan Analizi Yöntemi Sonuçlan
+Tablo 37 Değerleme Yöntemleri Sonuçları
+Tablo 38 Değerleme Sonucu
+iş Yatırım Menkul Değerler A.Ş.
+ENK
+ulela
+ent 343
+4.
+27
+27
+28
+28
+29
+30
+30
+at: 1
+iktaş, İSTANBUL
+Tel: 02123502 OOFax: 2001
+Boğaziçi Kurumlar V. D. 481 009 6394
+===== PAGE 6 =====
+ATP FİYAT TESPİT RAPORU MAYIS 2021
+Kısaltmalar
+ABD$
+AOSM
+AR-GE
+BOH
+cıo
+CRM
+ER p
+FAVOK
+FVÖK
+GTP
+İNA
+İTÜ
+LTD
+mn
+Nis
+020
+OTC
+QSR
+PMS
+PRP
+RFO
+SMM
+SNA
+TFI
+TL
+TS China
+TUBİTAK
+TÜFE
+UDS
+VOB
+YBBO
+İş Yatırım Menkut Değerler A.Ş.
+ı
+Yüzde
+Anonim Şirketi
+ABD Doları
+Ağırlıklı Ortalama Sermaye Maliyeti
+Araştırma-GeIiştjrme
+Back-of-House (restoran işletmeleri arka ofis uygulamaları)
+Chief Information Officer — Bilişim Daire Başkanı
+Customer Relations Management - Müşteri İlişkileri Yönetimi
+Defter Değeri
+Enterprise Resource Planning - Kurumsal Kaynak Planlama
+Faiz, Amortisman ve Vergi Öncesi Kar
+Firma Değeri
+Faiz ve Vergi Öncesi Kar
+Global Technology Platform
+İndirgenmiş Nakit Akımları
+Bilgi Teknolojileri
+İstanbul Teknik Üniversitesi
+Limited
+milyon
+Net İşletme Sermayesi
+İnternet üzerinden sipariş yönetimi
+Yapılandırılmış Tezgâh Üstü Ürünler Platformu
+Hızlı Servis Restorancılığı
+Piyasa Değeri
+Portfolio Management System - Portföy Yönetim Sistemi
+Piyasa Risk Primi
+Risksiz Faiz Oranı
+Satılan Malın Maliyeti
+Serbest Nakit Akımları
+Tab Food Investments
+Türk Lirası
+Tradesoft Shanghai IT CO. LTD
+Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+Tüketici Fiyat Endeksi
+Uluslararası Değerleme Standartları
+Vadeli işlem Opsiyon Borsası
+Yıllık Bileşik Buyüme OraQL
+iş
+KUL DE
+eleri Kule-2
+nt34 ş
+ANğUL
+W. 0212 35020 OOFax: 12 35020 01
+Boğaziçi Kurumlarv. . 481 009 6394
+I vi
+===== PAGE 7 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+1.
+Rapor özeti
+1.1.Raporun Amacı
+Bu rapor, İş Yatırım Menkul Değerler A.Ş. ("İş Yatırım") ile A TP Ticari Bilgisayar Ağı
+ve Elektrik Güç Kaynaklan Üretim Pazarlama ve Ticaret A.Ş ("A TP” veya "Şirket")
+arasında 12.04.2021 tarihinde imzalanmış olan halka arza aracılık yetki sözleşmesi
+kapsamında Şirket paylarının halka arzında fiyata esas teşkil edecek değerin Sermaye
+Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları
+Hakkında Tebliğ”i gereği Uluslararası Değerleme Standartları'na uygun olarak
+belirlenmesi amacıyla hazırlanmıştır.
+1.2.Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası
+Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında
+Tebliğ”i ve Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler
+çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar
+Şirket ve Şirket hissedarlarına zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda
+bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış
+ve bildirilmemiştir.
+Önceden belirlenmiş fikirleri ve sonuçlan içeren bir görevi kabul etmemiştir.
+Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli şekilde
+hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarlan gözetmeksizin yerine
+getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut
+değerleme raporunda yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış
+bilgilerden oluşmaktadır.
+1.3.SımrIayıcı Şartlar
+Değerlendirmemizde kullanılan veriler, Şirket adına Güreli Yeminli Mali Müşavirlik ve
+Bağımsız Denetim Hizmetleri A.Ş. tarafından 2018, 2019 ve 2020 yılı için hazırlanan
+bağımsız denetim raporu, kamuya açık olan kaynaklardan edinilen bilgiler, talebimiz
+üzerine Şirket tarafından sağlanmış bilgiler ve İş Yatırım'ın analizlerine dayanmaktadır.
+İş Yatınm değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve
+kanuni mülkiyetine ilişkin herhangi bir araştırma yapmadığı gibi bu n larda herhangi
+bir sorumluluğu bulunmamaktadır.
+İş Yatırım Menkul Değerler A.Ş.
+iş
+KUL D
+eri Kule-
+A.
+Tel: 3502000 u: 2123502001
+Boğaziçi Kurumlar V. D. 481 009 6394
+===== PAGE 8 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+Değerleme çalışmasına esas teşkil etmek üzere İş Yatırım'a sunulan bilgi ve belgelerin
+doğru olduğu, ticari ve hukuk olarak gizli ve beklenmedik herhangi bir durum veya
+engelin olmadığı varsayılmış, bu bilgilerin güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği, Şirket yönetiminin konusunda uzman kişilerden
+oluştuğu varsayılmıştır.
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal
+tablolar ve dipnotları) Şirket yönetiminin onayı ve bağımsız denetim finnasının
+görüşünden geçmiş olup güvenilir bir kaynak olduğu varsayılmıştır.
+Farklı tarihlerdeki finansal veriler ile değerleme yöntemleri ve ağırlıklandırmalann
+kullanılması durumunda farklı değerlere ulaşılabilir.
+1.4.SorumIuluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye
+Piyasası Kurulu'nun 11.04.2019 ve 2019/19 sayılı haftalık bülteninde ilan edilen
+duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki
+Değerlemelerinde Uyulacak Esaslar başlığının F maddesinin 9. Maddesi” çerçevesinde
+verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere
+sahip olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun
+bir parçası olan bu raporda yer alan bilgilerin, sahip olduğumuz tüm bilgiler çerçevesinde,
+gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik
+bulunmaması için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+iş
+İş Yatırım Menkul Değerler A.Ş.
+KUL D
+Kule-
+, İSTANBUL
+B
+Boğaziçi Kurumlar V. D. 481 0096394 12
+===== PAGE 9 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+2. Şirket Hakkında Bilgi
+2.1.Geneı Bakış
+ATP, çeşitli sektörlerde faaliyet gösteren firmaların teknolojik alt yapılarını
+oluşturmakta, firmaların faaliyetlerini gerçekleştirebilmeleri, operasyonel verimliliklerini
+artırabilmeleri için yazılım çözümleri üretmekte ve geliştirmektedir. Şirket, yazılım
+üretiminin yanı sıra, üçüncü taraflarca üretilmiş bazı yazılımların entegratörü olarak da
+faaliyet göstermektedir. Bu kapsamda hem yazılım hem de kullanılan sistemler için
+gerekli çevre ünitelerini içeren donanım ticareti faaliyetlerini de gerçekleştirmektedir.
+Şirket, yazılım üretimi, entegrasyonu ve donanım ticareti faaliyetlerine ek olarak,
+kurumsal firmalara bilgi teknolojileri alanında hizmetler sunmaktadır. Bu hizmetler, her
+bir firma için ayrı proje yönetimi şeklinde yürütülmekte olup, bilgi teknolojileri sistemi
+kurulumu, teknik destek ve benzeri hizmetleri içermektedir.
+Şirket üç ana hizmet/faaliyet grubunda ürünler, hizmetler ve çözüm platformları
+geliştirmektedir.
+Ana hizmet/faaliyet alanları ve bunlara ilişkin markalar aşağıda listelenmiştir:
+Tablo 1 Şirket Markaları ve Faaliyet Alanları
+No
+1
+2
+3
+Ana Hizmet/ Faaliyet Alanı
+Marka
+Finans Sektörü ve Sermaye Piyasalarına
+Tradesoft
+Yönelik Çözümler
+Konuk Ağırlama Sektörüne Yönelik
+Zenia
+Çözümler
+Diğer Sektörlere Yönelik Bilgi
+ATP Digital
+Teknolojileri Çözümleri
+2,2. Tarihçe
+Tablo 2 Tarihçe
+Tarih
+1997
+1997
+1998
+2001
+2002
+2004
+2005
+2005
+2006
+2008
+2008
+2011
+Gelişme
+ATP Ticari Bilgisayar Ağı ve Elektrik Guç Kaynaklan Üretim Pazarlama ve Ticaret
+A.Ş.'nin kuruluşu.
+ATP'nin Tradesoft markası altında Advanced Technotogy Platform adi altında aracı
+kurum ve portföy şirketlerine çözümler sunmaya başlaması.
+ATP'nin sermaye piyasalarının ilk internet üzerinden işlem yapan alım-satım
+platformunu piyasaya çıkarması.
+Şirket'in 2001 senesinde sermaye piyasalarında Slebel platformları üzerinden
+sektörün İlk müşteri ilişkileri yönetimi çözümünü sunması.
+Ticaretnet Elektronik Ticaret Uygulamaları A.Ş.'nin aktif ve pasifiyle külti halefiyet
+yoluyla devralınması.
+Tradesoft'un portföy yönetim şirketleri için tasarladığı ATP PMS'i ("Portföy Yönetim
+Sistemi") piyasaya çıkarması.
+ATP'nin yeni açılan Vadeli işlem Opsiyon Borsası için GTP VOB ("Vadeli İşlem Opsiyon
+Borsası") çğzumunu sunması.
+Şirket'in finans sektörüne yönelik hizmetler veren markası Tradesoft'un İTÜ Art
+Teknokent Teknoloji Geliştirme Bölgesinde mükellefiyetsiz şubesi aracılığıyla faaliyet
+g ermeye başlaması.
+Şirket'in teknolojisinin 2006 yılında GTP ("Global Technology Platform") yazılımı ile
+aracı kurumlar için yenilemesi.
+Şirket'in GTP platformu ile entegre çalışan müşteri ilişkileri Invest2CRM'i piyasaya
+sunarak, aktif kullanıma açması.
+Hızlı servis restorancılığı alanında faaliyet gösteren TFI'a teknolojik alt yapı sağlayıcısı
+ve restoran teknoloji sistemleri entegratörü olarak destek verilmesi.
+Şirket'in Radiant Systems kasa sistemlerinin Türkiye münhasır distribütörlüğünü
+alarak restoranlara kasa ve yazılım tedarik işini başlatması.
+İş Yatırım Menkul Değerler A.Ş.
+J.âwğ•••
+'eri u e-
+STANBUL
+4.Le t 34330 Beşi
+Tel: uzo 212 350 20 01
+V. D. 481 0096394
+13
+===== PAGE 10 =====
+ATP FİYAT TESPİT RAPORU 2021
+Tarih
+2016
+2017
+2018
+2019
+2019
+2020
+2020
+2020
+Gelişme
+Şirket'in merkez afisinde Ar•Ge Merkezi faaliyetlerine başlanması.
+ATP Digital'in 2017 çalışan yan hakları yönetim platformu olan AtaFlex'i geliştirmesi.
+ATP Tradesoft markası ile, Fark'ı Volatilite Modelleri ve Finans Matematiği ile
+Yapılandırılmış Tezgâh üstü ürünler Platformunun (OTC) geliştirmesini bitirerek
+sermaye piyasalarına sunulması.
+Şirket'in konuk ağırlama sektöründe Zenia markasını oluşturması ve QSR sektöru için
+restoran yönetim yazılımları geliştirmeye başlaması.
+Şirket'in Zenla Technologies B.V. (Hollanda) ve Zenia Limited (Malta) şirkettrin!
+kurması.
+Şirket'in kendi yazılımı olan Hero markasını müşterilerine sunması.
+Şirket'in Acıbadem BUPA ile anlaşarak, 2017 senesi itibari ile geliştirdiği AtaFIex'in,
+Acıbadem Sigorta'nın SenCard markası altında pazarlanması için iş ortaklığı
+oluşturulması.
+Şirket'in Çin'deki iş ortağı ve Ata Holding şirketi olan Tradesoft Shanghai IT CO
+LTDtnin %51 hissesini satın alması,
+2.3.HissedarIık Yapısı
+Tablo 3 Hissedarlık Yapısı
+Hissedar
+Ata Holding AŞ.
+Ümit Cinali
+Korhan Kurdoğlu
+Erhan Kurdoğlu
+Tuna Kurdoğlu
+Yurdanur Kurdoğlu
+Seniha Ece Kurdoğlu
+Ömer Faruk Işık
+TOPLAM
+2.4.Ana Faaliyet Alanları
+Pay
+Pay
+Grubu
+(TL nominal)
+4.000.000
+25.382.000
+300.000
+94.500
+94.500
+40.500
+40.500
+24.000
+24.000
+30.000.000
+B
+B
+B
+B
+B
+Oran
+13,33
+84,61
+1,00
+0,32
+0,32
+0,14
+0,08
+0,08
+100,00
+Finans Sektörü ve Sermaye Piyasalarına Yönelik Faaliyetler ("Tradesoft”)
+Şirket, aracı kurumlar, fon ve portföy yönetim şirketlerine yönelik yazılım platformları
+üretmekte, geliştirmekte, pazarlamakta, satış yapmakta ve müşterilerine bu yazılımları ile
+ilgili her türlü destek hizmetleri sağlamaktadır. Şirket'in çözümleri, ön, orta ve arka ofis
+işlevlerini desteklemek için tasarlanmışlardır.
+2020 yılı itibarıyla, Şirket'in 16 aracı kurum, II portföy yönetim şirketi, 3 banka, 2
+yatırım ortaklığı ve 2 emeklilik şirketi müşterisi bulunmaktadır. Tradesoft 2020 yılı
+yazılım ciro dağılımı aşağıdaki tabloda sunulmaktadır:
+Tablo 4 Tradesoft Yazılım Ciro Dağılımı (2020)
+0/0
+Ciro Dağılımı
+Kiralama
+Modeli
+0/088
+Lisans Satış
+Modeli
+%9
+i
+Gelir Paylaşım
+Modeli
+%2
+MENKUL
+Kuleleri Kule-
+Hacim Bazlı
+Model
+%1
+iş Yatırım Menkul Değerler A.Ş.
+4. 94330Be • ta , İSTANBUL
+Tel: 0 212 350 20 OO F -ETZTZ35ü2ff01
+Boğaziçi Kurumlar V. D. 481 009 6394
+14
+===== PAGE 11 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+Şirket'in Tradesoft markası altında finans sektörü ve sermaye piyasaları alanda faaliyet
+gösteren fımalara sağladığı çözümler, "Alım Satım Aracılık ve Operasyon", "Portföy
+Yönetimi", "Fon Yönetimi” ve "Varlık Yönetimi” olarak sıralanabilir.
+Konuk Ağırlama Sektörüne Yönelik Faaliyetler ("Zenia”)
+ATP'nin, konuk ağırlama sektörüne yönelik faaliyetleri!çözümlerin başlangıcı büyük
+ölçüde finans sektörüne yönelik faaliyetlerinin başlangıcı ile benzeşmektedir. A TP, 2006
+yılında Ata Holding kurucu ortaklarının iştiraki olan TAB Food Investments'ın hızlı
+servis restoran işletmeciliği alanındaki marka ve restoranlarına teknoloji altyapı ve sistem
+desteği vererek konuk ağırlama sektörüne yönelik çözümler sunmaya başlamıştır. İlk
+etapta restoranların kullandığı Radiant Systems, Inc. şirketinin donanım ve yazılımlarını
+destekleyen A TP, Radiant Systems'ın NCR Corporation tarafindan satın alınması ile
+2011 yılında NCR Corporation'ın iş ortağı olmuş ve NCR'ın donanım ve yazılımlarını
+desteklemeye başlamıştır. Hızh servis restorancılığı alanındaki faaliyetlerin büyümesi ve
+akabinde TFI'ın Çin'e açılımı ile genişleyen bu yapının teknoloji alanındaki ihtiyaçlan
+ATP tarafından desteklenmiştir.
+Şirket, 2018 yılında Zenia markasını yaratarak konuk ağırlama faaliyetlerini bu marka
+altında yürütmeye devam etmiştir. ATP, 2019 senesinde kendi QSR yazılımını
+oluşturmaya karar vermiş ve Çin'deki müşteri operasyonlannı da göz önüne alarak,
+Nanjing Rydeen Information Technology Co. Ltd. ("Rydeen”) ile Haziran 2019'da
+anlaşmaya vararak, Rydeen yazılımlarının kaynak kodlarına ilişkin kullanım, değiştirme,
+üzerlerinde kendi ürünlerini oluşturma haklarına ek olarak Çin dışındaki ülkeler için de
+münhasır pazarlama ve satış haklarım almıştır.
+Hero ürün markası altında geliştirilen çözümler 2020 senesi başında piyasaya sunulmuş
+olup, 2020 sonu itibari ile 2.601 restoranda kullanılmaktadır. 2.601 restoranın 2.000
+tanesi TFI'ın restoranlarından oluşmakta olup, 601 tanesi TFI dışındaki müşterilerden
+meydana gelmektedir. Kurulan Zenia Hero yazılımlan 2020 senesinde toplam 6.000
+kasada 202 milyon fiş üretimi gerçekleştimiş ve 58 milyon paket servis işlemi
+gerçekleştirmişlerdir. Zenia bulut yazılımları 7x24 çalışmışlar ve tüm sene boyunca
+%99,95 üzerinde ayakta olma taahhütünü tutturmuşlardır.
+Burger King, Popeyes, Arby's gibi markalarda kullanılmakta olan Hero yazılımının
+küresel piyasalarda yayılımı hedeflenmektedir. Bu stratejiyi destekleyen iş modeli ve
+altyapı Zenia Technologies B. V (Hollanda) ve Zenia Limited (Malta) şirketlerinin
+kurulumları ile başlatılmıştır. ATP 2.601 restorana birçok çözüm sunmaktadır. Aşağıdaki
+tabloda sağlanan çözümler bazından müşteriler sunulmaktadır:
+Tablo 5 Zenia Restoran Çözümleri
+Öne Çıkan Çözümler
+Restoran POS Satış Yönetim Sistemi
+Arka Ofis Sistemi (BOH) Bulut Servis Yazılımı
+020 Online Sipariş Sistemi (Bulut Servisi)
+Hırsızlık Önleme Sistemi (Bulut Servisi)
+Çağrı Merkezi Yönetim Sistemi
+Paket Servis Yönetim Sistemi
+Menü Yönetim Sistemi (020 Menu Center)
+Sipariş/Teslimat Ayrımlı Sistem
+İş Yatırım Menkul Değerler A.Ş.
+Iş
+Restoran Sayısı
+2,601
+2.601
+1.503
+879
+1.242
+1.979
+278
+2.470
+NKU
+TANBUL 15
+4.L 34330
+Tel: 0212 35020 Fu: 0212 3502001
+Boğaziçi Kurumlar V, Di 481 000 8394
+===== PAGE 12 =====
+ATP FİYAT TESPİT RAPORU 2021
+Hero çözümleri için Asya Pasifik pazarının büyük potansiyelini de değerlendiren A TP,
+2020 senesinde Shanghai merkezli TS China'nın %51 hissesini satın almıştır.
+Diğer Sektörlere Yönelik Bilgi Teknoloji Hizmetleri ("ATP Digital”)
+ATP Digital, orta ve orta üstü büyüklükteki kurumsal şirketlerin dijital dönüşümlerine
+odaklanmaktadır. 2020 yıl sonu itibarıyla, Türkiye'nin önemli şirketlerinden olan
+Turkcell, Aspen Yapı ve Zemin, Yapı Kredi Portföy, Polat Holding, Terminal Yapı ve İş
+GYO gibi şirketler ATP Digital'in 60 müşterisi arasındadır. Şirket'in müşterilerinin 9'u
+üretim, 8'i konuk ağırlama, 5'i finans, 5'i gayrimenkul, 4'ü danışmanlık sektöründe ve
+29 tanesi diğer çeşitli sektörlerde faaliyet göstermektedir. ATP Digital'in 447 tane dijital
+dönüşüm projesi bulunmaktadır. Şirket müşterilerine danışmanlık hizmetleri sunmakta,
+analiz servisleri ve gerek duyulan yazılımları geliştirmekte, çözüm ve ürünler
+oluşturmakta ve tüm bu yazılım, hizmet ve ürünlerin pazarlama ve satışını
+gerçekleştirmektedir. Şirket ayrıca, üçüncü taraf ürün ve çözümlerle entegrasyonları
+gerçekleştirmekte, yazılım kullanım platformları için gerekli yazılım lisanslarını
+müşterileri adına üçüncü taraflardan tedarik etmekte, yazılım kurulumlarını
+desteklemekte, müşterilerinin destek ihtiyaçlarına ve ek taleplerine cevap vermekte, Ar-
+Ge çalışmaları yürüterek ileriki dönemlerde kullanılacak teknolojiler üzerinde
+çalışmaktadır.
+Şirket'in diğer sektörlere yönelik bilgi teknoloji hizmetleri bazında satışları aşağıdaki
+tabloda sunulmuştur:
+Tablo 6 ATP Digital Net Satışlar — Kategorilere Göre Dağılım
+31 Aralık Tarihinde Sona Eren Mali Yıla İlişkin
+ürün / Hizmet
+ATP Digital - (ITS)I
+ATP Digital - (Diğer)2
+Toplam
+2018
+mn TL
+717
+6,0
+13,7
+2019
+Pay
+mn TL
+11,1
+%43,5
+17,3
+2020
+Pay
+mn TL
+16,9
+24,5
+Pay
+%68,7
+%31,3
+I. ATP Digital ITS: Cim donanım, IT altyapı, IT hizmetleri ve lisans gelirlerinden oluşmaktadır.
+2. ATP Digital - Diğer; Ciro yazılım, lisans, proje, entegrasyon hizmetleri, yazılım bakım ve destek gelirlerinden
+oluşmaktadır,
+2.5.MaIi Tablolar ve Önemli Finansa/ Bilgiler
+Şirket'in, 31 Aralık 2018, 31 Aralık 2019 ve 31 Aralık 2020 tarihlerinde sona eren mali
+yıllarına ilişkin TL bazında hazırlanmış konsolide finansal durum tabloları ve anılan
+dönemler itibarıyla konsolide kar veya zarar tablolarından seçilen önemli mali kalemler
+aşağıda yer almaktadır.
+İş Yatırım Menkul Değerler A.Ş.
+İŞ
+4.
+-NKUL
+leleri Kul
+• aş, İSTANBUL
+t.r-021Z35Ü2 urû212-350200t—-—-—
+Boğaziçi Kurumlar V. D. 481 0096394 16
+===== PAGE 13 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+Tablo 7 Bilanço
+VARLIKLAR
+Dönen Varlıklar
+Nakit ve Nakit Benzerleri
+Finansal Yatırımlar
+Ticari Alacaklar
+Diğer Alacaklar
+Stoklar
+Canlı Varlıklar
+Peşin Ödenmiş Giderler
+Cari Dönem Vergisiyle İlgili Varlıklar
+Diğer Dönen Varlıklar
+Duran Varlıklar
+Ticari Alacaklar
+Maddi Duran Varlıklar
+Kullanım Hakkı Varlıkları
+Maddi Olmayan Duran Varlıklar
+Peşin Ödenmiş Giderler
+Ertelenmiş Vergi Varlığı
+AKTİF TOPLAMI
+KAYNAKLAR
+Kısa Vadeli Yükümlülükler
+3,1
+3,1
+Uzun Vadeli Borçlanmaların Kısa Vadeli
+Kısımları
+Ticari Borçlar
+Çalışanlara Sağlanan Faydalar
+Kapsamında Borçlar
+Diğer Borçlar
+Ertelenmiş Gelirler
+Kısa Vadeli Karşılıklar
+Uzun Vadeli Yükümlülükler
+Uzun Vadeli Borçlanmalar
+Ticari Borçlar
+Diğer Borçlar
+Ertelenmiş Gelirler
+Uzun Vadeli Karşılıklar
+TOPLAM YÜKÜMLÜLÜKLER
+ÖZKAYNAKLAR
+Özkaynaklar
+Ana Ortaklığa Ait Özkaynaklar
+Ödenmiş Sermaye
+Kar veya Zararda Yeniden
+Sınıflandırılmayacak Birikmiş Diğer
+Kapsamlı Gelirler (Giderler)
+Kar veya Zararda Yeniden
+Sınıflandırılacak Birikmiş Diğer Kapsamlı
+Gelirler (Giderler)
+Ortak Kontrole Tabi Teşebbüs ve
+İşletmeleri İçeren Birleşmelerin Etkisi
+Kardan Ayrılan Kısıtlanmış Yedekler
+Geçmiş Yıllar Kar/(ZararIarı)
+Net Dönem Karı
+Kontrol Gücü Olmayan Paylar
+TOPLAM KAYNAKLAR
+iş Yatırım Menkul Değerler AŞ.
+2018
+mn TL
+48,6
+11,9
+28,6
+20,5
+3,7
+1,6
+69,1
+2018
+mn TL
+32,5
+23,3
+40,7
+2018
+mn TL
+28,4
+22,4
+480
+(0,4)
+11,4
+7,4
+69,1
+31 Aralık
+2019
+mn TL
+82,0
+52,3
+15,3
+4,1
+45,8
+2,8
+33,3
+op
+127,8
+31 Aralık
+2019
+mn TL
+68,8
+1,2
+52,3
+9,5
+10,4
+1,9
+79,2
+31 Aralık
+2019
+mn TL
+48,6
+37,3
+(0,5)
+(0,0)
+18,8
+15,0
+11,2
+127,8
+2020
+mn TL
+108,4
+17,8
+77,7
+1,4
+58,1
+1,6
+42,0
+166,5
+2020
+mn TL
+101,8
+57,1
+7,9
+26,3
+3,2
+17,9
+1,5
+3,8
+2,3
+119,7
+2020
+mn TL
+46, 7
+40,7
+(0,6)
+(23,7)
+33,8
+26,7
+6rı
+166,5
+iş Y
+NKUL
+(eleri Kule-
+.-Eevent44330Beş4
+Tel: 0 212 350 20 00 F
+TANBUL
+212 350 20 01
+17
+Boğaziçi Kurumlar V. D. 481 009 6394
+===== PAGE 14 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+Tablo 8 Gelir Tablosu
+KAR / ZARAR
+Hasılat
+Satışların Maliyeti (-)
+BRÜT KAR
+Genel Yonetim Giderleri (-)
+Pazarlama, Satış ve Dağıtım Giderleri (-)
+Araştırma ve Geliştirme Giderleri
+Esas Faaliyetlerden Diğer Gelirler
+Esas Faaliyetlerden Diğer Giderler (-)
+ESAS FAALİYET KARI
+FİNANSMAN GİDERİ ÖNCESİ
+FAALİYET KARI
+Finansman Gelirleri
+Finansman Giderleri (-)
+SÜRDÜRÜLEN FAALİYETLER VERGİ
+ÖNCESİ KARI
+Sürdürülen Faaliyetler Vergi Gideri
+Dönem Vergi Gideri
+Ertelenmiş Vergi Geliri / (Gideri)
+DÖNEM KARI
+Ana Ortaklık Payına Denk Gelen Dönem
+Karı
+Kontrol Gücü Olmayan Paylara Denk
+Gelen Donem Kan
+NET DÖNEM KARI
+Tablo 9 FAVÖK Hesabı
+HASILAT
+BRÜT KAR
+Brüt Kar Marjı
+Operasyonel Giderler
+Hasılata Oranı
+Esas Faaliyetlerden Diğer Gelirler
+Esas Faaliyetlerden Diğer Giderler
+FVÖK
+FVöK Oranı
+FAVÖK
+FAVÖK Oranı
+İş Yatırım Menkul Değerler A.Ş.
+1-
+2018
+mn TL
+142,1
+(103,1)
+39,0
+(13,6)
+(7,8)
+14,6
+(18,6)
+13,6
+13,6
+(1,2)
+13,4
+(1,4)
+(1,6)
+12,0
+7,4
+4,6
+7,4
+2018
+mn TL
+142,1
+39,0
+27,596
+-21,4
+15,00/0
+14,6
+-18,6
+13,6
+9,60/0
+16,9
+11,90/0
+iş
+31 Aralık
+2019
+mn TL
+175,5
+(121,7)
+53,8
+(18,8)
+(10,8)
+8,7
+(5,0)
+28,0
+28,0
+(1,0)
+28,7
+(4,0)
+(4,1)
+24,7
+15,0
+15,0
+31 Aralık
+2019
+mn TL
+175,5
+5318
+-29,6
+16,996
+-5,0
+28,0
+15,90/0
+32,8
+18,796
+lelei Kule-2
+2020
+mn TL
+211,6
+(126,1)
+85,5
+(31,2)
+(13,7)
+26,8
+(23,9)
+43,5
+43,5
+(2,8)
+(7,8)
+(8,3)
+36,4
+26,7
+26,7
+2020
+mn TL
+211,6
+85,5
+40,40/0
+21,20/0
+26,8
+-23,9
+43,5
+20,50/0
+55,8
+26,40/0
+TANBUL
+4. Levent 34330 Beşikt
+Tel: Öİıâ35020ööFü• 212350200T
+18
+Boğaziçi Kurumlar V. D. 481 009 6394
+===== PAGE 15 =====
+ATP FİYAT TESPİT RAPORU IMAYIS 2021
+Şirket'in finansal büyüklüklerindeki gelişmeler aşağıda özetlenmiştir (Kontrol gücü
+olmayan paylar dahil) :
+Net Satışlar (mn TL)
+2019
+•rs Chha Hariç 'TS
+FAVÖK (mn TL)
+1119
+12.,0
+2019
+ss,8
+2020
+2020 (Zenk Un*ted
+%nraa)•
+'TS China •TS Chha
+Ciro Dağılımı (mn TL 2020)
+• Trade»t • ZenE * AFP
+Net Kar (mn TL)
+2019
+•TS Hariç •TS Chha
+*Zcnia Lid üzerinden TS China 'ya yapılan lisans satışlarınm elimine edilmesi sonucu
+2020 yılı itibariyle Şirket, gelirlerinin %49'unu yurtdışından elde etmiştir.
+iş
+İş
+UL DE
+'eri Kule-2
+iş Yatırım Menkul Değerler A.Ş.
+4. Lev 34330 Beşikt
+ANBUL
+Telr0212-35T2 a 7T3502ffOT—
+19
+Boğaziçl Kurumlar V. . 481 009 6394
+===== PAGE 16 =====
+ATP FİYAT TESPİT RAPORU IMAYIS 2021
+3. Sektörel Bilgiler ve Bü üme i Destekle en Unsurlar
+ATP, çeşitli sektörlerde faaliyet gösteren firmaların teknolojik alt yapılarını oluşturmakta,
+firmaların faaliyetlerini verimli şekilde gerçekleştirebilmeleri için yazılım çözümleri
+üretmekte ve geliştirmektedir. Şirket ürettiği yazılımlara ilişkin eğitimler vermekte, satış
+sonrası destek ve bakım hizmetlerini de müşterilerine sunmaktadır. ATP, yazılım
+üretiminin yanı sıra, üçüncü taraflarca üretilmiş bazı yazılımlar kapsamında entegratör
+olarak da faaliyet göstermektedir. Ayrıca, Şirket kurumsal firmalara bilgi teknolojileri
+alanında hizmetler sunmaktadır.
+Bu kapsamda, Şirket üç ana hizmet/faaliyet grubunda ürünler, hizmetler ve çözüm
+platformları geliştirmektedir:
+Finans sektörüne ve sermaye piyasalanna yönelik yazılımlar, çözümler ve ürünler
+Konuk ağırlama sektörüne yönelik yazılım, çözüm, ürün ve hizmetler
+Diğer sektörlerdeki kurumsal müşterilere yönelik yazılım çözümleri ve teknoloji
+hizmetleri
+Şirket'in faaliyetleri genel olarak makroekonomik ve teknolojik gelişmelerden
+etkilenmektedir. Ayrıca hizmet sunduğu sektörlerin gerek yurtiçinde gerekse yurtdışında
+gelişimi, ihtiyaçları da Şirket faaliyetlerini etkileyen, şekillendiren unsurlardır.
+ATP'nin rakipleri hizmet verilen sektörlere göre değişmektedir.
+Tradesoft Rekabeti
+Tradesoft'un Türkiye pazarında sınırlı rekabeti bulunmaktadır. Sistemlerin boyutu ve
+gerektirdikleri piyasa bilgileri yeni oyuncuların pazara girmesine engeller
+oluşturmaktadır. Sonuç, pazara uzun süredir hizmet veren şirketlerden oluşan rekabet
+ortamıdır.
+Zenia Rekabeti
+Zenia büyük ortamlarda uzun senelerdir tanıdığı rakiplerle yarışmaktadır. Orta ve alt
+segmente hizmet veren birçok lokal şirket bulunmaktadır. 2019 senesine kadar, Zenia
+Türkiye pazarında entegrasyon firması olarak NCR teknolojilerini müşterilere
+uygulamaktaydı. Fırsatlarda yurtdışı ürünleri temsil eden Protei ve Omni ile rekabet eden,
+Zenia, Hero yazılımı ile hedef pazarını büyük ölçüde değiştirmiş ve global pazarda
+rekabete açılmıştır.
+ATP Digitaı Rekabeti
+ATP Digital, Microsoft Dynamics CRM ve Navision ERP platformları üzerinden
+çözümler sunarak başladığı iş modeline diğer teknoloji platformlarım, çözümleri ve
+danışmanlık ekleyerek dijital dönüşüm projelerine liderlik eden birim konumuna
+gelmiştir. ATP Digital rekabeti genelde orta ve küçük ölçekli firmalardan oluşmaktadır.
+Çoğunluğu Microsoft iş ortağı olan rakipler iş modellerini müşterileri kaybetmeme
+üzerine kurgulamaktadırlar. Bilhassa küçük rakipler, düşük marjlarda iş yapmaktadırlar.
+iş
+NKULD
+laled Kule•2
+ANBUL
+34330 Be i
+İş Yatırım Menkul Değerler AŞ.
+Tel: 0 2123502000F . 02
+Boğaziçi Kurumlar V. D. 481 009 3394
+110
+===== PAGE 17 =====
+ATP FİYAT TESPİT RAPORU J MAYIS 2021
+3.1.Büyümeyi Destekleyen Unsurlar
+Tradesoft
+ATP, Tradesoft markası ile sermaye piyasalarında uzun yıllardır faaliyet göstermektedir.
+Sektörün köklü ve özellikle de banka aracı kurumlan tarafından uzun yıllardır tercih
+edilen şirketlerinden olan ATP'nin yazılım platformu Global Technology Platform,
+Türkiye Sermaye Piyasaları Birliği Eylül 2020 verilerine göre Borsa İstanbul A.Ş. günlük
+hacminin yaklaşık %31 'ini desteklemektedir. Aym rapora göre Türkiye'de faaliyet
+gösteren portföy yönetim şirketlerinin ise toplam portföy değerinin yaklaşık %31 'i, yine
+GTP platformları tarafından yönetilmektedir.
+Sektörün gelişimi incelendiğinde aracı kurum sayılarının azaldığı ancak pay piyasası
+işlem hacimlerinin artığı görülmektedir. 2016 yılında 1.014 milyar TL seviyesinde olan
+pay piyasası işlem hacmi, 2016-2020 yıllan arasında yılda ortalama %59,4 YBBO
+oranında büyüyerek 2020 yılında 6.544 milyar TL seviyesine ulaşmıştır.
+Şirket'in Tradesoft markasıyla hizmet verdiği finans sektöründeki önemli müşteri
+gnıplanndan birisi portföy yönetim şirketleridir. Türkiye'de 2020 yıl sonu itibanyla
+sermaye piyasalarında faaliyet gösteren 50 adet portföy yönetim şirketi bulunmaktadır.
+Türkiye Sermaye Piyasaları Birliği 'nin 2021 yılının Ocak ayında yayınladığı rapora göre,
+2016 yılında 122 milyar TL seviyesinde olan portföy yönetim şirketlerinin toplam portföy
+büyüklüğü 2016-2019 yıllan arasında yılda ortalama %32,5 YBBO büyüyerek 2019
+yılında 284 milyar TL düzeyine yükseltmişlerdir. 2020 yılının ilk II ayında ise portföy
+yönetim şirketlerinin toplam portföy büyüklüğü 356 milyar TL'ye ulaşmıştır.
+Sermaye piyasalarına katılımının, son dönemde Türkiye geneline yayıldığı da
+gözlemlenmektedir. Türkiye Sermaye Piyasaları Birliği'nin rakamlarına göre 2020
+yılının ilk 7 ayına kadar olan dönemde İstanbul çevresinde yerleşik yatırımcıların
+sermaye piyasaları katılım oranı %33 artarken, Doğu Anadolu bölgesinden sermaye
+piyasalarına katılan yatırımcıların belirtilen dönemde katılımları %66 artmıştır. Bu oran,
+Güneydoğu Anadolu Bölgesi'nde %75 oranında gerçekleşmiştir. Piyasaların gelecek
+senelerde büyümesindeki belirleyici güç, genç Türkiye nüfusunun istihdama katılıyor
+olmasıdır. 2020 yılının ilk 7 ayında sermaye piyasalarına yatınmcı olarak katılanların yaş
+profili de bu gerçeği yansıtmaktadır.
+Zenia
+Konuk ağırlama sektöıü, konaklama, etkinlik planlama, tema parkları, ulaşım, gemi turu
+ve turizm endüstrisindeki ek alanları da içeren geniş bir sektördür. Zenia'nın geliştirdiği
+yazılımlar, çözüm ve ürünler konuk ağırlama dışında perakende sektörüne de
+uygulanabilmektedir. Zenia'nın konuk ağırlama pazarlarındaki ilk hedefi hızlı servis
+restoran zincirleri olmuştur.
+Şirket'in konuk ağırlama sektöründeki müşterisi olan TFI aynı zamanda hızla büyüyerek
+ulaştığı konumla bu sektörün dünyadaki en büyük 5. zinciri olarak kabul edilmektedir'.
+2020 yılı sonunda TFI, QSR zincirleri alanındaki faaliyetlerini Türkiye'de bulunan I .208
+restoranının yanı sıra, Çin, Makedonya, Gürcistan ve Kuzey Kıbrıs Türk
+Cumhuriyeti'ndeki restoranları ile yürütmektedir. Çin'deki TFI Burger King ve Popeyes
+restoran sayısı da 1.360'dır. TFI'ın Makedonya, Gürcistan ve KKTC'de 33 restoranı
+bulunmaktadır. TFI franchiselan toplam 601 restoran işletmektedir.
+Restorun suydun. büyükıcn küçüğe: Yum Chinu- 10.506. MC Donald's China. 3.787,.
+2.540
+İş Yatırım Menkul Değerler A.Ş.
+iş Y
+Ent rises Ivu. 2.795
+KUL DE
+i u ari Kule-2 K
+4330Bgştktaş;
+Tel: 0212 350 2000 Fu:02 2350 20 01
+Boğaziçi u D. 481 0Q9 8394
+111
+===== PAGE 18 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+Günümüzde, şehirleşmenin artması, gelir seviyelerinin yükselmesi, kadın istihdamının
+artması ve tek kişilik hanelerin büyümesi ile birlikte, geleneksel evde yemek hazırlama
+yaklaşımı, yerini restoranlarda tüketilen veya istenilen yere teslim edilen yiyeceklere
+bırakmaktadır. Grandview Fast Food & Quick Service Restaurant 2020-2027 Pazar
+Raporu:'na göre küresel hızlı servis restorancılığı pazarı 2019 senesinde 257 milyar
+ABD$ seviyesine ulaşmıştır.
+ReportLinker 2020-20253 verisine göre ise hızlı servis restorancılığı pazarının 2020-2025
+döneminde yılda ortalama %7,86 oranında büyümesi beklenmektedir.
+A TP, Türkiye'nin lider QSR markası TFI'ın restoranlarının çağrı merkezi ve paket servis
+yönetimi sistemini de Microsoft CRM platfonnu üzerinde geliştirmiştir. Günde on
+binlerce sipariş alan ve teslimat bilgilerini barındıran kapsamlı sistem senelerdir başarılı
+bir şekilde çalışmaktadır.
+ATP Digitaı
+Hali hazırda ve geçmiş dönemde çok önemli olan dijital dönüşüm tüm dünyada hız
+kazanmıştır ve hız kazanmaya devam etmektedir. 2020 ile 2025 yılları arasında dünya
+dijital dönüşüm pazarı yıllık bileşik büyüme oranı % 16,5 büyüme oranı sonucu ulaşılacak
+pazar büyüklüğü beklentisi 1.009,8 milyar dolardır. Garther 2021 CIO ve IT yönetici
+anketinde* dijital ürün ve hizmetlere talep artışı %83 olmuştur. 2021 yılında yönetim
+kurullarının ilk iki bilgisayar teknoloji öncelikleri: %69 oranında dijital iş ivmesi ve %60
+oranında dijital iş yoluyla operasyonel mükemmellik olmuştur.
+Dünya ERP pazarının, 2020-2024 yıllan arasında senelik ortalama büyüme beklentisi
+%9'dur. Aynca, ABD dışındaki pazarlarm toplam pazardaki payı ise %57 'dir.
+5
+A TP Digital, en güncel çözümleri sağlamak için teknoloji iş ortaklıkları kurmakta ve lider
+firmalarının platformlarından yararlanmaktadır. Microsoft, ATP'nin uzun vadeli büyük
+iş ortağıdır ve teknolojileri ERP, CRM, veritabanı ve bulut çözümlerinde
+kullanılmaktadır. A TP, son beş yıl içinde müşterilere esneklik ve maliyet avantajları
+sunmak için açık kaynak platformlarının kullanımını da artırmıştır.
+Microsoft'un ürünleri içerisinde en fazla müşteri sayısında ikinci sırada olan Navision
+platformu ile müşterilere iş süreçlerini yönetebilecekleri kurumsal kaynak planlama
+yazılımları sunulmaktadır. Microsoft iş ortaklığı ile üzerinden, ATP Türkiye'de 400'den
+fazla Navision müşterisine ulaşabilme imkanını elde etmektedir. Microsoft, Navision
+yatırımlarını dünyada ve Türkiye'de artırarak pazar payını genişletmektedir.
+Pozitifkarhhk ve borçsuz yapı
+Şirket, 3 1 Aralık 2020 tarihinde sona eren mali yılda 21 1 ,573.794 TL tutarında konsolide
+gelir, 85.468.189 TL brüt kar ve 55.795.363 TL tutarında Faiz Amortisman Vergi Öncesi
+Kar kaydetmiştir. FAVÖK'ün % 18,9'u Tradesoft, % 76,6'sı Zenia ve % 4,6'sı ATP
+Digital markalan altında yürütülen faaliyetler kapsamında oluşmuştur.
+31 Aralık 2018 ve 31 Aralık 2020 tarihlerinde sona eren mali yıllar arasında Şirket gelir,
+brüt kar ve FAVÖK'ü sırasıyla %22, %48 ve %82 YBBO'luk bir artış sergilemiştir.
+Şirket'in brüt kar marjındaki iyileşme iş modelinin değişikliğinden kaynaklanmaktadır.
+2 https:.#/wum•.grandviewescarch.com/industry•analysislfastfood•quick•sen•ice-restauranu-market
+https globeneııswire
+-Growth.Raıe.CAGR- html
+GarmerTop PrioritİcsforITt Leadcrship rİ3ionfor2U21 CIOsandHcadsofIT Raporu, 202
+5
+Technavio, Global Enterprise Resource Planning (ERP) Sofnvarc
+İş Yatırım Menkul Değerler A.Ş.
+NKUL D
+*Meri Kule-2
+4.L TANBUL
+Tel: 0212 350 20 OO Fu: 212 350 20 01
+Boğaziçi Kurumlar V. D. 481 009 6394
+112
+===== PAGE 19 =====
+ATP FİYAT TESPİT RAPORUIMAYIS 2021
+Şirket diğer tedarikçilerin yazılımları üzerine yaptığı entegrasyon çalışmaları yerine
+kendi yazılımlarını geliştirmiş ve daha yüksek marjlı satışlar gerçekleştirmiştir.
+Şirket, artan yazılım gelirleri ve tekrarlayan aylık gelirlerle yükselen sürdürülebilir
+karlılık oranlanna sahiptir. Aylık Tekrarlayan Gelirlerin 2020 Ciro Payı %40,5 olarak
+gerçekleşmiştir.
+2020 itibariyle net nakit pozisyonu 15 mn TL'dir.
+Tablo 10 Büyümeyi Destekleyen Unsurlar
+Tradesoft
+• Büyüyen Finans ve
+Sermaye Piyasaları
+Güçlü Sektör Lideri
+Müşteri Tabanı
+Derin Sektör Tecrübesi
+Kanıtlanmış ve
+Sürdürülebilir İş Modeli
+Kurumsal ve Uyumlu
+Yapı
+İş Yatırım Menkul Değerler A.Ş.
+Zenia
+Büyüyen QSR Sektörü
+Çok Uluslu Yapı ve
+Küresel Ölçekte Büyüme
+Fırsatları
+Güçlü Sektör Lideri
+Müşteri Tabanı
+Derin Sektör Tecrübesi
+Hard Currency İş Modeli
+Kanıtlanmış
+Sürdürülebilir iş
+Modelleri
+Ölçeklendirilebilir Global
+ATP Digital
+Gelişen ve İvme
+Kazanan Dijitalleşme
+Derin Dikey Uzmanlıklar
+ve Güçlü Sektör Lideri
+Müşteri Tabanı
+Kullanılan Güçlü
+Platformlarla Uçtan Uca
+Çözümler
+Altyapı
+iş
+ULD
+leri Kul
+34330 şi a , İSTANBUL
+113
+Boğaziçi Kurumlar V. D 481 009 6394
+===== PAGE 20 =====
+ATP FİYAT TESPİT RAPORU I MAYIS 2021
+4. Değerleme
+İşbu fiyat tespit raporunun hazırlanması kapsamında UDS 105 Değerleme Yaklaşımları
+ve Yöntemleri 'nde belirtilen 3 değerleme yaklaşımı (Maliyet Yaklaşımı, Gelir Yaklaşımı,
+Pazar Yaklaşımı) dikkate alınmıştır.
+UDS 105 Değerleme Yaklaşımları ve Yöntemleri Madde 60.1 uyarınca maliyet
+yaklaşımı, bir alıcının, gereksiz külfet doğuran zaman, elverişsizlik, risk gibi etkenler söz
+konusu olmadıkça, belli bir varlık için, ister satın alma, isterse yapım yoluyla edinilmiş
+olsun, kendisine eşit faydaya sahip başka bir varlığı elde etme maliyetinden daha fazla
+ödeme yapmayacağı ekonomik ilkesinin uygulanmasıyla gösterge niteliğindeki değerin
+belirlendiği yaklaşımdır. Bu yaklaşımda, bir varlığın cari ikame maliyetinin veya yeniden
+üretim maliyetinin hesaplanması ve fiziksel bozulma ve diğer biçimlerde gerçekleşen tüm
+yıpranma paylannın düşülmesi suretiyle gösterge niteliğindeki değer belirlenmektedir.
+UDS 200 İşletmeler ve İşletmelerdeki Paylar Madde 70. I 'de de belirtildiği üzere Maliyet
+Yaklaşımı işletmelerin ve işletmedeki payların değerlemesinde nadiren uygulanmaktadır.
+ATP'nin kuruluş döneminde olmaması, toplama yönteminin uygulanabileceği bir yatırım
+ortaklığı veya holding şirketi olmaması ve faaliyetlerinin sürekliliği olduğu düşünüldüğü
+için maliyet yaklaşımı değerleme kapsamında dikkate alınmış fakat kullanılmamıştır.
+Bu raporda ATP'nin pay başına değeri hesaplanırken aşağıdaki yöntemler kullanılmıştır:
+o Gelir Yaklaşımı kapsamında - İndirgenmiş Nakit Analizi Akışları (İNAA)
+Yöntemi
+• Pazar Yaklaşımı kapsamında - Çarpan Analizi Yöntemi
+4.1.İndirgenmiş Nakit Akışları Analizi (İNAA) Yöntemi
+İndirgenmiş Nakit Akışları Analizi Yöntemi bir şirketin gelecekte yaratacağı nakit akışım
+dikkate alır. Bu yöntem, şirketin büyüme ve karlılık varsayımlarına çok bağımlıdır. Firma
+değerlemelerinde en çok kullanılan ve en bilimsel metot olduğu kabul edilen İndirgenmiş
+Nakit Akışları Analizi Yöntemi'nin temeli, Şirket'e olan tüm operasyonel serbest nakit
+akışlarının "net bugünkü değer” yöntemiyle bugüne indirgenmesidir. Net bugünkü
+değer yöntemi, gelecekte gerçekleşmesi beklenen bir nakit akımının bugünkü değerini
+hesaplama metodudur.
+Net Bugünkü Değer:
+(Gelecekteki Nakit + İndirgenme Oranı)NNakitAhşının Yılı -Meız•ut Yıl)
+"Gelecekteki Nakit Akışı” olarak "şirkete” olan toplam operasyonel serbest nakit akışı
+kullanılır. Şirkete olan toplam operasyonel serbest nakit akışı ise aşağıdaki gibi
+hesaplanır:
+Şirkete Olan Toplam Operasyonel Serbest Nakit Akışı
+Faaliyet Karı*(l- Vergi Oranı) + Amortisman Gideri - İşletme Sermayesindeki Değişim
+- Yatırım Harcamaları
+Nakit akışının bir kısmı sermayedarların getiri beklentilerini bir kısmı da borç verenlerin
+getiri beklentilerini karşılamak üzere kullanılacaktır. Bu nedenle şirket değerlemesinde,
+net bugünkü değer formülündeki "indirgenme oranı” olarak şirketi fonlayan hissedar ve
+borç verenlerin beklentilerinin ağırlıklı ortalamasını ifade eden "Ağırlıklı
+alama
+Sermaye Maliyeti (AOSM)” kullanılır.
+İş Yatırım Menkul Değerler A.Ş.
+UL DEĞ RL
+Kule.2
+4.Le 34330 Beşikt
+: 0 212 350 Ö :
+114
+Boğaziçi Kurumlar . D. 481 009 6394

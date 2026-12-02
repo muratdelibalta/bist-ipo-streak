@@ -1,0 +1,122 @@
+{
+ "code": "AVPGY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1224137,
+   "publishDate": "08.12.2023 17:43:28",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Avrupakent Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1224137_1.pdf",
+     "name": "Tasarruf Sahiplerine Satis Duyurusu.pdf",
+     "id": "4028328d8b2fcee7018c49db2dc754f9",
+     "bytes": 2826563
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1224138,
+   "publishDate": "08.12.2023 17:44:01",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Avrupakent Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1224138_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d8b2fcee7018c49dfa590556c",
+     "bytes": 2554892
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1224105,
+   "publishDate": "08.12.2023 17:24:27",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Avrupakent Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1224105_1.pdf",
+     "name": "Izahname AVPGY (1-70).pdf",
+     "id": "4028328d8b2fcee7018c49bcb501517e",
+     "bytes": 4575271
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1226289,
+   "publishDate": "18.12.2023 09:16:38",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Avrupakent Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1226289_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d8b2fcee7018c7b8831c74d23",
+     "bytes": 395559
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1226289_2.pdf",
+     "name": "Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328d8b2fcee7018c7b8831d04d24",
+     "bytes": 346120
+    }
+   ]
+  }
+ ],
+ "rejected_results": [
+  {
+   "kind": "sonuc",
+   "index": 1221734,
+   "publishDate": "04.12.2023 09:03:32",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. HALKA ARZINA İLİŞKİN SONUÇLAR",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1221734_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları..pdf",
+     "id": "4028328c8b2fcee7018c336615a275d4",
+     "bytes": 394269
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1224286,
+   "publishDate": "11.12.2023 10:21:00",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "SUR TATİL EVLERİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. HALKA ARZINA İLİŞKİN SONUÇLAR",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1224286_1.pdf",
+     "name": "SURGY-Halka Arz Sonuçları.pdf",
+     "id": "4028328d8b2fcee7018c57b0895674d1",
+     "bytes": 411763
+    }
+   ]
+  }
+ ]
+}

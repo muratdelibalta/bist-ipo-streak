@@ -1,0 +1,85 @@
+{
+ "code": "CWENE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1138973,
+   "publishDate": "14.04.2023 20:08:13",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "CW Enerji Mühendislik Tic. ve San. A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1138973_1.pdf",
+     "name": "CW Enerji - SPK Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c86d2320001878013f92b64d5",
+     "bytes": 94674
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1138984,
+   "publishDate": "14.04.2023 20:11:07",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "CW Enerji Mühendislik Tic. ve San. A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1138984_1.pdf",
+     "name": "CW Enerji - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c86d231ff0187805651115ead",
+     "bytes": 2119372
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1138971,
+   "publishDate": "14.04.2023 20:07:29",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "CW Enerji Mühendislik Tic. ve San. A.Ş.'nin SPK Tarafından Onaylanan İzahnamesi-1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1138971_1.pdf",
+     "name": "CW Enerji - SPK Onaylı İzahname Tam Metin_v2a.pdf",
+     "id": "4028328d86d233be018780ad0e0d106c",
+     "bytes": 5145119
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1144114,
+   "publishDate": "02.05.2023 10:29:42",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "CW Enerji Mühendislik Ticaret ve Sanayi A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1144114_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c86d231ff0187db4e1c556bf3",
+     "bytes": 144876
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1144114_2.pdf",
+     "name": "İçsel Bilgiye Ulaşabilen Satın Alanlar.pdf",
+     "id": "4028328c86d231ff0187db4e1c776bf4",
+     "bytes": 146675
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

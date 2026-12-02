@@ -1,0 +1,106 @@
+{
+ "code": "ULUFA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 972177,
+   "publishDate": "25.10.2021 15:23:13",
+   "kapTitle": "OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OMD, OSMEN",
+   "summary": "Ulusal Faktoring A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_972177_1.pdf",
+     "name": "EK 2- Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7bf4b5e4017cb72f2e1e4ac1",
+     "bytes": 202022
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 972178,
+   "publishDate": "25.10.2021 15:23:30",
+   "kapTitle": "OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OMD, OSMEN",
+   "summary": "Ulusal Faktoring A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_972178_1.pdf",
+     "name": "Fiyat Tespit RaporuUlusal Faktoring.pdf",
+     "id": "4028328d7bf4b81c017cb762ffe30ab9",
+     "bytes": 1245241
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 972165,
+   "publishDate": "25.10.2021 15:19:43",
+   "kapTitle": "OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OMD, OSMEN",
+   "summary": "Ulusal Faktoring A.Ş. 'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_972165_1.pdf",
+     "name": "İzahname 1. bölüm.pdf",
+     "id": "4028328c7bf4b5e4017cb740adb84c84",
+     "bytes": 1000309
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 975535,
+   "publishDate": "08.11.2021 10:25:27",
+   "kapTitle": "OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OMD, OSMEN",
+   "summary": "Ulusal Faktoring A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_975535_1.pdf",
+     "name": "Ulusal Faktoring Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d7bf4b81c017cfe6b93e556b7",
+     "bytes": 142494
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 976266,
+   "publishDate": "09.11.2021 15:52:34",
+   "kapTitle": "OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OMD, OSMEN",
+   "summary": "Ulusal Faktoring A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 976273,
+   "publishDate": "09.11.2021 16:19:34",
+   "kapTitle": "OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OMD, OSMEN",
+   "summary": "Ulusal Faktoring A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_976273_1.pdf",
+     "name": "Ulusal Faktoring Halka Arz Sonuçları.pdf",
+     "id": "4028328d7bf4b81c017d04d956101db4",
+     "bytes": 141935
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

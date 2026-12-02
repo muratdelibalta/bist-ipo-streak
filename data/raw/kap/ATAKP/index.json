@@ -1,0 +1,85 @@
+{
+ "code": "ATAKP",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1172514,
+   "publishDate": "14.07.2023 22:54:18",
+   "kapTitle": "ATAKEY PATATES GIDA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "ATAKP",
+   "summary": "Atakey Patates Gıda San. ve Tic. A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1172514_1.pdf",
+     "name": "Tasarruf Sahiplerine Satis Duyurusu.pdf",
+     "id": "4028328d89555d7f018955f6bb88043d",
+     "bytes": 884962
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1172481,
+   "publishDate": "14.07.2023 21:38:19",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Atakey Patates Gıda Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1172481_1.pdf",
+     "name": "AtaKey_Fiyat Tespit Raporu-1-15.pdf",
+     "id": "4028328c89555baa018955a46b55035d",
+     "bytes": 3368436
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1172459,
+   "publishDate": "14.07.2023 21:07:52",
+   "kapTitle": "ATAKEY PATATES GIDA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "ATAKP",
+   "summary": "Atakey Patates Gıda San. ve Tic. A.Ş. paylarının halka arzına ilişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1172459_1.pdf",
+     "name": "İzahname-1-75 BÖLÜM 1.pdf",
+     "id": "4028328c89555baa018955888d6f0135",
+     "bytes": 4914074
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1174403,
+   "publishDate": "23.07.2023 17:17:46",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Atakey Patates Gıda Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1174403_1.pdf",
+     "name": "ATAKP_Halka Arz Sonucu.pdf",
+     "id": "4028328d89555d7f0189828e248b638d",
+     "bytes": 218913
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1174403_2.pdf",
+     "name": "ATAKP_İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328d89555d7f0189828e2499638e",
+     "bytes": 174185
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

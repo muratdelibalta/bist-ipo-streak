@@ -1,0 +1,96 @@
+{
+ "code": "KONKA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 977626,
+   "publishDate": "14.11.2021 10:31:09",
+   "kapTitle": "KONYA KAĞIT SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "KONKA",
+   "summary": "KONYA KAĞIT SANAYİ VE TİCARET A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_977626_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7bf4b81d017d1d47c75554fb",
+     "bytes": 1106117
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 977627,
+   "publishDate": "14.11.2021 11:08:29",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "KONYA KAĞIT SANAYİ VE TİCARET A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_977627_1.pdf",
+     "name": "Konyakagit_FiyatTespitRaporu.pdf",
+     "id": "4028328d7bf4b81c017d1d74f8935b1e",
+     "bytes": 3533632
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 977610,
+   "publishDate": "14.11.2021 10:18:21",
+   "kapTitle": "KONYA KAĞIT SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "KONKA",
+   "summary": "KONYA KAĞIT SANAYİ VE TİCARET A.Ş PAYLARININ HALKA ARZINA İLİŞKİN İZAHNAME",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_977610_1.pdf",
+     "name": "Konya Kağıt_izahname-1-37.pdf",
+     "id": "4028328d7bf4b81d017d1d1f3fa551f4",
+     "bytes": 4333988
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 978872,
+   "publishDate": "22.11.2021 09:09:38",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Konya Kağıt Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_978872_1.pdf",
+     "name": "Özel Durum Açıklaması_1_SatisSonuclari.pdf",
+     "id": "4028328d7d3c3041017d41c6029e0740",
+     "bytes": 219319
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 978927,
+   "publishDate": "22.11.2021 11:40:43",
+   "kapTitle": "BERA HOLDİNG A.Ş.",
+   "stockCodes": "BERA",
+   "summary": "Bağlı Ortaklığımız Konya Kağıt San.ve Tic.A.Ş?nin Halka Arz Sonuçları Hakkında",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_978927_1.pdf",
+     "name": "Public Offering Results of Bera Holding A.S Subsidiary Konya Kağıt San.ve Tic. A.S..pdf",
+     "id": "4028328d7d3c3042017d46cae9442175",
+     "bytes": 68938
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

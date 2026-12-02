@@ -1,0 +1,43 @@
+code,category,coder_a,coder_b,outcome
+ADGYO,debt_pct,0.0,0.0,filled
+ADGYO,wc_pct,0.0,0.0,filled
+ARMGD,debt_pct,0.0,0.0,filled
+ASGYO,debt_pct,,,not filled (new coders disagree or no share)
+ATAKP,debt_pct,35.0,35.0,filled
+ATAKP,invest_pct,65.0,65.0,filled
+ATAKP,wc_pct,0.0,0.0,filled
+BINBN,debt_pct,30.0,30.0,filled
+CVKMD,debt_pct,0.0,0.0,filled
+ECOGR,debt_pct,20.0,20.0,filled
+ECOGR,invest_pct,70.0,70.0,filled
+ECOGR,wc_pct,10.0,10.0,filled
+EGEPO,debt_pct,0.0,0.0,filled
+EKDMR,debt_pct,0.0,0.0,filled
+EKSUN,debt_pct,30.0,30.0,filled
+EKSUN,invest_pct,30.0,30.0,filled
+EKSUN,wc_pct,40.0,40.0,filled
+EMPAE,invest_pct,40.0,40.0,filled
+FORTE,invest_pct,25.0,20.0,not filled (new coders disagree or no share)
+GLCVY,debt_pct,60.0,60.0,filled
+GLCVY,invest_pct,40.0,40.0,filled
+GLCVY,wc_pct,0.0,0.0,filled
+HEDEF,debt_pct,,,not filled (new coders disagree or no share)
+HEDEF,invest_pct,,,not filled (new coders disagree or no share)
+HEDEF,wc_pct,,,not filled (new coders disagree or no share)
+HOROZ,debt_pct,0.0,0.0,filled
+HOROZ,invest_pct,55.0,55.0,filled
+HOROZ,wc_pct,42.5,42.5,filled
+IHAAS,debt_pct,0.0,,not filled (new coders disagree or no share)
+IHAAS,invest_pct,68.86,,not filled (new coders disagree or no share)
+IHAAS,wc_pct,0.0,,not filled (new coders disagree or no share)
+KIMMR,debt_pct,0.0,0.0,filled
+KLYPV,debt_pct,30.0,30.0,filled
+KLYPV,invest_pct,25.0,25.0,filled
+KLYPV,wc_pct,45.0,45.0,filled
+MAREN,wc_pct,,,not filled (new coders disagree or no share)
+MHRGY,debt_pct,0.0,0.0,filled
+MHRGY,wc_pct,0.0,0.0,filled
+RGYAS,debt_pct,70.0,70.0,filled
+SDTTR,debt_pct,0.0,0.0,filled
+SEGYO,wc_pct,0.0,0.0,filled
+SERNT,wc_pct,30.0,30.0,filled

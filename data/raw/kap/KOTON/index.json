@@ -1,0 +1,85 @@
+{
+ "code": "KOTON",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1277977,
+   "publishDate": "26.04.2024 19:24:34",
+   "kapTitle": "KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "KOTON",
+   "summary": "Koton Mağazacılık Tekstil San. ve Tic. A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1277977_1.pdf",
+     "name": "Koton - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8e21d0eb018f1b2809604818",
+     "bytes": 310078
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1277996,
+   "publishDate": "26.04.2024 19:45:09",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Koton Mağazacılık Tekstil Sanayi ve Ticaret A.Ş.  paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1277996_1.pdf",
+     "name": "Koton_Fiyat Tespit Raporu (1-44).pdf",
+     "id": "4028328d8e21d0ec018f1a3ea7b92263",
+     "bytes": 4030038
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1277948,
+   "publishDate": "26.04.2024 19:18:06",
+   "kapTitle": "KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "KOTON",
+   "summary": "Koton Mağazacılık Tekstil San. ve Tic. A.Ş. Sermaye Piyasası Kurulu Tarafından Onaylanan İzahname Birinci Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1277948_1.pdf",
+     "name": "Koton Onaylı İzahname Kısım 1.pdf",
+     "id": "4028328d8e21d0eb018f1b14c7db4056",
+     "bytes": 4630186
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1281428,
+   "publishDate": "05.05.2024 16:24:51",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Koton Mağazacılık Tekstil Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1281428_1.pdf",
+     "name": "KOTON_Halka Arz Sonucu.pdf",
+     "id": "4028328c8f3f759a018f48db03571ef9",
+     "bytes": 233660
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1281428_2.pdf",
+     "name": "KOTON_İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c8f3f759a018f48db035d1efa",
+     "bytes": 217635
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

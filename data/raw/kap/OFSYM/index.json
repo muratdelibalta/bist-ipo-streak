@@ -1,0 +1,88 @@
+{
+ "code": "OFSYM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1181138,
+   "publishDate": "04.08.2023 22:36:31",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Ofis Yem Gıda Sanayi Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1181138_1.pdf",
+     "name": "Ofis Yem Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f0189c150e1b3548a",
+     "bytes": 203905
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1181139,
+   "publishDate": "04.08.2023 22:45:47",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Ofis Yem Gıda Sanayi Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin Hazırlanan Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1181139_1.pdf",
+     "name": "Ofis Yem - Fiyat Tespit Raporu_10.07.2023_imzalı_.pdf",
+     "id": "4028328c89555ba90189c2144d196c27",
+     "bytes": 4546344
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1181109,
+   "publishDate": "04.08.2023 22:12:54",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Ofis Yem Gıda Sanayi Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1181109_1.pdf",
+     "name": "Onaylı İzahname 1.pdf",
+     "id": "4028328c89555ba90189c1aedb0d63d8",
+     "bytes": 4580127
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1181602,
+   "publishDate": "07.08.2023 18:10:48",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1185325,
+   "publishDate": "14.08.2023 18:27:08",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Ofis Yem Gıda Sanayi Ticaret Anonim Şirketi Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1185325_1.pdf",
+     "name": "OFSYM Halka Arz Sonuçları.pdf",
+     "id": "4028328d89555d7f0189f49f2ba61cc7",
+     "bytes": 184070
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

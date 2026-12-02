@@ -1,0 +1,114 @@
+{
+ "code": "AHGAZ",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1086492,
+   "publishDate": "09.12.2022 22:17:19",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1086492_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d84686d120184f834cedb0bf0",
+     "bytes": 380014
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1086510,
+   "publishDate": "09.12.2022 23:32:37",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu  1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1086510_1.pdf",
+     "name": "Ahlatcı Doğal Gaz Dağıtım Fiyat Tespit Raporu İmzalı 1.Kısım.pdf",
+     "id": "4028328c84686b400184f893b75a5e1d",
+     "bytes": 2433545
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1086486,
+   "publishDate": "09.12.2022 22:13:30",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş.nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi- (1-50)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1086486_1.pdf",
+     "name": "İzahname_1-50.pdf",
+     "id": "4028328d84686d120184f83939f00c77",
+     "bytes": 4945961
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1088372,
+   "publishDate": "19.12.2022 11:20:02",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1088372_1.pdf",
+     "name": "AHGAZ Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c84686b4001852969a84e4016",
+     "bytes": 126425
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1088374,
+   "publishDate": "19.12.2022 11:21:07",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş. Paylarının Halka Arzında içsel bilgiye ulaşabilecek konumdaki ve idari sorumluluğu bulunan kişiler tarafından satın alınan paylar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1088374_1.pdf",
+     "name": "",
+     "id": "4028328c84686b4001852967a1c43fb7",
+     "bytes": 110151
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1088483,
+   "publishDate": "19.12.2022 18:11:05",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş. Paylarının Halka Arzında içsel bilgiye ulaşabilecek konumdaki ve idari sorumluluğu bulunan kişiler tarafından satın alınan paylar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1088483_1.pdf",
+     "name": "",
+     "id": "4028328c84686b4001852aeebe394f07",
+     "bytes": 104739
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

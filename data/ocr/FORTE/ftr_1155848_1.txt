@@ -1,0 +1,1873 @@
+===== PAGE 1 =====
+o
+ATIRIM MENKULDE ERLER A. .
+Forte Bilgi İletişim Teknolojileri ve
+Savunma Sanayi AŞ
+Fiyat Tespit Raporu
+27 şubat 2023
+INFO
+YATI E "KUL DEĞ L RA.ş.
+• -D A' an Büyükd
+Tel: 21231 O
+12 75
+•İaıiŞ V.D. '1
+787
+Merşs o: 271081
+===== PAGE 2 =====
+Info Yatırım Kurumsal Finansman
+İçindekiler
+o
+•
+o
+•
+Kısaltmalar
+Raporun Amacı
+Yöneüci özeti
+Şirket
+Sektör
+Satışlar
+Finansal Analiz
+& Etik ilkeler
+Değerleme Yöntemleri
+İndirgenmiş Nakit Akışı
+Piyasa Çarpanlan
+Nihai Değer
+Temel Yatnm Unsurlan
+Riskler
+2
+Syfa
+3
+4
+6
+9
+13
+16
+24
+31
+32
+46
+47
+49
+ENKUL DEĞ
+D:IG
+E VD.
+A.ş.
+r. aAgr.
+12 75
+-6 787
+. 271081
+===== PAGE 3 =====
+KISALTMALAR
+A.B.D.
+ABD Dolan, USD
+AR-GE
+BİST
+BİT
+CEO
+CRR
+EBITDA
+EBIT
+EVA
+FVFM
+GSYH
+IOC
+İNA
+Info Yatırım
+10T
+Kurul, SPK
+KKO
+ROA
+ROIC
+ROE
+SMM
+TL
+TÜBİSAD
+YBBO
+Info Yatırım Kurumsal Finansman
+Anonim Şirket
+Ampa Birliği
+Amerika Birleşik
+Amerika Birieşik Deüetlerilnin resmi para birimi
+Ağırlıklı ortalama sermaye maliyeti
+Araştırna ve geliştirme
+Bilgi Teknolojileri
+Borsa İstanbul
+Bilgi tee iletişim Teknolojileri
+İcra Komitesi Başkanıi
+Semnaye Yeterlilik Oranı (Toplam Yatırım/Satış)
+FAVÖK-Faiz Vergi Amortisman Öncesi Kar
+Esas Faaliyet Karı
+Firma Değeri
+Ekonomik Katma Değer
+Finansal Varlıkları Fiyatlama Modeli
+Gayri Safi Yurtiçi Hasıla
+Intemational Data Corporation
+İndirgenmiş nakim akımları
+İnfo Yatırım Menkul Değerler A.Ş.
+Nesnelerin Intemeti
+Senaye Piyasası Kurulu
+Kapasite Kullanım Oranı
+Mewut Değil
+Aktif Karlılık
+Yatırımın Getirisi
+Özkaynak Getirisi
+Satılan Malın Maliyeti
+Türk Lirası
+Bilişim Sanayicileri Demeği
+Yıllık Bileşik Büyüme Oranı
+3
+KUL DEĞE
+R A.ş.
+6Asr.
+k N, 4 D:16
+12 75
+12 319' OOFax:
+787
+8«• Ku um)nr V.D. 18
+Tkz.Sir No: 271081
+===== PAGE 4 =====
+Info Yatırım Kurumsal Finansman
+RAPOR ÖZETİ
+Raporun Amacı
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Forte Bilgi iletişim Teknolojileri ve Savunma Sanayi A.Ş. (Şirket)
+arasında 27 Nisan 2022 tarihinde imzalanmış olan halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka arzında fiyata
+esas teşkil edecek değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında
+Tebliği gereği Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Serrnaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ"i ve Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler çerçevesinde
+hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan diğer bağımsız ve objektif
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Ram Bağımsız Denetim ve Danışmanlık Anonim Şirketi tarafından 2020-2021 ve
+2022 dönemleri için hazırlanan bağımsız denetim raporuna, kamuya açık olan kaynaklardan elde edilen bilgilere Bloomberg-Finnet-
+Rasyonet veri tabanına ve talebimiz üzerine Şirket tarafından sağlanmış bilgilere dayanmaktadır.
+Değerleme çaiışmasına esas teşkil etmek üzere Info Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli
+ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmıştır.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullan ilan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıktandırmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca Şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır.
+4
+INFO
+UL DEĞ
+YATIRI'
+n BüÂıkd
+D: 16
+Tel: c 232? O
+7 iş K urnlar V. D. fi
+047'ux1'16787cnoı 1
+Â.
+Asr.
+an
+. 12 75
+271081
+===== PAGE 5 =====
+Info Yatırım Kurumsal Finansman
+Değerleme Tarihi
+Değerleme tarihi 23 Şubat 2023 olup rapor tarihi olan 27 Şubat 2023'ür.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak Türk Lirası kullanılmıştır.
+Değer Esası
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda,
+istekli bir satıcı ve istekli bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibariyle el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı karan uyarynca Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin sahip
+olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik bulunmaması
+için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Değerleme Uzmanına İlişkin Bilgiler
+Hüseyin GÜLER, Genel Müdür Yardımcısı
+Hüseyin Güler, 2006 yılında Marmara Üniversitesi Sermaye Piyasası ve Borsa Bölümünden mezun olup, 2010 yılında Marmara
+Üniversitesi'nde Sermaye Piyasası alanında yüksek lisans derecesine sahip olmuştur. 2005 — 2013 yılları arasında Turkish Yatırım
+Menkul Değerler A.Ş.'de Kurumsal Finansman ve Araştırma departmanlarında görevler üstlenmiştir. 2005 yılından itibaren yapılan
+gerek lider olarak gerekse de konsorsiyum üyesi olarak girilen halka arzlarda aktif rol almış, şirket değerlemesi, halka arz, sermaye
+artırımına aracılık, pay alım teklifi projelerinde çeşitli görevler üstlenmiştir. Araştırma bölümünde günlük raporlamalara ek olarak
+dayanıklı tüketim, enerji, çimento, hava-ulaşm, gayrimenkul sektörlerine yönelik şirket değerleme ve sektör raporları da
+hazırlamıştır. Mart 2013 — Nisan 2019 dönemleri arasında AI Capital Yatırım Menkul Değerler A.Ş.'de kurumsal finansman müdürü
+olarak görev yapmış olan Hüseyin GÜLER, 8 şirketin halka arz projesi, 2 şirketin de özel sektör bono ihracı projelerinde görev
+almıştır. Bununla birlikte halka arz konsorsiyum üyelikleri, sermaye artırımı, pay alım teklifi ve ayrılma hakkı işlemlerine aracılık,
+marka ve şirket değerlemesi projelerini aktif olarak yürütmüştür. 2019 yılı Nisan ayından itibaren info Yatırım'da kurumsal
+finansmandan sorumlu genel müdür yardımcısı olarak görev yapan Hüseyin Güler, Info Yatırım bünyesinde 15 şirketin halka arz
+projesi, 7 şirketin öze! sektör bono ihracı, çeşitli şirketlerin semaye artırımı, pay alım teklifi & ayrılma hakkı ve değerleme projelerini
+yürütmüş olup, Sermaye Piyasası Faaliyetleri Düzey 3, Türev Araçlar ve Kurumsal Yönetim Derecelendirme Lisansı'na sahiptir.
+Temur KAYHAN, Kurumsal Finansman Departmanı Müdür
+Boğaziçi Üniversitesi Matematik bölümünden 2007 yılında mezun olmuştur. 2010 yılında Bilgi Üniversitesinde finans masterını 2017
+yılında Yeditepe Üniversitesinde finansal iktisat alanında doktorasını tamamlamıştır. İş hayatına 2007-2010 yılları arasında
+Kuveyttürk Katılım bankasında Hazine analisti olarak başlamıştır, Bu süre zarfında bankanın döviz pozisyonun yönetilmesinde, türev
+ürünlerin fiyatlanmasında, geliştirilmesinde ve müşterilere uygun türev ürün çözümlerinin tespit edilmesinde görev almıştır. 2011
+yılında bir aracı kurum olan Bizim Menkul Değerler A.ş.'de kurumsal finansman ve araştırma departmanında sermaye piyasalarına
+adım atmıştır. Bu dönem zarfında çok sayıda halka arz, bedelli sermaye artışı, proje finansmanı ve due dilligence projesinde yer
+almıştır. 2017 sonunda Bahreyn merkezli Investrade Portföy Yönetim A.Ş.'nin kuruluşu ve lisans alım sürecini yönetmiş ve kurucu
+portföy yöneticisi olarak çalışmaya başlamıştır. Toplamda 25 mn USD tutarındaki fonun yönetimini gerçekleştirmiştir. 2020 Aralık
+ayında Info Yatırım kurumsal finansman departmanında kurumsal finansman müdürü olarak çalışmaya başlamıştır. 2021-2022 arası
+dönemde 10'dan fazla şirketin halka arzında görev almıştır.15 yıllık finansal piyasalar tecrübesi bulunmaktadır.
+5
+Mer* Nö:
+DEĞER
+A.ş.
+kNf
+niy su.
+. 15
+87
+içi Kun VD.
+1 Tic.5iG_ 'o: 271081
+===== PAGE 6 =====
+NFO YATIRIM MENKUL DE
+O
+0
+FORTE FİYAT TESPİT RAPORU
+Savunma Sanayi Yazılım Çözümleri Ön Planda
+2006 yılında kuruldu. Şirket, 2006 tarihinde Ankara'da kurulmuş
+olup Eylül 2021 'de ticaret unvanını "Forte Bilgi İletişim Teknolojileri ve
+Savunma Sanayi A.Ş." olarak değiştirmiştir. Şirket'in ana faaliyet
+konusu her türlü elektronik bilgi işlem ve iletişim makinelerinin
+alım-satımını yapmak ve ilgili ürünlerin teknik desteğini vermek,
+uygulama yazılımları, veri tabam, işletim sistemi yazılımlan,
+verimlilik artıran yazılımlan üretmek, geliştirmek, bunlarla ilgili Ar-
+Ge faaliyetlerinde bulunmak ve bunlara ilişkin kurulum ve teknik
+destek sağlamaktır. Şirket, Ar-Ge faaliyetlerini, Hacettepe Üniversitesi
+Teknokent'te bulunan şubesinde gerçekleştirmektedir. Şirket'in
+yazılım çözümleri, Millî Savunma Bakanlığı ve Kara Kuvvetleri
+Komutanlığı gibi stratejik kurumlar tarafından kullanılmakla birlikte
+üçüncü taraflarca üretilmiş birçok yazılım ve donanımın entegratörü
+olarak da faaliyet gösterilmektedir.
+ELD Bilişim satın alınarak yazılıma yatırım yapıldı. Forte'nin 45 mn
+TL tutarındaki mevcut sermayesinin %42'lik kısmtna karşılık gelen
+paylar Ali Celal Asiltürk'e, %36'lık kısmına karşılık gelen paylar Hasan
+Cengiz Bayraka, %22iik kısmına karşılık gelen paylar ise Ebubekir
+Balıkçiya aitür. şirket, 2019 yılı içerisinde yazılım alanında
+yetkinliklerini artımnak için Hacettepe Teknokent yerleşkesinde ELD
+Bilişim Sanayi ve Ticaret A.Ş. (ELD Bilişim)'in sermayesinin %50'sine
+karşılık gelen payları satın almıştır. Şirket, ELD Bilişim'in kalan %50
+payını da 03.09.2021 tarihinde satın almış olup bu kapsamda ELD
+Bilişim'in sermayesinin tamamına sahip olmuştur.
+Güçlü yazılım portföyü. Şirket, donanım segmentinde sistem
+entegratörü olarak kuru!muştur. l!gili alan donanım parçalarının optimize
+edilmesinden kuruluş, güvenlik, yedekleme ve bakım hizmetlerini
+kapsamaktadır. Bu yüzden klasik al-satçılarda kar marjı oldukça düşük
+olmasına rağmen Şirket'in donanım segmentinde brüt kar marjı 9615'in
+üzerindedir. Şirket sistem entegratörlüğüne ek olarak yazılımı da
+portföye ekleyerek tamamlayıcı bir iş modeli kurmayı
+hedeflemektedir. Faaliyet giderlerinde giderleşT ARGE giderlerine ek
+olarak 2022/12 itibariyle 17,7 mn TL'ye ulaşan aktifleşen ARGE
+harcamaları geliştirilen yazılımlar için katlanılan yatırımlardır. Ayrıca
+2021 yılında %50'Iik pay için 12,5 mn TL ödenerek alınan ELD Bilişim
+tamamen yazılım sektörüne odaklanmış bir şirkettir. Gerek ELD Bilişim
+paylarının satın alınması gerekse yazılım geliştirilmesi için yapılan
+yatırımların katkısı ile Şirket'in yazılım gelirlerinin 2022 sonunda 53,6
+mn TL'ye ulaşmıştır. Şirket yazılım tarafında büyümek için iştirak ve
+ARGE yatırımına ek olarak pazarlama ve genel yönetimde personel
+sayısını artırmış ve projeksiyonda artırmaya devam etmiştir. Yazılım
+projelerinde brüt kar marjının donanım projelerine göre daha yüksek
+ciması sözleşmelerin devreye girmesi ile marjda önemli bir potansiyeli
+ortaya çıkaracaktır. Forte, uluslararası şirketlere göre önemli maliyet
+avantajına sahip olup savunma sanayi gibi uzmanlık gerektiren niş bir
+alanda faaliyet göstermektedir.
+Değerleme. İNA ve piyasa çarpanları yaklaşimları kullanılmış ve 545
+mn TL halka arz değeri tespit edilmiştir. Belirlenen değer 2022/12 ve
+2023T EBITDA beklentilerine göre sırasıyla 6,4x ve 4,8x EV/EBITDA
+çarpanlarına işaret etmektedir. Özellikle satışların dönemselliğinden
+dolayı son çeyrekte gerçekleşen gelir ve kar rakamının diğer
+dönemlere kıyasla oldukça yüksek seviyelere ulaşması nedeniyle
+2023 EBlTDA'sı çarpanları yorumlamak adına daha adil
+Değer
+Değeri
+Net Borç (2022/12)
+Firma Değeri
+Bilanço (mTL)
+Dön. Varlıklar
+Duran Varlıklar
+Aktifler
+Kısa Vad. Borç.
+Uzun Vad.Bcrç.
+Özkaynak
+Borç
+Değer Çarpanları
+EV/EBITDA 22112
+FIK 22112
+PD/DD 22112
+EV/Satış 22112
+Net Borç/EBlTDA
+Piyasa Çarpanları
+Yurtiçi Benzerler
+BİST Teknoloji Grubu
+Yurtdışı Çarpanlar
+Ana Pazar
+Piyasa Çarpanları
+Yurtiçi Benzerler
+BİST Teknoloji Grubu
+Yurtdışı Çarpanlar
+Ana Pazar
+ERLER Aş.
+mTL
+545
+45
+590
+2022112
+365
+37
+402
+245,4
+10,3
+146,0
+99,4
+6,4x
+73
+3,7x
+1,6x
+0,5x
+EV/EBlTDA22/12
+Ortaklık Yapısı
+Ebubekir
+Balıkçı
+220/0
+Hasan
+Cengiz
+Bayrak
+19,4x
+12,8x
+12,5x
+11,3x
+FIK 22112
+16,2x
+12, IX
+20,9x
+11,3x
+Ali Celal
+Asiltürk
+420/0
+bulunmaktadır.
+Gelir Tablosu (mTL)
+Net Satışlar
+EBITDA
+EBITDA
+Net Kar
+2021
+215,4
+34,0
+160/0
+23,5
+2022
+378,4
+92,6
+240/0
+73,2
+2023T
+544,7
+123,9
+230/0
+m.d.
+.ş.
+İL DEĞE
+8
+. ek Ne: 4? D: 16Ü
+75
+787
+1 271081
+===== PAGE 7 =====
+Info Yatırım Kurumsal Finansman
+Yatırım Tezi
+Grafik: 1 Kar marjı yüksek yazılan gelithrinin ciro payının artrnası ile
+EBffDA nurjının geçmiş yıl ortalamalarının üzerinde %22,8 seviyesine
+Kapak : Şi*et
+-.iill
+Grafik:2 2022 yılında önemli oranda artan yazdım gelirkrinin ilerbyen
+yılhrda tophm cironun %14,9 seviyesine ulaşnusı beklenrnektedir...
+gelnwsi beklennwktedir...
+EBffiDA & EBffiDA
+Yadm & Yazım Oram (%)
+250,0
+200,0
+150,0
+15826
+100,0
+50,0
+0,0
+2021
+Kaymak: Şirket Tahminleri
+93
+2022
+22.8?
+190
+2025T
+14g
+120
+100
+80
+60
+40
+20
+2023T
+22 wo
+159
+2024T
+— •-EBITDA Malı
+6,zyy
+142'"
+6,06/0
+4,00/0
+2,00/0
+0,096
+2022
+81
+2023T
+2024T
+14,93/0
+124
+2025T
+EBITDA (mTL)
+Yazılm Gelithri GelirVSattş Rasyosu
+Grafik:3 Yatırım harcamaları maddi duran varlık ve ürün geliştirme için
+yapılan yazılım harcamalarından oluşurken yatırırdsatış rasyosunun
+%4,2 seviyesine oturnwsı beklenrnektedir...
+YATRIM ORANI
+40,0
+35,0
+30,0
+25,0
+20,0
+15,0
+10,0
+5,0
+0,0
+Grafik:4 Yazılım gelirlerinin toplam gelire oranınm yıllar itibari %14,9
+seviyesine çıkrnası beklenirken yüksek kar marjı nedeniyle toplam brüt kar
+rakamınm %43'ünün yazılınıdan kaynaklanawsı beklentTEkte...
+Yazdm vs Donanım BM Karı
+150,0
+130,0
+110,0
+90,0
+70,0
+50,0
+-10,0
+578
+2022
+2019
+Kaywk: Şirket
+2020
+118,6
+2025T
+2021
+Yatırım (mTL)
+35%
+300/0
+259'a
+20 %
+150/2
+6,02'.
+7
+2021
+2022T
+2024T
+22 89
+2026T
+2025T
+77,
+2023T
+2023T
+Yatınm/Satış
+11 Yazılım Brüt Kan
+99,1
+2024T
+Donanım Brüt Kan
+Kaynak: Şil*at
+Grafik: 6 Ulaşılan halka arz değeri mevcut karlılık seviyesinde referans değethrin
+aftındadır...
+Grafik:5 Değerleıne çarpanlarında en etkili faktör olduğunu düşündüğümüz
+EBITDA büyümesinde Forte raki*rine kıyasla daha iyi bir seviyede yer
+alnukta...
+R*ler & Forte
+25
+20
+15
+10
+5
+— Medyan: 20,6x
+80.0%
+60,00/6
+40,00/0
+20,00/0
+0,00/0
+EBITDA Büyümesi
+Kaynak: şirket
+EBTTDA Marj Ort.
+Satış Büyümes i
+29,74
+ROE
+'Forte Teknoloji
+Kamak: Flnwf
+Referans EV'EBTTDA
+YATIRIM K L DEĞER
+jüyûkde«ı
+No:4 D: 16 t r
+Faz: op
+ı TLzSic-
+.ş.
+75
+: 271081
+===== PAGE 8 =====
+Değerleme
+Halka am iskontosu öncesi 714
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+sonrası 545 mn TL değere
+ulaşılmıştır
+Şirket'in 2023 EBITDA beklentisi
+için taahhüt vermesi sebebiyle
+2022 EBITDA verisi yerine 2023
+EBITDA tahminine göre
+değerleme çarpanlarının
+yorumlanması daha makul
+görülmektedir.
+Halka arz fiyatı ile belirlenen
+Şirket değeri, 2022 gerçekleşen
+ve 2023'te beklenen EBITDA
+verilerine göre sırasıyla 6,4x ve
+4,8x EV/EBITDA çarpanlarına
+işaret etmektedir
+Duyarlılık analizinde Şirket'in
+değer aralığı 330 mn TL ve 756
+mn TL bandında hareket
+etmektedir
+Grafik: 9 Duyarlılık Analizi
+Firma Değeri Kırılımı
+Devam Eden
+Değer 31,10/0
+Proje ksipn
+Döneni
+68,90/0
+Info Yatırım Kurumsal Finansman
+Değerleme Özeti
+%23,6 halka arz iskontosu. İNA yöntemine %70 ağırlık verilirken mevcut piyasa
+algısını da yansıtmak adına piyasa çarpanlarına %30 ağırlık verilerek şirket değeri
+tespit edilmiştir. Geleneksel değerleme metodolojilerine göre halka arz fiyatı
+belirlenirken tespit edilen değere %23,6 halka arz iskontosu uygulanmıştır. Baz
+değere ek olarak iyimser ve kötümser nakit akış modellemesi ve piyasa çarpanlarına
+göre duyarlılık yapılmış, baz değer için değer aralığı belirlenmiştir.
+DeğerIene Özeti
+Metodolojiler
+İNA
+BİST Ana Pazar
+BİST Teknoloji Grubu
+Yurtiçi Benzerler
+Yurtdşı Benzerler
+Halka Az Piyasa Değeri
+Halka Arz Iskontosu
+Nihai Değer
+Değer Çarpanları
+EV/EBffDA
+FIK
+EV/Net Satş
+PD/DD
+İNA Duyarlılık Analizi
+Değer (mTL)
+607
+913
+1.014
+1.466
+1.359
+714
+-23,60/0
+545
+Kırlık Pay Başı Değer (TL)
+70,096
+15,00/0
+15,00/0
+100%
+2022
+6,4
+13,50
+20,29
+22,53
+32,59
+30,21
+15,87
+12,12
+2023T
+m.d.
+1,1
+m.d.
+Piyasa çarpanları ve İNA yaklaşımı için iyimser ve kötümser senaryolar simüle
+edilmeye çalışılmış; değerin oynaklığı ortaya konulmuştur. Baz senaryoda İNA
+değerinin yaklaşık %68,9'u projeksiyon dönemindeki beklentilerden kaynaklanırken,
+İNA modeli iyimser ve kötümser senaryolarda 381 - 655 mn TL bandında hareket
+etmektedir. Tüm değer senaryoları ise 330 mn TL ve 756 mn TL bandında hareket
+etmektedir.
+(1) BET Benzerler
+(2) BİST Teknoloji Grubu
+(3) Yurtdışı Benzerler
+(4) Ma Pazar
+8
+545 mTL
+507 mTL
+330 mTL
+482 mTL
+495 mTL
+381 mTL
+658 mTL
+572 mTL
+732 m TL
+756 mTL
+655 mTL
+.K IL DEĞE ER .Ş.
+Saray : "ü•yükdşxm
+Plaza 2 itkNa:4
+15
+Tel: 231976 OOFax: 07166.2
+B—' V n. 107
+ne PVIORI
+===== PAGE 9 =====
+Şirket Profili
+2021 'de unvan değişikliği ve
+sermaye artırımı
+2021 Eylül'de Şirket'in
+sermayesi, tamamı geçmiş yıllar
+karlarından karşılanmak üzere
+2,4 mn TL'den 45,0 mn TL'ye
+artırılmıştır
+Şirket'in müşteri porfföyünde
+Milli Savunma Bakanlığı ve Kara
+Kuvvetleri Komutanlığı gibi
+stratejik ve saygın kurumlar
+bulunmaktadır
+Info Yatırım Kurumsal Finansman
+2006 yılında kuruldu. Şirket, "Forte Bilgi ve İletişim Teknolojileri Sanayi ve Ticaret
+A.Ş.n unvanıyla 03 Mayıs 2006 tarihinde Ankara'da kurulmuş olup Eylül 2021 'de
+ticaret unvanmı "Forte Bilgi İletişim Teknolojileri ve Savunma Sanayi A.Ş." olarak
+değiştirmiştir. Şirketin ana faaliyet konusu; her türlü elektronik bilgi işlem ve iletişim
+makinelerinin alım-satımını yapmak ve ilgili ürünlerin teknik desteğini vermek;
+uygulama yazılımları, veri tabanı, işletim sistemi yazılımları, verimlilik artıran
+yazılımları üretmek, geliştirmek, bunlarla ilgili Ar-Ge faaliyetlerinde bulunmak ve
+bunlara ilişkin kurulum ve teknik destek sağlamaktır. Şirket, Ar-Ge faaliyetlerini,
+Hacettepe Üniversitesi Teknokent'te bulunan şubesinde gerçekleştirmektedir.
+Şirket'in yazılım çözümleri, Millî Savunma Bakanlığı ve Kara Kuvvetleri Komutanlığı
+gibi stratejik öneme sahip kurumlar tarafından kullanılmakla birlikte üçüncü
+üretilmiş birçok yazılım ve donanımların entegratörü olarak da faaliyet göstermektedir
+Ana ortaklar. Forte'nin 45.000.000 TL tutarındaki mevcut sermayesinin %42'Iik
+kısmına karşılık gelen 18.900.000 TL nominal değerli paylar Ali Celal Asiltürk'e,
+%36'Iık kısmına karşılık gelen 16.200.000 TL nominal değerli paylar Hasan Cengiz
+Bayrak'a, kalan %22'Iik kısmına karşılık gelen 9.900.000 TL nominal değerli paylar ise
+Ebubekir Balıkçı'ya aittir. 5.850.000 TL nominal değerli A grubu imtiyazlı payların
+1.950.000 adedi Ali Celal Asiltürk'e, 1.950.000 adedi Hasan Cengiz Bayrak'a,
+1.950.000 adedi Ebubekir Balıkçı'ya aittir. 2013 Aralık'ta Şirket'in sermayesi, tamamı
+geçmiş yıllar karlarından karşılanmak üzere 200.000 TL'den 1 mn TL'ye; 2016
+Haziran'da 395.200 TL'si öze! fonlardan, 4.800 TL'si nakden karşılanmak üzere 1,4
+mn TL'ye; 2017 Mart'ta 978.000 TL'si diğer sermaye yedeklerinden, 22.000 TL'si
+nakden karşılanmak üzere 2,4 mn TL'ye; 2021 Aralık'ta tamamı geçmiş yıllar
+karlarından karşılanmak üzere 45,0 mn TL'ye artırılmıştır.
+ISO/IEC 20000-1:2011
+Bilgi Teknolojileri
+Hizmetleri Yönetim
+Sistemi sertifikası.
+İSO 14001:2015 çevre
+Yönetim Sistemi
+alındı.
+2020
+Kurum ve firmaların
+Entegre Lojistik Destek
+süreçlerinin takibinde
+kutlanabileceği Müşteri
+İlişkileri Yönetimi
+ürünü "DeskForSM"
+tamamlandı.
+2021
+FORTE Bilgi ve
+İletişim Teknoloji
+Sanayi Ticaret
+AŞ. unvanıyla
+kuruldu.
+oo
+ISO 9001:2015 Kalite
+Yönetim Sistemi
+*rtifikaşl, ISO
+27001:2013 Bilgi
+Güvenliği Yönetim
+Sistemi
+alındı.
+01
+00
+ELD Bilişim Sanayi
+ve Ticaret A. Ş'nin
+0/30 hissesi satın
+alındı.
+201
+2022
+1 2019
+-Hacettepe Teknokent 5.
+Ar-Ge binasında ikinci
+Şube açıldı.
+'Yazılım süreçleri
+baştan sona bağımsız
+bir denetim firması olan
+Quality Wavcs—
+ile kontrol
+edilerek CMMI-DEV v.ı.3
+ML 3 alındı.
+Nominal, (TL)
+1.950.000
+16.950.000
+1.950.000
+14.250.000
+1.950.000
+7.950.000
+45.000.000
+A.B.D, Savunma
+Lojistik Ajansı (DL A)
+tarafından yayınlanan
+standartlara ve NATO
+ACodP-1 dokümanına
+uygun olarak
+gelişiriten Malzeme
+Kodlandırma Yazılımı
+”KODTR" tamamlandı.
+Oran
+4226
+360/0
+220/0
+1000/0
+9
+• ELD Bilişim Sanayi ve
+Ticaret A.Ş.'nin kalan
+O/SO hissesi satın atındı.
+• Şirket'in yeni unvanı
+"FORTE BİLGİ İLETİŞİM
+TEKNOLOJİLERİ VE
+SAVUNMA SANAYİ A.ş."
+olarak değiştirildi.
+• Şirket'in sermayesi 2,4
+mn TL'den 45 mn TL'ye
+artırıldı.
+• Oltu'da Erzurum Şubesi
+açıldı.
+Halka açılma süreci
+gündeme alınmış olup
+225.000.000 TL kayıtlı
+sermaye tavam ile kayıtlı
+sistemine
+geçildi
+Ha cette pe
+Teknokent 2. Ar-Ge
+binasında ilk Şube
+açıldı.
+Pay Grubu
+Ortaklık Yapısı
+OrEkIar
+Aii Celal Asiltürk
+Hasan Cengiz Bayrak
+Ebubekir Balıkçı
+Toplam
+Ebubekir
+Balıkçı
+Hasan
+Cengiz
+Bayrak
+Ortaklık Yapısı
+INFO
+Ali
+Asiltürk
+===== PAGE 10 =====
+Şirket Profili
+Şirket'in artan iş hacmi personel
+sayısında önemli bir gelişimi
+beraberinde getirmiş olup 2018-
+2022 arasında personel
+sayılarının yıllık bileşik büyüme
+oram %30 olarak gerçekleşmiştir
+Yazılım segmentindeki gücünü
+artırma amaçlı ELD Bilişim'in
+tamamı 2021 yılında gruba
+konsolide edilmiştir
+Forte, 31.12.2022 döneminde 7,4
+mn TL teşvik ve yardımlardan
+faydalanmıştır
+Personel Sayısı
+Info Yatırım Kurumsal Finansman
+Personel sayısı. Şirket'in 2018 yılında 40 olan personel sayısı 2019 yılında 2018
+yılında göre %122,5 artışla 89'a, 2020 yılında da 2019 yılına göre %1,1 düşüşle
+88'e gerilemiş olup 2021 yılında %19,3 artışla 105'e, 2022'de %8,6 artışia 114'e
+yükselmiştir. 31.122022 dönemi itibarıyla personelin %85'i Forte bünyesinde,
+%15'i ELD Bilişim bünyesinde buiunmakla birlikte %76'sı teknik ve yazılım
+personellerinden oluşmaktadır.
+Sunulan hizmetler. Forte, bilgi teknolojileri alanında yazılım çözümleri üretmekte
+ve bu kapsamda müşterilerine çeşitli ürün ve hizmetler sunmaktadır. Şirket, uzun
+yıllar sistem entegratörü olarak Türkiye'nin farklı coğrafyalarında kamu ve özel
+sektör kuruluşları için bilişim sistemleri tedarik, kurulum, alt yapı ve operasyon
+hizmeti vermiştir. Forte'nin entegratör olarak ana hizmetleri Kurumsal Ağ
+Çözümleri, Veri Merkezi Çözümleri, Ağ Güvenliği Çözümleri, Altyapı Çözümleri,
+Felaket Kurtarma, Iş Sürekliliği ve Yedekleme Çözümleri, Sanallaştırma ve
+Konsolidasyon Çözümleri, Sunucu Sistemleri Çözümleri, Veri Depolama
+Sistemleri, Kapalı Devre Televizyon (CCTV) Sistemlerinden oluşmaktadır. Bilişim
+sektöründeki gelişmeye paralel olarak Şirket, mevcutta yürüttüğü sistem
+entegratörü kimliğine ilave olarak BT Servis Yönetimi (ITSM), Dış Kaynak Personel
+Kiralama Hizmeti, Kurulum Hizmetleri, Saha Hizmetleri alanlarında da faaliyet
+göstermeye başlamıştır. Bu kapsamda Şirket, BT donanım, yazılım ve hizmet
+olmak üzere üç ana hizmeUfaaliyet grubunda ürünler, hizmetler ve çözüm
+platformları geliştirmektedir.
+Bağlı ortaklık. Şirket, 2019 yılı içerisinde yazılım alanında yetkinliklerini artırmak
+ve Entegre Lojistik Destek alanında yazılım geliştirme faaliyetlerde bulunmak için
+ELD Bilişim Sanayi ve Ticaret A.Ş.'yi (ELD Bilişim) bünyesine katmıştır. Hacettepe
+Teknokent yerleşkesinde 2018 yılında kurulmuş olan ve sermayesinin tamamı
+Hasan Cengiz Bayrak'a ait olan ELD Bilişim'in sermayesinin %50'sine karşılık
+gelen payları satın almıştır. Şirket, ELD Bilişim'in kalan %50 payını da 03.09.2021
+tarihinde satın almış olup bu kapsamda ELD Bilişim'in sermayesinin tamamına
+sahip olmuştur.
+Teşvik ve yardımlar. Şirket'in yazılım projeleri, i!gili resmi kuruluşlar tarafından
+onaylanmakta ve onay sonrası Şirket bazı _vergi teşvikleri elde etmektedir. Bu
+çerçevede "4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu'nun geçici ikinci
+maddesi kapsamında, yönetici şirketlerin bu kanun dahilinde elde ettikleri
+kazançlar ile bölgede faaliyet gösteren gelir ve kurumlar vergisi mükelleflerinin,
+münhasıran bu bölgedeki yazılım ve Ar-Ge faaliyetlerinden elde ettikleri kazançları
+31 Aralık 2028 tarihine kadar gelir ve kurumlar vergisinden müstesnadır" maddesi
+gereği geliştirme faaliyetleri sonucunda elde edeceği gelirler kurumlar vergisinden
+istisna kapsamındadır. Bunlara ek olarak 5510 sayılı Sosyal Sigortalar ve Genel
+Sağlık Sigortası Kanunu uyarınca ve 5746 sayılı Araştırma ve Geliştirme
+Faaliyetlerinin Desteklenmesi Hakkında Kanunu uyarınca SGK pirimi teşvikinden
+yaralanmaktadır.
+Personelin Dağılımı
+(31.12.2022)
+ş-âö
+15
+16
+31.12.2018
+Fiyat Tespit Raporunda yıl sonu personel sayısı, Bağımsız Denetim Raporunda yılffk oftafama personel
+sayısı verilmiştir, Bu nedenle Fiyat Tespit Raporu ve Bağımsız Denetim Raporundaki personel sayriarı
+farklılık gösterebilir.
+Orta kükür
+Ticaret Unvanı
+ELD Bilişim sanayi
+Tcaret AŞ.
+31.122022 ifbanyla
+Kaynak: Şirket
+Yadımlan (Tü
+İlgili Kanunhr
+31.12.2019
+haliyet
+Forte•nln
+Alanı
+Yazlım
+SermaFşi
+50.000
+Payı
+100%
+Yedekler
+1.454.444
+Olağan
+haliyethrden
+Kar I Zarar
+29.708.134
+10
+4691 sa*B Kanım Geli? Vergiş; Tğşüki
+4691 sayıl' Kanun Damga Vergisi Tepik!
+5C.334
+5510 sayı: Kanun SGK 7eşVkI
+5746 sayıl; Katıcn SGK Teşviki
+TOPLAM
+Sat•.şlara Oran;
+Kaynak: Şirket
+329.137
+441.6t2
+2.185.804
+31.122020
+1.155267
+46.326
+329.174
+42319?
+1.953.864
+NFO
+31.12.2021
+2.291.119
+85.827
+585.032
+714.464
+3.676.142
+31.122022
+4.954282
+142.859
+ı .099.534
+1250974
+7A47S49
+• EN
+YATIR
+dl, • Büyüktlf"
+paz. .[kk No . D:i6
+A.ş.
+AST.
+Tel: 212 319 *OOFnx:
+2 15
+3 Ta.-•içi Kupumlar V.D. 781/
+===== PAGE 11 =====
+Ali Celal
+ASİLTÜRK
+YK Başkam
+Hasan
+Cengiz
+BAYRAK
+YK Üyesi
+Ebubekir
+BALIKÇI
+YK Uyesi
+Hasan
+SEZER
+YK Üyesi
+Ahmet
+EROĞLU
+Bağımsız
+YK Üyesi
+ataklar 8 Kuruk4
+Ortaklar
+AE Asktü:k
+Eksan Bayrak
+Bal*çı
+2006 ydnda kuruzu
+Merkez: Ankara
+Personel Sayısı: 114
+Info Yatırım Kurumsal Finansman
+Yönetim Kurulu
+Eskişehir Anadolu Üniversitesi İşletn•p yılında nPzun oldu. 1986 ile 20Q yıtlY1 Bifer Madend[ik AŞ. ve Istanh.ll
+Entegre Kireç Fabrilesında çşitli görevkrde bulunduktan s«ıra, Hak-lş uzmn, Türkiye Vakıflar Bankası Genel Sekreteri ve
+Ankara Büyük*hir Beledbıesi BUGSAŞ' da Genel Müdür olarak wevlerini iva Profesmel iş tuyatna ortağı olduğu ve yönetm kurukl
+başkanlıklannı ŞiriM Asilpet İnşaat Ltd. Şü. MCM Savunmw Saruyi Tic. Ltd. Şti,'de dev•am etmektedir. Milli Gmçlik Vakfi Mütvelli Hq•eE
+Üyesi ve Cansuyu Yardımlaşrna ve Dayanışma Demeği Kurucu Üyesidir.
+2003 yılında Hacettepe Üniversitesi bölümünde ikansını tarnardadl. Kara Kuvvetleri Komutanlığı'nda subay olarak Lojistik Bilğ
+Sistemi/Yö'Etim Bilgi Siserrüeri kaFamındaki yazlıdann FliştirilTTEşi ve NATO Stok nurrz;ası faaliyetlerirde plışü. 2013 — 2014 yıllan arasıMa
+YAT EM firrnasında proje yöneticisi ohrak adı. 2014 — 2018 yıllan arasında HAVELSAN'da proje proje müdürü ve kkeri Projekr
+Grup Müdürü darak çalıştı. 2018 yılımla ELD Bilişim Sanayi ve Ttaret AŞ. fimusını hırdu. Hasan Cengiz Bayrak halen yöneüm kurulu
+olarak görev yapmaktadır.
+Bilişim sektöründeki kariyerine teknik umun olarak başlayqp, 2008 yıllMa Şirket bünySnde Kururnsal Satış Yönetkisi olarak küyerine devam ete.
+Şirket bünyesin&ki 13 yılında kamu ve sekürde volede yer aldı. Sırasıyla Satış Yöneticisi, Satın Alrrw ve Satış Müdürü, Kam
+Satış Müdürü olarak @rev aldı. Balıkçı halen Şirket bünyesin& İş Dir*törü olarak devam ediyor. Şirket
+bağlı ortaklığı olan ELD Bilişim Sanayi ve TicaretAŞ.'de yönetim kurulu üyesi tüzel kişi olan Şirket'i temsil eden gerçek kişi yönetim kumlu üyesidir.
+1982 yılınğ Gaz Üniversitesi Bankacılık ve Sigortacılık bölümün& li%nsını Ermmladl. Ziraat Bankasında müfettiş, müdür yardırrwısı, şube müdürü,
+Sermye Piyasalan Müdürlüğühde Daire Başkanı olarak görev aldı. Ziaat Yatınm AŞ ve Hak Yaünm AŞ de Genel Müd(hlük yaptı. 2W3-2010 yıllaı
+arasında Halk Yönetim Kurulu Başkan Vekili, 2010-2011 yılhn aralığında Vakıflar Bank— Ytheöm Kurulu 2011-2013 yılan
+arası nda TMSF Başkanlık Müşaviri olarak @rev aldı. 2013-2019 yıllan arasında ise Nuh Çinwıb, Panora GYO ve Gübre Fabnkahn gbi SPKYa tabi
+şirketlerde Yönetim Kurulu Üyesi olarak bulundu. Hacı Bayram Veli Üniversitesi'nde 2019-2020 döneminde nisafir öğretim görevlisi olarak ders verdi.
+1967 yılırxja Osmaniye'de doğan Eroğlu ODTÜ İktisadi ve İdari Bilimler Fakülbsi Kam Yönetin* rrenjn OMU. Zraat Bankası'nda umren
+olarak plişt ve 1997 yılında Başbakanlık wşavîliği'ne atandı. Aynı zanunda yıllan a•asırüa TBMM'de Milletvekili Danışmanlığı
+görevinde de bulundu. 2004 yılında Kazakiün Ziraat International Bank'a Genel MIÂür Yardırmışı oiarak atardı ve 2008 yılı smunda Müdür
+oldu. 2011'de Halk Sigorta Genel Müdür Yardınwllğl atandı. Türkiye %densel Engellikr Başkan Vekilliği görevini yürütNEkE
+olan Eroğlu; birçok demek ve vakıfta da kuruculuk ve yöneticilik yaprrzktadır.
+Şirket'in Ana Faaliyet Alanları
+& Mail Verkr
+Ana Faaliyet Alanları
+Biti Teknolojileri thnar•zzn
+Bibi Te;molojlleri Yazdm
+Biti Telmolojilarl
+Mali veriler
+kt SatşEr
+AktifE,•
+kt Kar
+2022
+378,4 mn
+926 mn
+1450
+401,7 mn
+732 mTL
+2023T
+g4,7mTL
+123,9 mn
+FAALİYET ÖZETİ
+31.12.2022 itibarwla yazılım projeleri (Forte + a-D):
+•Mli Savunn•e Blgi Siteni FYojesi
+•Fabrlka Üretm Yönem Sistem
+•EMre Lojğtik Sisteni
+•AkiI; Rxtföy Yönetin ve AnaZ Sistenkri
+•h•.eraktif Tem Sisteni
+•hteraRif Tehk thkürmntasyon Sisteni 3tor
+•NZene Kodlarız ve Eltegre Loptk Biti Sisteni
+•Eeidronik thkürentasyon Yazdnz (30k *ojesi)
+Ü;şkkri Yönetimi Yazdın R*si)
+'Ağ Yönetim *teni (Forne2Ran)
+•Teşki%t Biti Skten•i
+11
+ve Iktşim Teknc*ri (BD seKörü,
+tarafndan; 'veri ve b!ğileri
+"Krank oh78k yakalayan, gösteren, ileten, irMn veren,
+s"yan üreüm ve htrreöerin bütünü" *rak tannianwtr. ü)nyann en
+büyük endüstrüerinden bii okn BİT pazarnn 2022de 5,5 triyon USJnin
+üzeme ve 2ü3e yakhşk 6 Tğyan l-BD
+u*acağıtahnin edih•ehedr. verüerine göre sektör içti ortahrm
+bir yük bûyûns oram (YRO) tahnü-ı edilrriş cup, bu trendin
+2024 yina dek devam etrresk•ü Türkiye'de 2016 yinda Bî
+seKörünün büyüküğü 94,3 riYar TL 2017 yırda %21 ile
+13,8 rriYar TL, 2018 yğnda %17 Myürm 18132,8 rröyar Tİ-, 2019 y inda
+%15 büyünE fa 152,9 mar Ti- büyüklğe ulaşnıştr. 2020 ydnda
+pandam bYEk2e evden ça!şnunn geçickjen ge,hesi seRör
+büyüküğüne de ete etrrŞtir. 2020 yinda seRör %22 ile 186,3
+miyar TL büyüklüğe ulaşrş 2021'de büyürm frendir* devam %41
+ayışta 2659 TL büyüKüğe ubşynştr.
+NFö
+.N UI- DEĞ- E A.ş.
+YATIRI
+&ray P.
+Büyükllf
+...Mi388
+Paza No: D: 16
+Y ST.
+Tel: Q Fax:0 97 275
+v.D. 707
+N . 1 Tic.Sic.No: 211081
+===== PAGE 12 =====
+Info Yatırım Kurumsal Finansman
+570/0 YBBO
+2022-2025T
+2022
+440/0
+2023T
+Net Satış, milyon TL
+280/0
+340/0
+2024T
+123
+ı
+2024T
+200/0
+280/0
+770/0 YBBO
+2022-2025T
+86
+2022
+EB/TDA, milyon TL
+1720/0
+93
+2023T
+835
+2025T
+159
+2025T
+INFö
+YATIRI EN UL DEĞE
+Tel:
+123197 00 Fax:Q fi
+aziğ Kur rn!fit V.D. 4/8
+M", N; . 047BOO'J67B7Cnoı ı Tic.Sic.
+A.ş.
+gag
+75
+7
+: 271081
+===== PAGE 13 =====
+Sektör
+Akademik çalışmalarda, bilgi ve
+iletişim teknolojilerinin ülkelerin
+büyüme dinamikleri üzerinde
+pozitif etkileri olduğu analiz
+edilmiştir*
+Müşteri açısından
+değerlendirildiğinde; bilişim
+sektöründe yapılan harcamaların
+büyük kısmını kurumsal veya
+devlet kurumlan tarafından
+yapılan alımlar oluşturmaktadır.
+Bazda Teknoloji Sektörünün Temel Kategorileri
+TT + İşletme
+Hizmetleri
+200/0
+Cihaz + Altyapı
+Teknolojiler (10T.
+Drone vs.)
+Yazılım
+140/0
+Telekom
+Hizmeleri
+250/0
+Sektör Bazında Marka Değerleri
+Info Yatırım Kurumsal Finansman
+Kısaca Bilgi ve iletişim Teknolojileri Sektörü. Bilgi ve İletişim Teknolojileri (BİT)
+sektörü, OECD tarafindan; "veri ve bilgileri elektronik olarak yakalayanı gösteren,
+ileten, görüntülemeye imkân veren, saklayan üretim ve hizmetlerin bütünü" olarak
+tanımlamıştır. BİT'in ülkelerin rekabet gücünün arttırılması, refah düzeyinin
+yükseltilmesi ve nitelik!i istihdamın geliştirilmesi bakımmdan taşıdığı önem giderek
+artmaktadır. Başta intemet ve mobil cihaz olmak üzere, küresel düzeyde hızla
+yaygınlaşan bilgi ve iletişim teknolojilerinin kullanımıyla birlikte, bilgi yoğun ürün ve
+hizmetlere olan talep artmakta, ülkelerin bilgi tabanlı ekonomilere dönüşümleri
+hızlanmaktadır.
+Küresel Pazarda Beklentiler. Yıllara sari teknolojik gelişmeler sektörün gelişimini
+ivmelemiş olup son birkaç yıldaki pandemi durumu sektörü ön plana çıkarmıştır.
+Dünyanın en büyük endüstrilerinden biri olan BİT pazarının 2022'de 5,5 trilyon
+USD'nin üzerine çıkacağı ve 2023'e kadar yaklaşık 6 trilyon USD büyüklüğe
+ulaşacağı tahmin edilmektedir. IDC verilerine göre sektör için ortalama %5'Iik bir
+bileşik yıllık büyüme oranı (YBBO) tahmin edilmiş olup, bu trendin 2024 yılına dek
+devam etmesini öngörülmektedir. Sektörün stratejik önemi, sürekli büyüme ve
+giderek anan yaygınlık pozitif yöndeki bu trende hizmet etmektedir.
+Küresel Teknoloji Endüstrisi. Amerika Birleşik Devletleri, 2021 yılında, toplam
+pazardan %331ük bir pay alarak 1 trilyon USD büyüklüğünde dünyanın en büyük
+teknoloji pazarı olmuştur. Küresel bölgeler arasında, Batı Avrupa, dünya çapındaki
+harcamaların yaklaşık %20'sini temsil ederek önemli bir konuma sahiptir. Beş ana
+kategori altında sınıflandırılabilecek bilgi ve teknoloji sektörü harcamalarında;
+geleneksel donanım, yazılım ve hizmet kategorileri, küresel çapta yapılan
+harcamaların %56'lık kısmını oluşturmaktadır. Diğer ana kategori olan telekom
+hizmetleri ise %25'lik bir orana sahiptir. Kalan %19'Iuk kısım ise geleneksel
+sınıflandırmalara uymayan yeni teknolojilerin de yer aldığı çeşitli BİT alanlarını
+kapsamaktadır. IoT, drone, otomasyon teknolojileri gibi gelişmekte olan yeni
+teknolojiler bu alanda yer almaktadır.
+Küresel Teknoloji Endüstrisi
+Bankacılık
+11,80/0
+10.3%
+Teknoloji
+15,40/0
+Telekomünikasyon
+720/0
+Otomobil
+İnşaat &
+Mühendislik
+Pe troklmya
+Sektör Bazında
+Sektör
+Teknoloji
+Perakende
+Bankacılık
+Medya
+Telekornünikasyon
+Otomobil
+Sigortacılık
+İnşaat & Mühendislik
+Petrokimya
+Diğer
+Toplam
+Marka Değeri
+(Milyar USD)
+ı .250,4
+ı. 165,4
+953,1
+837,7
+582,9
+550,8
+353,6
+325,0
+315,3
+1.760,2
+8.094,4
+Pay
+14,40/0
+10,30/0
+6,80/0
+3,996
+100100/0
+INFO
+Kaynak: DC
+Marka Sayış
+50
+53
+65
+30
+36
+28
+29
+29
+22
+158
+500
+Kaynak: Brandfinance Global 5W, Ocak 2022
+* Seyfullahoğullan, Ayhan ve Akbaş, Mustafa, "Ekonomide Bilgi İletişim Teknolojilerinin Önemi: Ülkeler Bazmda Karşılaştırd*ll'
+pt3Z,
+: ra:li LJYfl
+0:16 Ü!
+13
+Tel: .21221
+t' •taz;.ğ K V. . ;
+. 15
+TT 3081
+===== PAGE 14 =====
+Sektör
+2021 yılında Türkiye'de 87
+teknokentte faaliyet gösteren
+6.267 şirket bulunmaktadır.
+Bahsi geçen şirketlerin toplam
+cirosu 20,8 milyar TL
+tutarındadır
+2020 yılında sektör 1,5 milyar
+dolar ihracat gerçekleştirdi
+Info Yatırım Kurumsal Finansman
+Türkiye'de BİT Sektörü. Türkiye bilgi ve iletişim teknolojileri pazarı, Kuzey
+Amerika ve AB ülkeleri ile kıyaslandığında henüz önemli bir büyüklükte
+olmamasına rağmen büyüme potansiyeli sayesinde önemli bir konuma yükselme
+kapasitesine sahiptir. 2016 yılında BİT sektörünün büyüklüğü 94,3 milyar TL iken
+2017 yılında %21 büyüme ile 113,8 milyar TL, 2018 yıiında %17 büyüme ile 131
+milyar TL, 2019 yılında %15 büyüme ile 153 milyar TL büyüklüğe ulaşmıştır. 2020
+yılında pandemi ile birlikte evden çalışmanın geçiciden kalıcı hale gelmesi sektör
+büyüklüğüne de etki etmiştir. 2020 yılında sektör %22 büyüme ile 186,3 milyar TL
+büyüklüğe ulaşmış 2021 'de büyüme trendini devam ettirerek %41 artışla 265,9
+milyar TL büyüklüğe ulaşmıştır. 2021 yılı sektör büyüklüğünün %57'si iletişim
+İletişim
+Teknolojilerinden, %43'ü bilgi teknolojilerinden elde edilmiştir.
+teknolojilerinden elde edilen gelirin %61'i elektronik haberleşmeden, geri kalanı
+donanımdan elde edilmiştir. Bilgi teknolojileri kanadında ise elde edilen gelirin
+%38'i donanımdan, %45'i yazılımdan, geri kalanı da hizmetten elde edilmiştir.
+Sektör İhracatı. BİT sektörü 2021 yılında ihracatını %31 artırarak 2,0 milyar USD
+ihracata ulaşmıştır. Sektörün toplam ihracatı 2017-2021 yıllan arasında dolar
+bazında yıllık ortalama %14 büyümüştür. 2021 yılındaki büyüme hem Bilgi
+Teknolojileri hem de İletişim Teknolojilerindeki ihracatın büyümesiyle
+gerçekleşmiştir. Artışı destekleyen en önemli kategori, ihracat içerisinde de en
+büyük paya sahip olan Bilgi Teknolojileri Yazılım kategorisindeki büyümedir.
+TÜBİSAD çalışması kapsamında yer alan şirket sayısı son sekiz yıl boyunca altı
+kattan fazla artarak 2021 yılında 7.812'ye ulaşmıştır...
+Sektör Oyuncu Sansı
+6.000
+5.M0
+4.om
+2.ox
+1.tKX)
+2021 yılında toplam sektör büyüklüğü dolar bazında %7 oranında büyümüş ve
+sektörün toplam ihracatı dolar bazında %30'un üzerinde bir artışla geçen seneyle
+paralellik göstermiştir.
+BİT Pazar Büyüklüğü, TL
+300
+F' 250
+150
+50
+139,1
+64.7
+2016
+'13,8
+75.6
+2017
+131,6
+86,3
+2018
+[ğgo]
+96.7
+2019
+151,4
+2021
+33
+24
+2012 2013 2014
+2025 2016 2017 2018
+Kaynak: TÜBISAD, Bilgi ve İietjş;m Teknolojileri Sektörü, Haziran 2022
+Yazıftm sektörü ve etkilediğ dijital sektörlerin büyüklükleri
+Dünya toplam
+2019
+2020
+2021
+Büvüme
+— İletişim Toknchjilvi Bilgi Bij'üMük, n USD (Sağ Ekon)
+Kaynak: TOB!SAD, Bilgi ve fetişm Teknolojiferi Sektörü, Hazirm 2022
+2021 yılında toplam sektör büyüklüğü dolar
+ihracatla desteklenmiştir.
+BİT Sektör İhracatı
+bazında
+artış
+Büyüklük
+(m*' th*M.2019)
+Büyüklük
+(meye
+565
+1,927
+%14 B9üme
+2.400
+2.000
+ı .600
+S 1.200
+800
+400
+11.022
+2016
+11.171
+2017
+2018
+1.146
+2019
+: 1.493
+2020
+göstermiş olup
+; 1964 i
+2021
+Kaynak: TUS[AD- Türkiye'de Yazıfım Ekosisteminin Geleceği Rapom, GIDC, Gaılner, Madercard,
+Statjca, Deloitte
+Bügi Tekn.- Yazdım • Bigi Tekm - Donanım Tekm -Donamm • Bilgi Tekn.- Hizmet • BİT
+Kaynak: TÜBISAD, Bilgi ve hâtişjm Teknolojileri Sektörü, Haziran 2022
+14
+INFO
+YATI
+NKUI- DEĞE
+Satt
+.run
+D: 16
+Tel' 021231 76 07
+mıar V D. '1
+a: 047800367870)01 Tw;.Sic:.
+A.ş.
+75
+7
+: 271081
+===== PAGE 15 =====
+Sektör
+Sektörün ülke hasılasından
+aldığı pay yıllara sari artış
+göstermekte
+Info Yatınm Kurumsal Finansman
+Sektörün Ülke GSYH'sinden Aldığı Pay. TÜIK verilerine göre Türkiye ekpnomisi
+son çeyrekte %315, 2022 tamamında %5,6 büyüdü. Türkiye'nin GSYH yıllık büyüme
+hiZ1 %5,6, Bilgi ve İietişim sektörünün yıllık büyüme hızı ise %8,7 oranında
+gerçekleşmiştir. Son yirmi yılda sektör, genel olarak Türkiye'nin gene! büyüme
+hızının üzerinde bir büyüme performansı sergilemiştir.
+Sektörün Satış Hacmi. TCMB sektörel bilanço istatistiklerine göre bilgisayar
+programlama, danışmanlık, & veri işleme, barındırma, web portalları vb. sektörlerde
+iştigal eden şirketlerin net satışları 2021 yılında 109,1 milyar TL tutarında olup brüt
+kar marjı %43,0 oranındadır.
+Sektörün milli gelirden aldığı pay, yılın son çeyreğinde en yüksek seviyelere çıkmaktadır.
+GSYH ve Sektörün Büyüme Hızlan
+ırk
+8
+Bilgi ve IMIşh Soktödinün GSYH'den Aldığı Pay
+2996
+88 Ş Ş Ş
+———•GSYH Büyoma
+Kaynak: TÜIK, Info Yatırım
+Zincirlenmiş Hacim Endeksiyle
+BBgl vo
+Yıllık
+—.—Bngı ve GSYH içindeki Payı
+2021
+Şirket'in Sektördeki Konumu
+Milyon TL
+BT-Donanım
+BT-Hmet
+BT-YazIım
+Topiam BT Pazarı
+Kaynak: şirket, TUBISAD
+Pazar
+12.900
+4.800
+ı ı .900
+29.600
+2016
+Forte
+54,87
+9
+63,9
+Forte'nin Pazar
+Payı
+0,430/0
+0,193/0
+0,2296
+Pazar
+43.500
+20.000
+51 .ooo
+114.500
+190,81
+33,48
+5
+229,3
+2,1
+Çeyreksel
+- Oreıarna: 2.7%
+hrte'nin Pazar
+Payı
+0,4426
+0,170/0
+0,01 %
+Sektör satışlarının son on yıl bileşik büyüme oranları %30 seviyesindedir...
+programlama, danışmanlık, veri l*emo, barındırma, web porüllan Net Satş
+120000
+100.000
+80.
+61M0
+41000
+20.M0
+& Brüt Kar Mad'
+351%
+35
+2009
+2010
+2
+2011
+2
+2012
+34.1%
+2013
+33.9%
+2014
+2015 2016 2017 2018
+— - Brüt Kar Marjı Eksen)
+2019
+2020
+4400/0
+4Q0%
+340%
+3Z0%
+2021
+Net Satışlar
+Kaynak: TCMB Sektör Bilançoları, 620-631 numaralı sektörler toplamı
+15
+iNFö
+YATI 1; MUL DEĞE E A.ş.
+Sarzy A- CÂ saa
+Plu .ftk' D: 16
+Tel: 21231 G 275
+*aziçi K -rıımlar V.D. 4/14 0().• 107
+.rı„• 271081
+M«sis •.o: 0,17EYK'3G737tnoı ı Tic..'
+===== PAGE 16 =====
+Satışlar
+Mevcut durumda ticari mal ve
+hizmet satışları, hasılatı domine
+ediyor
+Yazılım ürünleri Ar-Ge faaliyetleri
+kapsamında ve sipariş usulü
+geliştirilen projelerden
+oluşmaktadır
+Info Yatırım Kurumsal Finansman
+Gelirlerin kırılımı. Şirket'in gelirleri ticari mai (donanım) ve hizmet satışları ve
+yazılım gelirlerinden oluşmaktadır. Ticari mal ve hizmet satışı kategorisinde Şirket,
+müşterinin ihtiyacı doğrultusunda know-how'ını kullanarak proje özelinde en uygun
+olduğunu düşündüğü yazılım ve/veya donanımları proje bazlı olarak tedarik
+etmektedir. Şirket, tedarik ettiği ürünlerin kurulumunu ve entegrasyonunu yapmakta
+eğitim ve satiş sonrası hizmetlerini sağlamaktadır. Dolayısıyla, Şirket'in ticari
+mal ve hizmet satışları kategorisindeki satışları bir distribütörlük, aracılık veya
+tedarik işleminden ziyade bir hizmet satışıdır. Yazılım gelirlerinde ise tamamen
+Şirket tarafından proje bazlı sipariş üzerine geliştirilen ürünlerin satışı ile Şirketin
+AR—GE faaliyetleri sonucunda elde ettiği birden fazla müşteriye satılabilir nitelikte
+ürünlerinin satışıdır. Şirket satışlarının baskın bölümü ticari mal ve hizmet
+satışlarından elde edilen gelirlerden, geri kalanı yazılım gelirlerinden oluşmaktadır.
+Şirket, 2019 yılında net satışlarını yıllık %86,4 artırarak 160,1 mn TL'ye, 2020'de
+yazılım gelirlerindeki ciddi artışın etkisiyle %27,6 artışla 204,3 mn TL'ye, 2021 'de
+%5,4 artışla 215,4 mn TL'ye, 2022'de %75,7 artışla 378,4 mn TL'ye yükselmiştir.
+Mevcutta yürütülen projelerin tamamlanarak ticarileşmesi ve yıllar itibarıyla Şirket'in
+yetkinliklerinin artması akabinde daha büyük ihalelere iştirak edebilmesi, net
+satışlardaki düzenli büyüme trendini beraberinde getirmiştir. Şirket'in 2018, 2019,
+2020 ve 2021 yıllarında yurt dışı satışı bulunmamakta olup satışlarının önemli bir
+kısmı kamu kurum ve kuruluşlarına yapılmaktadır. 2022 yılında ise 5,1 mn TL yurt
+dışı sat;ş tutarı bulunmaktadır.
+Yazılım ürünleri. Şirket'in yazılım ürünleri Ar-Ge faaliyetleri kapsamında geliştirilen
+projeler ile sipariş usulü yazılımlardan oluşmaktadır. Fabrika Üretim Yönetim
+Sistemi, Malzeme Kodlandırma ve Entegre Lojistik Bilgi Sistemi, Müşteri İlişkileri
+Yönetimi (CRM) Ar-Ge faaliyetleri kapsamında geliştirilmiş ve ürün olarak satışı
+tamamlanmış projelerdir. Elektronik Dokümantasyon Yazılımı, Akıllı Proje Yönetimi
+ve Analiz Sistemi, Entegre Lojistik Destek Sistemi, İnteraktif Teknik Doküman
+Sistemi- Editör, İnteraktif Teknik Doküman Sistemi- Görüntüleyici, Ağ Yönetim
+Sistemi Ar-Ge faaliyetleri kapsamında geliştirilen ve henüz ürüne dönüşmemiş
+projelerdir. Sözleşmeli olan ve imzalanması kuwetle muhtemel olan sipariş usulü
+yazılımlar ise büyük oranda savunma sanayinin farklı ihtiyaçları için geliştirilecek
+yazılımlardan oluşmaktadır.
+satış Gelirleri, TL
+Ticari mal ve hizmet satışları
+Yazılım gelirleri
+Diğer gelirler
+Satıştan iadeler
+Net Satışlar
+Satış Büyümesi
+Kaynak: Bağımsız Denetim Raponx
+31.12.2019
+155.949.420
+ı .925.086
+2.387.988
+(114.394)
+160.148.100
+31.12.2020
+156.242.353
+46.131.020
+2.041.184
+(88.197)
+204.326.360
+31.12.2021
+206.465.358
+13.256.600
+2.448.927
+(519.951)
+215.350.934
+5,40/0
+31.12.2022
+323.847,827
+53.644.137
+ı .004.409
+(66.330)
+378.430.042
+75,70/0
+378
+324
+YBBO
+27,60/0
+203,20/0
+-25, 10/0
+-16,696
+33,20/0
+Yazılım gelirleri proje bazlı olup projelerin yoğunluğuna göre dönemsellik gösterilebilmektedir.
+Satış Kınlımı
+%33,2
+400
+350
+300
+250
+200
+150
+100
+50
+160
+156
+31.12.2019
+Ticari mal ve hizmet satışları
+156
+31.12.2020
+• Yazılım gelirleri
+22151
+200
+31.12.2021
+Diğer gelirler
+Satıştan iadeler
+31.12.2022
+A Net Satışlar
+Kaynak: Bağ'msız Denetim Raporu
+16
+YATIR 4
+. MUL DEĞE
+' Büyükflmi
+P.eza 14 K.,7
+12 319
+-ş.
+75
+E v.D. 478 m.367 7
+&Wsis
+: ı Tic.$ic.No: 271081
+===== PAGE 17 =====
+AR-GE Ürünleri
+ELDOK ile güncelleme ve bilgi
+yönetiminin tek elden
+yapılmasının yanı sıra,
+güncelleme ve bilginin teknolojik
+altyapıya uygun olarak kullanımı
+da sağlanabilecektir
+Elektronik dokümantasyon
+yazılımının yurt içerisinde benzer
+özellikli bir rakibi
+bulunmamaktadır
+ELDOK, kullanıcılarına zaman
+tasarrufu sağlamakla birlikte
+birbiriyle ilişkili dokümanlar
+arasındaki karmaşıklığı minimize
+etmektedir
+Küresel piyasada ELDOK'un
+rakibi olan en önemli yazılımlar;
+Xpub/isher, SOL Contenta
+IXIASoft, EasyDlTA ve Adobe
+FrameMaker programlarıdır
+Savunma sanayii firmaları,
+üniversiteler, kamu kurumları,
+akademisyenler, öğrenciler,
+içerik yazarları vb. kişi ve
+kurumlar ürünün müşteri kitlesi
+arasındadır
+Info Yatırım Kurumsal Finansman
+Elektronik Dokümantasyon Yazılımı — ELDOK. Elektronik Dokümantasyon web
+uygulaması ELDOK; kurumsal dokümanların XML olarak modüler bir şekilde
+tutulmasını sağlayarak iş süreçleri ile ilişkilendirilmesini sağlayan bir web
+uygulamasıdır. Özellikle kurumsal kaynak yönetiminde büyük süreçlerin hangi
+kurumsal dokümanın, hangi başlığı ile ilişkili olduğunu veya dokümanlar arasındaki
+ilişkilerin istenilen düzeyde (başlık, madde, bölüm vb.) takip edilmesini sağlamaktadır.
+ELDOK, kullanıcılara dokümanları saklaması, versiyonlaması, belli bir şablon
+oluşturarak buna bağlı doküman hazırlaması, doküman içerisinde esnek sorgulama
+yapabilmesi, dokümanda yapılan değişikliklerin görüntülenebilmesi, dokümanlar
+arasında modüler ilişkilendirme yapılabilmesi ve dokümanların çeşitli (pdf, doc, html,
+dita) formatlarında indirilebilmesi imkânlarını sunmaktadır.
+Proje özellikleri. Kullanıcının belli bir doküman için şablon oluşturarak bu şablonun
+farklı dokümanlarda kullanılabilmesini sağlamaktadır. Böylece kullanıcılar format
+dokümaniarını
+kolaylıkla
+uygunluğu
+vakit
+harcamadan
+konusuna
+hazırlayabileceklerdir. ELDOK'un diğer bir avantajı; dokümanlar arasında modüler
+düzeyde referans verilebilmesi ve referansın değişmesi söz konusu olduğunda
+kullanıcının bilgilendirilmesidir. Referans özelliği ile dokümanların modüler olarak
+bölüm, paragraf, madde ve satır düzeyinde ilişkilendirilebilir. Proje dizin yapısının
+eklenmesi ile dokümanlar arasında tek tuşla gezinti sağlanabilmesi, yetkilendirme ve
+iog tutma gibi özellikleri ile kurum içi yazılımların kurum içerisinde ilave bir yetki
+yönetimi veya kurulum olmadan kullanım sağlanması, proje içerisinde yapılan
+referanslamalar sayesinde yapılan değişiklikler, yazarın bilgi ve onayına sunulmasj;
+dokümanların yazılması sırasında kullanılan şablonlar, ilave kod yazma ihtiyacı
+olmadan kullanıcılar tarafından tasarlanabilmesi ELDOK'u rakiplerinden ayıran
+başlıca özelliklerdendir.
+Pazar Analizi & Proje takvimi. Mordor Intelligence araştırma firmasının yayınlamış
+olduğu verilere göre; küresel doküman yörietim sistemleri pazarının 2020 yılında 5,5
+milyar USD büyüklüğe ulaşmış olup, pazar hacminin 2026 yılı itibarıyla 1 milyar
+USD hacme ulaşacağı öngörülmektedir. ELDOK, 3 adet alt modüle sahiptir. Şablon
+oluşturma modülü, kurumların ve kullanıcıların yaygın olarak kullandığı şablonları
+oluşturabilmeleri ve diğer kullanıcıların bu şablonlar ile doküman oluşturabilmelerine
+imkân vermektedir. Dizin ve proje yönetimi modülü, editör ile yazılmış dokümanların,
+belidi bir dizin ve proje yapısı içerisinde saklanabilmesini sağlar, hiyerarşik ağaç
+yapssı sayesinde dizinler arası geçişi kolaylaştırır. Editör modülü ise belirli bir dizin
+içerisinde seçilmiş olan şablona uygun olarak yazım işleminin yapılmasını sağlar.
+Ürünün geliştirme aşaması 36 ay sürmüş ve 1 Ocak 2022 tarihinde tamamlanmıştır.
+İlerleyen dönemlerde ürünün satış ve yaygınlaştırma çalışmalarına devam edileceği
+Şirket tarafından belirtilmiştir. Proje kapsamında yıllık 23,4 adam x ay kullanılması
+planlanmaktadır. Ürün yıllık lisans modeli üzerinden ve her bir kullanıcı üzerinden
+lisanslanacaktır. Ürünün lansmam yapıldıktan sonra ilk hedef pazar olarak büyük
+kurumlar belirlenmiş ve iki kurum için ELDOK XL lisansı satılmıştır. İlerleyen dönemde
+ELDOK Single lisans satışlarına da öncelik verilecektir. Ürünün başlangıç ve bitiş
+tarihi 1.01.2019 / 01.01.2022 olarak tanımlanmıştır. ELDOK uygulamasının hedef
+kullanıcı kitlesini, birçok kapsamlı dokümanı kurumsal olarak yönetmek ya da kaynak
+yönetim süreçlerinde birbiriyle ilişkili dokümanları kullanan ve bu dokümanlar
+arasındaki ilişkileri takip eden kurumlar ve işi gereği belli bir şablon ve referans sistemi
+kullanmak durumunda olan bireyler oluşturmaktadır.
+17
+INF@
+YATI
+NKUV DEĞ
+Saray -A
+• K? ü:1G ]
+Tel: 212 219 '6 onp-ax:
+B Naziğ Kurıımtnr V_D. /
+a: 0478003678iü)011
+A.ş.
+Fil.
+1275
+787
+•.Sic.No: 271081
+===== PAGE 18 =====
+AR-GE Ürünleri
+DESKFOR-PM iş süreçlerindeki
+artan karmaşıklığı giderir,
+herhangi bir departman için
+projelerin ölçeklenebilir şekilde
+yönetilmelerini sağlar, iş
+teslimini daha yönetilebilir ve
+kolay hale getirilmesine imkân
+verir
+Proje yönetimi yazılım
+sistemlerinin ana tedarikçileri
+arasında Oracle Corporation,
+Microsoft Corporation, SAP SE,
+Broadcom Inc., Basecamp LLC,
+AEC Software gibi şirketler
+bulunmaktadır
+Pazara kolay enjekte olabilmek
+ve pazar payını artırabilmek
+adına geliştirilecek olan ürün çok
+daha fonksiyonel özelliğe sahip
+ve yüksek kalite standartlarında
+sunulacak olmasına rağmen
+fiyatlandırması rakiplerine göre
+çok daha düşük tutulmuştur
+İlk hedef pazar olarak küçük ve
+orta ölçekli firmalar belirlenmiştir
+Info Yatınm Kurumsal Finansman
+Akıllı Proİe Yönetimi & Analiz Sistemi - DESKFOR—PM. Akıllı proje yönetimi ve
+analiz sistemi DESKFOR-PM, bir proje içinde planlama, çizelgeleme, kaynak tahsisi
+ve değişiklik yönetimi gibi çeşitli amaçlar için kullanılan yazılımları ifade eder. Proje
+yöneticilerinin, paydaşların ve kullanıcıların maliyetleri kontrol etmesine, bütçelemeyi,
+kalite yönetimini ve dokümantasyonu yönetmesine olanak tanımakla birlikte bir
+yönetim sistemi olarak da kullanılabilir. Şirketlerin iş süreçlerindeki gereksiz
+gecikmeleri önleyerek onlarca projenin aynı zamanda yürütülmesini sağlar; finansal
+hedeflerini, riskleri ve aynı zamanda kaynakların kullanılabilirliğini de yöneterek
+projelerden alacakları verimliliği üst seviyelere çıkarır. DESKFOR-PM'nin veri
+depolama, operasyonel verimlilik, veri güvenliği gibi kritik öneme sahip özellikleri,
+işletmeleri geleneksel merkezi olmayan bilgi sistemlerinden entegre bir veri yöneümi
+platformuna geçiş yapmaya teşvik etmektedir.
+Proje Özellikleri & Pazar Analizi. DESKFOR-PM bir paket yazılım çözümü olup
+içerisinde; proje yönetimi kapsamındaki ihtiyaçlara ek olarak makine öğrenmesi
+destekli fizibilite hazırlanması, etkin kaynak planlaması için alternatif algoritmalar
+geliştirilmesi, hazırlanan fizibilite ve projenin uygulanması esnasındaki gerçekleşme
+arasındaki farkların analiz edilmesi ve CMMI (Capability Maturity Model Integration)
+olgunluk seviyesi 3ün otomatik olarak sağlanması gibi özellikleri bulunmaktadır.
+Mordor Intelligence firmasının araştırmalarına göre proje yazılım sistemleri küresel
+pazarı 2019'da 4,9 milyar USD olarak tespit edilmiştir. Pazarın, 2025 yılına kadar
+bir Yıllık Bileşik Büyüme Oranı (YBBO) ile 8,9 milyar USD hacme ulaşması
+beklenmektedir. Akıllı proje yönetim ve analiz sistemlerinin iş dünyasında daha
+merkezi bir yerde konumlanacağı beklenmektedir. Project Management Institute
+raporuna göre şirketler tarafından yürütülen projelerin %15'i öngörülen hedeflerine
+ulaşamamaktadır. Yine aynı raporda belirtildiği üzere çoğu kuruluşun %70'Iik bir proje
+başansızlık oranı bildirmesi de bu duruma ömektir. Bu durum proje yönetiminin daha
+etkin ve verimli şekilde yapılmasının kritik olabileceğini ortaya koymaktadır
+Alt Modüller & Proje takvimi. DESKFOR-PM, 7 adet alt modüle sahiptir. insan
+kaynakları modülü ile şirketin bütün insan kaynakları süreçlerinin takip ve kontrollerinin
+yapılması; fırsatlar modülü ile satış yöneticilerinin bütün iş fırsatlarını ve bu fırsatlar ile
+ilgili yapılan faaliyetlerin takip edilmesini; görev yönetimi modülü ile görev atamaları ve
+yönetimi; teklif yöneümi modülü ile fırsat ile oluşan teklifin hazırlanması, bütçelenmesi
+vb. süreçlerin yönetilmesi; proje yönetimi modülü ile proje takviminin yönetilmesi; gider
+yönetimi modülü ile personelin farklı kalemler ve projeler için yapmış olduğu
+harcamaların takip edilmesi ve onay süreçlerinin yazılım üzerinden yapılması; finans
+yönetimi modülü ile proje bazında ve şirketin genel bütçesinin oluşturulması
+sağlanacaktır. Ürünün geliştirme aşamasının 30 ay sürmesi planlanmaktadır. Ürün
+yıllık lisans modeli üzerinden ve müşterideki kullanacak her bir son kullanıcı üzerinden
+lisanslanacaktır. Ürünün başlangıç ve bitiş tarihi 01.11.2021 / 01.06.2024 olarak
+tanımlanmıştır.
+18
+jNFö
+DEĞERL
+ş.
+YATIR /
+d' Büyükdeniz
+&ray
+Plaza N: 4 K: 7 D: lâ ümr 'Y
+7
+Tel: 112319 opıc
+8
+B'. Ku ırnlnr V.D. 4/8
+, J'. 04780' 36787001 1 Nic.Gic.No•. 271081
+===== PAGE 19 =====
+AR-GE Ürünleri
+S-Serisi Ürün Destek Yönetim
+programı, tüm spesifikasyonların
+kapsayacak şekilde geliştirilen
+ve savunma sanayinin
+kullanımına sunulan bir üründür
+Entegre Lojistik Destek
+faaliyetlerinin yönetiminin
+yapıldığı yerli bir yazılımı
+bulunmamaktadır
+Geliştirilecek olan ürün,
+rakiplerine kıyasla çok daha
+yüksek kalite standartlarında
+sunulacak olmasına rağmen
+piyasada pazar payını
+arttırabilmek için rakiplerinden
+çok daha düşük fiyatların
+kullanılmasına karar verilmiştir
+FORIPS kapsamında beş ana
+modül bulunmaktadır
+Info Yatırım Kurumsal Finansman
+Enteqre Lojistik Destek Sistemi - FORIPS. S-Serisi spesifikasyoniar, geçişmiş
+ülkeler ve NATO'daki savunma projeleri/programlarında hızla uygulama alanı
+bulmaktadır. Bu spesffikasyonlar, uluslararası kullanımda süreçlere ilişkin ortak bir
+anlayışı, değişiklik veya ihtiyaçlara yönelik reaksiyon kabiliyetiNn artırılmasını
+hedeflemektedir. Avrupa Havacılık Savunma Sanayi Derneği (ASD), Amerika
+Havacılık Endüstrisi Demeği (AIA) ve NATO'nun kullandığı S-Serisi Spesifikasyonlar;
+SIOOOD dokümantasyon yazılımı, S2000M malzeme yönetimi yazılımı, S3000L ürün
+destek analizi, S4000P koruyucu bakım ve geliştirme yazılımı, S5000F kullanım verisi
+geri bildirimi, S6000T eğitim ve eğitim ihtiyaçları analizi için uluslararası
+spesifikasyonlardan ve bu spesifikasyonların kullanımı için uluslararası rehberden
+(SXOOOi) oluşmaktadır. Forte Entegre Ürün Destek Sistemi, uluslararası S-Serisi ürün
+destek sistemiyle uyumlu bir yazılım ailesidir. FORIPS kapsamında FORSDOC
+Teknik Dokümantasyon Yazılımı, FORSMM Malzeme Yönetim Yazılımı, FORSPLAN
+Entegre Ürün Destek Yönetim Yazılımı, FORSANALYSIS Lojistik Destek Analiz
+Yazılımı, FORSMAINTENANCE Bakım Analiz ve Planlama Yazılımı olarak beş ana
+modül ile bunlann alt modülleri bulunmaktadır.
+Proje Özellikleri & Pazar Analizi. Her modülün kendine has özelliklerinin
+bulunmasıyla birlikte ürünün web tabanlı olması, rol/yetki yönetimi sunması, veri
+tabanının bağımsız olması, cloud ve on-premise imkanı sağlaması, multitanent
+özelliğinin olması ve kaynak kodu hakimiyeti sunması genel teknik özellikleri
+arasındadır. FORIPS modülleri ayrı ayrı kullanılabildiği gibi, birbirleri ile entegre olarak
+da kullamlabilirler. Şirket, müşterilerin istekleri doğrultusunda FORIPS'in diğer üretim
+yönetim sistemleri ile entegrasyonu için ara yüz ve hizmetler sağlar. En büyük rekabet
+avantajı sağlayan özelliklerinden biri ise Entegre Lojistik Destek faaliyetleri yönetiminin
+yapıldığı yerli bir yazılımı bulunmamasıdır. The Express Wire tarafından yayınlanan
+raporda savunma sanayi sektörü pazar hacminin 2019 yılında 1.914.321 milyon USD
+olarak gerçekleşmiştir. Savunma Sanayi Başkanlığı'nın web sitesinden yaptığı
+açıklamada; 2021 yılında 139,7 milyar TL olan Türkiye Pazarı'nın, 2022 yılında 181
+milyar TL olarak planlandığı ve entegre ürün destek veri yönetiminin %5-8'Iik bir yeri
+olacağı değerIendirilmektedir. Ülkemizde savunma sanayi firmaları tarafından Entegre
+Lojistik Destek analizleri konusunda paket yazılım kullanımı tam olarak
+yaygınlaşmamış olmak ile birlikte, faaliyetler genellikle ofis yazılımları üzerinden
+manuel olarak yapılmaktadır. Savunma Sanayi Başkanlığı tarafından hali hazırda
+alımı yapılan bütün silah sistemleri için SIOOOD kullanım zorunluluğu getirilmiştir.
+Alt Modüller & Proje takvimi. FORIPS, 5 ana modüle ve bu modüller de alt modüllere
+sahiptir. FORSMM modülü NSN İşlemleri, Proje Yönetimi, Görsel Yönetimi ve IPD
+yönetimi alt modüllerine; FORSPLAN modüiü Proje işlemleri, Entegre Ürün Destek
+Elemanları, Dokuman İşlemleri alt modüllerine; FORSPMTR modülü Proje Yönetimi,
+Bakım Görevleri Analizi, Koruyucu Bakım Optimizasyonu ve Veri Paylaşımı Ara Yüzü
+alt modüllerine; FORSANALYSIS modülü LSA Süreci Yönetimi, LDA Metotları, LSAR
+ve Veri Değişim Ara Yüzleri alt modüllerine sahiptir. Ürünün geliştirme aşamasının
+36 ay sürmesi planlanmaktadır. Ürün yıllık lisans modeli üzerinden ve müşterideki
+kullanacak her bir son kullanıcı üzerinden lisanslanacaktır. Ürünün başlangıç ve bitiş
+tarihi 04.01.2021 104.01.2024 olarak belirlenmiştir. Ürünün lansmanı yapıldıktan sonra
+ilk hedef pazar olarak savunma sanayi firmaları ve Millî Savunma Bakanlığı
+belirlenmiştir.
+19
+INFö
+YATIR'
+KliL DEĞER
+Saray 1- C
+Plaza .Bk-,kN D: it;
+Tel:0 fi DOFax: op
+2 75
+MysisN 7E.5ic.
+: 211081
+===== PAGE 20 =====
+AR-GE Ürünleri
+SIOOOD uyumlu teknik
+dokümanların hazırlanması ve
+görüntülenmesinde kullanılan
+yerli bir ürün bulunmamaktadır
+Geliştirilecek olan ürün,
+rakiplerine kıyasla çok daha
+yüksek kalite standartlarında
+sunulacak olmasına rağmen
+piyasada pazar payını
+arttırabilmek için rakiplerinden
+çok daha düşük fiyatların
+kullanılmasına karar verilmiştir
+Ürünün dört ayrı alt modülü
+bulunmaktadır
+Proje bitiş tarım 01.07.2022
+olarak planlanmaktadır
+Info Yatınm Kurumsal Finansman
+İnteraktif Teknik Doküman Sistemi- Görüntüleyici — FOR-SDOC Viewer. FOR-
+SDOC Viewer, uluslararası havacılık ve savunma sanayii teknik dokümantasyon
+standardı olan SIOOOD ile uyumlu olarak hazırlanmış interaktif elektronik teknik
+yayınların (FTP) teknik personele gösterilmesini ve etkileşimli olarak kullarımını
+sağlayan web uygulamasıdır. Ürün, SIOOOD uyumlu teknik dokümanların kulanım:
+için teknik personelin kullanacağı bir görüntüleyici görevi görmektedir. Doküman
+yönetim sistemlerinde, savunma ve havacılık sanayiinde SIOOOD uluslararası
+standardı etkileşimli doküman yazımını ve bilgi paylaşımını kolaylaştırması nedeniyle
+talep görmektedir.
+Proje Özellikleri & Pazar Analizi. Ürünün kurulum gerektirmeden kulianılması,
+kullanıcıya özel not alma özelliği, not ve ekran görüntüsü paylaşımı, hızlı arama
+seçeneği, kişiye özel kütüphane özelliği ve yayın güncellemeleri bildirimi gibi özellikler
+en yakın rakiplerine kıyasla ürünü ön plana çıkarmaktadır. Web tabanlı bir uygulama
+olması sayesinde kurulum gerektirmeden kullanımı sağlar ve kurumsal olarak yetki
+yönetiminin yapılmasını destekler. Türkiye'de savunma ve havacılık sektöründe 2015
+yılından itibaren SIOOOD standardına uyum konusunda çalışmalar başlatılmıştır.
+Savunma Sanayii Başkanlığı bünyesinde kurulan "Türk Savunma Sanayii ömür Devri
+Yönetimi Platformu" ile kamu ve özel sektör temsilcileri bir araya gelerek "Teknik
+Yayın Hazırlama Rehberi" dokümanı oluşturmuşlardır. Bu kapsamda; savunma
+sanayiinde hazırlanan teknik dokümanların SIOOOD standardına uygun olarak
+hazırlanması kamu ve özel sektör temsilcileri tarafından kabul edilmiştir. Yeni ürünler
+ile birlikte hazırlanan SIOOOD uyumlu teknik dokümanların kullanımı için özellikle MSB
+bünyesinde teknik personelin kullanacağı bir görüntüleyici ihtiyacı bulunmaktadır. Milli
+Savunma Bakanlığı bünyesinde, teknik bilgileri kullanarak bakım ve onarım
+faaliyetlerini icra eden yaklaşık 10.000 teknik personel çalışmaktadır. Ayrıca firmaların
+ürünlerinin işletme ve idamesinde görevlendirdiği personellerin sayısı da gün geçtikçe
+artmaktadır. İlgili alanda, ülkemizde kullanılan en yaygın ürünler ise Raytheon Eagle
+EPSİ P TC Windchill Arbortext, Pennant R4i Vieweddır.
+Alt Modüller & Proje takvimi. SIOOOD Viewer, 4 adet alt modüle sahiptir. IETP
+FormatlTema alt modülü, IETP gösterimi esnasında kullanılacak olan şablonların
+oluşturulmasını; Yayın Kütüphanesi alt modülü, SIOOOD standardına uygun olarak
+oluşturulmuş olan teknik yayınların istenilen dizin yapısına uygun olarak saklandığı ve
+yayınların içerisinde arama yapılmasını; Görüntüleme alt modülü, hazırlanmış olan
+1ETP'lerin kullanıcı tarafından görüntülenmesini ve etkileşimli olarak kullanılmasını
+sağlayan modüldür. Eğitim Kütüphanesi alt modülü, kullanıcıların S Serisi
+spesffikasyonlar ve entegre ürün destek süreçleri hakkında bilgileri bulabileceği bir
+eğitim kütüphanesidir. Ürünün geliştirme aşamasının 9 ay sürmesi planlanmaktadır.
+Ürün yıllık lisans modeli üzerinden ve müşterideki kullanacak her bir son kullanıcı
+üzerinden lisanslanacaktır. Ürünün başlangıç ve bitiş tarihi 01.10.2021 / 01.07.2022
+olarak tanımlanmıştır. Ürünün lansmanı yapıldıktan sonra ilk hedef pazar olarak
+savunma sanayi firmaları ve Millî Savunma Bakanlığı belirlenmiştir. Savunma Sanayi
+Başkanlığı tarafından hali hazırda alımı yapılan bütün silah sistemleri için SIOOOD
+kullanım zorunluluğu getirilmiştir. Savunma sanayi firmaları ve Millî Savunma
+Bakanlığı tarafına satışların yapılması ile yerli sanayimizin de desteği ile uluslararası
+piyasada satışların artacağı değerIendirilmektedir.
+20
+-N DEĞER
+.ş.
+YATIR
+&ray)
+Plaza .B;ck Na. V
+75
+Tel: 212 t;
+87
+Br yazç VD.
+MVSs : ı 271081

@@ -1,0 +1,1237 @@
+===== PAGE 1 =====
+MASFEN ENERJİ ANONİM ŞİRKETİ
+Fiyat Tespit Raporu
+22.06.2026
+DenizYahnm
+ENİZ YATIRIM
+KIYMETLE
+gyükdere Cad. No: 1
+tepe 34394 şl li
+: 9101107
+www.d
+tırı
+.com
+039-00*3
+===== PAGE 2 =====
+Şirket'e Dair Özet Bilgi ve Değerlcmc Sonucu
+2. I . Şirkete İlişkin Özet Bilgi
+2.2. Değerleme
+3. Masfen Enerji Anonim Şirketi ("Şirket, Masfen Enerji”)
+İçindekiler
+l. Giriş
+.. 10
+.. 33
+3.1.
+3.2.
+3.3.
+3.4.
+Sermaye ve Ortaklık Yapısı........ ..
+Tarihçe ve Kurumsal Yapı.
+Faaliyetler Hakkında Bilgi
+Finansal Tablolar ....
+4.
+5.
+3.4.1. Bilanço
+3.4.2. Gelir .
+Sektörel Bilgiler
+Değerleme Yaklaşımları .
+5, I , Çarpan Analizi (Pazar Yaklaşımı) ... ..
+5.2. İndirgenmiş Nakit Akımları Analizi ("İNA") (Gelir Yaklaşımı) .
+6. Değerleme ......... .
+6.1 . Çarpan Analizi (Pazar Yaklaşımı) Yöntemi'ne Göre Şirket Değeri .
+.......... 12
+12
+14
+14
+15
+. 18
+31
+34
+37
+38
+38
+39
+39
+6. I. l. Çarpan Analizi (Pazar Yaklaşımı) Yöntemi'nde Kullanılan Şirket Verileri...... 39
+6. I .2. Çarpan Analizi (Pazar Yaklaşımı) Yöntemi'nde Kullanılan Benzer Şirketler
+40
+Çarpanları
+6,2. İndirgenmiş Nakit Akımları Analizi (Gelir Yaklaşımı) Yöntemi'ne Göre Şirket
+Değeri
+6.2.1.
+6.2.2.
+6.2.3.
+6.2.4.
+6.2.5.
+6.2.6.
+6.2.7.
+Sonuç.
+Ekler
+Sınırlayıcı Koşullar ve Varsayımlar..............
+Projeksiyonlarda Kullanılan Para Birimi
+Makroekonomik Varsayımlar
+Şirket'in Faaliyet Alanları ve Şirket Değeri Hesaplama Metodolojisi
+EPC Faaliyetleri
+Elektrik Üretim Faaliyetleri ...................
+Masfen Enerji Konsolide Net Borç ve Şirket Değeri .. .. ...
+43
+43
+43
+44
+45
+59
+.. .. . 66
+.67
+... 68
+D
+Niz YATIRIM
+MS
+B ükdere Cad.
+E n pe34394
+s
+v, o: 1011078
+ww.de
+al
+9
+O-
+8
+3
+===== PAGE 3 =====
+KISALTMA VE TANIMLAR
+KISALTMALAR
+I ABD Doları cent
+A.ş.
+AAB Enerji
+AB
+ABD
+ABD Doları / USD /
+Amerikan Doları
+Aceka 2
+Aceka 3
+Ankasun Enerji
+Ar-Ge
+Atlas Energeiaki
+Avro / EUR / Euro
+BDi Enerji
+BEŞS
+BİAŞ / Borsa / Borsa
+İstanbul / BİST
+Bilgidar 2
+Buselik 2
+Buselik 3
+TANIMLAR
+I ABD Doları'nın 1/100'üne eşit olan para birimi
+Anonim Şirketi
+AAB Enerji Üretim Tarımsal Ürünler Gıda İnşaat Sanayi
+Ticaret Anonim Şirketi
+Avrupa Birliği
+Amerika Birleşik Devletleri
+Amerika Birleşik Devletleri Doları
+Alternatif Akım (Alternating Current)
+Aceka 2 Güneş Enerjisi Anonim Şirketi
+Aceka 3 Güneş Enerjisi Anonim Şirketi
+Ankasun Enerji Danışmanlık Sanayi ve Ticaret Anonim
+Şirketi
+. Araştırma — Geliştirme
+Atlas Energeiaki Thessalias Single Member İKE
+Avrupa Birliği para birimi
+BDİ Enerji Elektrik Güneş Enerjisi Üretimi Proje
+Pazarlama Dağıtım Sanayi Ticaret Limited Şirketi
+Müstakil depolama tesisi (Battery Energy Storage System)
+Borsa İstanbul A.Ş.
+Bilgidar 2 Güneş Enerjisi Limited Şirketi
+Buselik 2 Güneş Enerjisi Limited Şirketi
+Buselik 3 Güneş Enerjisi Limited Şirketi
+3
+İZ YATIRI
+6 dere Ca
+NBUL
+nt ç 343
+1 0:388440
+im.com
+ww
+0-7830-0013
+===== PAGE 4 =====
+KISALTMALAR
+Covid-19
+çı
+ÇED
+ÇED Raporu
+ÇED Yönetmeliği
+Dengeleme ve
+Uzlaştırma Yönetmeliği
+Deniz Yatırım / Yetkili
+Kuruluş / Aracı Kurum /
+Konsorsiyum Lideri
+Dimetoka 2
+Dimetoka 3
+EDT
+Elektrik Piyasası Lisans
+Yönetmeliği
+Emirhisar Enerji
+ENH
+EPC
+EPDK
+TANIMLAR
+Koronavirüs hastalığı
+Birinci Çeyrek, küçükten büyüğe sıralanmış bir veri setinde
+gözlemlerin %25'inin altında kaldığı değerdir.
+Üçüncü Çeyrek, küçükten büyüğe sıralanmış bir veri
+setinde gözlemlerin %75' inin altında kaldığı değerdir.
+Çeyrekler Açıklığı, Birinci çeyrek ile üçüncü çeyrek
+arasındaki farktır. (Ç3-Ç I )
+Çevresel Etki Değerlendirmesi
+Çevresel Etki DeğerIendirmesi Raporu
+29.07.2022 tarihli ve 31907 sayılı Resmî Gazete'de
+yayımlanan Çevresel Etki Değerlendirmesi Yönetmeliği
+14.04.2009 tarihli ve 27200 sayılı Resmî Gazete'de
+yayımlanan Elektrik Piyasası Dengeleme ve Uzlaştırma
+Yönetmeliği
+Deniz Yatırım Menkul Kıymetler Anonim Şirketi
+Dimetoka 2 Güneş Enerjisi Limited Şirketi
+Dimetoka 3 Güneş Enerjisi Limited Şirketi
+Elektrik Depolama Tesisi
+02.11.2013 tarihli ve 28809 sayılı Resmî Gazetc'de
+yayımlanan Elektrik Piyasası Lisans Yönetmeliği
+Emirhisar Enerji İnşaat Danışmanlık Sanayi ve Ticaret
+Limited Şirketi
+Enerji Nakil Hattı
+Mühendislik (Engineering), Tedarik (Procurement) ve
+İnşaat / Kurulum (Construction)
+T.C. Enerji Piyasası Düzenleme Kurumu
+4
+DENİZ YATIRIM
+U KIYMETLE
+Oy kdere Cad. 0'
+t (34394 Ş
+0 88440
+110783
+.deniz
+===== PAGE 5 =====
+KISALTMALAR
+EPiAş
+EPKn
+Esas Sözleşme
+ETKB
+EÜAş
+FNT Gıda
+GES
+Grup
+GSYİH
+GVK
+GW
+GWh
+İKE
+ISIN
+İmar Kanunu
+İsfahan 3
+işG
+İş Kanunu
+KAP
+TANIMLAR
+Enerji Piyasaları İşletme A.Ş.
+30.03.2013 tarihli ve 28603 sayılı Resmî Gazete'de
+yayımlanan 6446 sayılı Elektrik Piyasası Kanunu
+Masfen Enerji Anonim Şirketi 'nin esas sözleşmesi
+T.C. Enerji ve Tabii Kaynaklar Bakanlığı
+Elektrik Üretim AŞ.
+F NT Gıda Turizm İç ve Dış Ticaret Sanayi Limited Şirketi
+Güneş elektrik santrali
+Şirket ve bağlı ortaklıkları
+Gayri Safi Yurtiçi Hasıla
+06.01.1961 tarihli ve 10700 sayılı Resmî Gazete'de
+yayımlanan 193 sayılı Gelir Vergisi Kanunu
+Gigawatt
+Gigawatt saat
+Yunanistan hukukunda özel sermayeli şirket (IÖIOTIKİ7
+ETaıp8ia)
+Uluslararası Menkul Kıymet Tanımlama Numarası
+(International Securities Identification Number)
+09.05.1985 tarihli ve 3194 sayılı Resmî
+yayımlanan 3194 sayılı İmar Kanunu
+İsfahan 3 Güneş Enerjisi Limited Şirketi
+İş sağlığı ve güvenliği
+10.06.2003 tarih ve 25134 sayılı Resmî
+yayımlanan 4857 sayılı İş Kanunu
+• Kamuyu Aydınlatma Platformu
+5
+Gazete ' de
+Gazete de
+İz YATI ı
+L K'YM
+B ukdece
+n p— 343
+10110
+I S ANBUL
+.No:388440
+ersis No:0 1-011 7830-0013
+===== PAGE 6 =====
+KISALTMALAR
+Kayrabey Enerji
+KDV
+Kurul / SPK
+kr/krş
+KVK
+kW
+k Wh
+Ltd. Şti.
+2
+m
+Maki Enerji
+Marel
+Masfen / Şirket / İhraççı
+Masfen Romanya
+Metges Enerji
+Meva Mühendislik
+MKK
+MW
+MWe
+MWh / MWs
+TANIMLAR
+Kayrabey Enerji Elektrik Güneş Enerjisi Üretimi Proje
+Pazarlama Dağıtım Sanayi Ticaret Limited Şirketi
+Katma Değer Vergisi
+Sermaye Piyasası Kurulu
+Kuruş
+Kilovolt
+21.06.2006 tarihli ve 26205 sayılı Resmî Gazete'de
+yayımlanan 5520 sayılı Kurumlar Vergisi Kanunu
+Kilowatt
+Kilowatt saat
+Limited Şirketi
+Metrekare
+Maki Enerji Elektrik Güneş Enerjisi Üretimi Proje
+Pazarlama Dağıtım Sanayi ve Ticaret Limited Şirketi
+Marel Bilişim Mühendislik Enerji İnşaat İletişim Turizm
+Gıda Sanayi ve Dış Ticaret Limited Şirketi
+Masfen Enerji Anonim Şirketi
+Masfen Romania S.R.L.
+Metges Enerji Elektrik Üretim Anonim Şirketi
+Meva Mühendislik Bilişim Enerji İnşaat İletişim Turizm
+Sanayi ve Dış Ticaret Limited Şirketi
+Merkezi Kayıt Kuruluşu A.Ş.
+Megawatt
+Megawatt elektrik
+Megawatt saat
+6
+ENİZ YATI ı
+BÜ kder
+n pe34
+1011
+Mersls No:
+yarl
+l' ANBUL
+c.No:388440
+.com
+'7830-wı 3
+===== PAGE 7 =====
+KISALTMALAR
+MWm
+MWp
+Onan 2
+Onan 3
+OSB
+Papatya Enerji
+Primo
+Primo Şirketleri
+PTF
+pwC
+RES
+Santraller
+SCADA
+Serimer
+TANIMLAR
+Megawatt mekanik
+Megawatt pik
+Onan 2 Güneş Enerjisi Anonim Şirketi
+Onan 3 Güneş Enerjisi Anonim Şirketi
+Organize Sanayi Bölgesi
+Papatya Enerji Elektrik Güncş Enerjisi Üretimi Proje
+Pazarlama Dağıtım Sanayi Ticaret Limited Şirketi
+. Primo Güneş Enerjisi Anonim Şirketi
+Primo'nun bağlı ortaklıklarını teşkil eden Altınorda Enerji
+İç ve Dış Ticaret Sanayi ve Ticaret Ltd. Şti. , Meca Enerji İç
+ve Dış Ticaret Sanayi ve Ticaret Ltd. Şti. , Bahçesaray
+Enerji İç ve Dış Ticaret Sanayi ve Ticaret Ltd. Şti., BT I
+Enerji İç ve Dış Ticaret Sanayi ve Ticaret Ltd. Şti. , Alfabeta
+Enerji ve Sanayi Ticaret A.Ş., Lamda Enerji Sanayi ve
+Ticaret A.Ş., Razin Enerji Sanayi ve Ticaret A.Ş., Razin
+Elektrik Üretim Sanayi ve Ticaret A.Ş., Razin Güneş
+Enerjisi Sanayi ve Ticaret A.Ş., Razin Ges Elektrik Sanayi
+ve Ticaret A.Ş., Vizi Enerji Sanayi ve Ticaret Ltd. Şti. ,
+Güneşim Enerji Sanayi ve Ticaret Ltd. Şti.. Cento Enerji
+Sanayi ve Ticaret Ltd. Şti, Raggio Enerji Sanayi ve Ticaret
+Ltd. Şti, Tessa Enerji Sanayi ve Ticaret Ltd. Şti.
+Piyasa takas fiyatı
+PricewaterhouseCoopers
+Rüzgar Enerjisi Santrali
+Şirket'in ve/veya tüm bağlı ortaklıklarının ve iştiraklerinin
+bilfiil işlettikleri ve/veya işletecekleri elektrik enerjisi
+üretimi faaliyetinde bulunan santraller
+Veri tabanlı kontrol ve gözetleme sistemi (Supervisory
+Control And Data Acquisition System)
+Serimer Optik Medikal Kırtasiye Temizlik İnşaat İthalat
+İhracat Sanayi Ticaret Limited Şirketi
+7
+ENİZ YATIRI
+KIYMET
+ö kdere
+nt e 3439
+01 107
+i.
+ww.de
+02
+BUL
+:388440
+30-001 3
+===== PAGE 8 =====
+KISALTMALAR
+SPKn
+S.R.L.
+syn. P.E.
+T.C.
+TCMB / Merkez Bankası
+TEİAŞ
+Tesıa ı
+Tesla Şirketleri
+TERS
+TL
+TMS
+Toprakkale
+TEK
+TTSG
+TÜFE
+TÜiK
+TWh
+TANIMLAR
+10.12.2012 tarihli ve 28513 sayılı Resmî Gazete'de
+yayımlanan 6362 sayılı Sermaye Piyasası Kanunu
+Romanya hukukunda limited şirket (Societate cu
+Rüspundere Limitatü)
+Yunanistan hukukunda sınırlı sorumlu kooperatif
+(EDV8TaıpıogÖ6 TicpıopzcgĞvqo ED0ûvqo)
+. Türkiye Cumhuriyeti
+Türkiye Cumhuriyet Merkez Bankası
+Türkiye Elektrik İletim A.Ş.
+Tesla I Güneş Enerji Üretimi Sanayi ve Ticaret A.Ş.
+Birlikte, Tesla I Güneş Enerji Üretimi Sanayi ve Ticaret
+A.Ş., Tesla 2 Güneş Enerji Üretimi Sanayi ve Ticaret A.Ş.,
+Tesla 6 Güneş Enerji Üretimi Sanayi ve Ticaret A.Ş., Tesla
+7 Güneş Enerji Üretimi Sanayi ve Ticaret A.Ş., Tesla 8
+Güneş Enerji Üretimi Sanayi ve Ticaret A.Ş., Tesla 9 Güneş
+Enerji Üretimi Sanayi ve Ticaret A.Ş., Tesla 10 Güneş
+Enerji Üretimi Sanayi ve Ticaret A.Ş., Tesla I I Güneş
+Enerji Üretimi Sanayi ve Ticaret A.Ş., Tesla 12 Güneş
+Enerji Üretimi Sanayi ve Ticaret A.Ş. ve Tesla 13 Güneş
+Enerji Üretimi Sanayi ve Ticaret A.Ş.
+Türkiye Finansal Raporlama Standartları
+Türk Lirası
+Türkiye Muhasebe Standartları
+Toprakkale Altyapı ve Malzeme Hizmetleri Anonim Şirketi
+14.02.2011 tarihli ve 27846 sayılı Resmî Gazete'de
+yayımlanan 6102 sayılı Türk Ticaret Kanunu
+Türkiye Ticaret Sicili Gazetesi
+Tüketici Fiyat Endeksi
+Türkiye İstatistik Kurumu
+Tcrawatt saat
+8
+D NİZYATIRI
+K'YM T
+MEN
+y dere Ca
+S
+E t ç34394ş
+v. 0110783.
+ww.denlzy tl
+.co
+3 9-7ş3
+8.440
+===== PAGE 9 =====
+KISALTMALAR
+ÜFE
+Üretim Şirketleri
+VUK
+YEK
+YEKA
+YEKDEM
+YEKDEM Yönetmeliği
+Yeniçağ I
+Yenilenebilir Enerji
+Kanunu
+TANIMLAR
+Üretici Fiyat Endeksi
+Şirket'in elektrik enerjisi üretimi faaliyetinde bulunan ve
+bilfiil Santraller'i işleten ve/veya işletecek olan tüm bağlı
+ortaklıkları ve iştirakleri
+Vergi Usul Kanunu
+Yenilenebilir enerji kaynakları
+Yenilenebilir enerji kaynak alanları
+Yenilenebilir enerji kaynakları destekleme mekanizması
+01.10.2013 tarihli ve 28782 sayılı Resmî Gazete'de
+yayımlanan Yenilenebilir Enerji Kaynaklarınm
+Belgelendirilmesi ve Desteklenmesine İlişkin Yönetmelik
+Yeniçağ I Enerji Elektrik Güneş Enerjisi Üretimi Proje
+Pazarlama Dağıtım Sanayi Ticaret Limited Şirketi
+18.05.2005 tarihli ve 25819 sayılı Resmî Gazete'dc
+yayımlanan 5346 sayılı Yenilenebilir Enerji Kaynaklarının
+Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin
+Kanun
+9
+ENİZ YATI
+MEN L KIY
+8 Âdete
+t e 3439
+E
+c.
+01107
+ww.de
+110-7
+ersis No: 02
+NBUL
+:388440
+0-0013
+===== PAGE 10 =====
+I. Giriş
+Raporun Amacı
+Bu rapor, Deniz Yatırım Menkul Kıymetler A.Ş. ("Deniz Yatırım") İle Masfen Enerji Anonim
+Şirketi ("Şirket, Masfen Enerji") arasında 26.07.2024 tarihinde imzalanmış olan Halka Arza
+Aracılık Yetkilendirme Sözleşmesi kapsamında Şirket paylarımn halka arzında fiyata esas
+teşkil edecek değerin Sermaye Piyasası Kurulu'nun III. 62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ”i kapsamında Uluslararası Değerleme Standartları'na
+uygun olarak tespiti amacıyla ve Sermaye Piyasası Kurulu'nun 2019/19 sayılı bülteni ile
+kamuya duyurulan 11.04.2019 tarih ve 21/500 sayılı Kurul kararı uyarınca Gayrimenkul
+Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak
+Esaslar başlığının F maddesinde uygun olarak belirlenmesi amacıyla 15.01.2016 tarih ve G-
+030(268) sayılı Geniş Yetkili Aracı Kurum yetki belgesine sahip Deniz Yatırım tarafından
+hazırlanmıştır. Ayrıca Deniz Yatırım, Rapor Tarihi itibarıyla Sermaye Piyasası mevzuatı
+çerçevesinde Gayrimenkul Dışındaki Varlıkları Değerlemeye Yetkili Kuruluşlar Listesi'nde
+yer almaktadır.
+Değerleme Çalışması Sırasmda Uygulanan Meslek Kuralları ve Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası
+Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ”i
+gereği Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler çerçevesinde
+hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket
+ve Şirket ortaklarına zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme hizmeti, ilgili mevzuatlar çerçevesinde gerekli lisans belgelerine sahip
+değerleme uzmanı tarafından Türkiye Değerleme Uzmanları Birliği Meslek Kuralları
+doğrultusunda yerine getirilmiştir.
+Değerleme İşini alabilmek İçin bilerek yanlış, yanıltıcı ve abartılı beyanlarda
+bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz İçeren bir rapor hazırlanmamış ve
+bildirilmemiştir.
+Deniz Yatırım önceden belirlenmiş fikirleri ve sonuçları içeren bir görevi kabul
+etmemiştir. Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Gerçekleşme ihtimali bulunmayan varsayımsal durumlar hakkında rapor istenen görevler
+kabul edilmemiştir.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli şekilde hareket
+edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine
+getirilmiştir.
+Değerleme Raporu, Halka Arza Aracılık Yetkilendirme Sözleşmesi kapsamında
+hazırlanmaktadır. Bu sözleşme kapsamında elde edilecek ücretler, raporun herhangi bir
+yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme
+raporunda yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler ile bunlara ilişkin açıklamalar talebimiz üzerine Şirket
+tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Koşullar ve Varsayımlar
+10
+ENİZ YATIRI
+U KIYME
+kdece Cad.
+BUL
+Es t e34394 şiş
+0110783 Ti S . o-
+ww.denlzy ir .co
+13
+-783
+0291
+===== PAGE 11 =====
+Değerleme çalışmamızda kullanılan veriler,
+Reform Bağımsız Denetim ve Danışmanlık A.Ş. tarafından hazırlanan; 31 Aralık 2023,
+31 Aralık 2024, 31 Aralık 2025, 31 Mart 2026 tarihleri itibarıyla konsolide finansal
+tablolar ve özel bağımsız denetim raporuna,
+Şirket'e ait izahnameye,
+Kamuya açık olan kaynaklardan edinilen bilgilere,
+Talebimiz üzerinc Şirket tarafmdan sağlanmış bilgiler ile bunlara ilişkin açıklamalara,
+Borsa İstanbul'da işlem gören şirketlerin finansal sonuçlarına,
+Deniz Yatırım'ın analizlerine,
+dayanmaktadır.
+Değerleme çalışmalarına esas teşkil etmek üzere Deniz Yatırım'a sunulan bilgi ve belgelerin
+doğru olduğu, ticari ve hukuki olarak gizli ve beklenmedik herhangi bir durum veya engelin
+oluşmadığı varsayılmış olup bu bilgilerin güvenilir ve doğruluğu ayrıca denetlenmemiştir.
+Denizyatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve
+kanuni mülkiyetine ilişkin herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir
+sorumluluğu bulunmamaktadır. Tarafımızca Şirket ile ilgili herhangi bir hukuki veya vergisel
+durum tespit çalışması yapılmamıştır.
+Şirket ortaklarının basiretli hareket ettiği, Şirket yönetiminin konusunda uzman kişilerden
+oluştuğu varsayılmıştır.
+Kullanılan geçmiş yıllara ve ara dönemlere ait finansal bilgiler (özel bağımsız denetimden
+geçmiş finansal tablolar ve dipnotları) Şirket yönetiminin ve bağımsız denetim firmasının
+görüşünden geçmiş olup güvenilir bir kaynak olduğu varsayılmıştır.
+Farklı tarihlerdeki finansal veriler ile farklı değerleme yöntemleri ve ağırlıklandırmaların
+kullanılması durumunda farklı değerlere ulaşılabilir.
+Şirket'in faaliyetlerini ciddi anlamda etkileyen (olağandışı mali kriz, doğal afetler, olağandışı
+siyasi ve yasal değişiklikler, öngörülemez hukuki gelişmeler vb. gibi) alışılagelen dışında bir
+engel olmadan işletmenin sürdürülebilirliği esasına göre öngörülebilir gelecekte faaliyet
+göstermeye devam edeceği varsayılmıştır.
+Ülkemiz ve dünya ekonomisinde yakın gelecekte gerçekleşen olayların bu rapordaki
+varsayımlar bölümündeki ekonomik verilerden ciddi sapma göstermeyeceği varsayılmıştır.
+Rapora konu olan değerleme çalışması, bilinen değerleme yöntemleri kullanılarak uzmanlık
+bilgisi ile hazırlanmıştır. Piyasa koşullarında meydana gelebilecek önemli değişimlerin
+Şirket'in değerini etkileyerek olumlu veya olumsuz yönde değişim yapabileceği bilinmelidir.
+Değerleme Tarihi: 22.06.2026
+Fiyat Tespit Raporunu ve Değerleme Çalışmasını Hazırlayan Ekibe İlişkin Bilgiler:
+Çağatay Ünsal, kariyerine 2021 yılında Deniz Yatırım Menkul Kıymetler A.Ş.'de Kurumsal
+Finansman Uzman Yardımcısı olarak başlamış, görevini Kurumsal Finansman Yönetmeni
+olarak sürdürmektedir. Koç Üniversitesi'nde lisans öğrenimini Ekonomi alanında tamamlayan
+Çağatay Ünsal Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı'na (Belge No: 916087) sahiptir.
+11
+DENİZ YATIRI
+KIYM
+MEN
+Ese p 74394 ş
+v.N 9 110783
+t.denl
+rsıs o: 029
+NBUL
+:388440
+m
+30-0013
+===== PAGE 12 =====
+2. Şirket'e Dair Özet Bilgi ve Değerleme Sonucu
+2.1. Şirkete İlişkin Özet Bilgi
+Şirket, Isparta Ticaret Sicil Müdürlüğü nezdinde 27.05.2014 tarihinde "Masfen Enerji Anonim
+Şirketi” unvanı ve 1 1383 ticaret sicil numarası ile tescil edilmiş ve süresiz olarak kurulmuştur.
+Şirket, yasal mevzuat uyarınca; esas sözleşmesinde de yer alan ve aşağıda detaylı olarak
+açıklanan iki ana konuda faaliyet göstermektedir. Şirket'in ana faaliyet konuları: (I) yenilebilir
+kaynaklardan elektrik enerjisi üretimi gerçekleştirmekte ve (2) yenilenebilir enerji santralleri
+için proje geliştirme ve EPC hizmetleri (taahhüt, mühendislik, müteahhitlik, bakım onarım
+İşleri) İle İştigal etmektedir-
+Bu kapsamda Şirket:
+I. Yenilenebilir Enerji Üretimi: Şirket yapmış olduğu GES yatırımları ilc elektrik üretim
+ve ürettiği elektriğin satışı faaliyetlerinde de bulunmaktadır. Şirket, enerji piyasası
+mevzuatı çerçevesinde lisanslı ve lisanssız üretim santralleri işleten özel amaçlı şirketler
+(special purpose vehicle - SPO niteliğindeki bağlı ortaklıkları vasıtasıyla, bir
+yenilenebilir enerji üretim portföyünü yönetmektedir.
+2. Proje Geliştirme & EPC Hizmetleri: Kamu kurum ve kuruluşları ve özel hukuk tüzel
+kişileri de dahil olmak üzere çeşitli gerçek ve tüzel kişilere GES inşaatı, kurulumu,
+bakımı ve onarımı hizmetleri ve bunların yanı sıra, GES projelerinin geliştirilmesi,
+GES'lerin işletmeye alınması sürecinde EPDK da dahil olmak üzere, yasal
+makamlardan gerekli izinlerin ve lisansların alınması gibi süreçlere ilişkin danışmanlık
+hizmetleri sağlamaktadır. Bununla birlikte Şirket, RES projeleri için enerji nakil hattı
+ve şalt sahası projelendirmesi ve inşaatı hizmetleri ile enerji depolama sistemlerinin
+kurulması hizmetlerini de yerine getirmektedir.
+Yenilenebilir Enerji Üretimi Faaliyetleri:
+İşbu rapor tarihi itibarıyla:
+Şirket'in bizzat işlettiği, Türkiye'de kurulu toplam 69,92 MWp / 58,07 MWe kurulu
+gücünde 60 adet lisanssız güneş enerjisi santrali bulunmaktadır.
+Şirket'in Türkiye'deki bağlı ortaklıkları tarafından işletilen, Türkiye'de kurulu toplam
+35,92 MWp / 22,89 M We kurulu gücünde 2 adet lisanslı (toplamda 24,50 MWp / 14,00
+MWe), 10 adet lisanssız güneş enerjisi santrali bulunmaktadır.
+Şirket'in yurtdışındaki bağlı ortaklıkları tarafından işletilen, yurtdışında kurulu toplam
+I I MWp / 10,94 M We kurulu gücünde I I adet güneş enerjisi santrali bulunınaktadır.
+Şirket ve bağlı ortaklıkları tarafından işletilen GES' lerin kurulu güçleri toplamı, işbu İzahname
+tarihi itibarıyla 1 17,04 MWp / 91,90 MWe'dir.
+Açıklama
+irket tarafından i letilen GES
+Şirket'in bağlı ortaklıkları tarafından
+i Ictilen GES
+Şirket'in bağlı ortaklıkları tarafından
+i ietilen GES
+Şirket'in bağlı ortaklıkları tarafından
+i letilen GES
+TOPLAM
+n t ral
+Coğrafi Konum j Tiirii
+Kurulu Güç Kurulu Güç
+Yurt İ İ / Lisanssız
+Yurt içi / Lisanssız
+Yurt içi / Lisanslı
+Yurt dışı
+12
+Adedi
+60
+10
+2
+11
+83
+69,92
+11,42
+24,50
+1 1,20
+117,04
+58,07
+8,89
+14,00
+10,94
+91 90
+E İZ YATIRI
+By dere Cad.
+E nte 84394 ş;
+110783 Ti
+w w.denizyat
+ersıs No: ozyı-oı
+o:
+•7ö3
+13
+===== PAGE 13 =====
+Şirket'in yurt içindeki ve yurt dışındaki tüm santralleri satışlarını alım garantisi kapsamında
+gerçekleştirmektedir. Yurt içindcki santrallerin tamamı YEKDEM kapsamındadır. 31.03.2026
+itibarıyla bu santrallerin YEKDEM alım garantisi kapsamında kalan sürelerinin, kurulu güçlere
+göre ağırlıklandırılmış ortalama süresi 2,7 yıldır. Şirket'in yurt içindeki ve yurt dışındaki tüm
+santrallerinin alım garantisi kapsamında kurulu güçlere göre ağırlıklandırılmış ortalama süresi
+ise 4,1 yıldır.
+Şirket'in Romanya'da devam eden 2027 Nisan itibarıyla tamamlanması planlanan toplamda
+65,1 MWp kurulu güce sahip olacak GES yatırımı bulunmaktadır. 31.03,2026 itibarıyla
+tesislerin tamamlanma derecesine ilişkin tablo aşağıdaki gibidir.
+Proje Adı
+Axente GES
+Beregsau GES
+Bretea Romana GES
+Giulvaz GES
+Gura GES
+Pausa GES
+Satchinez GES
+Oriisoara
+Sanmartin GES
+Ortisoara (Orizont)
+GES
+Geoagiu-ı GES
+Geoagiu-2 GES
+To lam
+EPC Faaligıeri:
+iÜj
+Sibiu, Romanya
+Timis, Romanya
+Hunedoara,
+Roman a
+T imiş, Romanya
+Sibiu, Romanya
+Romanasi,
+Roman a
+Timis, Romanya
+Timis, Romanya
+Timis, Romanya
+Hunedoara,
+Roman a
+Hunedoara,
+Roman a
+Güç
+2,8
+13,7
+5,0
+7,0
+7,0
+65,1
+Şekli
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+Özkaynak
+%100
+'I •:ınıaııılannıa
+Derecesi
+97,10/0
+68,90/0
+48,50/0
+4,50/0
+14,496
+6,496
+5,40/0
+4,50/0
+0,596
+22,30/0
+I'larıl;ınaıı
+Üretim Başlagıcı
+Temmuz 26
+Ekim 26
+Ekim 26
+Şubat 27
+Mart 27
+Mart 27
+Eylül 27
+Eylül 27
+Eylül 27
+Nisan 27
+Nisan 27
+Şirket, kurulduğu 27.05.2014 tarihinden itibaren 3 1.03.2026 tarihine kadar yatırımcılar için yurt
+içinde ve yurt dışında 562 MWp büyüklüğünde GES tesisinin kurulumunu ve revizyonunu
+gerçekleştirmiştir.
+31.03.2026 itibarıyla 2026 ve 2027 yıllarında tamamlanmak üzere Şirket'in sözleşmesi
+imzalanmış ya da imza aşamasında olan;
+• Yurt içinde 305 MWp kurulu güce sahip GES tesis kurulum projesi; 108 MWp güce
+sahip RES tesisinin enerji nakil hattı ve şalt sahası kurulumu projesi ve 68 M W p güce
+sahip RES tesis kurulum projesi bulunmaktadır.
+• Yurt dışında toplamda 19 MWp'i diğer müşteriler için 65 MWp'i kendi adma olmak
+üzere toplamda 84 MWp kurulu güce sahip GES tesis kurulumu projeleri ve 330 M Wh
+kapasiteli enerji depolama tesisi kurulum projeleri bulunmaktadır.
+13
+Niz YATIRI
+KIYME
+0 kdereCd o
+34394
+at
+011078
+.de
+ersış oz
+s
+:388440
+30-0013
+===== PAGE 14 =====
+2.2. Değerleme
+Masfen Enerji pay başına değerinin tespit edilmesinde Çarpan Analizi (Pazar Yaklaşımı) ve
+İndirgenmiş Nakit Akımları Analizi ("İNA”) (Gelir Yaklaşımı) yöntemine yer verilmiştir.
+Çarpan Analizi 'nde değerlendirmeye;
+BİST'te işlem gören şirketler ile yurt dışı piyasalarda işlem gören, Şirket ile benzer faaliyet
+alanlarına sahip seçilmiş firmalar dahil edilmiştir. Benzer şirketlerin FD/FAVÖK çarpanları
+rapor tarihi İtibarıyla hesaplanmış, medyan değerleri kullanılmıştır. FD/FAVÖK medyan
+çarpan değeri hesaplamasında; kapanış tarihinde söz konusu şirketlerden FAVÖK tutarı negatif
+olan şirketler ile FD/FAVÖK çarpanı 30,0'dan büyük olan çarpanlar değerlendirme dışı
+bırakılarak medyan değer hesaplanmıştır.
+Projeksiyon döneminde öngörülen fiyat değişimleri, kar marjları ve İşletme sermayesi
+seviyeleri, 2023-2025 dönemleri gerçekleşmeleriyle uyumlu bir perspektif ile oluşturulmuştur.
+Sonuç olarak; İndirgenmiş Nakit Akımları Analizi ve Çarpan Analizi yöntemlerine göre Şirket
+Değeri hesaplanmıştır. İndirgenmiş Nakit Akımları Analizi'ne %50, Çarpan Analizi'ne %50
+ağırlık verilerek Şirket Değeri 28.551 milyon TL ve Birim Pay Değeri 57,10 TL olarak tespit
+edilmiştir. Söz konusu değerlere %20 halka arz iskontosu uygulanarak Halka Arz Şirket
+Değeri 22.840 milyon TL ve Halka Arz Birim Pay Değeri 45,68 TL olarak belirlenmiştir.
+Değerleıne Yöntemi
+İndirgenmiş Nakit Akımları Analizi
+Çarpan Analizi
+FD/FA vöK
+Ağırlıklandırılmış Şirket Değeri
+Halka Arz İskontosu
+Halka Arz Şirket Deöeri
+Şirket Değeri
+Milyon TL
+29.482
+27.619
+27.619
+28.551
+20,00/0
+22.840
+Ağırlık
+50,00/0
+50,00/0
+100,00/0
+Birim Pay
+Değeri - TL
+58,96
+55,24
+55,24
+57,10
+45.68
+3. Masfen Enerji Anonim Şirketi ("Şirket, Masfen Enerji")
+3.1. Sermaye ve Ortaklık Yapısı
+Şirket, SPK'nın hükümlerine göre kayıtlı sermaye sistemini kabul etmiş ve SPK 'mn 1 3.06.2024
+tarih ve 33/862 sayılı izni ile bu sisteme geçmiştir.
+Şirket'in kayıtlı sermaye tavanı 2.500.000.000 TL olup, her biri 1,00 TL itibari değerde
+2.500.000.000 adet paya bölünmüştür.
+Mevcut Ortaklık Yapısı
+İzahname tarihi itibarıyla, Şirket'in çıkarılmış sermayesi 500.000.000 TL olup, bu sermaye her
+biri 1,00 TL nominal değerde toplam 500.000.000 adet paydan oluşmaktadır. Bu sermayenin
+tamamı muvazaadan ari bir şekilde tamamen ödenmiştir.
+Şirket'in payları her biri 1,00 TL nominal değerde olmak üzere 2 ayrı gruba ayrılmış olup,
+toplam 500.000.000 adet payın 150.000.000 adedi nama yazılı A Grubu ve 350.000.000 adedi
+hamiline yazılı B Grubu paylardan oluşmaktadır. A Grubu payların Yönetim Kuruluna aday
+gösterme ve genel kurulda oy hakkı imtiyazı bulunmaktadır. B Grubu payların hiçbir imtiyazı
+yoktur. Her bir A Grubu pay, sahibine 5 (beş) oy hakkı vermektedir.
+14
+D Niz YATIRIM
+B Ukdeye C 8d.
+E n *34394
+im 1013
+v.
+8
+s
+===== PAGE 15 =====
+Ortağın Adı Soyadı
+Mehmet Songur
+Kemal Onur Karakuş
+To lam
+3.2. Tarihçe ve Kurumsal Yapı
+Tarihçe ve Kurumsal Yapı
+Pay Grubu
+'[Iltarı
+75.000.000
+175.000.000
+75.000.000
+175.000.000
+500.000.000
+Sernıaye Pa.xn (
+15 00
+35 oo
+15,00
+35 00
+100,00
+2014
+2015
+2016
+2017
+2018
+• Şirket, "Masfen İnşaat Enerji Sanayi ve Ticaret Anonim Şirketi”
+unvanıyla 27.05.2014 tarihinde 100.000 TL kuruluş sermayesi ile
+Isparta Ticaret Sicil Müdürlüğü'ne tescil edilerek kurulmuştur.
+Şirket'in kurulduğu dönemde faaliyet alanı temci olarak inşaat, taahhüt
+ve müteahhit işleri, elektrik üretim tesisi kurulması, elektrik enerjisi
+üretimi ve üretilen elektrik enerjisinin satışı olarak belirlenmiştir.
+0 30.12.2015 tarihli genel kurul toplantısında, 100.000 TL olan
+sermayesinin 1.000.000 TL'ye çıkarılması kararlaştırılmış; söz konusu
+sermaye artırımı kararı 21.01.2016 tarihinde Isparta Ticaret Sicili
+Müdürlüğü tarafından tescil edilerek 27.01.2016 tarihli ve 8998 sayılı
+TTSG'de yayımlanmıştır.
+• Şirket ilk EPC projesini (Kayı GES projesi) 2015 yılının Aralık ayında
+tamamlamıştır.
+• Şirket'in 23.12.2016 tarihli genel kurul toplantısında, 1.000.000 TL
+olan sermayesinin 5.000.000 TL'ye çıkarılması kararlaştırılmış; söz
+konusu sermaye artırımı kararı 02.01.2017 tarihinde Isparta Ticaret
+Sicili Müdürlüğü tarafından tescil edilerek 09.01.2017 tarihli ve 9237
+sayılı TTSG'de yayımlanmıştır.
+• Şirket'in 28.09.2017 tarihli genel kurul toplantısında, 5.000.000 TL
+olan sermayesinin 10.000.000 TL'ye çıkarılması kararlaştırılmış; söz
+konusu sermaye artırımı kararı 23.10.2017 tarihinde Isparta Ticaret
+Sicili Müdürlüğü tarafından tescil edilerek 06. I I .2017 tarihli ve 9445
+sayılı TTSG'de yayımlanmıştır.
+• Şirket, mevcut GES yatırımlarından ilkini 06.12.2017 tarihinde bağlı
+ortaklıkları Ultaş Enerji İnşaat Sanayi ve Ticaret Limited Şirketi ve Pe
+Enerji Üretim Dağıtım Anonim şirketlerini kül halinde devir almak
+suretiyle bu sayılan bağlı ortaklıklar ile birleşerek gerçekleştirmiştir.
+Toplam 2,40 MWp / 1,70 M We kurulu güce sahip GES'ler böylece
+Şirket'in mülkiyetine geçmiştir. Şirket'in taraf olduğu bu birleşme
+işlemi 19.12.2017 tarihinde Isparta Ticaret Sicili Müdürlüğü tarafından
+tescil edilerek 02.012018 tarihli 9485 sayılı TTSG'de yayımlanmıştır.
+Şirket'in 19.09.2018 tarihli genel kurul toplantısında, 10.000.000 TL
+olan sermayesinin 20.000.000 TL'ye çıkarılması kararlaştırılmış; söz
+15
+DENİZ YATIRIM
+MEN U KIYMETL
+uy dere CM.
+34394
+V. 0110783 Ti
+w.denizya
+ersis No: 0291-0
+.3
+ml
+30 13
+===== PAGE 16 =====
+2019
+2020
+2021
+2022
+konusu sermaye artırımı kararı 20.09.2018 tarihinde Isparta Ticaret
+Sicili Müdürlüğü tarafından tescil edilerek 26.09.2018 tarihli ve 9668
+sayılı TTSG'de yayımlanmıştır.
+• Şirket'in 11.12.2019 tarihli genel kurul toplantısmda, 20.000.000 TL
+olan sermayesinin 40.000.000 TL'ye çıkarılması kararlaştırılmış; söz
+konusu sermaye artırımı kararı 11.12.2019 tarihinde Isparta Ticaret
+Sicili Müdürlüğü tarafından tescil edilerek 16.12.2019 tarihli ve 9973
+sayılı TTSG'de yayımlanmıştır.
+• Şirket, Metges Enerji, AAB Enerji ve Tesla Şirketlerinin paylarının
+tamamını devralmıştır. Şirket'in 2019 yılı bağlı ortaklık edinimleri ile
+kontrolündeki GES'lerin kurulu gücü toplam 27,97 MWp'e ulaşmıştır.
+• Şirket kendi bünyesindeki çalışmaları neticesinde kendi tasarım ve
+üretimi olarak geliştirilen yazılım ve donanıma sahip güneş takip
+sistemi olan MasTrack sistemini hayata geçirmiştir. Hava durumunu
+SCADA sistemi ile takip edebilen ve yön değişimini gerçekleştirerek
+GES tesislerinde %25'e kadar verim artışı elde edilebilen ve hava
+durumu sensörleri yardımıyla rüzgâr, yağmur ve karlı hava durumlarını
+da takip edebilen MasTrack, solar panellere zarar verebilecek hava
+koşullarında fotovoltaik modülleri koruma pozisyonuna alarak, GES
+güvenliğinin sağlanmasına yardımcı olan bir sistemdir. Ayrıca güneş
+panellerinin üzerine düşen gölgeyi minimize ederek üretim
+verimliliğini artırmaktadır.
+Şirket Avrupa Birliği tarafından desteklenen, enerji verimliliği
+alanındaki projelerden biri olan Match-Up projesi kapsamında Antalya
+Büyükşehir Belediyesi hizmet binasının ve Antalya Ulaşım A.Ş.
+tramvay atölyesi binasının çatısına, çatı tipi güneş enerji santrali ve
+elektrik depolama sistemi kurulumu projesini 2021 yılında
+tamamlamıştır. Bu proje kapsamında kurulum yapılan bina, depolamalı
+çatı GES'ler ile enerjisini üreterek depolayan Türkiye'deki ilk kamu
+binası olma özelliğini taşmaktadır.
+Şirket tarafından doğrudan veya dolaylı olarak kontrol edilen
+GES'lerin toplam kurulu gücü 2021 sonu itibarıyla 52,47 MWp
+seviyesine ulaşmıştır.
+• Şirket, hava koşulları ve mevsime bağlı olarak güneş enerjisinden elde
+edilen günlük elektrik miktarının değişiklik göstermesi nedeniyle,
+kendi bünyesindeki Ar-Ge ekibi çalışmaları sonrasında tersine
+mühendislik uygulanarak üretilen elektriğin kesintisiz bir şekilde
+kullanılması için depolama amacıyla "MastekShield Batarya Yönetim
+Sistemlerini” geliştirmiştir. MastekShield Batarya Yönetim Sistemleri,
+"KOSGEB AR-GE ve İnovasyon Programı” desteğine hak
+kazanmıştır.
+• Şirket Primo'nun paylarının tamamını (%100) iktisap etmiştir. Şirket
+Primo paylarını iktisap etmek suretiyle, Primo'nun paylarının
+tamamma sahip olduğu bağlı ortaklıklarını (Primo Şirketleri 'ni) dolaylı
+16
+E Iz VATINI
+MEN KIYM T
+0 Fdeıe Ca
+t e 34394Ş I • A BUL
+E
+of 10783
+ı . 0 88440
+ı -78 -0013
+ersis No: 0291
+===== PAGE 17 =====
+2023
+2024
+olarak kontrol etmeye başlamıştır. Şirket'in 2022 yılı içerisinde
+gerçekleştirmiş olduğu bağlı ortaklık edinimleri ile birlikte Şirket'in
+doğrudan veya dolaylı olarak kontrolündeki GES'lerin toplam kurulu
+gücü 2022 sonu itibarıyla 5,998 MWp'i Yunanistan'da olmak üzere
+90, 14 MWp seviyesine ulaşmıştır.
+Şirket'in 12.12.2023 tarihli genel kurul toplantısında, Şirket'in
+unvanının ' 'Masfen Enerji Anonim Şirketi” olarak değiştirilmesi ve
+Şirket'in 40.000.000 TL olan sermayesinin 500.000.000 TL'ye
+çıkarılması kararlaştırılmış; söz konusu unvan değişikliği ve sermaye
+artırımı kararı 12.12.2023 tarihinde Isparta Ticaret Sicili Müdürlüğü
+tarafından tescil edilerek 12.12.2023 tarihli ve 10977 sayılı TTSG'de
+yayımlanmıştır.
+Şirket'in bağlı ortaklığı Primo, kendi bağlı ortaklıkları olan Primo
+Şirketleri'ni kül halinde devir almak suretiyle bu şirketler ile
+birleşmiştir. Akabinde ise Şirket, bağlı ortaklığı Primo'yu kül halinde
+devir almak suretiyle Primo ile birleşmiştir. Bu birleşmeler neticesinde
+Primo ve Primo Şirketleri tasfiyesiz şekilde infisah etmişlerdir.
+Şirket'in taraf olduğu bu birleşme işlemi 21.12.2023 tarihinde Isparta
+Ticaret Sicili Müdürlüğü tarafından tescil edilerek 26.12.2023 tarihli
+10987 sayılı TTSG'de yayımlanmıştır.
+Şirket Aceka 2, Aceka 3, Bilgidar 2, Buselik 2, Buselik 3, Dimetoka 2,
+Dimetoka 3, FNT Gıda, İsfahan 3, Marel, Meva Mühendislik, Onan 2,
+Onan 3 ve Serimcr'in paylarının tamamını (%100) iktisap etmiştir.
+Şirket bu payları iktisap etmek suretiyle söz konusu şirketlerin
+paylarının tamamına sahip olduğu bağlı ortaklıklarmı da dolaylı olarak
+kontrol etmeye başlamıştır. Şirket'in 2023 yılında gerçekleştirmiş
+olduğu bağlı ortaklık edinimleri ile birlikte Şirket tarafından doğrudan
+veya dolaylı olarak kontrol edilen GES'lerin toplam kurulu gücü, 1 1
+MWp'i Yunanistan'da olmak üzere, 1 17,04 MWp seviyesine
+ulaşmıştır.
+• SPK tarafından verilen 24.06.2024 tarih ve E-29833736-110.03.03.-
+55753 sayılı izni ve T.C. Ticaret Bakanlığı İç Ticaret Genel Müdürlüğü
+tarafindan verilen 10.07.2024 tarih ve E-50035491-431.02-
+00098632289 sayılı onay yazısı ile onaylanmış esas sözleşme
+değişiklikleri Şirket'in 12.07.2024 tarihinde gerçekleştirilen
+olağanüstü genel kurul toplantısında kabul edilmiştir. Anılan Esas
+Sözleşme değişikliklerine göre, Şirket'in kayıtlı sermaye tavam
+2.500.000.000 TL olup, beheri
+I (bir) TL nominal değerde
+2.500.000.000 adet paya ayrılmıştır. Söz konusu olağanüstü genci
+kurul toplantısında alınan kararlar, 12.07.2024 tarihinde Isparta Ticaret
+Sicili Müdürlüğü nezdinde tescil edilmiş olup; 12.07.2024 tarih ve
+1 1 121 sayılı TTSG'de ilan edilmiştir.
+• Şirket, Aralık 2024 tarihinde Tesla I, Aceka 2, Aceka 3, Bilgidar 2,
+Buselik 3, Dimetoka Dimetoka 3, FNT Gıda, İsfahan 3, Marel
+Bilişim, Meva Mühendislik, Onan 2, Onan 3, Serimer Optik ve
+Toprakkalc Altyapı ile kolaylaştırılmış usulde birleşmiş ve anılan bu
+17
+İz YATIR)
+MEN
+KIYM T
+dere Ca
+E te 34394 !
+11078
+W-dQîti
+ıs No: 0291
+10-7
+NBUL
+:388440
+m
+0-0013
+===== PAGE 18 =====
+2025
+birleşme işlemi kapsamında, devralman şirketlerin tamamı
+birleşmenin tescili ile tasfiyesiz bir biçimde infisah etmiştir. Anılan bu
+birleşme işlemi 26.12.2024 tarihinde tescil edilmiş ve 26.12.2024 tarih
+ve 11237 sa ılı TTSG'de ilan edilmi tir.
+Şirket, geliştirdiği 7,50 MWp kurulu gücünde Pietrosale ve 7,50 MWp
+kurulu gücünde Marghİta projesi için Romanya' da ilk EPC (SPV' lerin
+hisse devri yöntemiyle) sözleşmelerini 03.0 L2025 tarihinde
+imzalamıştır.
+• Şirketin Romanya'daki müstakil depolama tesisi yatırımlarına
+başlamış ve bu amaçla olan (i) 1 10 M Wh gücünde Farget BESS, (ii)
+1 10 M Wh gücünde Giulvaz BEŞS ve (iii) 110 M Wh gücünde Calan
+BEŞS projelerinin sahibi olan Faget Storage SRL, Giulvaz Solar T wo
+S.R.L. ve Petris Solar S.R.L. şirketlerinin hisselerini devalmıştır. Faget
+Storage SRL'nin hisse devri I I .07.2025 tarihinde, Giulvaz Solar Two
+S.R.L.'nin hisse devri 10.07.2025 tarihinde, Petris Solar S.R.L.'nin
+hisse devri ise 04.08.2025 tarihinde tescil edilmiştir.
+3.3. Faaliyetler Hakkında Bilgi
+Şirket, yasal mevzuat uyarınca; esas sözleşmesinde de yer alan ve aşağıda detaylı olarak
+açıklanan İki ana konuda faaliyet göstermektedir. Şirket'in ana faaliyet konuları: (I) yenilebilir
+kaynaklardan elektrik enerjisi üretimi gerçekleştirmekte ve (2) yenilenebilir enerji santralleri
+İçin proje geliştirme ve EPC hizmetleri (taahhüt, mühendislik, müteahhitlik, bakım onarım
+işleri) ile iştigal etmektedir.
+Bu kapsamda Şirket:
+I. Yenilenebilir Enerji Üretimi: Şirket yapmış olduğu GES yatırımları ile elektrik üretim
+ve ürettiği elektriğin satışı faaliyetlerinde de bulunmaktadır. Şirket, enerji piyasası
+mevzuatı çerçevesinde lisanslı ve lisanssız üretim santralleri işleten özel amaçlı şirketler
+(special purpose vehicle - SPO niteliğindeki bağlı ortaklıkları vasıtasıyla, bir
+yenilenebilir enerji üretim portföyünü yönetmektedir.
+2. Proje Geliştirme & EPC Hizmetleri: Kamu kurum ve kuruluşları ve özel hukuk tüzel
+kişileri de dahil olmak üzere çeşitli gerçek ve tüzel kişilere GES inşaatı, kurulumu,
+bakımı ve onarımı hizmetleri ve bunların yanı sıra, GES projelerinin geliştirilmesi,
+GES'lerin işletmeye alınması sürecinde EPDK da dahil olmak üzere, yasal
+makamlardan gerekli izinlerin ve lisansların alınması gibi süreçlere ilişkin danışmanlık
+hizmetleri sağlamaktadır. Bununla birlikte Şirket, RES projeleri için enerji nakil hattı
+ve şalt sahası projelendirmesi ve inşaatı hizmetleri ile enerji depolama sistemlerinin
+kurulması hizmetlerini de yerine getirmektedir.
+Yenilenebilir Enerji Üretimi Faaliyetleri:
+İşbu İzahname tarihi itibarıyla:
+Şirket'in bizzat İşlettiği, Türkiye'de kurulu toplam 69,92 MWp / 58,07 M We kurulu
+gücünde 60 adet lisanssız güneş enerjisi santrali bulunmaktadır.
+Şirket'in Türkiye'deki bağlı ortaklıkları tarafından işletilen, Türkiye'de kurulu toplam
+35,92 MWp / 22,89 M We kurulu gücünde 2 adet lisanslı (toplamda 24,50 MWp / 14,00
+M We), 10 adet lisanssız güneş enerjisi santrali bulunmaktadır.
+18
+E İz YATIRIM
+KIYMET
+B Okdere Cad.
+4
+E n pe34394 şiş
+10110783 T' c
+M sıs No: 0291 1 0-78
+13
+===== PAGE 19 =====
+Şirket'in yurtdışındaki bağlı oftaklıkları tarafından işletilen, yurtdışında kurulu toplam
+11,20 MWp / 10,94 MWe kurulu gücünde 1 1 adet güneş enerjisi santrali bulunmaktadır.
+Şirket ve bağlı ortaklıklarına ait lisanslı ve lisanssız yurtiçindeki ve yurtdışındaki santrallerin
+toplam gücünü gösterir özet tablo ve grafik aşağıdadır.
+Açıklanın
+irket tarafından i letilcn GES
+Şirket'in bağlı onaklıklart tarafindan
+i letilen GES
+Şirket'in bağlı ortaklıkları tarafından
+İ letİlen GES
+Şirket'in bağlı ortaklıklan tarafindan
+i letilen GES
+TOPLAM
+('oğrafi Konum /
+Türü
+Yurt i i/ Lisanssız
+Yurt İçi / Lisanssız
+Yurt içi / Lisanslı
+Yurt dışı
+S;ıntral
+idedi
+60
+10
+2
+11
+83
+Kurulu
+Güç
+69 92
+11,42
+24,50
+11,20
+117,04
+Kurulu
+Güç
+58,07
+8,89
+14,00
+91 90
+Şirket'in yurt dışındaki GES'leri Yunanistan'ın Larisa şehrinde yer almaktadır.
+Şirket'in yurt içindeki lisanslı ve lisanssız GES'leri Kütahya, Afyon, Kırıkkale, Yozgat, Sivas,
+Uşak, Muğla, Burdur, Konya, Kahramanmaraş ve Elâzığ olmak üzere toplam II İlde yer
+almaktadır. Santrallerin İllere göre dağılımı aşağıdaki harita ( * ) üzerinde gösterilmiştir.
+4,6
+14
+14
+13,2
+10,5
+21,
+8
+(*) Haritada belirtilen sayılar, her bir ilde bulunan GES'lerin kurulu gücünü MVVp olarak
+göstermektedir.
+Şirket'in ve bağlı ortaklıklarının Santrallerinin bulundukları İller bazında görselleri de
+aşağıdaki gibidir:
+19
+İZ YATIRIM
+KIYMETLER
+kdere Cad. N
+B
+n e 34394 şişli -
+10110783 Tic.
+.dQnizyat
+0291-01 0 30-
+3
+===== PAGE 20 =====
+Sivas
+Yozgat
+Kahramanmaraş
+Muğla
+Şirket'in ve Üretim Şirketleri'nin sahip oldukları GES'lerdeki elektrik satışları, yenilenebilir
+enerji desteklerinden faydalanmaktadır:
+Yurt içi Lisanssız GES: Şirket ve bağlı ortaklıklarının sahip olduğu yurt içindeki
+lisanssız GES'lerin tamamı ürettikleri elektriği YEKDEM kapsamında 13,3 ABD
+Doları cent/kWh birim fiyattan satmaktadır.
+Yurt İçi Lisanslı GES: Şirket'in bağlı ortaklıklarının sahip oldukları lisanslı GES'ler
+Yerli Aksam Yönetmeliği kapsamında 1,155 ABD Doları cent/kWh yerli katkı ile
+ürettikleri elektriği Ol .OI. 2027 tarihine dek 14,455 ABD Doları cenÜkWh birim fiyattan
+satmaktadır.
+Yurt dışı GES: Şirket'in Yunanistan'daki bağlı ortaklığına ait Santraller, ilgili ülkenin
+mevzuatındaki düzenlemelere İstinaden, 20 yıl alım garantisi altında, ürettikleri elektriği
+6,887 Euro cent/kWh birim fiyattan satmaktadır.
+Şirket'in yurt içindeki ve yurt dışındaki tüm santralleri, satışlarını alım garantisi kapsamında
+gerçekleştirmektedir. Yurt içindeki santrallerin tamamı YEKDEM kapsamındadır. 31.03.2026
+itibarıyla bu santrallerin YEKDEM alım garantisi kapsamında kalan sürelerinin, kurulu güçlere
+göre ağırlıklandırılmış ortalama süresi 2,7 yıldır. Şirket'in yurt içindeki ve yurt dışındaki tüm
+santrallerinin alım garantisi kapsamında kurulu güçlere göre ağırlıklandırılmış ortalama süresi
+ise 4,1 yıldır.
+Şirket ve bağlı ortaklıları işbu İzahnameye konu finansal tablo dönemlerinde gerçekleşen
+elektrik üretimleri aşağıdaki tabloda gösterilmektedir:
+Türki e
+Yunanistan
+To lam
+Romanya GES Yatırımları
+2023
+158.227
+12.936
+171.163
+2024
+163.758
+17.836
+181.593
+2025
+1 65.945
+17.424
+183.369
+2025/03
+23.088
+1.932
+25.020
+2026/03
+21.049
+2.165
+23.214
+Şirket'in Romanya'da devam eden 2027 Nisan itibarıyla tamamlanması planlanan toplamda
+65,1 MWp kurulu güce sahip olacak GES yatırımı bulunmaktadır.31.03.2026 itibarıyla
+tesislerin tamamlanma derecesine ilişkin tablo aşağıdaki gibidir.
+20
+Nüz
+L KIYMET
+Nkdere Cad. N
+epe 34394 şişil
+- 9 tol Tic. N • 8
+www.denizyatl
+13
+Mersis No: 0291-01

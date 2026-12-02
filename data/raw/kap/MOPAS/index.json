@@ -1,0 +1,85 @@
+{
+ "code": "MOPAS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1382356,
+   "publishDate": "17.01.2025 20:20:22",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1382356_1.pdf",
+     "name": "Mopaş - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d944ba745019475095d3e3b77",
+     "bytes": 550248
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1382355,
+   "publishDate": "17.01.2025 20:19:40",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1382355_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d944ba744019474bbd7a64317",
+     "bytes": 4027451
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1382343,
+   "publishDate": "17.01.2025 20:14:35",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mopaş Marketcilik Gıda Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1382343_1.pdf",
+     "name": "Mopaş - İzahname 1.pdf",
+     "id": "4028328c944ba53e0194753694573bd9",
+     "bytes": 4592430
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1384024,
+   "publishDate": "24.01.2025 09:00:19",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "MOPAS Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1384024_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d944ba744019494ddebab4cda",
+     "bytes": 120768
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1384024_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d944ba744019494ddebb04cdb",
+     "bytes": 103492
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

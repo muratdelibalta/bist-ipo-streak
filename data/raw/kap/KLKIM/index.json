@@ -1,0 +1,67 @@
+{
+ "code": "KLKIM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 933336,
+   "publishDate": "30.04.2021 15:12:45",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Kalekim Kimyevi Maddeler Sanayi Ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_933336_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7902c2a20179228569c72bb1",
+     "bytes": 982019
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 933337,
+   "publishDate": "30.04.2021 15:13:08",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Kalekim Kimyevi Maddeler Sanayi Ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_933337_1.pdf",
+     "name": "Kalekim - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7902c29d0179228f5da131ac",
+     "bytes": 3218502
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 935525,
+   "publishDate": "10.05.2021 00:47:03",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Kalekim Kimyevi Maddeler Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_935525_1.pdf",
+     "name": "Kalekim Halka Arz Sonucu.pdf",
+     "id": "4028328c794d2f88017952f8f1970283",
+     "bytes": 166799
+    },
+    {
+     "n": 2,
+     "file": "sonuc_935525_2.pdf",
+     "name": "Kalekim Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328c794d2f88017952f8f1ab0284",
+     "bytes": 183426
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

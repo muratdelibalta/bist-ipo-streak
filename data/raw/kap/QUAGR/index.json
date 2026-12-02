@@ -1,0 +1,95 @@
+{
+ "code": "QUAGR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 920717,
+   "publishDate": "25.03.2021 20:24:19",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Qua Granite Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_920717_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7850aacb01786a5aa25a0349",
+     "bytes": 243362
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 920719,
+   "publishDate": "25.03.2021 20:27:44",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Qua Granite Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_920719_1.pdf",
+     "name": "Qua Granite Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7850aacb01786a6bb2760638",
+     "bytes": 4691070
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 920706,
+   "publishDate": "25.03.2021 20:17:35",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Qua Granite İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_920706_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328c7850aacb01786a475d86016b",
+     "bytes": 4466877
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 922664,
+   "publishDate": "01.04.2021 18:00:07",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 924181,
+   "publishDate": "07.04.2021 14:08:52",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Qua Granıte Hayal Yapı ve Ürünleri Sanayi Ticaret A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_924181_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c7887c5400178ac00b5384592",
+     "bytes": 120442
+    },
+    {
+     "n": 2,
+     "file": "sonuc_924181_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgilere Erişebilen Kişilerin Pay Alımları.pdf",
+     "id": "4028328c7887c5400178ac00b5544593",
+     "bytes": 138239
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

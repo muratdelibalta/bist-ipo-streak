@@ -1,0 +1,70 @@
+{
+ "code": "MANAS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 946121,
+   "publishDate": "05.07.2021 13:25:27",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Manas Enerji Yönetimi Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_946121_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7a4e446c017a762f90f23d99",
+     "bytes": 1121316
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 945936,
+   "publishDate": "02.07.2021 18:21:48",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 951520,
+   "publishDate": "16.07.2021 16:52:00",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "MANAS Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_951520_1.pdf",
+     "name": "Manas Halka Arz sonuçlari.pdf",
+     "id": "4028328c7a4e423c017aaf95ec8d4d57",
+     "bytes": 209694
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 951521,
+   "publishDate": "16.07.2021 17:06:59",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": " Manas Enerji Yönetimi Sanayi ve Ticaret A.Ş.'nin halka arz sonuçları ekte yer almaktadır.\n",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_951521_1.pdf",
+     "name": "Manas Halka Arz sonuçlari.pdf",
+     "id": "4028328c7a4e423c017aafa2fbaf4dda",
+     "bytes": 209694
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

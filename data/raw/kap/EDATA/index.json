@@ -1,0 +1,77 @@
+{
+ "code": "EDATA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 944163,
+   "publishDate": "25.06.2021 16:31:23",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "E-DATA Teknoloji Pazarlama A.Ş. nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_944163_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c794d2f88017a4345c4c33aa7",
+     "bytes": 141595
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 944180,
+   "publishDate": "25.06.2021 16:37:04",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "E-DATA Teknoloji Pazarlama A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_944180_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c794d2f88017a435acc0b3e7c",
+     "bytes": 3405643
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 944233,
+   "publishDate": "25.06.2021 18:02:31",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 945477,
+   "publishDate": "01.07.2021 16:59:39",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "E-Data Teknoloji Pazarlama A.Ş.?nin Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_945477_1.pdf",
+     "name": "EDATA halka arz sonucu duyurusu.pdf",
+     "id": "4028328c7a4e423c017a62542ec701e4",
+     "bytes": 210449
+    },
+    {
+     "n": 2,
+     "file": "sonuc_945477_2.pdf",
+     "name": "EDATA Idari Sorumlulugu Bulunan ve Icsel Bilgiye Erisimi Olanlar.pdf",
+     "id": "4028328c7a4e423c017a62542ed101e5",
+     "bytes": 187570
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

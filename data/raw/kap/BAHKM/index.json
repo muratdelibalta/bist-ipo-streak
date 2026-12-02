@@ -1,0 +1,78 @@
+{
+ "code": "BAHKM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1320642,
+   "publishDate": "02.08.2024 20:52:24",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bahadır Kimya Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1320642_1.pdf",
+     "name": "Bahadır Kimya Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c90effe4c019114153f04548e",
+     "bytes": 246762
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1320643,
+   "publishDate": "02.08.2024 20:52:34",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bahadır Kimya Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1320643_1.pdf",
+     "name": "Bahadır Kimya Sanayi ve Ticaret A.Ş.  Fiyat Tespit Raporu ve Ekleri.pdf",
+     "id": "4028328d90f00045019114236f137477",
+     "bytes": 4754665
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1320639,
+   "publishDate": "02.08.2024 20:51:56",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bahadır Kimya Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname 1. Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1320639_1.pdf",
+     "name": "Bahadır Kimya Sanayi ve Ticaret A.Ş. İzahnamesi 1. Kısım.pdf",
+     "id": "4028328c90effe4c0191140c3a635400",
+     "bytes": 4443104
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1322567,
+   "publishDate": "08.08.2024 10:52:11",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.  HALKA ARZINA İLİŞKİN SATIŞ SONUÇLARI",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1322567_1.pdf",
+     "name": "BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.  HALKA ARZINA İLİŞKİN SATIŞ SONUÇLARI.pdf",
+     "id": "4028328c90effe4c019130f8aef92713",
+     "bytes": 135703
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

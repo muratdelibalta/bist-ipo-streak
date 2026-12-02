@@ -1,0 +1,51 @@
+# Python / uv
+.venv/
+.venv-ocr/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Borsa Istanbul bulletins and everything derived from them at share-day level are NOT redistributed
+# (the exchange's data terms); scripts 01 and 03 download them and rebuild the panel.
+data/raw/bist/
+data/interim/bist_equity_panel.parquet
+data/interim/bist_first_days.csv
+data/processed/ipo_daily.parquet
+
+# KAP documents (PDF and the saved disclosure pages) are shared as a separate download (see README, "Data packages");
+# the per-IPO index.json files (disclosure ids and publication times) are versioned.
+data/raw/kap/**
+!data/raw/kap/**/
+!data/raw/kap/**/index.json
+
+# Page cache (words and coordinates of every page; OCR output): shared as a separate download (see README)
+data/v4/pages/
+
+# Everything the build writes and can write again
+data/v4/out/
+data/v4/docs/
+data/v4/universe_v4.csv
+data/v4/prospectus_inventory.csv
+data/v4/bdr_selection.csv
+data/v4/*.log
+data/v4/s1_pages_*.log
+data/v4/repro/
+data/v4/experiments/
+
+# Page images made when checking a value by eye
+data/v4/verification/**/png/
+data/v4/verification/**/*.png
+
+# MLflow (local runs)
+mlflow.db
+mlruns/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

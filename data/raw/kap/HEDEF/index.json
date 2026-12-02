@@ -1,0 +1,110 @@
+{
+ "code": "HEDEF",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 969104,
+   "publishDate": "08.10.2021 19:06:06",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hedef Holding A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_969104_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7bf4b81c017c607bec3017f2",
+     "bytes": 171360
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 969105,
+   "publishDate": "08.10.2021 19:06:23",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hedef Holding A.Ş. Fiyat Tespit Raporu 1. Bölüm",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_969105_1.pdf",
+     "name": "Hedef Holding Fiyat Tespit Raporu1.pdf",
+     "id": "4028328d7bf4b81c017c608e97081a3b",
+     "bytes": 5109641
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 969090,
+   "publishDate": "08.10.2021 19:00:55",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hedef Holding A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_969090_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328d7bf4b81c017c60832da118d7",
+     "bytes": 4293647
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 971146,
+   "publishDate": "18.10.2021 07:40:38",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hedef Holding A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_971146_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328c7bf4b5e4017c91a925c94989",
+     "bytes": 224188
+    },
+    {
+     "n": 2,
+     "file": "sonuc_971146_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımı.pdf",
+     "id": "4028328c7bf4b5e4017c91a925d6498a",
+     "bytes": 383528
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 971150,
+   "publishDate": "18.10.2021 09:01:57",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hedef Holding A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_971150_1.pdf",
+     "name": "Halka Arz Sonuçları_Revize.pdf",
+     "id": "4028328c7bf4b5e4017c91fba81c4a3a",
+     "bytes": 224148
+    },
+    {
+     "n": 2,
+     "file": "sonuc_971150_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımı.pdf",
+     "id": "4028328c7bf4b5e4017c91fba8294a3b",
+     "bytes": 383528
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

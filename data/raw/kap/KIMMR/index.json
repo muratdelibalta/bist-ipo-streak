@@ -1,0 +1,70 @@
+{
+ "code": "KIMMR",
+ "disclosures": [
+  {
+   "kind": "ftr",
+   "index": 963291,
+   "publishDate": "10.09.2021 19:58:09",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş.Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_963291_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7b64858a017bd0405bbd17a3",
+     "bytes": 4195725
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 963287,
+   "publishDate": "10.09.2021 19:55:12",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_963287_1.pdf",
+     "name": "Izahname 1.pdf",
+     "id": "4028328d7b64858a017bd02f75441611",
+     "bytes": 4973327
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 963784,
+   "publishDate": "14.09.2021 18:10:22",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 964477,
+   "publishDate": "20.09.2021 10:59:25",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş.nin Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_964477_1.pdf",
+     "name": "Halka Arz Sonuçlar.pdf",
+     "id": "4028328d7bf4b81c017c022175c81533",
+     "bytes": 112932
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

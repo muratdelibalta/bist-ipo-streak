@@ -1,0 +1,85 @@
+{
+ "code": "MOGAN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1251699,
+   "publishDate": "23.02.2024 19:41:36",
+   "kapTitle": "MOGAN ENERJİ YATIRIM HOLDİNG A.Ş.",
+   "stockCodes": "MOGAN",
+   "summary": "MOGAN Enerji Yatırım Holding A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1251699_1.pdf",
+     "name": "MOGAN ENERJİ YATIRIM HOLDİNG A.Ş. TSSD.pdf",
+     "id": "4028328d8d6db484018dd6d539c03f06",
+     "bytes": 255618
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1251700,
+   "publishDate": "23.02.2024 19:42:01",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Mogan Enerji Yatırım Holding A.Ş.Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1251700_1.pdf",
+     "name": "Mogan Fiyat Tespit Raporu_4.pdf",
+     "id": "4028328c8d6db291018dd6bf5d9e0598",
+     "bytes": 2516194
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1251690,
+   "publishDate": "23.02.2024 19:20:57",
+   "kapTitle": "MOGAN ENERJİ YATIRIM HOLDİNG A.Ş.",
+   "stockCodes": "MOGAN",
+   "summary": "MOGAN Enerji Yatırım Holding A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1251690_1.pdf",
+     "name": "MOGAN Enerji Onaylı İzahname-1.pdf",
+     "id": "4028328c8d6db292018dd6ad826d15e6",
+     "bytes": 4716593
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1254141,
+   "publishDate": "03.03.2024 20:41:30",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "MOGAN ENERJİ YATIRIM HOLDİNG A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1254141_1.pdf",
+     "name": "MOGAN_Halka Arz Sonucu.pdf",
+     "id": "4028328c8df5d097018e053ce11c6b30",
+     "bytes": 230964
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1254141_2.pdf",
+     "name": "MOGAN_İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c8df5d097018e053ce1236b31",
+     "bytes": 176941
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

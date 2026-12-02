@@ -1,0 +1,27 @@
+code,item,period_hint,current_value,where_to_start,fy,bs_date
+PENTA,revenue,FY2020,600154537.0,izahname_933733_1.pdf (TL statements p37-39; p40 is a USD table),2020-12,2020-12
+PENTA,revenue_prev,FY2019,493906646.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,net_profit,FY2020,1584899.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,net_profit_prev,FY2019,6264851.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,operating_profit,FY2020,20055193.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,depreciation,FY2020,1231625.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,equity,2020-12-31,28716250.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,total_assets,2020-12-31,239514802.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,cash,2020-12-31,,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,debt_short,2020-12-31,1184507.0,izahname_933733_1.pdf,2020-12,2020-12
+PENTA,debt_long,2020-12-31,1401138.0,izahname_933733_1.pdf,2020-12,2020-12
+PSGYO,revenue,FY2020,32559375000.0,prospectus and price report,2020-12,2021-09
+PSGYO,operating_profit,FY2020,4912158000.0,prospectus and price report,2020-12,2021-09
+ATATP,debt_short_ltpart,see work list,1300000.0,audited balance sheet,2020-12,2020-12
+EYGYO,revenue,FY2021,12380958.0,audited income statement,2021-12,2022-09
+ODINE,equity,see work list,675611964.0,audited balance sheet and price report,2023-12,2023-12
+UNLU,revenue,see work list,2577400000.0,audited income statement,2020-12,2020-12
+UNLU,operating_profit,see work list,55500000.0,audited income statement,2020-12,2020-12
+UNLU,net_profit,see work list,61300000.0,audited income statement,2020-12,2020-12
+BKRGY,net_profit,see work list,-167016128.0,audited income statement,2025-12,2026-06
+ALTNY,net_profit,FY2023,335342462.0,audited income statement,2023-12,2023-12
+AGROT,net_profit,FY2022,225294632.0,audited income statement,2022-12,2023-06
+AKFIS,revenue,FY2023,3186220000.0,audited income statement (check the unit),2023-12,
+AKFIS,operating_profit,FY2023,23816288000.0,audited income statement (check the unit),2023-12,
+AKFIS,net_profit,FY2023,2765205000.0,audited income statement (check the unit),2023-12,
+AKHAN,net_profit,FY2024,35497213.0,audited income statement,2024-12,

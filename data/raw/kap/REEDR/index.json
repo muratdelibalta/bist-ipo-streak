@@ -1,0 +1,60 @@
+{
+ "code": "REEDR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1193538,
+   "publishDate": "09.09.2023 03:40:00",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu Hk.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1193538_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c89555ba9018a775f9a3c40ed",
+     "bytes": 449588
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1193505,
+   "publishDate": "09.09.2023 00:52:17",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş.'nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1193505_1.pdf",
+     "name": "Reeder İzahname-İmzalı 08.09.2023_Parça1.pdf",
+     "id": "4028328d89555d7f018a76a7d1d145b9",
+     "bytes": 4181034
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1195620,
+   "publishDate": "18.09.2023 11:44:21",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Reeder Teknoloji Sanayi ve Ticaret A.Ş.  Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1195620_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328d8a99cc91018aa76c3e7b3066",
+     "bytes": 121459
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

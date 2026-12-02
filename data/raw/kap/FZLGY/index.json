@@ -1,0 +1,78 @@
+{
+ "code": "FZLGY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1172833,
+   "publishDate": "17.07.2023 20:51:42",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Fuzul Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1172833_1.pdf",
+     "name": "1- Fuzul GYO_Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f018964fa4cb13fa6",
+     "bytes": 199128
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1172837,
+   "publishDate": "17.07.2023 20:55:01",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN FİYAT TESPİT RAPORU",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1172837_1.pdf",
+     "name": "INM_Fuzul GYO_Fiyat Tespit Raporu.pdf",
+     "id": "4028328c89555baa018963a9862622b8",
+     "bytes": 2890127
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1172778,
+   "publishDate": "17.07.2023 19:14:39",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Fuzul Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin izahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1172778_1.pdf",
+     "name": "0- Fuzul GYO_İzahname_I. Kısım (Syf 1-63).pdf",
+     "id": "4028328d89555d7f0189649de7c0332e",
+     "bytes": 4249560
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1174410,
+   "publishDate": "24.07.2023 07:37:28",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Fuzul Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1174410_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c89555baa0189862df0a374fc",
+     "bytes": 393500
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

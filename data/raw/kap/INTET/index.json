@@ -1,0 +1,95 @@
+{
+ "code": "INTET",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1654258,
+   "publishDate": "21.08.2026 21:59:47",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "İntetra Teknoloji ve Bilişim Hizmetleri A.Ş. Sermaye Piyasası Kurulu Tarafından Onaylanan Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1654258_1.pdf",
+     "name": "Onaylı TSSD.pdf",
+     "id": "4028328c9f52dc3f01a0258c8c60709a",
+     "bytes": 189314
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1654263,
+   "publishDate": "21.08.2026 22:04:01",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "İntetra Teknoloji ve Bilişim Hizmetleri A.Ş. SPK Tarafından Onaylanan İzahname Ek-6 Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1654263_1.pdf",
+     "name": "Ek 6-İntetra Teknoloji ve Bilişim Hizmetleri A.Ş. - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9f52dc3f01a025a1f9fa716c",
+     "bytes": 1934289
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1654257,
+   "publishDate": "21.08.2026 21:57:35",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "İntetra Teknoloji ve Bilişim Hizmetleri A.Ş. Sermaye Piyasası Kurulu Tarafından Onaylanan İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1654257_1.pdf",
+     "name": "Onaylı İzahname.pdf",
+     "id": "4028328c9f52dc3f01a0258b515a7062",
+     "bytes": 3985046
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1654174,
+   "publishDate": "21.08.2026 18:10:18",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1655573,
+   "publishDate": "28.08.2026 11:39:54",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "INTET Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1655573_1.pdf",
+     "name": "INTET_Halka Arz Satis Sonuclari.pdf",
+     "id": "4028328c9f52dc4001a04785af737dd8",
+     "bytes": 100828
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1655573_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımı.pdf",
+     "id": "4028328c9f52dc4001a04785af907dd9",
+     "bytes": 81691
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

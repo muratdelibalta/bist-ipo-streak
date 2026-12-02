@@ -1,0 +1,78 @@
+{
+ "code": "EFORC",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1299771,
+   "publishDate": "14.06.2024 19:14:52",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Efor Çay Sanayi Ticaret A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1299771_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d90137b64019017866c6655b9",
+     "bytes": 185798
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1299777,
+   "publishDate": "14.06.2024 19:20:16",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Efor Çay Sanayi Ticaret A.Ş. paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1299777_1.pdf",
+     "name": "Efor Çay FTR.pdf",
+     "id": "4028328d90137b6401901788a8f2567f",
+     "bytes": 4478833
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1299688,
+   "publishDate": "14.06.2024 18:36:21",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Efor Çay Sanayi Ticaret A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1299688_1.pdf",
+     "name": "Efor_Cay_izahname_Part1.pdf",
+     "id": "4028328d90137b6401901761e22a4bb4",
+     "bytes": 4136761
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1303324,
+   "publishDate": "01.07.2024 09:23:46",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Efor Çay Sanayi Ticaret A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1303324_1.pdf",
+     "name": "KAP-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c9013796e01906cef026024ee",
+     "bytes": 391501
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

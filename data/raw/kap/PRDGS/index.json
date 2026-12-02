@@ -1,0 +1,88 @@
+{
+ "code": "PRDGS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1034849,
+   "publishDate": "06.06.2022 16:00:45",
+   "kapTitle": "PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "PRDGS",
+   "summary": "Pardus Girşim Sermayesi Yatırım Ortaklığı AŞ paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1034849_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c812b7006018139184fde2658",
+     "bytes": 944084
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1035020,
+   "publishDate": "06.06.2022 20:05:24",
+   "kapTitle": "PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "PRDGS",
+   "summary": "Pardus Girişim Sermayesi Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Onaylı İzahname - EK7",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1035020_1.pdf",
+     "name": "EK7-PARDUS GSYO Değerleme Raporu.pdf",
+     "id": "4028328c812b714b018139e98224209d",
+     "bytes": 1646999
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1035012,
+   "publishDate": "06.06.2022 20:00:03",
+   "kapTitle": "PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "PRDGS",
+   "summary": "Pardus Girişim Sermayesi Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1035012_1.pdf",
+     "name": "İzahname_1.pdf",
+     "id": "4028328d812b6d6b018139c7393914ec",
+     "bytes": 4350256
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1035465,
+   "publishDate": "07.06.2022 18:15:10",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1036925,
+   "publishDate": "13.06.2022 14:46:09",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Pardus Girişim Sermayesi Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1036925_1.pdf",
+     "name": "Pardus GSYO Halka Arz Sonucu.pdf",
+     "id": "4028328c812b72a301815cd9247c4eab",
+     "bytes": 387351
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

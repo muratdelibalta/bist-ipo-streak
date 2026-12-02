@@ -1,0 +1,42 @@
+{
+ "code": "EGEGY",
+ "disclosures": [
+  {
+   "kind": "izahname",
+   "index": 1369410,
+   "publishDate": "27.12.2024 21:42:41",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1369410_1.pdf",
+     "name": "İzahname 1.pdf",
+     "id": "4028328d93c3b68c01940947f60962e5",
+     "bytes": 2386648
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1376455,
+   "publishDate": "09.01.2025 14:04:49",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1376455_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328d93c3b68c01944ab07fd34957",
+     "bytes": 141775
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

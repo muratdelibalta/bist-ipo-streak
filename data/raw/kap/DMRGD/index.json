@@ -1,0 +1,78 @@
+{
+ "code": "DMRGD",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1195460,
+   "publishDate": "15.09.2023 18:41:04",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "DMR Unlu Mamuller Üretim Gıda Toptan Perakende İhracat AŞ Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1195460_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f018a993c5732397a",
+     "bytes": 82222
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1195475,
+   "publishDate": "15.09.2023 18:44:19",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "DMR Unlu Mamuller Üretim Gıda Toptan Perakende İhracat AŞ Paylarının Halka Arzına İlişkin Onaylı İzahname Ek-6",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1195475_1.pdf",
+     "name": "Ek.6 - Fiyat Tespit Raporu.pdf",
+     "id": "4028328d89555d7f018a99673f643e36",
+     "bytes": 2926742
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1195458,
+   "publishDate": "15.09.2023 18:40:34",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "DMR Unlu Mamuller Üretim Gıda Toptan Perakende İhracat AŞ Paylarının Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1195458_1.pdf",
+     "name": "DMR İzahname 1. Kısım.pdf",
+     "id": "4028328d89555d7f018a993b5f4c391d",
+     "bytes": 4990481
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1196976,
+   "publishDate": "23.09.2023 01:54:53",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "DMR Unlu Mamuller Üretim Gıda Toptan Perakende İhracat AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1196976_1.pdf",
+     "name": "DMRGD Halka Arz Sonuçları.pdf",
+     "id": "4028328c8a99cab9018abf0b0a1101d2",
+     "bytes": 226271
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

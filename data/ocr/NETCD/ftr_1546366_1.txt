@@ -1,0 +1,1803 @@
+===== PAGE 1 =====
+NFO YATIRIM MENKUL DE
+N netcad
+Netcad Yazılım Anonim Şirketi
+Fiyat Tespit Raporu
+23 Ocak 2026
+İT Değeder AŞ.
+===== PAGE 2 =====
+N netcad
+İçindekiler
+o
+Kısaltmalar
+Raporun Amacı & Etik İlkeler
+Yöneüci özeti
+Temel Yatınm Unsurlan
+Riskler
+Şirket Profili
+Satışlar
+Finansal Analiz
+Değerleme Yöntemleri
+İndirgenmiş Nakit Akışı
+Piyasa Çarpanlan
+Nihai Değer
+Sektör
+2
+Info Yatınm Kurumsal Finansman
+Sayfa
+3
+4
+6
+9
+11
+12
+16
+17
+28
+29
+40
+45
+46
+info Yatırım Menkul Değerler AS.
+,3Ağ- • [ WNe«work
+Barbaros Mah. Ihlamur
+İç Kapı No: 8
+2 87
+Boğaziçi Ku ar .D.47
+===== PAGE 3 =====
+Info Yatırım Kurumsal Finansman
+N netcad
+KISALTMALAR
+Kısabna
+Aş.
+ABD.
+ABD Dolan, USD
+AOSM
+AR-GE
+ÖBDR
+BİST
+CBS (GIS)
+CEO
+CRR
+EBITDA
+EBTT
+EV
+EVA
+FVFM
+GSYH
+İNA
+Info Yatırım
+Kurul, SPK
+KKO
+M.D.
+M.D.V
+ROA
+ROE
+SGK
+SMM
+TL
+YBBO
+Amnjm Şirket
+Avrupa Birliği
+Amerika Birleşik Deüeüeri
+Arnerika Birleşik Devletleri'rin resmi para birimi
+Ağrtıklı orülama sermaye maliyeti
+Araştırma gelişürme
+özl Bağırnsz Derwtim Raporu
+Borsa Istarbul
+Coğrafi Bilgi Sistemleri
+bra Komitesi Başkand
+Sermaye Yeterlilik Oranı (Toplam Yatrım/Satş)
+FAVÖK-Faiz Vergi Arnortjsman ÖMesi Kar
+Esas Faaliyet Kan
+Fina Değeri
+Ekommik Katma Değer
+Finansal Varlıkları Fiyatlama Modeli
+Gayri Safi Yurtiçi Hasda
+früirgenmiş nakim akmları
+HO Yatrm Menkul Değerler A.Ş.
+Sermaye Piyasası Kurulu
+Kapasite Kullanm Oranı
+Mewut Değil
+Maddi Duran Varlık
+Aktif Karldk
+Ö*aynak Geörisi
+Sosyal Güvenlik Kururnu
+Satılan Main Maliyeö
+Türk Lirası
+Ydlk Bileşik Büyünıe Oranı
+3
+İnfo Yatırım Menkul Değerler A.S.
+-27
+===== PAGE 4 =====
+N netcad
+RAPOR ÖZETİ
+Raporun Amacı
+Yatınm Kurumsal Finansman
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Netcad Yazılım Anonim Şirketi (Şirket) arasında 5 Ağustos 2024'te
+imzalanan halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil edecek değerin Sermaye
+Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ"i gereği Uluslararası Değerleme
+Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+İşbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ'i uyarınca Uluslararası Değerleme Standartları kapsamında yürütüldüğünü, tüm yönleriyle
+ilgili standartlara uygun olduğunu ve aşağıdaki etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır,
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan diğer bağımsız ve objeküf
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Vezin Bağımsız Denetim A.Ş. (2022-2023-2024-2025109) tarafından hazırianan
+bağımsız denetim raporu ve kamuya açık olan kaynaklardan elde edilen bilgilere, Bloomberg-Finnet-Rasyonet veri tabanına,
+talebimiz üzerine Şirket tarafından sağlanmış bilgilere dayanmaktadır,
+Info Yatırım, değerleme- çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir
+araştırma yapmamıştır.
+Tarafımıza sunulan bilgi ve belgelerin doğru ve eksiksiz olduğu konusunda makul dikkat ve özen gösterilmiş ve bunun sonucunda,
+sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli ve beklenmedik herhangi bir durum veya engelin olmadığı
+varsayılmış ve bu çerçevede bilgi ve belgelerin doğruluğu ayrıca denetlenmemiştir
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullanılan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıklarıdırmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca Şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır.
+4
+info Yatırm Menkul Değerler A.Ş
+Barbaros M2h. Ih!â.
+BM o:3A" oğlu
+İç Kap: t'
+Ec*ziçi
+787
+===== PAGE 5 =====
+Info Yatınm Kurumsal Finansman
+N netcad
+Değerleme Tarihi & Rapor Tarihi
+Değerleme tarihi 17 Kasım 2025 olup rapor tarihi 23 Ocak 2026'dır.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak TL kullanılmıştır.
+Değer Esası
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda,
+istekli bir satıcı ve istekli bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibarıyla el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan işbu fiyat tespit raporunda yer
+alan bilgilerin sahip olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir
+eksiklik bulunmaması için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Fiyat Tespit Raporunun Hazırlanışı
+İşbu fiyat tespit raporu Geniş Yetkili Aracı Kurum yetki belgesine sahip Info Yatırım Menkul Değerler A.Ş. tarafından hazırlanmıştır.
+Ayrı bir kurumsal finansman bölümüne sahip olan, halka arza aracılık ve yatırım danışmanlığı faaliyetlerinde bulunma izinlerinin her
+ikisine birlikte sahip olan Info Yatırım Menkul Değerler AŞ. Sermaye Piyasası Kurulu'nun ilgili kararına istinaden gayrimenkul
+dışındaki varlıklara ilişkin değerleme hizmeti verebilmektedir. Sermaye Piyasası Kurulu'nun 06/10/2022 tarih ve 58/1477 sayılı
+kararında açıklandığı üzere Gayrimenkul Dışındaki Varlıkları Değerlemeye Yetkili Kuruluşlar listesinde yer almaktadır. işbu
+değerleme raporu Türkiye Değerleme Uzmanları Birliği üyelerinin birbirleri ve müşterileri ile olan iş ve diğer ilişkilerinde uyacakları
+meslek kuralları ve etik ilkeleri belirleyen Türkiye Değerleme Uzmanları Birliği Meslek Kuralları'nda belirtilen etik ilkelere uygun olarak
+hazırlanmıştır. Fiyat tespit raporunu hazırlayan Info Yatınm Menkul Değerler A.Ş. değerlemeyi tarafsız, yansız ve profesyonelce
+gerçekleştirebilmek için gerekli niteliklere, kabiliyete ve deneyime sahip personeli istihdam etmektedir. İşbu fiyat tespit raporunu
+hazırlayan ekip 15 yılın üzerinde kurumsal finansman ve danışmanlık tecrübesine ve Sermaye Piyasası Faaliyetleri Düzey 3 ve türev
+lisansına sahibi Info Yatırım Menkul Değerler A.Ş. kurumsal finansman yöneticisi Hüseyin Güler tarafından yönetilmiştir. Ekip liderleri
+değerlemeyi tarafsız, yansız ve profesyonelce gerçekleştirmek için gerekli niteliklere, kabiliyete ve deneyime sahiptir.
+5
+İnfo Yatırım Menkul Değerler AŞ.
+Barbam; Mah. Inlamur iv. No:342 ğlu F,ty Nevmork
+İç Kapı No: j
+3cğaziçj Ku
+===== PAGE 6 =====
+NFO YATIRIM MENKUL DE
+NETCAD FİYAT TESPİT RAPORU
+o
+o
+O
+Önemli Niş Bir Alanda Katma Değerli Yazılım Üretilmekte
+1997 yılında kuruldu. Netcad, coğrafi bilgi sistemleri, haritalama, şehir
+planlama, inşaat, çevre ve jeoloji mühendisliği, madencilik ve ormancılık gibi
+mühendislik ve proje uygulama alanlarında kullanmak üzere yazılımlar
+geliştirmek amacıyla 1997 yılında Ulusal CAD ve GIS Çözümleri
+Mühendislik Bilgisayar Eğitim ve Ticaret A.Ş. unvanı ile kurulmuştur.
+Şirket'in yasal unvam 8 Ocak 2014 tarihinde Netcad Yazılım A.Ş. olarak
+değiştirilmiştir. Şirket'in faaliyet konusu özetle; CAD tabanlı mühendislik
+yazılımlan ve CBS odaklı akıllı çözümler üretmektir. Şirket yolculuğuna
+mekânsal verinin dijitalleşmesine öncülük eden ilk yerli yazılım firması
+olarak başlamıştır. Yıllar içerisinde Türk mühendislerin, müşterilerin ve
+akademisyenlerin ortak katkılarıyla gelişen bir milli yazılım ürünleri şirketine
+dönüşmüştür. 130.000'in üzerinde kullanıcısı olan Netcad Yazılım,
+kullanıcılarını henüz üniversite sürecinde ücretsiz akademik lisansları ile
+buluşturarak sadık bir müşteri ekosistemi yaratmıştır. Şirket, ana
+faaliyetlerini Bilkent Cyberparkfa sürdürmekte olup, Temmuz 2020'den
+itibaren İstanbul Kadıköy'deki kendi Ar-Ge merkezinde de çalışmalanna
+devam etmektedir.
+Sektörün lideri. Şirket, Türkiye'de CBS yazılımları sektörünün lideri,
+CAD yazılımları sektörünün de en önemli oyuncularından biridir.
+Kuruluşundan bu yana izlediği Türkiye CBS ve CAD pazarlarına yönelik ürün
+geliştirme stratejisi ile 12.000'e aşkın müşteriden müteşekkil bir
+ekosistem oluşturmuş ve günümüzde müşteri portföyünde 820
+civannda kamu kurumu, 1.290 civarında yerel yönetim, 9.500'den fazla
+özel sektör firması ve 100 üniversite yer almaktadır. Şirket'in sunmuş
+olduğu bazı ürünler sektör standardı haline gelmiştir. Şirket, 3 ana
+kategoride 44 ürün ve hizmet sunarak mühendislik, planlama,
+haritacılık, veri analiz süreçleri, kentsel planlama, madencilik,
+ulaştırma, CBS uygulamaları ve e-devlet entegrasyonlanna yönelik
+çözümler sağlamakta; Ar-Ge faaliyetleriyle bu ürün portföyünü sürekli
+genişletmektedir.
+Büyüme ve temettü potansiyeli. Şirket, mevcut sektörlere ek olarak
+gayrimenkul, sigortacılık, organize sanayi, elektrik ve doğal gaz
+dağıtımı gibi yüksek potansiyelli yeni sektörlerde de müşteri portföyünü
+hızla genişletmektedir. Bu geniş sektörel dağılım, Netcad'in pazar payını
+artırma yolunda fırsatlar sunmaktadır. Türkiye'nin ilk yerli CBS ve CAD
+yazılım firması olan Netcad, 2017'den 2024 yılına kadar her yıl, "İlk 500
+Bilişim Şirketi' araştırmasında CBS kategorisinde birincilik ödülünü
+kazanmıştır. Şirket son 7,5 yılda 43,5 mn dolar temettü dağıtmıştır.
+Değerleme. şirket değerlemesi için İNA ve piyasa çarpanları yaklaşımları
+kullanılmış ve 5.750 mn TL halka arz değeri tespit edilmiştir. Belirlenen
+değer 2025/09'da gerçekleşen EBITDA ve net kar rakamlarına göre 5,3x
+EV/EBITDA ve 7,8x F/K çarpanlarına işaret etmekte ve sektöre göre önemli
+bir iskonto barındırmaktadır. Şirket 2025 sonu için büyüme beklentilerini
+korumakta olup 2025 sonu TMS29 sonrası gerçekleşmeleri ile çarpanlar
+daha da gerileyecektir. 2024 yılında yapay zekâ ve dijital ikiz çözümlerl
+için yenj personel istihdamına başlanmıştır. Böylece yerel yönetimlerin
+karar alma süreçlerini iyileştirmesine, kaynaklan daha verimli
+kullanmasına, dijitalleşme ve akıllı şehir uygulamalarını
+Değer
+Piyasa Değeri
+Net Borç
+Firma Değeri
+Bilanço (mTL)
+Dönen Varlıklar
+Duran Varlıklar
+Aktmer
+Kısa Vadeli Borçlar
+Uzun Vadeli Borçlar
+Özkaynak
+Finansal Borç
+Değer Çarpanları
+EV/EBffDA-2025!09
+EV/EBlTDA-2025T
+FIK-2025/09
+PD/DD 2025/09
+EV/Satlş-2025/09
+Net Borç/EBlTDA 2025/09
+Piyasa Çarpanları
+Yurtdışı Çarpanlar
+BET Yazılım
+BİST Bilişim
+VBT Yazılım
+Obase Bilgisayar
+Mia Teknoloji
+Logo Yazılım
+Forte
+ERLER A.
+mTL
+5.750
+(191)
+5.559
+2025/09
+893
+ı .578
+2.471
+2
+2.269
+2
+EV/EBITDA
+5,3x
+5,8x
+7,8x
+2,5x
+4,2x
+EV/EBITDA
+15,4x
+8,1x
+9,0x
+8,9x
+17,1x
+7,3x
+20,9x
+Ortaklık Yapısı
+hızlandırmasına, vatandaş memnuniyetini artırmasına
+çözümler üretilmeye başlanmıştır.
+Gelir Tablosu (mTL)
+2022
+Net Satışlar
+EBITDA
+EB/TDA Marjı
+Net Kar
+806
+526
+650/0
+275
+2023
+888
+646
+730/0
+267
+2024
+1.126
+881
+780/0
+582
+2025T
+ı -223
+952
+780/0
+m.d.
+6
+yönelik
+2026T
+1.636
+I. 244
+760/0
+m.d.
+Ral GSYO; 0,40/0
+Perge GSYF;
+0,10/0
+Co-lnvestment 2
+GSYF: 0.6%
+Findoor GSYF:
+rocad;
+Evon Yapı;
+20,20/0
+info Yatınm Menkul Değerler A.Ş.
+Badats Mah. Ih!amır Btv. No:3Ağ ,ğju Newwork
+İç Kapı
+taş*i ul
+Boğaziçi ur
+87
+Mas;
+===== PAGE 7 =====
+göstermekte
+3.000
+2.500
+2.Th
+1.500
+N netcad
+Yatırım Tezi
+Grafik:l marjlı çalsan Udentify'in 2023 yılında yapıdan çıknusı ve
+oranda sabit olması neden" artan satslar brüt kar
+nuöını yukan taşırken TMS29 kaynaklı marp düşük
+300
+Info Yatınm Kurumsal Finansman
+Grafik;2 2023 yılmda nurjı düşük Udentlffın satılmusı, satış sonrası
+Şirket'in ana faaliyetlerine ve sabit giderlerin yüksek olnusı
+nedentyle artan satışlar marjları artırırken TMS29 nwvslnxel etkiler
+rwdeniyh marjı düşük gösternwkte
+Net Satış & Brüt Marj
+421
+2.128
+2027T
+2.721
+2028T
+931
+2028T
+86,00/0
+82,00/0
+2.500
+2.000
+1.500
+500
+EBffiDA & EBTDA Marjı
+500
+818
+2024
+1.223
+2025T
+1.636
+2026T
+Brüt Mad
+69,596
+171
+246
+2022
+317
+952
+2025T
+1.615
+2027T
+2.171
+2028T
+Not Satw (mTL)
+670
+2024
+— EB'TDA (mm-)
+76,026
+1.244
+2026T
+EBITDA Malı
+K8"8k•. Şirket & İnb Yatımı Tahminled; Tahmin geçmiş TMS29 hadç
+Grafik:3 Satış büyünwslnl destekk-n»k yeni ürün ge6şimi
+iherinde MGE yatınmı planlanmana..
+YATRN & SATş PAYI
+Kaynak: & Y8tmmTahminled; Tahmin vedlerTMSNharfç vediamr
+Grafik:4 2023 yılında Uthntffy•m satışı yudım galfrhrl sat*rda tenwl
+pararmtre oldu...
+1000
+900
+800
+700
+600
+500
+400
+200
+100
+289
+2022
+33,00/0
+2023
+406
+2025T
+2024
+Yatırmı (mTL)
+2026T
+735
+2027T
+Sdlş
+%83.1
+670
+2022
+Kgynak• Şi*8t
+• Ya Inn (mTL)
+Yazlım Payı (%)
+%92.3
+1.126
+1.072
+819
+2023
+Net sat, (mTL)
+Kaynak: Şirket & Info Tahminled
+Grafik:5 Geçmiş veriler TMS29 ve TMS16 etkisini *erdiği İçin yüksek faaliyet gideri
+oluştururken gthc* bu 2 etkiyi de elimine etmiştir...
+Performans GösWgeleri
+Grafik: 6 Ulaşılan halka arz değeri mevcut karlılık seviyesinde referans
+Referans EV/EBffDA
+84,8
+46,7
+2022
+Kaynak; Şirket Tahminled
+89,6
+39,2
+2023
+91,2
+29,6
+2024
+91,0
+2Z5
+2025T
+89,8
+31,2
+2026T
+89,5
+34, 7
+2027T
+18
+16
+14
+12
+10
+8
+6
+4
+2
+Medyan: 11,0x
+işp
+Faaliyet GiderilSaüş (Yo)
+BM Kar
+7
+Kaynak: BloomWg & Finneğ Örneklemde 20x'un üstü ve 5x7n alt elimine edil*r
+İnfo Yatsrım Menkul Değerler AŞ,
+33'bar0ü Mah. Ihla r E No:3 AğâÛğlU NEKwtrk
+İç Kapı o:
+tznğuf
+Boğaziçi r
+787
+Mersi O:
+===== PAGE 8 =====
+N netcad
+Değerleme
+Halka arz Iskontosu öncesi 7.799
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+uygulandıktan sonra 5.750 mn TL
+değere ulaşılmış ve pay başı fiyat
+46 TL olarak belirlenmiştir.
+İNA 'dan hesaplanan değere %60;
+BİST Bilişim endeksi ve BİST
+Yazılım şirketleri çarpanlarından
+gelen değere %20'şer ve yurtdışı
+benzerlere %0 ağırlık verilmiştir.
+Halka arz fiyatı ile belirlenen
+Şirket değeri, 2025/09'da
+gerçekleşen EBITDA ve net kar
+verilerine göre 5,3x EV/EBITDA
+ve 7,8x F/K çarpanlanna işaret
+etmektedir. Rapor tarihi itibariyle
+2025 tahminlerinin büyük oranda
+gerçekleşeceği beklenirken
+TMS29 sonrası 2025
+gerçekleşmeleri ile çarpanlar
+oldukça gerilemiş olacaktır.
+Info Yatırım Kurumsal Finansman
+Değerleme özeti
+%26,3 halka arz iskontosu. Nihai değerde şirket dinamiklerini daha iyi yansıttığını
+düşündüğümüz INA'ya %60 ağırlık verilirken piyasa davranış modelini değerde
+dikkate almak adına piyasa çarpanlarına %40 ağırlık verilmiştir. Şirket'in ana faaliyeti
+gereği BİST Yazılım şirketleri tam benzer olarak belirlenirken BİST Bilişim endeksi
+de değerlemede dikkate alınmıştır. BİST Yazılım şirketleri Şirket'in değerini daha
+doğru göstermesine rağmen muhafazakâr tarafta kalmak adına BİST Bilişim endeksi
+ve BİST Yazılım şirketlerinden gelen değere eşit ağırlık verilmiştir. Özellikle yurtdışı
+firmaların farklı ülke riskleri, değişen vergi oranları, düşük CDS ve faiz oranları
+barındırması, yurtiçi fiyatlama davranışlarından oldukça farklı olması ve ölçek olarak
+daha büyük olmaları nedeniyle yurtdışı benzerlere çalışmamızda ağırlık
+verilmemiştir. Son 149 halka arzda yurtdışı çarpanlara diğer kurumlar ortalamada
+%20 ağırlık vermiştir. Geleneksel değerleme metodolojilerine göre pay değerini
+belirlerken elde edilen değere %26,3 halka arz iskontosu uygulanmıştır. Şirket
+için halka arz iskontosu sonrası 5.750 mn TL piyasa değeri ve pay başı 46 TL
+değer tespit edilmiştir. Bulunan değer cari 5,3x EV/EBITDA ve 7,8x F/K
+çarpanlarına işaret ederken yazılım şirketleri ve bilişim endeksinin ortalama
+verilerinin altında bir çarpana ulaşılmıştır. 2025 sonu beklentilerinin bugünden
+büyük oranda tutacağı öngörülürken yıl sonu mali tablolar TMS29 dahil
+açıklandığında Şirket'in cari çarpanlan daha da gerileyecektir.
+Değerleme Özeti
+Metodolojiler
+İNA
+BİST Yazılım
+BİST Bilişim
+Yurtdışı Benzerler
+Halka Arz Piyasa Değed
+Halka Arz Iskontosu
+Nihal Dağar
+Değer Çarpanları
+EV/EBffDA
+EV/Net satış
+PD/DD
+Referans Değerler
+Değer (mTL)
+7.020
+8.985
+8.951
+13.479
+7.799
+-26,30/0
+5.750
+2025-09
+Ağırlık Pay Başı Değer (TL)
+60,00/0
+20,00/0
+0,00/0
+100%
+2025T
+m.d.
+4,5
+m.d.
+56,16
+71,88
+71,60
+107,83
+46,00
+2026T
+4,5
+m.d.
+m.d.
+Bulunan değer cari 5,3x EV/EBITDA ve 7,8x F/K çarpanlarına işaret ederken
+yazılım ve bilişim şirketlerinin ortalama verilerinin altında bir çarpana
+ulaşılmıştır. BİST Bilişim cari durumda 8,1x EV/EBITDA çarpanmdan işlem
+görürken BİST Yazılım ve yurtdışı benzerler ise sırasıyla 11,0x ve 15,4x
+EV/EBITDA seviyesindedir. Şirket'in 2025 sonu EBITDA beklentisine göre ise
+TMS29 sonrası EV/EBITDA çarpam daha da gerileyecektir.
+8
+İnfo Yatırım Menkul Değerler AŞ,
+Barbaros Mah. Ihlam
+0:3 "-oğlu Newwoxk
+İç KapiN1 iaşe
+Boğaziçi K Tıl V. A
+737
+Mersi*
+===== PAGE 9 =====
+N netcad
+Temel Yatırım
+Unsurlan
+Şirket, düşük borçluluk, sade
+bilanço yapısı, sürdürülebilir karlılık
+ve kar marjları ve farklı sektörlere
+hitap eden faaliyet yapısı ile önemli
+bir konumda yer alıyor
+Şirket'in mevzuata uyumlu ürün
+geliştirme yeteneği ve e-devlet
+entegrasyonu sayesinde kurum ve
+kuruluşlarda süreçleri daha doğru
+ve verimli hale getirmektedir
+Güçlü pazar pozisyonu, müşteri
+kazanımını kolaylaştırırken
+potansiyel rakipler için giriş bariyeri
+oluşturmakta
+Teşvik, muafiyet ve hibelerden
+yararlanarak maliyetlerinl
+düşürebilmekte, ürün geliştirme
+süreçlerini hızlandırabilmekte ve
+2029'a kadar kurumlar vergisinden
+muaf tutulmaktadır
+Info Yatınm Kurumsal Finansman
+Değerleme görüşü. Faaliyet gösterilen sektörün hızla gelişen teknoloji ve dijitalleşme
+ile sürekli büyüme potansiyeline sahip olması ve ekonomideki cari açığı azaltmaya
+yönelik Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı tarafından hazırlanan 12.
+Kalkınma Planı kapsamında olması ve SPK tarafından halka am öncesi şartlarda
+indirim teşviki verilen sektör ve iş modeline dayanması, sektöründe belli ürünlerde
+pazar lideri olan Şirket'in 2017-2024 yılları arasında üst üste 9 kez 'Bilişim 500 CBS
+Birincisi' ödülünü kazanması, küresel rakiplere karşı fiyat avantajı sağlaması ve
+Türkiye'nin kritik planlanmaları için yedi bir firma olması, Teknoloji Geliştirme Bölgeleri
+Kanunu ve Ar-Ge kanunu kapsamında 2028 yılı sonuna kadar sağlanan teşvik ve
+muafiyetlerden faydalanıyor olması, gelirlerinin %30'un üzerinde ARGE harcaması
+yaparak yeni ürün ve modüller geliştirme kabiliyeti, yakın coğrafyada yurtdışı gelir
+üretme potansiyeli, OSB, akıllı şehirler ve enerji dağıtım firmalarının Şirket için önemli
+bir potansiyel barındırması, düşük ilişkili taraf işlem hacmi, sade bilanço yapısı, sıfıra
+yakın borçluluk ve nakit yaratan mekanizma ile temettü potansiyeli Şirket'i yatırım için
+ön plana çıkarmaktadır.
+Sektörel avantaj. Faaliyet gösterilen sektörün, hızla gelişen teknoloji ve dijitalleşme
+ile sürekli büyüme potansiyeline sahip olması; yeni ürün geliştirme sürecinde
+başlangıçta yüksek maliyetlere katlanılmasına rağmen düşük marjinal maliyetlerle
+yüksek kâr marjı elde edilebilmesi yazılım ürünleriyle küresel pazarlara kolay erişim
+imkânı sunulması ve Şirketin gelirlerinin önemli bir bölümünün, ekonomideki cari açığı
+azaltmaya yönelik Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı tarafından
+hazırlanan 12. Kalkınma Planı kapsamındaki, SPK tarafından halka arz öncesi
+şartlarda indirim teşviki verilen sektör ve iş modeline dayanması Şirket'in önemli
+avantajları arasında yer almaktadır.
+Pazarda öncü kurum olması. Şirket, sektörde belli ürünlerde pazar lideridir. Bu
+kapsamlı pazar hakimiyeti, markanın sektördeki itibarını güçlendirerek yeni müşteri
+kazanımını kolaylaştırmakta, potansiyel rakipler için pazara giriş bariyerlerini
+yükseltmektedir. Ayrıca, Şirket 2017-2024 yıllan arasında üst üste 9 kez 'Bilişim 500
+CBS Birincisi' ödülünü kazanarak bu alandaki başarısını tescillemişür.
+Kamu ile güçlü ilişkiler ve dijital dönüşüme uyum. Şirketin müşteri portföyünün
+yaklaşık %701ini köklü ilişkiler ile geliştirdiği yerel yönetimler ve kamu sektörü
+oluşturmaktadır. Bu kurumların tabi olduğu çeşitli yönetmelik ve mevzuatlar, Şirket'in
+bilgi birikimi ve mevzuata uygun ürün geliştirme konusundaki deneyimi sayesinde ihale
+ve satış süreçlerinin başarıyla yürütülmesine olanak tanımaktadır. Bunun yanı sıra,
+CBS (Coğrafi Bilgi Sistemleri) ve CAD yazılımlarının dinamik yapısı gereği düzenli
+olarak güncellenmesi, lisansların belirli aralıklarla yenilenmesini sağlayarak periyodik
+bir nakit akışı yaratmaktadır. Dahası günümüzde devlet hizmetlerinin dijitalleşmesi,
+global bir trend haline gelmiş olup Türkiye bu alanda bölgesel anlamda öncü ülkelerden
+biri konumundadır Şirketin gelişürdjği bazı modüller, e-devlet sistemiyle entegre
+olacak şekilde tasarlanmış olup e-devletten alınan verileri işleyerek, kurum ve
+kuruluşlarda süreçleri daha doğru ve verimli hale getirmektedir.
+Küresel rakiplere karşı rekabet avantajları. Şirket, ürünlerini küresel rakiplerine
+kıyasla daha uygun fiyatlarla sunarak özellikle bütçe kısıtları olan yerel yönetimler ve
+kamu kurumları için cazip bir maliyet avantajı sağlamaktadır. Şirket'in CBS ve CAD
+yazılımlarını bir arada sunması, bu iki tip uygulamayı talep eden kullanıcılar için fiyat
+avantajı ve yüksek operasyonel verimlilik sağlamaktadır. Satış sonrası hizmeöerde,
+firmanın 12 kişilik deneyimli destek ekibi kurulum ve bakım süreçlerinde hızlı ve esnek
+çözümler sağlamakta, yabancı finalara kıyasla dil bariyerine takılmadan mevzuatlara
+ve standartlara olan hakimiyeti sayesinde müşteri taleplerine hızlı yanıt vererek uyum
+sorunlarını en aza indirmektedir. Ayrıca, Türkiye'nin imar planları ve kadastro verileri
+gibi kritik bilgilerin Netcad yazılımlarıyla üretilmesi, Şirkete global rakiplerine karşı
+önemli bir rekabet avantajı sağlamaktadır.
+Yatırım teşvikleri ve istisnalar. Şirket, Teknoloji Geliştirme Bölgeleri Kanunu Teşvik
+ve İstisnaları, Ar-Ge Kanunu Teşvik ve Isösnaları, KDV Kanunu Geçici 20. Maddesi
+istisnası, çeşitli TUBITAK, TURQUALITY, KOSGEB ve Ticaret Bakanlığı
+teşviklerinden yararlanmaktadır. Bu teşvikler ve istisnalar kapsamında; Ar-Ge,
+inovasyon ve ihracat süreçlerinde önemli avantajlar elde ederek vergi muafiyetleri ve
+hibe destekleri sayesinde Ar-Ge maliyetlerini düşürebilmekte, ürün geliştirme
+süreçlerini hızlandırabilmekte ve rekabetçi fiyatlandırma yapabilmektedir.
+Yüksek ARGE yatırımları. Şirket, 2025 yılında cirosunun yaklaşık %31 lini Ar-Ge'ye
+harcayacak olup bu oran, BISTteki yazılım şirketleri ortalamasının 5 puan üzerindedir.
+Ar-Ge faaliyetleri sonucu tamamlanan güncellemeler ve geliştirmelerin mevcut ürün
+veya hizmetlerin eksik kaldığı alanda çözüm sunabilmesi, Şirket'e fiyat artırma gücü
+sağlamaktadır.
+9
+İnfo Yatırım Menkul Değerler A.S.
+Barbaros Mah. Ihlamr No:3 â0ğlu hty Newvşö?K
+İç Kapı c.
+nal
+Boğaziçi
+ar V.
+787
+730 78
+1
+===== PAGE 10 =====
+N netcad
+Temel Yatırım
+Unsurlar'
+Hazır olan ürünlerle, yurtdışmda
+mekânsal dijitalleşme ihtiyacı ve anan
+altyapı-inşaat projelerine bağlı olarak
+yüksek potansiyel vaat eden madencilik
+sektöründe pazara giriş faaliyetleri
+yürütülmekte
+EPDK'nın doğal gaz sektöründe CBS
+yazılımlannm kullanımına yönelik dolaylı
+teşvikleri ile 62 firmadan oluşan pazara
+CBS tabanlı SCADA ve abone
+entegrasyonu satışlarıyla hacimsel
+büyüme fırsatları bulunmakta
+2024-2030 arası dönemde bakanlık
+planlan doğrultusunda oluşması
+beklenen pazarda, yapay zeka destekli
+çözümlerle akıllı şehirlerin CBS yazılım
+ihtiyaçlanna yönelik akıllı kent rehberleri,
+3B e-imar hizmetleri sunulmakta
+OSB'lerin arazi seçimi, inşaat ve yönetim
+süreçlerinde CBS yazılımı ihtiyacını
+karşılayarak sektörde genişleme
+faaliyetleri yürütülmekte
+Düzenli nakit temettü ödeme alışkanlığı
+ile uzun vadede cazip bir yatırım ortamı
+sunmakta
+Info Yatınm Kurumsal Finansman
+OSB'lerde büyüme imkanları. Organize Sanayi Bölgeleri (OSB'ler), arazi seçimi,
+inşaat ve yönetim süreçlerinde CBS yazılımına ihtiyaç duymaktadır. Şirket, bu ihtiyacı
+karşılamak için OSBnet isimli ürünüyle hizmet vermekte ve halihazırda 21 OSB ile
+çalışmaktadır. Türkiye'de her ilde en az bir olmak üzere 400'e yakın OSB bulunması,
+bu pazarda ciddi bir büyüme potansiyelinin var olduğunu göstermektedir.
+Enerji sektöründe büyüme potansiyeli. Enerji sektörü, Şirket için önemli bir büyüme
+potansiyeli sunmaktadır. EPDK, dolaylı teşviklerle firmaların bu alanda teknoloji
+kullanımını desteklemektedir. Bu kapsamda, Şirket 2021 yılında bir dağıtım firması ile
+iş birliğine başlamış ve bu alanda Gasnet isimli ürününü geliştirmiştir. Şirketin hedefi,
+62 doğalgaz dağıtım firması için bilgi sistemi ve abone entegrasyonu kum•ıaktır. Bunu
+takiben, dağıtım ağlanndaki su ve gaz debilerinin gerçek zamanlı takibine olanak
+tanıyacak ve anlık veri akışı ile uyarılar oluşturabilecek SCADA* entegrasyonunun
+gerçekleştirilmesi planlanmaktadır. *SCADA (Supervisory Control and Data
+Acquisition)"
+Akıllı şehir uygulamaları. Akıllı şehirlerin veriye dayalı, gerçek zamanlı ve entegre
+yönetimi için CBS yazılımları önemli rol oynamaktadır. Şirketin bu kapsamda sunduğu
+çözümler arasında yer alan Netigma Al, yapay zeka destekli akıllı kent rehberleriyle
+şehirdeki hizmetler hakkında bilgi edinme, geliştiıilmekte olan 3B e-imar çözümleriyle
+yapılaşma koşullarını hesaplama, drone görüntülerinden anomali tespiti gibi yetenekler
+üzerinde çalışmaktadır. Türkiye'de, Çevre ve Şehircilik Bakanlığı tarafından ortaya
+konulmuş "2024-2030 Ulusal Akıllı Şehirler Stratejisi ve Eylem Planı” kapsamında çeşitli
+akıllı şehir uygulamalarının hayata geçirilmesi planlanmaktadır. Yaygın kamu ve yerel
+yönetim ağına sahip, enerji, inşaat ve mühendislik sektörlerinde uzmanlaşmış ve
+Türkiye mekânsal veri analitiği yazılım pazarında yerel lider oyuncu olan Netcad,
+mevcut modüllerinde yapacağı çeşitli geliştirmelerle akıllı şehir uygulamalarının
+ihtiyaçlannı karşılayabilir ve hızla büyümesi beklenen bu yeni pazarda güçlü bir konum
+elde edebilir.
+müfredatında Netcad. Üniversitelerin 380'den fazla mühendislik
+fakültelerinde Netcad ürünlerinin ders olarak okutulması, firmanın marka bilinirliğini
+artırırken, sektörde standartlaşmasına katkı sağlamaktadır. Genç mühendislerin bu
+yazılımlara hakim olarak mezun olmaları, profesyonel hayatta bu ürünleri tercih
+etmelerine zemin hazırlamakta, üniversitelerden gelen geri bildirimler Ar-Ge
+faaliyetlerine katkıda bulunarak ürünlerin iyileştirilmesine imkan tanıyabilmektedir.
+Nakit temeöü olanağı. şirket, 2025/09 itibarıyla son 715 yılda toplam 43,5 milyon USD
+nakit temettü dağıtmış olup, bunun 4,5 milyon USD'si 2025 yılında gerçekleştirilmiştir.
+2025/09 itibarıyla Şirket'in yüksek EBITDA marjına, vergi muafiyetine ve oldukp düşük
+finansal borca sahip olması sayesinde güçlü bir nakit yaratma kapasitesi bulunmaktadır.
+Düzenli temettü ödeme alışkanlığı, Şirket'i uzun vadeli ve cazip bir yatırım fırsatı haline
+getirmektedir.
+Düşük finansal borçluluk. 2025/09 itibarıyla, Şirketin TMS16 hariç 242 milyon TL net
+nakdi olup, Net Borç/EBITDA rasyosu düşük seviyededir. Düşük borçluluk, finansman
+maliyetlerini azaltarak Şirket'in nakit akışını yatınm ve büyüme fırsatlarına
+yönlendirmesine ve finansal esnekliğini artırmasına olanak tanımaktadır.
+Kamunun yerli yazılım üreten önemli partneri. Şirket ülkenin imar planları,
+kamulaştırması, mera ve tarım alanları ve kültürel varlıklarının haritasının
+dijitalleştirmesini yerine getirmekte ve E-devlet alt yapısında kayda değer katkılar
+sağlamaktadır. Bu anlamda kritik alanlarda yerli yazılım üreten Şirket'in altematifi
+küresel yabancı şirketlerdir. Halka arz, kamunun partneri rolünde yerli yazılım üreten ve
+kritik alanlarda işlevsel olan Şirket'in güçlenmesini beraberinde getireceği gibi yakın
+coğrafyaya açılmasına da katkı sağlayacaktır. Bu stratejik durum ve katma değerli
+yazılımlar nedeniyle Şirket'e devlet kurumlar vergisi istisnası sağlamaktadır. Ayrıca
+Şirket, SPK ilke kararı gereği halka arzda önceliklendirilen ve teşvik sağlanan sektörler
+kısmına alınmıştır.
+Uluslararası genişleme potansiyeli. Şirket maden mühendislerine mühendislik
+operasyonlarında kulanım imkânı sunan Netmine isimli ilk yerli madencilik yazılımını
+ve arge süreçleri tamamlanmış kullanıma hazır rezerv kaynak modelleme yazılımını
+mekânsal dijitalleşmeye ihtiyaç duyan az gelişmiş ve gelişmekte olan ülkelere sunmayı
+hedeflemektedir, Halihazırda İngilizce ve Rusça dillerinde mevcut olan bu ürünle
+Endonezya ve Kazakistan pazarlarına demo hesaplar sunulması ve bayögörüşmeleri
+yoluyla kısmen giriş yapılması planlanmakta, Azerbaycan ve KKTC pazarları için
+benzer hazırlıklar sürdürülmektedir. Bu stratejik yönelimin temel sebebi dünya
+genelinde artan nüfus ile altyapı ve yatırım projelerinin artması ve buna bağlı olarak
+maden rezervlerinin stratejik öneminin güçlenmesidir. Yurtdışı satışlar kaynaklı gelirler
+projeksiyonda düşük oranda tutulmuş ve değere etkisi minimaf alınmıştır.
+10
+İnfo Yatırm Menkul Değerler A.Ş
+Bataros Mah. Ihlamıy No:3 Ağao "lu Newwork
+iç Kapı No:1 8
+Boğ27içi Ku
+0,47
+===== PAGE 11 =====
+N netcad
+Riskler
+Nitelikli personel kaybı, sözleşme
+yenileme belirsizliği, yüksek işletme
+sermayesi ihtiyacı, korsan yazılımlar
+ve açık kaynak yazılımların
+oluşturduğu pazar baskısı temel
+riskler arasındadır.
+Lisans yönetimi Soft Kilit alVapısıyIa
+sağlanarak kullanıcılara
+ulaştırılmaktadır
+Info Yatırım Kurumsal Finansman
+Personel transferi. Nitelikli iş gücü kaybı, Şirket için operasyonel risk teşkil etmektedir.
+Özellikle sektörün rekabetçi doğası ve nitelikli çalışanların yüksek maaş ve yan haklar
+gibi beklentileri personel devir oranında artışa sebebiyet verebilmektedir. Bu durum,
+Şirket'in uzman personel kaybı yaşamasına ve operasyonel verimliliğin olumsuz
+etkilenmesine ve inovasyonların yavaşlamasına neden olabilir. Ancak Şirketten alınan
+bilgiye göre üst düzey personelin ortalama devir süresi yaklaşık 15 yıldır. Bu tablo
+Şirket'in çalışanlar için cazip çalışma şartları sunduğunu ve çalışanların Şirket'e olan
+sadakaünin yüksek olduğunu göstermektedir.
+Sözleşme yenilememe riski. Belediyedeki olası yönetimsel değişiklikler, Şirket'in
+genellikle 1 yıllık imzaladığı sözleşmelerin yenilenmeme riskini artırabilir. Yeni
+yönetimlerin farklı öncelikleri veya tedarikçilerle çalışma isteği, firmanın mevcut
+projelerini ve devam eden gelir akışını tehdit edebilir, bu da öngörülen nakit akışında
+düzensizliklere ve bütçe planlamasında sapmalara yol açabilir. Ancak, Şirket'in 30 yıldır
+sektörde faaliyet göstermesi, alanında uzmanlaşmış olması ve az sayıda rakibinin
+bulunması, yerel yöneömlerdeki değişikliklere rağmen sözleşmelerin yenilenme
+olasılığını artırmaktadır. Şirket'in müşterilerinin %90'ından fazlasıyla uzun yıllardır
+çalışıyor olması bunun kanıtıdır. Müşteri başı çalışma süresinin uzun olmasının yanı
+sıra kritik konularda yazılım üretilmesi yerli firmaları ön plana çıkarmaktadır.
+Yüksek işletme sermayesi ihtiyacı. Müşterilerin önemli bir kısmının yerel yönetimler
+ve kamu sektörü olması, uzun onay süreçleri, ödeme vadelerinin uzun olması ve
+prosedürlerin karmaşıklığı nedeniyle sözleşme bedellerinin tahsilatında gecikmelere
+neden olabilmektedir. Bu gecikmeler neticesinde, personel giderleri, arge giderleri ve
+bakım giderleri gibi önemli faaliyet harcamalarının karşılanabilmesi için daha fazla
+işletme sermayesi ihtiyacı doğmaktadır. Bu risk faktörü, Şirket'i belirsizlik dönemlerinde
+kırılgan hale getirebilir, büyümeyi kısıtlayabilir ve ek finansman maliyeti oluşturabilir.
+Korsan yazılımlar. Korsan yazılımların piyasada dolaşımda olması gelir kaybına ve
+marka değerinin olumsuz etkilenmesine neden olabilmektedir. Ayrıca, bu yazılımların
+eksik veya hatalı çalışması, kullanıcılar arasında modüle ilişkin olumsuz bir algı
+yaratarak firmanın itibarına zarar verebilmektedir. Hukuki açıdan, korsan yazılımla
+mücadele maliyet ve operasyonel yük getirerek Şirket faaliyetlerini kısmen de olsa
+olumsuz etkileyebilmektedir. Korsanla mücadele kapsamında, soft kilit sistemine geçiş
+yapılmış, lisans ve algoritmalar değiştirilmiş olmakla birlikte tamamıyla erişimi
+kısıtlamak mümkün değildir. öte yandan Şirket tarafından korsan yazılım tamamıyla
+olumsuz bir durum olarak değerlendirilmemektedir; bu yazılımlar piyasada ürünün
+yaygınlaşmasına katkı sağlamakta ve talebin ölçülmesine olanak tanımaktadır. Ek
+olarak korsan kullanımı tespit edilen kullanıcılar için yasal süreçlere başvurulmakta ve
+lisanslamaya yönlendirilerek bu sayede ek lisans ve tazminat geliri elde edilmektedir.
+Open source yazılımlar. Piyasada halka açık kaynaklardan sunulan çeşitli rakip
+yazılımlar mevcuttur. Ücretsiz olmaları, lisanslı yazılımlar yerine tercih edilmelerine yol
+açabilmektedir. Bu faktör, pazar payını tehdit etse de söz konusu yazılımların
+mevzuatla uyumsuz olması ve kısıtlı özelliklerin ücretsiz sunulması, ihtiyaçlara tam
+anlamıyla cevap verememelerine ve teknik destek alınamaması sebebiyle bu
+yazılımların kalıcı olmamasına neden olmaktadır.
+11
+İnfo Yat;rım Menkul Değerler AŞI
+Barztcs Mah. Ihlamur BN. No:3 AŞ Newwoık
+İç Kap; N
+Boğaziçi K n-
+787
+===== PAGE 12 =====
+N netcad
+Şirket Profili
+1997 yılında coğrafi bilgi
+sistemleri ve mühendislik
+yazılımlan geliştirmek amacıyla
+kurulmuş olup kökleri 1989
+yılına dayanan, Türkiye'nin ilk
+yerli CBS ve CAD yazılım
+firmasıdır.
+2017 'den 2024 yılı dahil her yıl,
+"İlk 500 Bilişim Şirketi"
+araştırmasında CBS
+kategorisinde birincilik ödülünü
+kazanmıştır.
+Netcad inovasyon
+merkezi (NetLabsl
+kurutarak ak"h çözümlere
+yönelik uygulamalar
+geliştirilmeye başlandı.
+Info Yatırım Kurumsal Finansman
+1997 yılında kuruldu. Netcad, coğrafi bilgi sistemleri, haritalama, şehir planlama,
+inşaat, çevre ve jeoloji mühendisliği, madencilik ve ormancılık gibi mühendislik ve proje
+uygulama alanlarında kullanmak üzere yazılımlar geliştirmek amacıyla 16.06.1997
+tarihinde Ulusal CAD ve GIS Çözümleri Mühendislik Bilgisayar Eğitim ve Ticaret A.Ş.
+unvanı ile Ankara Ticaret Sicili nezdinde 129764 sicil numarası altında kurulmuştur.
+Şirket 1997 yılında kurulmuş olmasına rağmen, Şirketin operasyonel geçmişi
+kuruculardan Kemal Sarper Ak'ın kurucusu olduğu (bilahare silsile yoluyla muhtelif
+birleşme işlemleri neticesinde bugünkü Şirket'e kadar devrolunan) ve Ankara Ticaret
+Sicili'ne 14.04.1989 tarihinde 74102 ticaret sicil numarası ile tescil edilen Ak
+Mühendislik Bilgisayar Ticaret Limited Şirketi'nin ticari faaliyet ve çalışmalarına
+dayanmaktadır. Şirket'in yasal unvanı 8 Ocak 2014 tarihinde Netcad Yazılım A.Ş.
+olarak değiştirilmiştir. Şirket'in faaliyet konusu özetle; CAD tabanlı mühendislik
+yazılımları ve CBS odaklı akıllı çözümler üretmektir. Şirket yolculuğuna mekânsal
+verinin dijitalleşmesine öncülük eden ilk yerli yazılım firması olarak başlamıştır. Yıllar
+içerisinde Türk mühendislerin, müşterilerin ve akademisyenlerin ortak katkılarıyla
+gelişen bir milli yazılım ürünleri şirketine dönüşmüştür. 130.000 üzerinde kullanıcısı
+olan Netcad Yazılım, kullanıcılarım henüz üniversite sürecinde ücretsiz akademik
+lisansları ile buluşturarak sadık bir müşteri ekosistemi yaratmıştır. Şirket, ana
+faaliyetlerini Bilkent Cyberpark'ta sürdürmekte olup Temmuz 2020'den itibaren
+İstanbul Kadıköfdeki kendi Ar-Ge merkezinde de çalışmalarına devam etmektedir.
+Hakim ortak Eurocad. işbu Fiyat Tespit Raporu tarihi itibarıyla Şirket sermayesi
+125.000.000 TL olup bu tutarın Eurocad'e, Evon Yapı'ya %215'i
+Findoor GSYF'ye Co-ınvestment 2 GSYF'ye Ral GSYO'ya ve 'i
+Perge GSYF'ye aittir. Toplam sermayenin 37,5 mn TL tutarı A grubu paylardan, 12,5
+mn TL tutarı B grubu paylardan ve kalan 75 mn TL tutar ise C grubu paylardan
+oluşmaktadır.
+Netcad etrafinda
+çözüm ve gelişfrrici
+Nethüb ekosistemi
+kurutmaya başlandı.
+2020
+Netcad etrafında
+çözüm ve getiştirici
+Nethub ekosistemi
+kurulmaya baştandı.
+2022
+2021
+Kent Olomasyon
+Sistemi (KEOS) ite
+belediyelere iş
+uygulamaları ile
+dijital şehifCüiği
+getiren Şirket,
+belediye planlanmn
+vatandaşa açıldığı
+e-İmar uygulaması
+ile çözümlerini
+vatandaşa utgştırdl.
+Netcadkampüs ile
+üniversitelerde
+Netcad dersteri
+verilmeye
+başlandı.
+2010
+2009
+2019
+2014
+Şirket'in ünvam
+Netcad Yazılım
+Anonim Şirketi o-larak
+değiştirümişür.
+İstanbul Ar-Ge
+merkez]
+faaliyetlerine
+başladı-
+Şirket,
+TURQUALITY
+kapsamında
+marya desteği
+almaya hak
+kazandı.
+Akıllı Şebeke
+Yönetimi afamnda
+çözüm silesine
+GASNET, 33
+Kadastro Çözümü
+Yapınet, 3B Nokta
+Bulutu Çözümü
+Dronet Web
+ürünleri portföye
+eklendi.
+2023
+Akıllı Maden Çözümü
+olan MABİS geliştiriidj.
+Şirket, 2017-2018-2019-
+2020-2021-2022-2023
+yutannda art arda 7 kez
+500 Bilişim Şirketi
+Araştırması CBS (CIS)
+Kategori Birincisi"
+oldu.
+2007
+1997
+Ulusal CAD ve GIS
+Çözümleri
+Mühendislik
+Bilgisayar Eğitim
+Ticaret Anonim
+Şirketi unvanı He
+kuruldu.
+Ortaklar
+Eurocad
+Egon Yapı
+Findoor GSYF
+Co-hvestnpnt 2 GSYF
+GSYO
+krge GSYF
+Toplam
+Turkiye'nin İM yerf web
+tabsnh CBS destekli IOW-
+code yazıtım geliştjrme
+platformu Netigma
+geliştirildi.
+Türkiye•nin ilk yerli maden
+mühendislik yazılımı olan
+NETPROmine (yeni adı ile
+Netmine) aehştirildi.
+Ortak* Ya"'
+2022 yılında
+tamamen
+devralnınan
+Udentifi' isimli
+şirket başka
+bir şirkete
+devredilmiştir.
+2024
+26.12.2024 tarihli
+protokol kapsamında,
+Eurc-cad ve Evon,
+sahip olduktan C grubu
+payların bir kısmını
+Findoor GSVF, CO-
+tnvestment 2 GSYF,
+Ral GSYO ve Perge
+GSYFVe devretmiştir.
+Bu devir işlemiyle
+birlikte, şirketin
+ortaklık yapısında
+değişiklik meydana
+gelmiş ve yeni
+yahnmctiar hissedarlar
+arasına katılmıştır.
+Ortaklık Yapısı
+z•OEuro
+cad; 76,126
+Pay Grubu
+A+B+C
+Sermaye Tutarı, TL
+37.500.000
+57.608.639
+12.500.000
+12.781.986
+3.125.000
+781.250
+546.875
+156.250
+125.000.000
+Oran
+76,196
+20,226
+2,596
+0,60/0
+0,496
+0,10/0
+1000/0
+12
+Ral GSYO;
+Perge GSYF;
+0,19'.
+Co-lnyestment 2
+GSYF; 0,60/0
+Findoor GSYF;
+2,50/0
+Evon Yapı;
+20,20/0
+İnfo Yatırım Menkul Değerler AŞ.
+Barbaros Mah. Ihlamur 8tv. No:3
+İç Kap!
+Bcğkçi
+Zrağlu NeM40tk
+nbul
+5787
+===== PAGE 13 =====
+N netcad
+Şirket Profili
+Şirket'in personel sayısı
+2022'den 2024'e kadar
+dalgalanma göstererek
+30.09.2025 itibarıyla 253'e
+ulaşmış olup çalışanların 2480T
+lisans ve ön lisans, %14'ü
+yüksek lisans ve üstü, %6'sı ise
+lise veya altı eğitim seviyesine
+sahiptir.
+Şirket, 3 ana kategoride 44 ürün
+ve hizmet sunarak mühendislik,
+planlama, haritacılık, veri analiz
+süreçleri, kentsel planlama,
+madencilik, ulaştınna, CBS
+uygulamaları ve e-devlet
+entegrasyonlarına yönelik
+çözümler sağlamakta; Ar-Ge
+faaliyetleriyle bu ürün
+portföyünü sürekli
+genişletmektedir.
+Kamulaştırma, altyapı yönetimi,
+gayrimenkul takibi ve üniversite
+bilgi sistemleri gibi geniş bir
+yelpazede yer alan çözümleri,
+kamu ve özel sektörde
+dijitalleşme ve veri yönetimi
+ihtiyacına doğrudan hitap
+etmektedir.
+Phnhma kul YörwthÇ11 &ünhrl
+Info Yatınm Kurumsal Finansman
+Personel sayısı. Şirket'in personel sayısı 2022 yıl sonu itibarıyla 245 iken 2023 yıl
+bir önceki yıla göre %13,9 düşüşle 211 'e gerilemiş olup 31.12.2024 tarihi itibarıyla da
+2023 yıl sonuna göre %6 artışla 223'e yükselmiştir. 30.09.2025 itibarıyla ise 2024
+yılsonuna göre %13 artarak 253'e yükselmiştir. 2025/09 itibarıyla Şirket personelinin
+%80'i lisans ve ön lisans, %14'ü yüksek lisans ve üstü, %6'Sl ise lise veya daha düşük
+eğitim seviyesine sahiptir.
+Ürünler ve geliştirme süreci. Şirket, 3 ana kategoride 44 ürün ve hizmet
+sunmaktadır: Temel Ürünler (harita CBS, CAD, şehir planlama, mühendislik gibi),
+Bilgi ve Yönetim Sistemleri (Iow-code platformlar, web ve mobil harita sunucuları, kent
+otomasyon ve kurumsal uygulamalar) ve Bakım ve Destek (SupportX, eğitim).
+30.09.2025 itibarıyla 130.000'den fazla aktif lisansla 12.000'den fazla müşteri
+tarafından kullanılan ürünler, Ar-Ge faaliyetleriyle genişletilmektedir. Şirket, 14 yeni
+ürünü geliştirme aşamasındadır ve paydaşlarını web sitesi ve sosyal medya
+üzerinden düzenli olarak bilgilendirmektedir. Netcad'in temel ürünleri, farklı
+sektörlerde mühendislik, planlama, haritacılık ve veri analiz süreçlerini desteklemek
+amacıyla kullanılmaktadır. Netcad GIS/CAD, CBS ve CAD entegrasyonu ile coğrafi
+veri yönetimi ve harita tasarımı sağlarken, NetSurf arazi modelleme için kullanılır.
+Hesap modülü, koordinat ve haritacılık hesaplamalarını gerçekleştirir; Rasvek
+otomatik vektörizasyon işlemlerini yapar. Analist, çevresel ve mekânsal analizler
+sunar, 3D+ üç boyutlu modelleme ve simülasyonlar yapabilmek amacıyla
+geliştirilmiştir. NView, mobil NCZ görüntüleme; VGA, CAD ve CBS veri dönüşümü;
+Gisara, veri sorgulama ve görüntüleme; Netcad.360 ise LiDAR tabanlı 38
+görüntüleme çözümleri sunar. Bu ürünler, farklı mesleki disiplinlerde veri üretimi,
+analiz ve proje yönetimi amacıyla kullanılmaktadır. Planlama ve Arazi Yönetimi
+Ürünleri, şehir ve arazi düzenleme projelerine yönelik çözümler sunmaktadır. Planet,
+kentsel planlama için mevzuata uygun çizim araçları, otomatik raporlama, topoloji
+kontrolü sağlayan bir mekânsal planlama yazılımıdır. NetKamu, kamulaştırma
+projelerini mevzuata uygun şekilde yöneüp takip eden, yol, baraj, enerji hatları gibi
+projelerde kullanılan bir modüldür. NetMap, imar ve kadastro projelerini yönetir.
+NetTop, arazi toplulaştıma süreçlerini düzenlerken; Netcad Tapu, TKGM verilerine
+erişim sağlar. NetÇap, coğrafi verilerden raporlar üreör, Yapınet 3D kadastro ve şehir
+modelleri oluşturur. E-Entegrasyon, Netcad'in E-DevIet sistemleriyle uyumlu
+çalışarak, çeşitli kamu kurumlarının veri tabanlarıyla entegrasyonunu ve verilerin
+birlikte çalışabilirlik ilkesiyle yönetilmesini sağlar. Bu ürünler, düzenleme,
+toplulaştırma, imar ve kadastro projelerinde etkin çözümler sunmaktadır.
+Ürünler ve geliştirme süreci. Mühendislik Ürünleri, madencilik, ulaştırma, su
+yapıları ve hidrolik projelerine yönelik çözümler sunmaktadır. Netmine, madencilik
+operasyonları için 3D tasarım ve planlama çözümleri sunarken, NetPro ulaştırma ve
+su yapılan projelerinde detaylı tasarım ve hesaplama yapar. Excanet, kazı ve dolgu
+planlarının yönetiminde kullanılırken, Water su dağıtım şebekelerinin hidrolik
+modellemesini gerçekleştirir. Atıksuı su toplayıcı şebekelerinin tasarım ve analizini
+yapar, NetHydro ise taşkın debi hesaplamaları ve drenaj projeleri için hidrolojik
+analizler sağlar. Bilgi ve Yönetim Sistemleri Çözümleri, az kodla (Iow-code) hızlı
+uygulama geliştirme sağlayan Netigma ve mobil veri yönetimi sunan Neügma Mobil
+platformlarından oluşur. Bu çözümler, CBS uygulamaları ve sahadan veri toplama
+süreçlerini destekler. NetGIS Server, coğrafi verilerin web tabanlı sunumunu ve
+yönetimini, ayrıca 360 derece panoramik görüntülerin entegrasyonunu sağlar. KEOS
+— Kent Otomasyon Sistemi, yerel yönetimler ve özel sektör için veri üretimi, yönetimi
+ve e-hizmet entegrasyonu sunan kapsamlı bir çözüm olup belediyeler ve su-
+kanalizasyon idarelerinde yaygın olarak kullanılmaktadır. Ürün geliştirme süreci
+planlama, geliştirme ve test/doğrulama aşamalarından oluşur. Planlama aşamasında
+pazar analizleri ve stratejik hedefler belirlenir. Geliştirme süreci, temel ürün prototipleri
+ve konsept doğrulama (MVP/PoC) çalışmaları ile versiyon bazlı yönetilir. Test
+aşamasında fonksiyonel, regresyon ve yük testleri yapılır. Ayrıca, müşterilere özel
+projelerde Şirket, müşterinin ihtiyaçlarına yönelik ürün ve modül geliştirmekte ve bu
+çözümleri mevcut ürünlerle entegre edebilmektedir.
+türilor •
+Temel &0nhr
+GlSiCAD
+NetSurf
+Hesap
+Raswk
+halist
+Nüsw
+Gişem
+3600
+Blhlw Wrwtkn Shtarnhrl
+%knn W
+Planlama
+Planet
+k•azı Y&wtrnl
+Mathn
+Ne KamumsrÜEnh
+NeMne Alesi
+NoMp
+Neffop
+NetÇap
+E.Entegraspn
+Mühandhlk thünhrl
+İnşaat
+NâtPro
+13
+Su kynakl,att
+water
+Nilsu
+Tomol Uywhmabr
+Neögma
+Neögm a Pbbil
+NeCIS Ser.er
+KEOS
+OSBNET
+GöSNET
+ÜNIBLS
+K4hBlS
+E-BBIgeIer
+Eğiöm
+İr,'o Menkul DeğerleÎA,Ş,
+2arbarcş belah, EV. No:3 Ağa.üğlu
+İç Kap; Xc, 13
+: 72
+===== PAGE 14 =====
+N netcad
+Murat Yalçın
+NAK
+YK Başkanı
+Kemal Sarper
+YK Başkan
+Yardımcısı
+Serkan Sadık
+KIZIL
+YK Üyesi
+Berkin Tevs
+MUNGAN
+YK Üyesi
+Sefahattin
+ZORALIOĞLU
+YK Üyesi
+Ahmet Geylani
+Info Yatırım Kurumsal Finansman
+Yönetim Kurulu
+Murat Yalçın Nak, Boğaziçi Üniversitesi Endüstri Mühendisliği lisansı ve University Kellogg School of Managementjta MBA
+yapmıştır. Taxjm Capital'in Kurucu ve Yönetici Ortağı olan Nak, daha önce Acıbadem Sağlık Grubu'nda COO, Memorial Sağlık Grubu'nda
+genel müdür, McKnsefde proje müdürü ve PwC Consultinğde ülke direktörü olarak görev almıştır. TOBB Girişim Sermayesi Meclisi ve
+Endeavor İstanbul üyesidir.
+Kemal Sarper Ak, Kuleli Askerî Lisesi, Kara Harp Okulu ve Harita Yüksek Teknik Okulu mezunudur. Harita Genel Komutanlığı'nda Mütwndis
+Subay olarak görev yapmış, 1988'de özel sektöre geçryıiş ve 198Yda Ak Mühendislik Bilgisayar Ltd. Şti.'ni kurmuştur. 2016 yılında ç«unluk
+payını Eurocad Yazılım A.Ş.'ye devretmiş, hâlen yönetim kurulu üyesidir. Ticari faaliyetlerini, 2012'de kurduğu Evon Yapı Ynşaat Proje
+Bilgisayar A.Ş. aracılığıyla
+Serkan Sadık Kızıl, ODTÜ Ekonomi lisansı ve Florida Üniversitesi'nde MBA yapmıştır. Kariyerine Coopers & Lybrand İstanbul ofisinde
+deneöm ve danışmanlık ile başlamıştır. Taxim Kurucu ve Yöneüci Ortağı olan Kızıl, daha Dhabj Invest AD'de genel
+müdür olarak Türkiye, Körfez ve Kuzey Afrika'daki yatırımları yönetmiş, Goldman Sachs'ta 9 yıl yatırım bankacılığı yapmıştır.
+İstanbul Teknik Üniversitesi işletme Mühendisliği lisansı, Arizona Üniversitesi'nde MBA ve Finans yüksek lisansı (MS) yapmıştır. CFA
+sertifikasına ve SPK Düzey 3 ve Türev lisanslanna sahipör. Taxim Capital'in ortaklarından olan Mungan, UniCredit Londra'da 8 yıl boyunca
+özel sermaye yatırımlarında direktörlük yapmış, daha önce Garanti Yatırım ve CA-IB'de yatırım bankacılığı ile Citibank'da para piyasası
+uzmanı olarak çalışmıştır.
+B«aiçi Üniversitesi Endüstri Mühendisliği lisansı ve Northwestem University Kellogg'da MBA yapmıştır. Taxim Capttal'in Kurucu ve
+Yöneüci Ortağı olan Zoralioğlu, daha Pamplona Capital Managementta 9 yıl ortak olarak görev yapmış, ayrıca Merrill Lynch'te yatınm
+bankacılığı ve McKinseYde strateji danışmanlığı yapmıştır.
+İstanbul Teknik Elektronik ve Mühendisliği'nde tamamlayan Ahmet Geylani Sezer, iş hayatı aralarında
+Intertech Bilgi İşlem, Vestel, Probil ve Inteltek fin•naları da olan çeşitli kurumlarda yönetici olarak görev yapmıştır. Ahmet Geylani Sezer,
+2019 senesinden bu yana teknoloji ve danışmanlık şirketi Ritmus'un genel müdürlüğünü yapmaktadır.
+SEZER
+YK Üyesi
+maklh Yapt &
+Ortak lar
+Maruluş: 1997
+S.A.RL
+Qon Yapı
+Findw GSYF
+Cb-hvesrrent 2
+GSYO
+GSYF
+FAALİYET öETl
+KntogvBarI & Mall Vorkr
+Şrket'in Ana (hün
+- Banlarm ve Arazi Yönetim Ûrüthri
+- Whendislk Ürünleri (Ahden, hşaat, Su Kaynaklarj
+- ve Yönetim
+Mali Veriler
+pet Satşlar (SM 4Ç)
+(Son 4Ç)
+(Son 4Ç)
+thmnak
+AldfEr
+2025/09
+1.317,8 mn
+1.05" m n
+739,2 mn
+2269,4 m n
+2471,2 mn
+2025T
+1.223,5 mTL
+9525 mTL
+Faaliyet Alam: harita ve mühendklik yazınları
+Merkez: I
+Çalışan *yısı: 253
+2025 "II tahmini veriler TMS 29 e&isi hariç verilerdir.
+14
+Şirmin de ana pazarı olan veri analitiği yazdm pazarç coğrafi verileri
+y"larm, depobrm, etrm ve yönem•e işbvhri sunan Biti
+Sistemleri) yazman ib bu yaziniara dayalı analitik çözümlerden oh.lşur, ayma
+fiEkânsaI veri analitiği ğünkrinde görsel veri üretirfi, ve nühendislik
+kullanian yazdrdarnı da kapsar. Küresel bibi teholğileri puan 2023
+yiında 492 nityar I..ISD hacrre sahiptir. 2024 ydnda %15 büyüme ile %5 niVar
+büyük*, 2027 yinda ise %15 YBBO ile 857 nityar ı..Eüye
+Şirketin de içinde bulunduğu, sehörü ve "Ekânsal veri
+ana!iöği çözürrierini, rmdeıenpbrini ve analini kapsayan asansal veri analitiği
+pazarı bu pazam %17'sinl oluşturrmktadr. 2023 ydnda 82 rüyar LED büyüklüğe
+sahip ohn küresel veri analMği pazarnn %16 ile 2024 yırda 95
+mıyar Işüye uıaşrmsı b"nrrektedir. Öte yandan %16 YBBO ile devametrmsi
+ve 2027 146 rüyar (Rüye ulaşması TürKye'de 2023
+yinda rrthnsal veri anahtjği yazdm pazarı büyüküğünün 5,4 niVar Muğu
+ön*ülnektedir. Bu %54'ük pay le en büyük segnent olan öze! sektörü,
+%291uk paya sahip yerel yönetinier ve % 17 pay ile merkezi yöneürthr takip
+etmkedir. 2020-2023 yıları arasnda Akü *htler Strateji *lem Banı ile önerdi
+bir büyürm yaşyan yerel yöneörder 2019'da %25 olan paynı 2023Ye %29'a
+artrrrş ve paylarn etidli olmuşür. *zarın önünüzdek 4
+%4149 YBBO ile büyüyerek 2028 yıında 41,3 50,9 miyar TL arasında
+büyüklüğe ulaşmsı ve yazılm seMöründeK paynı %7,7-9,5 seviyelerine
+Kaynak: EY-Parthenon / Mekânsal BJgi TekndoJi'er•i Pazn Wğodendinmsl
+İnfo Yatırım Menkul Değerler AŞ,
+Earğros Mah. Ih
+ur i'. Nt•.n ğğecğlu My Nevmork
+BDğ;Î
+u rrlar
+-anoul
+5787
+11
+===== PAGE 15 =====
+Info Yatınm Kurumsal Finansman
+N netcad
+190/0 YBBO
+2022 - 2026T
+2022
+2023
+Net Satış, milyon TL
+7496 YBBO
+2022 2026T
+2025T
+526
+2023
+EBITDA, milyon TL
+2024
+881
+2024
+340/0
+ı .223
+2025T
+952
+2025T
+Not: 2022-2023-2024 TMS 29 etkisi dâhil, 2025Tve 20267 verileri, TMS29 etkisi hariç verilerdir.
+1.636
+2026T
+1-244
+2025T
+İnfo Yatırinı Menkul Değerler AŞI
+Barbaros Mah. Ih!amjr BN. No:3Ağ ju Ety Newwoık
+İç Kapı
+87
+Eöğaü,çi Ki,'
+Mersis N
+7 336' 70
+===== PAGE 16 =====
+N netcad
+Satışlar
+Şirket'in müşteri portföyü; 820'ye yakın
+kamu kurumu, 1.295'e yakın yerel
+yönetim (81 il ve 839 ilçe belediyesi),
+9.500'den fazla özel sektör firması ve
+100 üniversiteden oluşmaktadır.
+Şirket'in son üç buçuk yıl satışlarının
+ortalama %91'i yazılım lisans
+gelirlerinden oluşmakta, bu gelirlerin
+%56'sı yerel yönetimlere, %29'u özel
+sektöre, %15'/ kamu sektörüne
+yapılmaktadır.
+Yazılım lisans gelirlerinin artan payıyla
+istikrarlı büyümeye devam etmiş, kamu
+ve özel sektör hacmi korunurken yerel
+yönetimlere yapılan satışlar artmıştır.
+Brüt gelirlerin yıllık ortalama I'l iade
+edilirken, net satışlar 2023'te %10,
+2024'fe %27 reel büyüme kaydederek
+1.126 mn TL'ye ulaşmış ve cim
+ivmelenerek büyümüştür 2025/09
+itibarıyla son 4Ç ise 1.318 mn TL olarak
+gerçekleşmiştir.
+Info Yatırım Kurumsal Finansman
+Genel görünüm. Şirket'in gelir kalemleri; yazılım lisans gelirleri, teknik destek ve
+hizmet gelirleri ile eğitim gelirlerinden oluşmaktadır. Yazılım lisans gelirleri, üç ana
+satış kanalına dayanmaktadır: yerel yönetimler, özel sektör ve kamu sektörü. 2022-
+2025/09 arasında Şirket gelirlerinin dağılımı ortalama olarak; %51 yerel yönetimler,
+%27 özel sektör, %14 kamu sektörü, %9 teknik destek ve hizmet gelirleri ve %1 eğitim
+gelirleri şeklinde gerçekleşmiştir. Kamu kurumu müşterileri arasında, Çevre, Şehircilik
+ve iklim Değişikliği Bakanlığı, Enerji ve Tabii Kaynaklar Bakanlığı, Kültür ve Turizm
+Bakanlığı, Millî Savunma Bakanlığı ve bu bakanlıklara bağlı genel müdürlükler
+(ömeğin Tapu Kadastro Genel Müdürlüğü) yer almaktadır. Özel sektör tarafında ise
+temel kullanıcılar; harita mühendisleri, şehir planlamacıları, inşaat mühendisleri ve
+maden mühendisleridir. Yerel yönetimlere yönelik satışlar, KEOS çözümleri ve diğer
+tekrarlanabilir (yenilemeli) paket çözümler üzerinden gerçekleşmekte olup masaüstü
+yazılımlar yıllık periyotlarla güncellenmektedir. Kamu kurumlarına yapılan satışlar,
+Netigma platformu üzerinden, kurumlara özel ünik çözümler sunularak
+gerçekleştirilmektedir. özel sektörde ise hibrit bir lisanslama modeli uygulanmaktadır;
+küçük mühendislik bürolarına hem kiralama hem de kalıcı lisans modelleri
+sunulmaktadır. Bu model kapsamında, küçük işletmelerin de lisansa erişimini kiralama
+yöntemiyle mümkün kılınmaktadır. Satış yöntemleri arasında ihale usulü ve doğrudan
+satın alma bulunmaktadır Yerel yönetimler, genellikle 1 yıllık sözleşmeler ile ürün satın
+almaktadır.
+Yazılım lisans gelirleri. Yazılım lisans gelirleri, 2022 yılında 670 mn TL iken, 2023
+yılında yaklaşık %22 artarak 819 mn TL'ye yükselmiş, 2024 yılında ise yaklaşık %31
+oranında artışla 1.072 mn TL'ye ulaşmış, 2025/09 itibarıyla son 4 çeyrek 1.236
+mnTL'ye ulaşmıştır. Yazılım lisans gelirlerinin, 2022-2023-2024-2025109 döneminde
+ortalama %56'sı yerel yönetimlere, %29'u özel sektöre ve %15'i ise kamu sektörüne
+yapılan satışlardan oluşmaktadır.
+Teknik destek ve hizmet gelirleri. 2022 yılında 124 mn TL iken, 2023 yılında yaklaşık
+%47 azalarak 66 mn TL'ye, 2024 y14mda ise yaklaşık %20 düşüşle 53 mn TL'ye
+gerilemiş, 2025/09 itibanyla son 4 çeyrekte ise 81 mnTL olarak gerçekleşmiştir.
+Eğitim gelirleri. 2022'de 13 mn TL iken 2023'te %78 düşüşle 2,8 mn TL'ye gerilemiş,
+2024 yılında ise 3 mnTL olarak gerçekleşmişür. 2025/09 itibarıyla son 4Ç 0,8 mnTL
+olarak gerçekleşmiştir. 2023 yılında yaşanan keskin düşüşün nedeni, üniversitelere
+verilen eğitimlerin artık ücretsiz sunulması ve özel sektör müşterilerinin büyük
+çoğunluğuna verilen eğitimler sonucunda modül ve ürünleri kullanmayı öğrenmeleri,
+bu nedenle de yeniden eğitim talebinde bulunmamalarıdır.
+Net satışlar. Şirketin gelirleri, istikrarlı bir şekilde büyümeye devam etmekte olup bu
+büyümenin ana itici gücünü yazılım lisans gelirleri oluştumaktadır. Yazılım lisans
+gelirlerinin toplam gelir içindeki payı her geçen yıl artarken yerel yönetimlere yapılan
+satış hacmi artmıştır. Ortalama olarak her yıl, brüt gelirlerin yaklaşık %0,1 'i iade olarak
+gerçekleşmiştir. Neticede net satışlar ivmelenerek büyümüş; 2023 yılında %10, 2024
+yılında ise %27 reel büyüme kaydederek 1.126 mnTL'ye ulaşmış, 2025/09 itibarıyla
+son 4Ç ise 1.318 mn TL olarak gerçekleşmiştir.
+Mt Sab*nr, TL
+Yazılım Lisans Gelirleri
+Teknik Destek Hizmet Gelirleri
+Eğitim Gelirleri
+şatç İadeleri (-)
+Net Satı*ar
+Kaynak: Şirket
+1387
+1187
+987
+80
+787
+587
+387
+187
+-13
+31.12.2022
+670.333.824
+124.177.846
+12.733.548
+(866.874)
+806.378.344
+806,4
+124,2
+12,7
+670,3
+31.12.2023
+819.446.844
+65.968.763
+2.813.091
+(380.927)
+887.847.771
+31.12.2024
+1.071.537.182
+53.044.263
+2.928.701
+(1.951.461)
+1.125.558.685
+26,80/0
+30.09.2024
+670.216.050
+36.603.468
+2.664.737
+(1.747.363)
+707.736.892
+900,0
+30.09.2025
+835.102.709
+64.212.242
+794.083
+(142.870)
+899.966.164
+27,296
+ı .317,8
+80,7
+1,1
+-236,
+2025109 Son4Ç
+1.236.423.841
+80.653.037
+1.058.047
+(346.968)
+1.317.787.957
+YBBO
+24,996
+071 ' )
+670,3 %)
+806,4
+819.4
+Net Satışlar
+1.125,6
+.071,
+707,7
+36.6
+670,2
+31.12.2022 31.12.2023
+Yazılım Lisans Gelirleri
+Eğitim Gelirleri
+A Net Saüşlar
+31.12.2024 30.09.2024
+w09.2025 2025/09 Son4Ç
+Teknik Destek ve Hiunet Gelirleri
+Satış İadeleri (-)
+16
+Menkul Değerler AŞ.
+E*aroş M?ih, W] New;ork
+İç N' M Afş .
+787
+===== PAGE 17 =====
+N netcad
+Finansal Analiz
+Mali tablolara TMS-29 uygulanmıştır
+2025/09'da toplam aktifler 2,5 milyar
+TL
+2025/09'da aktif toplamın
+dönen varlıklardan oluşmakta
+Info Yatırım Kurumsal Finansman
+TMS-29. Şirket, 30 Eylül 2025 tarihli ve aynı tarihte sona eren yıla ilişkin finansal
+tabloları hazırlanırken TMS-29'a göre enflasyon düzeltmesi yapılmıştır. Bilanço tarihi
+itibarıyla cari satın alma gücü ile gösterilenler dışındaki tüm kalemler ilgili tüketici fiyat
+endeksi katsayıları kullanılarak endekslenmiştir. Önceki yıllara ait tutarlar da yine aynı
+şekilde endekslenmiştir. Önceki raporlama dönemlerine ait finansal tablolar paranın
+en son bilanço tarihindeki cari satın alma gücü esas alınarak düzeltilmiştir. Cari dönem
+düzeltme katsayısı önceki dönem finansal tablolarına uygulanmıştır. Parasal aktif ve
+pasif kalemler, bilanço tarihinde cari satın alma gücü ile ifade edildiklerinden
+endekslemeye tabi tutulmamışlardır. Parasal kalemler nakit para ve nakit olarak
+alınacak veya ödenecek kalemlerdir. Parasal olmayan aktif ve pasifler satın alma veya
+ilk kayda alınma tarihinden bilanço tarihine kadar olan süre içerisinde genel fiyat
+endeksinde meydana gelen değişikliklerin alım maliyetlerine ve birikmiş amortisman
+tutarlarına yansıtılması suretiyle yeniden ifade edilmiştir. Böylece maddi duran
+varlıkları maddi olmayan duran varlıklar, kullanım hakkı varlıkları ve benzeri aktüer
+piyasa değerlerini geçmeyecek şekilde alım değerleri üzerinden endekslenmiştir.
+Amortismanlar da benzeri şekilde yeniden düzeltilmişlerdir. Özkaynakların içerisinde
+yer alan tutarlar, bu tutarların şirkete katıldığı veya şirket içerisinde oluştuğu
+dönemlerdeki tüketici fiyat endekslerinin uygulanması neticesinde yeniden
+düzeltilmiştir. Finansal durum tablosundaki parasal olmayan kalemlerin kar veya zarar
+ve diğer kapsamlı gelir tablosuna etkisi olanlar dışında kar veya zarar ve diğer
+kapsamlı gelir tablosunda yer alan tüm kalemler, gelir ve gider hesaplarının finansal
+tablolara ilk olarak yansıtıldıkları dönemler üzerinden hesaplanan katsayılar ile
+endekslenmişlerdir.
+Genel görünüm. Şirket'in aktifleri 2022 yıl sonunda 1,73 milyar TL olup, 2023 yıl
+sonunda 2022 yıl sonuna göre %3,0 azalarak 1 milyar TL'ye gerilemiştir. 2024 yıl
+sonunda ise 2023 yıl sonuna göre %29,8 artışla 2,17 milyar TL'ye yükselmiştir.
+30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna göre %13,8 artışla 2,47 milyar TL olarak
+gerçekleşmiştir. Şirket'in dönen varlıkları ağırlıklı olarak ticari alacaklar, finansal
+yatırımlar ve sözleşme varlıklarından oluşmaktadır. 2022 yıl sonunda 547,7 milyon TL
+olup, 2023 yıl sonunda 2022 y;' sonuna göre %3,3 azalarak 529,9 milyon TL'ye
+gerilemiştir. 2024 yıl sonunda ise 2023 yıl sonuna göre %46,3 artışla 775,3 milyon
+TL'ye yükselmiştir. 30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna göre %15,2 artışla
+89218 milyon TL olarak gerçekleşmiştir. Dönen varlıkların toplam varlıklar iç.erisindeki
+payı 2022, 2023, 2024 yıl sonları ile 30.09.2025 tarihi itibarıyla sırasıyla %317, %31 , 7,
+%35,7, %36,1 'dir. Şirket'in duran varlıkları; ağırlıklı olarak maddi ve maddi olmayan
+duran varlıklar ve kullanım hakkı varlıklarından oluşmaktadır. Duran varlıklar, 2022 yıl
+sonunda 1,18 milyar TL olup, 2023 yıl sonunda 2022 yıl sonuna göre %2,9 azalarak
+1 , 14 milyar TL'ye gerilemiştir. 2024 yıl sonunda ise 2023 yıl sonuna göre %22,1 artışla
+1,4 milyar TL'ye yükselmiştir. 30.09.2025 tarihi itibarıyia ise 2024 yıl sonuna göre
+%13,0 artışla 1,58 milyar TL olarak gerçekleşmişür. Duran varlıkların toplam varlıklar
+içerisindeki payı 2022, 2023, 2024 yıl sonları ile 30.09.2025 tarihi itibarıyla sırasıyla
+%68,3, %68,3, %64,3, %63,9'dur. Şirket'in kısa vadeli yükümlülükleri ağırlıklı olarak
+kısa vadeli borçlanmalar, uzun vadeli borçlanmaiarın kısa vadeli kısımları, kiralama
+işlemlerinden borçlar, kısa vadeli karşılıklar ve sözleşme yükümlülüklerinden
+oluşmaktadır. Kısa vadeli yükümlülükler 2022 yıl sonunda 362,1 milyon TL olup, 2023
+yıl sonunda 2022 yıl sonuna göre %36,6 azalarak 229,4 milyon TL'ye gerilemiştir. 2024
+yıl sonunda ise 2023 yıl sonuna göre %30,3 azalarak 159,8 milyon TL'ye gerilemiştir.
+30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna göre %2,0 artışla 163 milyon TL olarak
+gerçekleşmiştir. Kısa vadeli yükümlülüklerin toplam kaynaklar içerisindeki payı 2022,
+2023, 2024 yıl sonları ile 30.09.2025 tarihi itibarıyla sırasıyla %7,4,
+Şirket'in uzun vadeli yükümlülükleri ağırlıklı olarak uzun vadeli borçlanmalar,
+kiralama işlemlerinden borçlar ve uzun vadeli karşılıklardan oluşmaktadır. Uzun vadeli
+yükümlülükler, 2022 yıl sonunda 214,3 milyon TL olup, 2023 yıl sonunda 2022 yıl
+sonuna göre %85,8 azalarak 30,5 milyon TL'ye gerilemiştir. 2024 yıl sonunda ise 2023
+yıl sonuna göre %17,8 artışla 35,9 milyon TL'ye yükselmiştir. 30.09.2025 tarihi
+itibarıyla ise 2024 yıl sonuna göre %8,0 artışla 38,8 milyon TL olarak gerçekleşmiştir.
+Uzun vadeli yükümlülüklerin toplam kaynaklar içerisindeki payı 2022, 2023, 2024 yıl
+sonları ile 30.09.2025 tarihi itibarıyla sırasıyla %12,4, %1 %1 %1 ,6'dır.
+Nakit ve benzerleri. Nakit ve nakit benzerleri, 2022 yıl sonunda 108,7 milyon TL olup,
+2023 yıl sonunda 2022 yıl sonuna göre %38,6 azalarak 66,7 milyon TL'ye gerilemiştir.
+2024 yıl sonunda ise 2023 yıl sonuna göre %147,8 artışla 165,4 milyon TL'ye
+yükselmiştir. 30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna göre %94,9 azalışla 8,5
+milyon TL olarak gerçekleşmiştir. Nakit ve nakit benzerlerinin 2023 yıl sonunda düşük
+gerçekleşmesinin sebebi; maddi ve maddi olmayan duran varlık alımlarından ve
+geliştirmelerinden kaynaklanan nakit çıkışları ve kredi geri ödemelerine ilişkin nakit
+çıkışları sebebiyledir. Nakit ve nakit benzerlerinin 30.09.2025 tarihi itibarıyla düşüş
+göstermesinin sebebi şirketin mevduatlarını vadeli hesaplar yerine para piyasası
+fonlarında değerlendirmesidir.
+İnfo Yatırım Menkul De erler AS,
+3Ağ tfNt+M&k
+Babarot Mah. Ihlamur
+İç Kapı Nt,1 3
+hi
+E(uı
+===== PAGE 18 =====
+N netcad
+Finansal Analiz
+Ticari alacaklann büyük kısmı
+yerel yönetimlerden olan
+alacaklardan kaynaklanmaktadır
+Lisans ve satış sözleşmelerinden
+kaynaklanan yükümmüklerjn
+karşılanmış fakat henüz
+faturalandırılmamış kısımlan
+sözleşme varlıklan altında takip
+edilmektedir.
+Stoklar büyük oranda lisanslar
+için gerekli olan elektronik
+kilitlerden oluşmaktadır.
+2022 yılında maddi duran
+varlıklarda gerçekleşen artış
+Udenfffy birleşmesi sonrası
+gerçekleşen maddi duran varlık
+satın alımlarından; 2023 yılında
+gerçekleşen azalma ise bahsi
+geçen duran varlıkların
+satışlarından kaynaklanmaktadır.
+Info Yatırım Kurumsal Finansman
+Ticari alacaklar. Ticari alacaklar 2022 yıl sonunda 387,4 milyon TL olup, 2023 yıl
+sonunda 2022 yıl sonuna göre %11,5 artışla 431,8 milyon TL'ye yükselmiştir. 2024 yıl
+sonunda ise 2023 yıl sonuna göre %24,5 artışla 5377 milyon TL'ye yükselmiştir.
+30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna göre %1 azalışla 530 milyon TL olarak
+gerçekleşmiştir. 2022 yıl sonundaki ilişkili taraflardan olan ticari alacaklar kaleminde
+görünen tutar, Şirketin Suwen'den olan alacağının 2021 yılından devreden tutarıdır.
+2023 ve 2024 yıl sonu ile 30.09.2025 tarihi itibarıyla ilişkili taraflardan herhangi bir ticari
+alacak bulunmamaktadır. Ticari alacakların net satışlara oranı 2022, 2023, 2024 yıl
+sonları ile 30.09.2025 tarihi itibarıyla sırasıyla %48,0, %48,6, %47,8, %58,9 olarak
+gerçekleşmiştir. Şirket'in yapmış olduğu satışların önemli bir bölümü yerel yönetimlere
+yapılmakta olup yapılan satışlar nedeniyle oluşan alacakların ortalama vadeleri
+(mevcut durumda 164 gün) uzayabilmektedir. Şirket 30 yılı aşkın bir süredir yerel
+yönetimlerle iş yapmakta bu süre zarfında bugüne dek tahsil edemediği toplam alacak
+tutan 250.000 TL'nin altındadır. Dolayısıyla bu durum yerel yönetimlerden olan
+alacaklara özgü bir durum olup şüpheli olarak değerlendirilmemekte ve karşılık
+ayrılmamaktadır. 30.09.2025 tarihi itibarıyla vadesi geçmiş alacaklar 280,6 milyon
+TL'dir. Vadesi 3 aydan fazla geçmiş alacaklar ise 180,0 milyon TL olup bunun 168,2
+milyon TL'si yerel yönetimlerden olan alacaklardır.
+Sözleşme varlıkları. Sözleşme varlıkları, Şirket'in lisans ve hizmet satış
+sözleşmelerinden kaynaklanan yükümlülüğünü (ömeğin; hizmetin verilmesi, ürünün
+lisans kilidinin müşteriye gönderilmesi) yerine getirip henüz faturalandırmadığı
+gelirlerden oluşmaktadır. Sözleşme varlıkları, 2022 yıl sonunda 33,6 milyon TL olup,
+2023 yıl sonunda 2022 yıl sonuna göre %72,3 azalarak 9,3 milyon TL'ye gerilemiştir.
+2024 yıl sonunda ise 2023 yıl sonuna göre %248,3 artışla 32,5 milyon TL'ye
+yükselmiştir. 30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna göre %272,7 artışla 121 , 1
+milyon TL olarak gerçekleşmiştir. 30.09.2025 tarihi itibarıyla meydana gelen söz
+konusu artışın özel bir nedeni bulunmayıp lisans ve hizmet satış sözleşmelerinden
+kaynaklanan yükümlülüklerin yıl
+sonunda tamamlanacak olmasından
+kaynaklanmaktadır.
+Stoklar. Şirketin stokları çoğunlukla lisanslar için gerekli olan elektronik kilitlerden
+oluşmaktadır. 2022 yıl sonunda 661 bin TL olup, 2023 yıl sonunda 2022 yıl sonuna
+göre %21 azalarak 5202 bin TL'ye gerilemiştir. 2024 yıl sonunda ise 2023 yıl sonuna
+göre %60,9 azalarak 203,2 bin TL'ye gerilemiştir. 30.09.2025 tarihi itibarıyla ise 2024
+yıl sonuna göre %55,4 artışla 315,8 bin TL olarak gerçekleşmiştir.
+Maddi duran varlıklar. Şirketin maddi duran varlıkları demirbaşlar ve diğer maddi
+duran varlıklar kalemlerinden oluşmaktadır. Demirbaşlar kaleminde; faaliyetlerde
+kullanılan sunucu, bilgisayar, cep telefonu gibi cihazlar yer almaktadır. Diğer maddi
+duran varlıklar kaleminde ise ofis tadilatları yer almaktadır. Şirket'in faaliyetlerinde
+kullandığı tüm gayrimenkuller kira sözleşmelerine tabi olarak kullanılmaktadır. Maddi
+duran varlıklar 2022 yıl sonunda 74,9 milyon TL olup, 2023 yıl sonunda 2022 yıl sonuna
+göre %4518 azalarak 40,5 milyon TL'ye gerilemiştir. 2024 yıl sonunda ise 2023 yıl
+sonuna göre %7,5 azalarak 37,5 milyon TL'ye gerilemiştir. 30.09.2025 tarihi itibarıyla
+ise 2024 yıl sonuna göre %17,1 artışla 43,9 milyon TL olarak gerçekleşmiştir. 2023
+yılındaki azalış, Şirket'in 08.05.2023 tarihli Yönetim Kurulu kararı ile gerçekleşen
+Udentify devri sonrası bu maddi duran varlıkların çıkışından kaynaklanmaktadır.
+Kullanım hakkı varlıkları. 2018 yılı sonrasını kapsayan TFRS 16 standardı
+çerçevesinde uzun vadeli kira sözleşmeleri, bilançonun aktif tarafında kullanım hakkı
+varlığı, pasif tarafında ise kiralama işleminden kaynaklanan yükümlülükler
+kalemlerinde muhasebeleştirilmektedir. Şirket'in faaliyetlerinde kullandığı tüm
+gayrimenkuller kira sözleşmelerine tabi olarak kullanılmaktadır. Kullanım hakkı
+varlıkları 2022 yıl sonunda 48,9 milyon TL olup, 2023 yıl sonunda 2022 yıl sonuna göre
+%3,8 artışla 50,8 milyon TL'ye yükselmiştir. 2024 yıl sonunda ise 2023 yıl sonuna göre
+%26,0 artışla 64 milyon TL'ye yükselmişür. 30.09.2025 tarihi itibarıyla ise 2024 yıl
+sonuna göre %174 azalışla 63,1 milyon TL olarak gerçekleşmiştir.
+18
+info Yatırım Menkul Değerler AŞ,
+Barbaros Mah. Ihlamur Biv. No:3 Ağz lu Et'/ Nep«wcrk
+iç Kûfi! No:
+zul
+EvğaziçiKu T ,D.47
+787
+===== PAGE 19 =====
+N netcad
+Finansal Analiz
+Maddi olmayan duran varlıklar
+bakiyesi altında Şirket'in AR-GE
+faaliyetlerine ilişkin
+aktifleştirmeleri takip
+edilmektedir.
+2025/09 itibariyle Şirket'in uzun
+vadeli finansal borcu
+bulunmamaktadır. Kısa vadeli
+borçlanmalar ise cüzi seviyededir.
+Şirket'in gayrimenkul kira
+sözleşmelerinden doğan
+yükümlülükleri TFRS16
+kapsammda finansal kiralama
+borçlan altında takip edilmektedir.
+Info Yatınm Kurumsal Finansman
+Maddi olmayan duran varlıklar. Maddi olmayan duran varlıklar, 2022 yıl sonunda
+975,5 milyon TL olup, 2023 yıl sonunda 2022 yıl sonuna göre %7,9 artışla 1,05 milyar
+TL'ye yükselmiştir. 2024 yıl sonunda ise 2023 yıl sonuna göre %2119 artışla 1,28
+milyar TL'ye yükselmiştir. 30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna göre %1110
+artışla 1,42 milyar TL olarak gerçekleşmiştir. Maddi olmayan duran varlıklar büyük
+oranda Şirket'in yaptığı geliştirme harcamalarının aktifleştirilmesi ile elde edilmektedir.
+Şirket, Ar-Ge faaliyetlerini artırarak sürdürmekte ve buna bağlı olarak aktifleşen Ar-Ge
+giderleri yıllar içerisinde artış göstermektedir. 08.05.2023 tarihli Yönetim Kurulu kararı
+ile Şirket'in iktisadi hedeflerine ulaşabilmesi ve optimum kârlılık ve verimlilik ile
+faaliyetlerine devam edebilmesi için ekonomik sebeplerle yeni yöntemlere
+başvurmasına, bu doğrultuda Şirket'in Udentify ile birleşmesi sebebiyle bu şirketten
+devraldığı Görüntü İşleme (Computer Vision) biriminin aktif ve pasiflerinin başka bir
+şirkete devrine ve bu sebeple bu kapsamda yürütülen işlerin bulunduğu
+departmanların kapatılmasına karar verilmiştir. Bu devir sonucunda Udentify ile ilgili
+takip edilen teknoloji varlığı, şerefiye ve uzun vadeli diğer borçlar hesapları
+kapatılmıştır. İlgili hesapların kapatılması sonucu yatırım faaliyetlerinden giderler
+oluşmuştur.
+Finansal borçlar. Kısa vadeli borçlanmalar, 2022 yıl sonunda 169,6 milyon TL olup,
+2023 yıl sonunda 2022 yıl sonuna göre %55,5 azalarak 75,4 milyon TL'ye gerilemiştir.
+2024 yıl sonu itibarıyla kısa vadeli finansal borç bulunmamakta olup 30.09.2025 tarihi
+itibarıyla da 1,9 milyon TL tutarında kısa vadeli finansal borç bulunmaktadır. Ar-Ge
+çalışmaları için yapılan yatırımlar, planlanan ve gerçekleşen kurumsal ve sair
+yatırımlar, istihdam artışı ile özellikle hazır değerlerin yüksek seviyelerde tutulması
+kararı da 2022 yılında finansal borçların yüksek seyretmesinin nedenlerindendir. 2023
+yılı ve sonrasında kısa vadeli borçlar kapatılarak net borçluluk önemli ölçüde
+azaltılmıştır. Uzun vadeli borçlanmaların kısa vadeli kısımları, 2022 yıl sonunda 53,4
+milyon TL olup, 2023 yıl sonunda 2022 yıl sonuna göre %59,9 azalarak 21 milyon
+TL'ye gerilemiştir. 2024 yıl sonunda ise 2023 yıl sonuna göre %85,2 azalarak 3,2
+milyon TL'ye gerilemiş olup 30.09.2025 tarihi itibarıyla ise uzun vadeli borçlanmaların
+kısa vadeli kısımları kalmamıştır. Uzun vadeli borçianmalann kısa vadeli kısımları,
+gerçekleştirilen ve gelecekte gerçekleştirilmesi öngörülen Ar-Ge harcamaları ve
+kurumsal genişleme faaliyetlerini finanse etmek için al ınan uzun vadeli kredilerin kısa
+vadeli kısımlarıdır. Uzun vadeli borçlanmalar, 2022 yıl sonunda 41 milyon TL olup,
+2023 yıl sonunda 2022 yıl sonuna göre %90,4 azalarak 4,0 milyon TL'ye gerilemiş
+olup 2024 yıl sonu ve 30.09.2025 tarihi itibarıyla uzun vadeli finansal borç kalmamıştır.
+Kısa ve uzun vadeli finansal kiralama borçları. Şirket'in faaliyetlerinde kullandığı
+tüm gayrimenkuller kira sözleşmelerine tabi olarak kullanılmaktadır. 2018 yılı sonrasını
+kapsayan TFRS 16 standardı çerçevesinde kira sözleşmeleri, bilançonun aktif
+tarafında kullanım hakkı varlığı, pasif tarafında ise kiralama işleminden kaynaklanan
+yükümlülükler kalemlerine muhasebeleştirilmektedir. Kısa vadeli kiralama
+işlemlerinden borçlar, 2022 yıl sonunda 11,2 milyon TL olup, 2023 yıl sonunda 2022
+yıl sonuna göre %40,9 artışla 15,8 milyon TL'ye yükselmiştir. 2024 yıl sonunda ise
+2023 yıl sonuna göre %45,7 artışla 23 milyon TL'ye yükselmiştir. 30.09.2025 tarihi
+itibarıyla ise 2024 yıl sonuna göre %18,8 artışla 27,4 milyon TL olarak gerçekleşmiştir.
+Uzun vadeli kiralama işlemlerinden borçlar, 2022 yıl sonunda 13,7 milyon TL
+(13.696.432 TL) olup, 2023 yıl sonunda 2022 yıl sonuna göre sınırlı artışla 13,7 milyon
+TL'ye (13.703.117 TL) yükselmiştir. 2024 yıl sonunda ise 2023 yıl sonuna göre %70,0
+artışla 23,3 milyon TL'ye yükselmiştir. 30.09.2025 tarihi itibarıyla ise 2024 yıl sonuna
+göre %0,7 artışla 23,4 milyon TL olarak gerçekleşmiştir.
+Sözleşme yükümlülükleri. Şirket'in faturasını kesmiş olduğu başta yıllık teknik
+destek olmak üzere hizmet kalemlerinin henüz hizmetini tamamlamadığı kısımları
+sözleşme yükümlülükleri kaleminde takip edilmektedir. Sözleşme yükümlülükleri,
+2022 yıl sonunda 44,1 milyon TL olup, 2023 yıl sonunda 2022 yıl sonuna göre %26,3
+azalarak 32,5 milyon TL'ye gerilemiştir. 2024 yıl sonunda ise 2023 yıl sonuna göre
+%37,1 azalarak 20,4 milyon TL'ye gerilemiştir. 30.09.2025 tarihi itibarıyla ise 2024 yıl
+sonuna göre %295,1 artışla 80,6 milyon TL olarak gerçekleşmiştir. 30.09.2025 tarihi
+itibarıyla tutarın yüksek olmasının temel nedeni, mevcut sözleşme yükümlülüklerinin
+ilgili yılda henüz tamamlanmamasıdır.
+19
+İnfo Yatffjm Menkul Değerler AŞ.
+Mah. No:3
+İç Kapı
+Böf:a.zrçi KUN
+===== PAGE 20 =====
+N netcad
+Finansal Analiz
+Uzun vadeli diğer borçlar
+Udentify satın alımına ilişkin
+olarak oluşmuştur. 08.05.2023
+tarihi itibariyle Udentify'm
+devrinin gerçekleşmesi ile bahsi
+geçen hesap kapanmıştır.
+2025/09 tarihinde ana ortaklığa ait
+özkaynaklar yaklaşık 2,3 milyar
+Aktifler
+Info Yatınm Kurumsal Finansman
+Kısa vadeli karşılıklar. Kısa vadeli karşılıklar, çalışanlara sağlanan faydalara ilişkin
+karşılıklardan ve diğer kısa vadeli karşılıklardan oluşmaktadır. Çalışanlara sağlanan
+faydalara ilişkin karşılıklar, personel primleri ve kullanılmamış izin karşılıklarını
+içemektedir. Şirket yıl sonu primlerini takip eden yılın ilk iki ayı içerisinde ödemektedir.
+Diğer kısa vadeli karşılıklar ise muhtelif dava karşılıklarını içermektedir. Kısa vadeli
+karşılıklar 2022 yıl sonunda 55,3 milyon TL olup, 2023 yıl sonunda 2022 yıl sonuna
+göre %2,5 artışla 56,7 milyon TL'ye yükselmiştir. 2024 yıl sonunda ise 2023 yıl sonuna
+göre %38,0 artışla 78,3 milyon TL'ye yükselmiştir. 30.09.2025 tarihi itibarıyla ise 2024
+yıl sonuna göre %62,4 azalışla 29,5 milyon TL olarak gerçekleşmiştir.
+Uzun vadeli diğer borçlar. Şirket'in 2021 yılında Udentifflin hisselerin alımına ilişkin
+olarak UdentiVın önceki ortaklarıyla yaptığı sözleşmeler uyarınca %66,1 oranında
+hisse için satın alım bedelinin UdentifYın hisse alım tarihinden sonraki aylık gelirleri
+üzerinden hesaplanması söz konusu olmuştur. Şirket yönetimi gelecek dönemlerde
+(en geç 2025 yılı sonuna kadar) ödenecek satın alım bedelinin tahmininde çeşitli gelir
+senaryolarına göre hesapladığı satın alım bedellerinin gerçekleşme olasılıklarının
+ağırlıklı ortalaması ile tespit ettiği tahmini satın alım bedeli üzerinden şerefiye
+hesaplamasını yapmış ve bu hesaplamaya istinaden finansal tablolarda 2022 yılında
+114,9 milyon TL tutarında bir yükümlülük kaydedilmiştir. 08.05.2023 tarihli Yönetim
+Kurulu kararı ile gerçekleşen devir sonrası Udentify ile ilgili takip edilen hesap
+kapatılmıştır.
+Özkaynaklar. Şirketin özkaynakları ağırlıklı olarak ödenmiş sermaye, sermaye
+düzeltme farkları, geçmiş yıllar karları ve net dönem karı kalemlerinden oluşmaktadır.
+Özkaynaklar, 2022 yıl sonunda 1 , 15 milyar TL olup, 2023 yıl sonunda 2022 yıl sonuna
+göre %23,0 artışla 1,41 milyar TL'ye yükselmiştir. 2024 yıl sonunda ise 2023 yıl
+sonuna göre %39,8 artışla 1198 milyar TL'ye yükselmiştir. 30.09.2025 tarihi itibarıyla
+ise 2024 yıl sonuna göre %14,8 artışla 2,27 milyar TL olarak gerçekleşmiştir.
+Özkaynaklar kaleminde görülen artış, dönemler itibarıyla oluşan net dönem karlarına
+bağlı olarak görülmüştür. Yıllara sari temettü dağıtılması özkaynak büyümesini
+sınırlamaktadır. Özkaynakların toplam kaynaklar içerisindeki payı 2022, 2023, 2024
+yıl sonları ile 30.09.2025 tarihi itibarıyla sırasıyla %6616, %84151 %91 %91 ,8'dir.
+ÖdWjnaki
+2025/09 Aktif
+Kaynaklar
+Myr TL
+20
+info Yatınm Menkul Değerler AŞ.
+Baharcs Mah. Ihlamur BN. No:3 Ağ- ğlu Newwork
+İç Kapı N
+Ecğaz;çi ;
+Mersi
+zul
+-v.Dğl
+37

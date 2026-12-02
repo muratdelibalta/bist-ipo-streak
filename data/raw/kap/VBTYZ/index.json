@@ -1,0 +1,70 @@
+{
+ "code": "VBTYZ",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 944368,
+   "publishDate": "28.06.2021 10:01:07",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "VBT Yazılım A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_944368_1.pdf",
+     "name": "VBT Yazılım - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7a4e446c017a5165e2dc0368",
+     "bytes": 213422
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 944259,
+   "publishDate": "25.06.2021 18:26:04",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "VBT Yazılım A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_944259_1.pdf",
+     "name": "VBT Yazılım Fiyat Tespit Raporu ve Ekinde Sorumluluk Beyanları.pdf",
+     "id": "4028328d794d3bd7017a43baf5cf2392",
+     "bytes": 2690566
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 944632,
+   "publishDate": "28.06.2021 18:35:07",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 947841,
+   "publishDate": "07.07.2021 17:26:01",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "VBT Yazılım A.Ş. nin Halka arzına ilişkin sonuçlar ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_947841_1.pdf",
+     "name": "VBT Yazilim Satış Sonuç Genel Duyuru.pdf",
+     "id": "4028328d7a4e446c017a813e010b397d",
+     "bytes": 214658
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

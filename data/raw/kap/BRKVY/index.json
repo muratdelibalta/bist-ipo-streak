@@ -1,0 +1,78 @@
+{
+ "code": "BRKVY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1084548,
+   "publishDate": "05.12.2022 20:08:33",
+   "kapTitle": "BİRİKİM VARLIK YÖNETİM A.Ş.",
+   "stockCodes": "BRKVY",
+   "summary": "Birikim Varlık Yönetim A.Ş. Tasarruf Sahiplerine Satış Duyurusu Hk.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1084548_1.pdf",
+     "name": "tasarruf sahiplerine satış duyurusu.pdf",
+     "id": "4028328d84686d110184e32f1d5d1785",
+     "bytes": 155986
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1084550,
+   "publishDate": "05.12.2022 20:38:28",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Birikim Varlık Yönetim A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1084550_1.pdf",
+     "name": "Birikim Varlık FTR Final_30112022.pdf",
+     "id": "4028328c84686b400184e32752f87f21",
+     "bytes": 4519434
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1084535,
+   "publishDate": "05.12.2022 20:04:35",
+   "kapTitle": "BİRİKİM VARLIK YÖNETİM A.Ş.",
+   "stockCodes": "BRKVY",
+   "summary": "Birikim Varlık Yönetim A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi Hk.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1084535_1.pdf",
+     "name": "Birikim_Varlık_Onaylı_İzahname_1.Kısım.pdf",
+     "id": "4028328d84686d110184e310312614e7",
+     "bytes": 5044160
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1086520,
+   "publishDate": "11.12.2022 21:36:44",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Birikim Varlık Yönetim A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1086520_1.pdf",
+     "name": "Halka Arz Sonuçları-.pdf",
+     "id": "4028328d84686d1101850238d5904d69",
+     "bytes": 394892
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

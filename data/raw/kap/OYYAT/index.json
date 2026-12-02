@@ -1,0 +1,85 @@
+{
+ "code": "OYYAT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 938868,
+   "publishDate": "30.05.2021 16:27:01",
+   "kapTitle": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OYA, OYYAT",
+   "summary": "OYAK Yatırım Menkul Değerler A.Ş. Tasarruf Sahiplerine Satış Duyurusu Hk",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_938868_1.pdf",
+     "name": "TASARRUF SAHİPLERİNE SATIŞ DUYURUSU.pdf",
+     "id": "4028328d794d3bd80179bd0e9c8a2aac",
+     "bytes": 830477
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 938869,
+   "publishDate": "30.05.2021 16:46:32",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "OYAK Yatırım Menkul Değerler A.Ş. Fiyat Tespit Raporu (1. Kısım)",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_938869_1.pdf",
+     "name": "OyakYatirim_FiyatTespitRaporu_Bolum1.pdf",
+     "id": "4028328d794d3bd70179bcd292ce7dc4",
+     "bytes": 4857532
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 938858,
+   "publishDate": "30.05.2021 16:09:25",
+   "kapTitle": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OYA, OYYAT",
+   "summary": "OYAK Yatırım Menkul Değerler A.Ş.'nin SPK Tarafından Onaylanan İzahnamesi hk.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_938858_1.pdf",
+     "name": "İzahname 1. Kısım (1-70 Sayfa).pdf",
+     "id": "4028328c794d2f890179bce34f1e6db4",
+     "bytes": 4535082
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 940320,
+   "publishDate": "06.06.2021 21:09:25",
+   "kapTitle": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OYA, OYYAT",
+   "summary": "OYAK Yatırım Menkul Değerler A.Ş. Paylarının Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_940320_1.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımları.pdf",
+     "id": "4028328c794d2f890179e27eaab023c0",
+     "bytes": 198158
+    },
+    {
+     "n": 2,
+     "file": "sonuc_940320_2.pdf",
+     "name": "KAP Açıklaması.pdf",
+     "id": "4028328c794d2f890179e27eaacc23c1",
+     "bytes": 218451
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

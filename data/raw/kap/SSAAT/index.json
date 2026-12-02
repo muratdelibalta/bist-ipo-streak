@@ -1,0 +1,99 @@
+{
+ "code": "SSAAT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1623465,
+   "publishDate": "02.07.2026 23:29:35",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Saat ve Saat Sanayi ve Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin SPK Onaylı Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1623465_1.pdf",
+     "name": "SPK Onaylı TSSD.pdf",
+     "id": "4028328c9f0a085b019f2484de57414e",
+     "bytes": 245193
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1623466,
+   "publishDate": "02.07.2026 23:30:47",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Saat ve Saat Sanayi ve Ticaret Anonim Şirketi Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1623466_1.pdf",
+     "name": "SaatSaat_Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9f0a0a59019f23690bf231b3",
+     "bytes": 6277649
+    },
+    {
+     "n": 2,
+     "file": "ftr_1623466_2.pdf",
+     "name": "EK 4 KPMG Sektor Raporu.pdf",
+     "id": "4028328d9f0a0a59019f23690c1e31b4",
+     "bytes": 3162722
+    },
+    {
+     "n": 3,
+     "file": "ftr_1623466_3.pdf",
+     "name": "EK 5 IPSOS Marka Sağlığı Raporu.pdf",
+     "id": "4028328d9f0a0a59019f23690c2831b5",
+     "bytes": 578387
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1623452,
+   "publishDate": "02.07.2026 23:14:19",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Saat ve Saat Sanayi ve Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin SPK Onaylı İzahname (1. Kısım)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1623452_1.pdf",
+     "name": "SPK Onaylı İzahname Part 1.pdf",
+     "id": "4028328d9f0a0a59019f247068753a2e",
+     "bytes": 9347695
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1631337,
+   "publishDate": "10.07.2026 01:02:07",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Saat ve Saat Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1631337_1.pdf",
+     "name": "EK 1- Halka Arz Sonuçları.pdf",
+     "id": "4028328c9f0a085a019f48b783973501",
+     "bytes": 117599
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1631337_2.pdf",
+     "name": "EK 2- İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c9f0a085a019f48b783ab3502",
+     "bytes": 86735
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

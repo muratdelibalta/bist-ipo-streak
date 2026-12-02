@@ -1,0 +1,70 @@
+{
+ "code": "CGCAM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1363759,
+   "publishDate": "07.12.2024 00:12:49",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Çağdaş Cam Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1363759_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328d9373bab001939dcdc15d5aad",
+     "bytes": 548957
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1363730,
+   "publishDate": "06.12.2024 20:50:10",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Çağdaş Cam Sanayi ve Ticaret A.Ş İzahname_1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1363730_1.pdf",
+     "name": "İzahname_1.pdf",
+     "id": "4028328d9373bab001939d0ffa754f9e",
+     "bytes": 5184858
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1364302,
+   "publishDate": "09.12.2024 18:14:13",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1365575,
+   "publishDate": "13.12.2024 13:18:58",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Özet Bilgi: Çağdaş Cam Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1365575_1.pdf",
+     "name": "CGCAM_Çağdaş Cam Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c9373b8aa0193bf844aad5403",
+     "bytes": 117325
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

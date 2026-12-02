@@ -1,0 +1,1666 @@
+===== PAGE 1 =====
+NFO YATIRIM MENKULDE ERLERAS.
+BOW
+POZ Y CARBONA
+Rainbow Polikarbonat Sanayi Ticaret AŞ
+Fiyat Tespit Raporu
+9 Eylül 2021
+RAF"60W
+mum
+SümER
+YATIRI ,
+===== PAGE 2 =====
+RAINBOW
+İçindekiler
+c
+Kısaltmalar
+Raporun Anacı & Etik İlkeler
+Temel Yatırım Unsurları
+Riskler
+Değerleme Özeti
+Şirket Profili
+Ürünler
+Müşteriler & Tedarikçiler
+Satışlar
+Maliyetler
+Yatırımlar
+Finansallar
+Kovid Etkisi
+Değerleme
+Sektör
+2
+İnfo Yatırım Kurumsal Finansman
+Sayfa
+3
+4
+8
+10
+12
+13
+17
+18
+19
+23
+24
+25
+32
+33
+50
+YAT:nı
+===== PAGE 3 =====
+RAINBOW
+KISALTMALAR
+Ki*lüna
+ALİ BABA
+Aş.
+A.B.D.
+ABD Dolan, USD
+AOSM
+AR-GE
+BİST
+BTM A.ş.
+CRR
+EBITDA
+EBIT
+EVA
+FVFM
+İNA
+info Yatırım
+Kurul, SPK
+KKO
+M.D.
+PAGEV
+PMMA
+ROA
+ROIC
+ROE
+SMM
+TL
+YAK GERİ DÖNÜŞÜM
+YBBO
+Info Yatınm Kurumsal Finansman
+Ali Baba Ambalaj Sanayi.Tcaret Limited Şirketi
+Anonim Şirket
+Amerika Birleşik Devletleri
+Amerika Birleşik Deüetieri'nin resmi para birimi
+Ağırlıklı ortalama sermaye maliyeti
+Araştım•ıa İve geliştme
+Borsa İstanbul
+Bitümlü Tecrit Maddeleri Sanayi ve Ticaret Anonim Şirketi
+Sermaye Yeterlilik Oranı (Toplam Yatınm/Satış)
+FAVÖK-Faiz Vergi Amortisman Öncesi Kar
+Esas Faaliyet Kan
+Firma Değeri
+Ekonomik Katma Değer
+Finansal Varlıkları Fiyatlama Modeli
+Anlamlı Değil
+İndirgenmiş nakim akımları
+Yatırım Menkul Değerler A. Ş.
+Semıaye Piyasası Kurulu
+Kapasite Kullanım Oranı
+Mevcut Değil
+Plastik Sanayicileri Araştırma-Geliştirme Eğitim Vakfı
+Polietilen
+Polimetil Metakrilat
+Aktif Karlılık
+Yatırımın Getirisi
+Özkaynak Getirisi
+Satıian Maiın Maliyeti
+Türk Lirası
+Yak Geri Dönüşüm Plastik Dış Ticaret Sanayi Ticaret Limited Şirketi
+Yıllık Bileşik Büyüme Oranı
+3
+YAT : q v
+ş.
+===== PAGE 4 =====
+İnfo Yatırım Kurumsal Finansman
+RAINBOW
+RAPOR ÖZETİ
+Raporun Amacı
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Rainbow Polikarbonat Sanayi Ticaret A.Ş.(Şirket) arasında 28 Haziran
+2021 tarihinde imzalanmış olan halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil edecek
+değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ"i gereği
+Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik ilkeler
+işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ"i ve Uluslararası Değerleme Standartları dikkate alınarak aşağidaki etik ilkeler çerçevesinde
+hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli bir şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer açan diğer bağımsız ve objektif
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Ban-Den Bağımsız Denetim Hizmetleri A.Ş tarafından 2018-2019 ve 2020 yılları ve
+2021/06 ara dönemi için hazırlanan bağımsız denetim raporuna, kamuya açık olan kaynaklardan elde edilen bilgilere, Bloomberg-
+Finnet-Rasyonet veri tabanına ve talebimiz üzerine Şirket tarafından sağlanmış bilgilere dayanmaktadır.
+Info Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir
+araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır.
+Değerleme çalışmasına esas teşkil etmek üzere Info Yatırım'a sunulan bilgi ve belgelerin doğru ve eksiksiz olduğu konusunda makul
+dikkat ve özen gösterilmiş ve bunun sonucunda sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli ve beklenmedik
+herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullan ilan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıklandırmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca Şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır.
+4
+===== PAGE 5 =====
+Info Yatırım Kurumsal Finansman
+RAINBOW
+Değerleme Tarihi
+Değerleme tarihi aynı zamanda rapor tarihi olan 9 Eylül 2021 'dir.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak Türk Lirası kullanılmıştır.
+Değer Esası
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değerj dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda,
+istekli bir satıcı ve istekli bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibariyle el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden:
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin sahip
+olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik bulunmaması
+için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Değerleme Uzmanına İlişkin Bilgiler
+Hüseyin GÜLER, Genel Müdür Yardımcısı
+Hüseyin Güler, 2006 yılında Marmara Üniversitesi Sermaye Piyasası ve Borsa Bölümünden mezun olup, 2010 yılında Marmara
+Üniversitesi'nde Sermaye Piyasası alanında yüksek lisans derecesine sahip olmuştur. 2005 — 2013 yıllan arasında Turkish Yatırım
+Menkul Değerler A.Ş.'de Kurumsal Finansman ve Araştırma departmanlarında görevler üstlenmiştir. 2005 yılından itibaren yapılan
+gerek lider olarak gerekse de konsorsiyum üyesi olarak girilen halka arzlarda aktif rol alm iş, şirket değerlemesi, halka arz, sermaye
+artırımına aracılık, pay alım teklifi projelerinde çeşitli görevler üstlenmiştir. Araştırma bölümünde günlük raporlamalara ek olarak
+dayanıklı tüketim, enerji, çimento, hava-ulaşım, gayrimenkul sektörlerine yönelik şirket değerleme ve sektör raporları da
+hazırlamıştır. Mart 2013 — Nisan 2019 dönemleri arasında AI Capital Yatırım Menkul Değerler A.Ş.'de kurumsal finansman müdürü
+olarak görev yapmış olan Hüseyin GÜLER, 8 şirketin halka arz projesi, 2 şirketin de özel sektör bono ihracı projelerinde görev
+almıştır. Bununla birlikte halka arz konsorsiyum üyelikleri, sermaye artırımı, pay alım teklifi ve ayrılma hakkı işlemlerine aracılık,
+marka ve şirket değerlemesi projeierini aktif olarak yürütmüştür. 2019 yılı Nisan ayından itibaren info Yatırım'da kurumsal
+finansmandan sorumlu genel müdür yardımcısı olarak görev yapan Hüseyin Güler, Info Yatırım bünyesinde 3 şirketin halka arz
+projesi, 3 şirketin özel sektör bono ihracı, çeşitli şirketlerin sermaye artırımı, pay alım teklifi & ayrılma hakkı ve değerleme projelerini
+yürütmüş olup, Sermaye Piyasası Faaliyetleri Düzey 3, Türev Araçlar ve Kurumsal Yönetim Derecelendirme Lisansı'na sahiptir.
+YAY
+5
+===== PAGE 6 =====
+NFO YATIRIM MENKUL DE
+RAİNBOW FİYAT TESPİT RAPORU
+O
+0
+Pandemjde Değeri Artan İş Modeli
+1995 yılında kuruldu. Rainbow Polikarbonat Sanayi Ticaret A.ş., 1995
+yılında Sümer Yatak Sanayi ve Ticaret Limited şirketi unvanıyla
+kurulmuş olup, 2005 yılında Sümer Plastik Ambalaj Sanayi Ticaret ve
+Pazarlama Limited Şirketi olarak unvan ve iştigal konusunu değiştirmiş,
+26 Kasım 2020 tarihinde ise tür ve unvan değişikliği yaparak
+Rainbow Polikarbonat Sanayi Ticaret A.Ş. olarak bugünkü halini
+almıştır. Kayseri merkezli Şirket'in ana faaliyet konusu, her çeşit
+polikarbon, polimer, plastik ve benzeri ürünlerin imalatı, alımı, satımı,
+ihracatı, ithalatı ile pazarlaması ve dağıtımını yapmak; bu ürünlerin
+ambalaj işlerini ve ambalajlar üzerinde her türlü baskı işlemlerini
+yapmaktır. 2005 yılında faaliyet değişikliği sonrası Şirket, polikarbonat
+malzemeden yapılan yapı malzemesi ürünlerinin son kullanıcılar
+açısından pek çok avantajlar sunduğunu, Türkiye'de bu alanda o
+dönemde tek bir üreticinin olduğunu ve ithal ürünlerin hâkimiyetindeki iç
+pazarda fiyatların çok yüksek seviyelerde seyrettiğini tespit etmiştir.
+Polikarbonat alanında yatırım yapmak için fizibilite çalışmalarına
+başlayan Şirket makine temini ve hammadde tedarikine ilişkin
+araştırmasının ardından 2006 yılında bir adet polikarbonat üretim
+hattı ve bir adet polipropilen üretim hattı yatırımı yapmıştır. Sonraki
+yıllarda artan iş hacmi ile üretim hattı sayısı 2017 yılında 5'e çıkmıştır.
+Pandemi döneminde Şirket ürünlerine olan talebin artmasıyla 2021
+yılında kapasite artışı yapılmış ve 6. üretim hattı devreye alınmıştır.
+Yücel ve Akbeyaz Aileleri. Yücel ve Akbeyaz Ailelerinin pay sahibi
+olduğu Şirket'te en büyük ortak %25 pay ile sektörde çeşitli STK'larda
+da görev alan Fatih Mehmet Akbeyaz'dır. Şirket'in 30 Haziran 2021
+tarihi itibariyle sermayesi 20.000,000 TL olup konsolidasyona tabi bağlı I
+ortaklığı bulunmamaktadır.
+27 mn TL kapasite artırıcı yatınm. Yurtdışı satışlar ağırlıklı olarak
+istikrarlı ve gelir düzeyi yüksek Avrupa pazarına gerçekleştirilmektedir.
+İhracat gelirin önemli bir kısmını oluşturmaktadır. Böylelikle yurtiçi talep
+dalgalanmaları ve döviz kurlarındaki yükselişin oiumsuz etkileri sınırlı
+kalmaktadır. 2021/06'da ihracatın toplam gelire oranı %81,2 olarak
+kaydedilmiştir. Pandemi; market, lokanta, banka gibi umuma açık
+mekânlarda ayırıcı (separatör) kullanımın artmasına neden
+olmuştur. İnsanların evlerinde daha çok vakit geçirmeleri de kış bahçesi,
+mini sera, sundurma ve benzeri uygulamalara talebi güçlendirmiştir.
+Geçmiş yılara göre tedarikçilerin Şirket'e verdiği ticari borç vadelerinin
+2021/06'da artması Şirket iş modelinin değerIenmeye başladığına işaret
+etmektedir. Şirket, 2020 ve 2021 döneminde kapasite kullanım
+oranında %90'a yakınsamıştır. Arlan talebi karşılamak adına 2021
+yılında 12 mn TL yatırım yapılmıştır. Halka arz geliri ile 15 mn TL'lik
+daha kapasite artış yatırımı yapılacaktır. Böylece 2022 yılında
+kapasite kullanım oranının %67'ye gerilemesi öngörülmektedir. Ancak
+yatırımın gerçek ethisi kendini 2023 ve 2024 yıllarında gösterecektir.
+2021/06 itibariyle son 4 çeyrekte 36,8 mn TL EBITDA ve 14,9 mn TL
+net kar üreten Şirket'in 2021 sonunda EBITDA ve net kar rakamlannm
+sırasıyla 44,9 mn TL ve 19,7 mn TL olarak gerçekleşeceği Şirket
+Yönetimi tarafından beklenmektedir.
+Değerleme. Şirket değerlemesi için İNA ve piyasa çarpanları
+yaklaşımları kullanılmış ve halka arz iskontosu sonrası 198 mn TL halka
+arz değeri tespit edilmiştir. Belirlenen değer 2021/06-4Ç ve 2021T
+EBITDA beklentilerine göre sırasıyla 7,2x ve 5,9x EV/EBITDA
+çarpanlarına işaret etmektedir.
+Değer
+Değeri
+Net Borç (2021/06)
+Firma Değeri
+Bilanço (mTL)
+Dön. Varlıklar
+Duran Varlıklar
+Aküfler
+Kısa Vad. Borç.
+Uzun Vad.Borç,
+Özkaynak
+Finansal Borç
+Değer Çarpanları
+EV/EBlTDA214Ç
+FIK4Ç
+PD/DD214Ç
+EV/Saöş214Ç
+Net Borç/EBlTDA
+Piyasa Çarpanları
+Yurtiçi Çarpanlar
+Yurtdış Çarpanlar
+Ana Pazar
+BİST Kimya-PIastik
+2018-2021 Halka Arzları
+ERLER AS.
+mTL
+198
+68
+266
+2021/06
+130,9
+52,6
+183,5
+79,4
+33,9
+70,3
+79,3
+7,2x
+13,2x
+2,8x
+1,8x
+EV/EBlTDA214Ç
+7,7x
+9,9x
+9,2x
+9:2x
+17,5x
+6,ox
+7,7x
+Işk Plastik
+Gedza
+Temapol
+%25
+Diğer
+%10
+Selahatün Yücel
+1
+Ort. Yapısı (2021106)
+Gelir Tablosu (mTL)
+Net Satışlar
+EBITDA
+EBITDA Marjı
+Net Kar
+2019
+77,7
+12%
+0.5
+2020
+115,1
+22,8
+2021T
+205.0
+44,9
+2296
+19,
+%25
+Faöh Nkhrn etAkbeyaz
+%18
+Hüseyin
+Ekrem Abepz
+0
+===== PAGE 7 =====
+RAINBOW
+Yatırım Tezi
+Grafik: 1 Kurdaki stabiltasyon ile EBITDA marjının görece 2021
+seviyesinin ahında norrnaiize olması beklenrrwkte...
+EBffDA & EBETDA
+İnfo Yatırım Kurumsal Finansman
+Grafik:2 2019-2021 döneminde güçlü mali veriler...
+H Skor & Z Skor (Finansal Güc Öicüsü)
+120
+100
+80
+60
+40
+20
+2018
+210/0
+2023T
+90
+2024T
+212/0
+-ıö5
+2025T
+11.059
+8491
+2025T
+200/0
+2019
+23
+2020
+45
+2021T
+39 16
+54
+2022T
+3,9
+2,6
+2019
+4,3 •
+2021i06
+—ııııııııııı••• EBITDA (mTL)
+EBITDA Majl
+—— z Skor
+2,7
+2020
+—H Skor
+Kamak: Şirket Tahminled
+Grafik:3 2021 yılında yüksek KKO ile çalışan Şirket'in yeni kapasitenin
+devreye girmesi ile KKO'nı gerileyecek...
+SATIŞ & KKO
+Not: H skcr0 seviyesini; Z skor 1 seviyeshi aşınca güçlü finansa başarı işareÜ verir.
+Kaynak: Taş ve Toprağa Daya!' Sektörde Faahyet Gösteren Finansal Başansyzl'k Riskkthh Tahmh
+edilmesi, IIBF Dergisi, 20a, Fatm a Akyüz
+Grafik:4 Şirket önemli oranda yurtdışı pazara satış yaptığı için iç piyasa
+riskine düşük oranda maruz kalmakta...
+hracat Payı
+12.000
+10.000
+8.000
+6.000
+4.065
+4.000
+2.000
+2018
+4.201
+2019
+4.190
+2020
+7.000
+2021T
+7.560
+2022T
+KKO
+9.072
+2023T
+10.433
+2024T
+1000/0
+900/0
+600/0
+500/2
+400/0
+100/0
+cyc
+%63.7
+53
+2018
+Satış (ton)
+%77.5
+60
+17
+2019
+• Yurtiçi Satış (mTL)
+%726
+83
+32
+2C20
+İhracat (mTL)
+%81.2
+73
+17
+2021/06
+Kaynak: Şirket Tahmınjeh
+Yutdışı ik wrtki t«itü iskonto u-taknesı %10 *en
+kkomo «anı %40 ik ortawmrun
+Kaynak: Şirket, Yırtdşl satışlar yasal kayıtlardan almmış dup diş ticaret "maşına Olan
+Grafik: 6 Ulaşılan halka arz değeri mevcut karlılık seviyesinde referans
+değerlerin altındadır...
+Referans EV/EBTDA
+18,0
+13,0
+3.0
+8.19.2016
+Kajn*.•
+Yurtiçi & EVYEMDA hkası
+— Medyan: 9, IX
+18
+16
+14
+12
+ıc
+8
+6
+4
+2
+8.19.2017
+8.19.2018
+8.19.2019
+0/40 iskmto
+8.19.2020
+17,
+73
+9,2
+6.
+7.
+5,9
+Yutçİ Çarpanlar
+Kaynak: Bloomberg & Finnet
+7
+===== PAGE 8 =====
+RAINBOW
+Temel Yatırım
+Unsurları
+Şirket finansal güçlülük, büyüme
+beklentisi, özkaynaklann verimli
+kullanımı, borçluluk ve getiri
+açısından sektör şirketlerine göre
+oldukça güçlü bir konumda yer
+alıyor
+Gelirlerin önemli bir kısmı döviz
+cinsinden
+Şirketin en büyük pazan satın alma
+gücü yüksek AB ülkeleri
+Cama göre dayanıklı, hafif ve sağlıklı
+bir ürün
+En büyük rakipler olan Avrupalı
+üreticilere göre işçilik ve
+operasyonel maliyetlerde avantaj
+Yeni yatınm ile kapasite artacak
+Biri kiralık biri mülk olmak üzere 2
+üretim tesisi
+Info Yatınm Kurumsal Finansman
+Olumlu değerleme görüşü. Şirket, uluslararası rakiplerine göre yüksek EBITDA marjı
+ile çalışmaktadır. Şirket, güçlü EBITDA büyümesi, ortalamanın altında borçluluk,
+özkaynakların vermi kullanımı (yüksek ROE) ile sektörde ön plana çıkmaktadır.
+2021/06'da Şirket gelirlerinin dövize endeksli oluşurken, döviz açık pozisyonu
+başabaş noktadır. 2020 ve 2021 yıllarındaki güçlü büyüme önemli bir hikaye
+oluştururken, 2022 yılında kapasite artırıcı yatırım ile Şirket yeni bir seviyeye geçmeyi
+planlamaktadır. Pandemi Şirket'in iş modelini daha değerli kılarken, sermaye maliyetini
+aşan ROIC rasyosu ekonomik katma değere işaret etmektedir.
+Yüksek ihracat iç piyasa riskini azaltmakta. Yurtdışı satışlar ağırlıklı olarak istikrarlı
+ve gelir düzeyi yüksek Avrupa pazarına gerçekleştirilmektedir. Doğrudan ihracat, dış
+ticaret firması üzerinden yapılan ihracat ve ihraç kayıtlı satışlar gelirin önemli bir kısmını
+oluşturmaktadır. Böylelikle yurtiçi talep dalgalanmaları ve döviz kurlarındaki yükselişin
+olumsuz etkileri sınırlı kalmaktadır. 2021/06'da ihracatın toplam gelire oranı %81,2
+olarak kaydedilmiştir.
+Güçlü müşteriler. Şirket'in Avrupa'nın büyük yapı market zincirlerinden King Fisher ve
+diğer Avrupa market zincirleri ile çalışması üretim ve sipariş sürekliliği sağlamaktadır.
+Şirket büyük müşterilerle uzun vadeli güvene dayalı bir ilişki kurmuştur. Şirket, King
+Fisher ve diğer büyük müşterilerin alım satım standartlarına ve prosedürlerine uyumlu
+çalışmaktadır.
+Ürünün seralarda kullanımı artmakta. Oluklu polikarbonat levha üretiminde küresel
+ve yurtiçi pazarda üretim kapasitesi ve rekabet henüz düşük seviyededir. Şirket
+ürünlerini yüksek kar marjı ile satabilmektedir. Yurtdışı ve yurtiçi pazarda polikarbonat
+levhaların kullanım alanları çeşitlenmekte ve Şirketin ürünlerine olan talep artmaya
+devam etmektedir. Seralarda naylonun kısa ömürlü olması, dolu rüzgar vb. doğal
+olaylara karşı dayanıksız oluşu, poikarbonun naylona nazaran daha fazla ışık
+geçirmesi ve ışğı daha sağlıklı yayması ve ısı yalıtımı sağlaması seraların naylondan
+polikarbona geçmesine neden olmaktadır. Polikarbonat malzemenin mahremiyet
+sağlaması, doğa koşullarına dayanıklılık ve alternatiflere göre daha ucuz olması
+nedeniyle çit olarak kullanımını da yaygınlaşmaktadır. Ürünün cama nazaran daha
+hafif, daha az maliyetli ve dayanıklı olması sebebiyle özellikle Batı Avrupa ülkelerinde
+kış bahçesi ve hobi bahçesi olarak kullanımı yaygınlaşmaktadır.
+Pandemide iş modeli değerIendi. Pandemi; market, lokanta, banka gibi umuma açık
+mekânlarda ayırıcı (separatör) kullanımın artmasına neden olmuştur. insanların
+evlerinde daha çok vakit geçirmeleri de kış bahçesi, mini sera, sundurma ve benzeri
+uygulamalara olan talebi güçlendirmiştir. Geçmiş yılara göre tedarikçilerin Şirket'e
+verdiği ticari borç vadelerinin 2021/06'da artması Şirket iş modelinin değerlenmeye
+başladığı ve Şirket'in hacimsel büyümesinin etkilerine işaret etmektedir.
+2021 ve 2022 yıllannda toplam 27 mn TL kapasite artırıcı yatınm. Şirket'in 2020 ve
+2021 döneminde kapasite kullanım oranı %90'a yakınsamıştır. Artan talebi karşılamak
+adına 2021 yılında 12 mn TL yatırım yapilmıştır. Özellikle pandemi döneminde Şirket
+ürünlerine olan talebin artması nedeniyle halka arz geliri ile 15 mn TL'lik daha kapasite
+artırımına yönelik yatırım yapılacaktır. Böylece 2022 yılında kapasite kullanım oranının
+%67'ye gerilemesi öngörülmektedir. Ancak yatırımın gerçek etkisi kendini 2023 ve
+2024 yıllarında gösterecektir.
+2 üretim tesisi ve teknolojik alt yapı. Şirket üretim ve pazarlama alanında yetişmiş iş
+gücüne sahiptir. Toplam altı adet üretim hattının olması makine arızası nedeniyle
+üretim ve gelir kaybı yaşanma riskini azaltmaktadır. Şirket üretim faaliyetlerini
+Kayseri'de Şirket'e ait 5 bin rn2 açık ve 5 bin m2 kapalı alan olmak üzere toplam 10 bin
+m2 alanda kurulu olan fabrikasında ve Kayseri Organize Sanayi Bölgesi'nde kiralık
+olarak 3.600 r-n2 açık ve 6.200 m2 kapalı alan olmak üzere toplam 9.800 m2 alanda
+kurulu iki üretim tesisinde yürütmektedir. Kayseri'nin coğrafi konum olarak Türkiye'nin
+tam ortasında olması karayolu ile sevkiyatta lojistik avantaj sağlamaktadır. Şirket'in
+üretim hatları teknolojik olarak yeni kalıp yatırımıyla diğer termoplastik polimerlerin
+üretimine geçebilecek esnekliğe sahiptir.
+8
+===== PAGE 9 =====
+RAINBOW
+Alacaklarda Eximbank sigortası
+bulunmakta
+Pandemi sonrası çevre ülkelerin
+talebi Türkiye'ye kayabilir
+King Fisher ile sağlanan uzun
+dönemli ilişki güçlü bir kanal olarak
+görülmekte
+Güçlü büyüme dikkat çekiyor
+İşletme sermayesi verimliliği
+açısından önemli bir potansiyel
+bulunmakta
+Son 2 yıl ekonomik katma değer
+üretildi
+Info Yatırım Kurumsal Finansman
+Düşük stok ve ticari alacak değer düşüklüğü karşılığı. 2021/06 mali tabloları
+incelendiğinde Şirket'in ilişkili taraflarla olan iş hacminin geçmişe göre önemli oranda
+azaldığı dikkat çekmektedir. Kurumsal yönetişim açısından bu durumu olumlu
+karşılamaktayız. Bununla birlikte yüksek ticari alacak rakamına karşın Şirketin ihmal
+edilebilir seviyede şüpheli alacak karşılığı ayırdığı görülmektedir. Bu durumun temel
+nedeni Şirket'in ana müşterilerinin gelişmiş AB ülkelerinde olması ve Eximbank
+sigortasıdır. Aynı şekilde stoklarda kayda değer bir değer düşüklüğü bulunmamaktadır.
+Ürünün kullanım alanı artıyor. Polikarbonat ku!lanımı yaygınlaşmaktadır. Yurtdışı
+pazarda polikarbonat levhaların kullanım alanları çeşitlenmekte ve Şirket ürünlerine
+olan talep artmaya devam etmektedir. Havuzlar, otoban kenarları, seralar. stadyumlar,
+yaşam alanları, ofisler, hava alanları ve benzin istasyonları ürünün kullanıldığı temel
+alanlardır.
+Laün Amerika ve Afrika önemli bir potansiyel. özellikle Afrika ve Latin Amerika gibi
+bölgelerde konvansiyonel tarımın yetersiz kalması nedeniyle sera tarımı için
+polikarbonat levhaların önemi artmaktadır. Polikarbonat levhaların seralarda
+kullanımının yaygınlaşma aşamasında olması ile bilinirliğinin artmasının doğal sonucu
+olarak ürünün yapı malzemesi olarak diğer alanlarda kullanılmaya başlanması
+kaçınılmazdır.
+Yeni fırsatlar. Şirket'in King Fisher gibi büyük yapı marketi zincirlerinin tedarikçisi
+olması yeni pazarlara girişte ve yeni müşterilerle temasta referans sağlayabilmektedir.
+Şirket'in büyük market zincirleriyle mevcut ilişkisi yeni bir ürünü devreye alması
+durumunda o ürünün mevcut kanallardan pazarlanabilmesini kolaylaştırmaktadır. Etkin
+pazarlama çabalarıyla yurtdışında geliştiren müşteri ilişkileri ve tedarik zincirinin parçası
+haline dönüşülmesi Şirket'în pazar erişimini güçlendirmektedir.
+Son 2 yıl güçlü büyüme. 2020 yılında Şirket'in net satışları %48,1'Iik büyüme
+sergilerken 2021/06'da geçen senenin aynı dönemine göre %113,8'Iik büyüme dikkat
+çekmektedir. EBITDA ise cari dönemde bir büyüme kaydetmiştir.
+Satışlardaki büyüme pazardaki talep, kapasite artışı ve döviz kurlarındaki yükselişle
+sağlanırken, büyümeyi destekleyebilmek adına Şirket yüksek işletme sermayesi
+yatırımı yapmak zorunda kalmıştır. Temapol, Berkosan, Gediz Ambalaj, Işık Plastik ve
+özerden Plastik'in 2021/06 sonuçlarına göre ortalamada işletme sermayesi/net satış
+oranı %27 seviyesindeyken, bu rasyo Rainbow için cari dönemde %55,3 gibi yüksek
+bir seviyededir. Şirket'in gelecek yıllarda satış büyümesinin normalize olması ile işletme
+sermayesinde verimliliğe önem vereceğini beklemekteyiz. Belirli bir hacim aşıldıktan
+sonra tedarikçiler Şirket ile daha uzun vadede çalışmaya başlayacaktır. Sektör
+ortalaması düşünüldüğünde Şirket'in işletme sermayesi verimliliği açısından önemli bir
+potansiyeli bulunmaktadır.
+Güçlü finansallar. Albnan Z, Springate S ve Fulmer H skorları gibi iflas
+modellemelerinde Şirket bilançosu başarılı sonuçlar üretmiştir. Likidite rasyoları
+Şirketin borç ödeyebilme gücünün bulunduğuna işaret ederken, 2019 sonundan bu
+yana Şirket borçluluk rasyolarındaki iyileşme dikkat çekici boyuttadır. Kar marjlarındaki
+artış trendi ve ROIC rasyosunun sermaye maliyetini aşması Şirket'in ekonomik kamıa
+değer ürettiğine işaret etmektedir.
+ı .2c0
+1.100
+ı .ooo
+z 500
+z
+400
+200
+100
+27,096 962,9
+İşletme Se rmayesi
+Rainbow; 163,1
+40 %
+İşletme Sermayes i/Net Satış
+Kuş topa
+DEĞER
+- *IŞI
+• Rakipler
+*Balonun büyüklüğü yılliklandırılmış satışları göstermektedir.
+9
+• Rainbow
+===== PAGE 10 =====
+RAINBOW
+Riskler
+Döviz cinsi hammaddenin peşin alımı
+işletme sermayesi ihtiyacı
+doğurmaktadır
+Sektörde 2 büyük tedarikçinin hakim
+oluşu tedarik zincirleri ile sıcak ilişkiyi
+beraberinde getirmektedir
+Politik riskler
+Info Yatınm Kurumsal Finansman
+Döviz cinsinden hammadde peşin alınmakta. Hammadde alımlarının döviz
+cinsinden olması Şirket'i döviz kurlarındaki dalgalanmaya maruz bırakmaktadır.
+Hammadde alımı peşin yapılmakta buna karşın satışlar vadeli gerçekleştirilmektedir.
+Nakit girişlerinin nakit çıkışlarına göre gecikmeli olması Şirketin işletme sermayesi
+ihtiyacını finansal borçlanma yoluyla karşılamasına neden olmaktadır.
+Lojistik maliyetler yüksek. Şirket'in liman şehirlerine uzak olması lojistik sorunlara
+neden olabilmektedir. Şirket asıl pazarı olan Avrupa ülkelerinden coğrafi olarak uzak
+kalmaktadır. Şirket'in satış ve karlılık performansı tek ürüne, oluklu polikarbonat
+levhaya bağımlıdır. Oluklu polikarbonat levhalar hava boşluğu nedeniyle hacimli
+olmakla birlikte hafiftir. Bu nedenle Şirket ürünlerinin ihracatında yüksek konteyner
+kapasitesi gerekmekte ve taşıma maliyetlerini yükseltmektedir.
+Hammadde tedarikinde arz sıkıntısı riski bulunmakü. Hammadde üreticisinin
+sınırlı sayıda olması tedarik sürekliliği açısından riske neden olmaktadır. Şirket'in
+ithal ettiği hammaddelere gelebilecek anti damping, kota, ambargo veya benzeri kısıt
+ve yasaklar risk yaratmaktadır. Hammadde arzı ve fiyatının ham petrol arzı ve
+fiyatlarına endeksli olması karlılık oranlarını olumsuz etkileyebilmektedir.
+Siyasi gerginlik ihracata yansıyabilir. Şirket'in en büyük müşterileri AB ülkelerinde
+yer almaktadır. Türkiye ile AB ülkeleri arasında yaşanabilecek ciddi bir gerginlikte
+ihracatın olumsuz etkilenme ihtimali bulunmaktadır. Böyle bir durum bugüne kadar
+AB ülkeleri ile yaşanmazken, son dönemde Suudi Arabistan'ın Türk mallarına boykot
+uyguladığı görülmüştür.
+Grafik:8 Ürün fiyatları hamrnadde fiyatlarına göre şekillenmktedir. Gelecekte döviz bazlı
+fiyatların USD enflasyon beklentimiz olan %1 kadar yıllık artç sergileyeceği nwdellenmiştir
+Fiyat Gelişimi (TLtTon)
+2018
+3.257
+2019
+3.914
+2020
+3.512
+2021T
+3.547
+2022T
+3583
+2023T
+3.618
+2024T
+3.655
+2025T
+3.691
+2026T
+Kapak: Şirke! Tahminleri
+10
+===== PAGE 11 =====
+Info Yatınm Kurumsal Finansman
+RAINBOW
+Yatırım Tezi
+Stratejik Sektör
+İhracat — satışın %81,2'si cari ihracat kaynakiı döviz riskini önemli oranda azaltmaktadır.
+— 2020'de satışlar %48,1'Iik artış sergilerken 2021/06'da ulaştı. EBITDA ise cari dönemde bir büyünıe kaydeü.
+Döve Pozisyonu Kurların arttiğı bir döviz pozisyonunda başabaş noktada yer almakh
+Rainbow
+Yatırım — 2021 ve 2022 yatırımları ile kapasite oldukça ö!çekii bir seüyeye gelecek.
+Üretim TesĞIeri — Teknolojik abıapısı yenilenrniş Kayseri'de 2 üretim tesisi.
+Referanslar — King Fisher l.e diğer Awupa market zincirleri ile çalışıması üretm ve sipariş sürekliliği sağlamakta.
+Güçlü Finansallar —Altrmn Z Springate S w Fulnw H skorları gibi iflas modellemelerinde finansallar başarılı sonuçlar üretü.
+Yeni Pazarlar —Afrika Latin Arvwika gibi bölgelerde konvansiyonel tarımın yetersiz kalması nedeniyle sera tarımı içinpolikarbonat
+lethaiarın önemi artmakh
+Pandemi — Pandemi market, lokanta, banka gibi umuma açık nekânlarda ayırıcı kullanımın artmasına neden oBüştüt
+Halka Arz Hikayesi
+şirket gelirlerinin %81 ,2'sl ihracat kaynaklı; Pandemide öneml artan bir sektörde faaliyet gösteriyor; Kayseri'de 2 üretim tesisi; İhracat alacakları Exim
+sigortası kapsamında; 2021 ve 2022 yatırımları ile 2023-2024'te hızlı büyünü sürecek; 2020-2021'de net satışlar ve EBITDA'da güçlü büyüm dikkat
+çekiyor; şirket ihracat odaklı büyünw stratejisi güderken Afrika ve Latin Anwrlka hedef pazarlar arasında yer alnukta
+İhracat
+Strateji
+Şirket ihracat
+odaklı
+büyünwye
+devam edecek
+Nakit
+Üretimi
+Kapasite Artışı
+Artan kapasite ve
+normlize olan
+*tap sernuyesi
+nakit üretme
+kapasitesini
+artıracak
+Karlılık
+Mali Tablolar
+Halka arz ile
+krediler
+ödendiğinde
+net kar
+EBffiDA'ya
+yakınsayacak
+Halka arz gelirinin bir kısmı finansal borç ödemesi ve işletme sermayesi finansmanında kullanılaca olmakla
+birlikte kalan kısmı ile kapasite artış yatırımı yapılacaktır. Man kapasite ve azalan finansa borçl k
+cek
+dönemde önemli oranda net dönem karı büyümesini beraberinde getire
+11
+tir
+===== PAGE 12 =====
+RAINBOW
+Değerleme
+Halka arz iskontosu öncesi 247
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+sonrası 198 mn TL değere
+ulaşılmıştır
+Halka arz fiyatı ile belirlenen
+Şirket değeri, 2021-4Ç'de
+gerçekleşen ve 2021 'de beklenen
+EBITDA verilerine göre sırasıyla
+7,2x ve 5,9x EV/EBITDA
+çarpanlanna işaret etmektedir
+Duyarlılık analizinde şirket değer
+aralığı 128 mn TL ve 276 mn TL
+bandında hareket etmektedir
+Grafik: 9 Duyarlılık Analizi
+Firma Değeri Kırıiımı
+İnfo Yatırım Kurumsal Finansman
+Değerleme Özeti
+%20 halka arz iskontosu. Gerek 2021 yılında gerekse de 2022 yılında yapılacak
+yatırım etkisini şirket değerine yansıtabilmek adına İNA yöntemine %60, piyasa
+çarpanlarına ise %40 ağırlık verilerek şirket değeri tespit edilmiştir. Geleneksel
+değerleme metodolojilerine göre halka arz fiyatı belirlenirken elde edilen değere %20
+halka arz iskontosu uygulanmıştır. Baz değere ek olarak iyimser ve kötümser nakit
+akış modellemesi ve piyasa çarpanlarına göre duyarlılık yapılmış, baz değer için
+değer aralığı belirlenmiştir.
+Özeti
+Metodolojiler
+İNA
+BİST Plastik ve Kimya
+Yurtdışı Benzerler
+Yurtiçi Benzerler
+Ana Pazar
+Hedef Değer (mTL)
+Halka Arz Iskontosu
+Adil Değer (mTL)
+Değer Çarpanları
+EV/EBffDA
+EV/Net satış
+PD/DD
+İNA Duyarlılık Analizi
+Değer (mTL)
+260
+221
+235
+203
+237
+247
+198
+Ağırlık Pay Başı Değer (TL)
+60:000/0
+6,670/0
+20,000/0
+6,670/0
+6,670/0
+100%
+20214
+13,2
+1,6
+12,98
+11:05
+1176
+10,16
+11.86
+12,34
+9,90
+2021T
+59
+10.0
+a.d.
+Piyasa çarpanlary,ve İNA yaklaşımı ile iyimser ve kötümser senaryolar simüle edilmeye
+çalışılmış; değerin oynaklığı ortaya konulmuştur. Baz senaryoda İNA değerinin
+yaklaşık %48,6'sı projeksiyon dönemindeki beklentilerden kaynaklanırken, İNA modeli
+iyimser ve kötümser senaryolarda 175-223 mn TL bandında hareket etmektedir. Tüm
+değer senaryoları ise 128 mn TL ve 276 mn TL bandında hareket etmektedir.
+Pröjeksipn
+Dönemi
+YATIR
+Kus to
+Devam Eden
+Değer 51
+(1) BET PLastik-Kimya
+(2) Ana Pazar
+(3) Yırtdşı Benzer
+(4) Yurtiçi Benzer
+(5) İNA
+12
+131 mTL
+147 mTL
+128 mTL
+135 mTL
+175 mTL
+198 mTL
+258 mTL
+276 mTL
+209 m TL
+215 mTL
+223 mTL
+===== PAGE 13 =====
+RAINBOW
+Şirket Profili
+1995 yılında kuruldu
+Polikarbonat üretiminde
+uzmanlaşma
+Bugüne kadar 5 kıta ve 50 ülkede
+ürün satışı yapıldı
+3. polikarbonat üretim
+hattının devreye
+alınması
+İnfo Yatırım Kurumsal Finansman
+2005 yılında faaliyet alanı değişikliği yapıldı. Rainbow Polikarbonat Sanayi Ticaret
+A.Ş., 1995 yılında Sümer Yatak Sanayi ve Ticaret Limited şirketi unvanıyla kurulmuş,
+2005 yılında Sümer Plastik Ambalaj Sanayi Ticaret ve Pazarlama Limited Şirketi
+olarak unvan ve iştigal konusunu değiştirmiş, 26 Kasım 2020 tarihinde ise tür ve unvan
+değişikliği yaparak Rainbow Polikarbonat Sanayi Ticaret A.Ş. olarak bugünkü hafini
+almıştır. Kayseri merkezli Şirketin ana faaliyet konusu, her çeşit polikarbon, pofimer,
+plastik ve benzeri ürünlerin imalatı, alımı, satımı, ihracatı, ithalatı ile pazarlaması ve
+dağıtımını yapmak; bu ürünlerin ambalaj işlerini ve ambalajlar üzerinde her türlü baskı
+işlemlerini yapmaktır. 2005 yılında faaliyet değişikliği sonrası Şirket polikarbonat
+malzemeden yapılan yapı malzemesi ürünlerinin son kullanıcılar açısından pek çok
+avantajlar sunduğunu, Türkiye'de bu alanda o dönemde tek bir üreticinin olduğunu ve
+ithal ürünlerin hâkimiyetindeki iç pazarda fiyatların çok yüksek seviyelerde seyrettiğini
+tespit etmiştir. Polikarbonat alanında yatırım yapmak için fizibilite çalışmalarına
+başlayan Şirket makine temini ve hammadde tedarikine ilişkin araştırmasının
+ardından 2006 yılında bir adet polikarbonat üretim hattı ve bir adet polipropilen üretim
+hattı yatırımı yapmıştır. Sonraki yıllarda artan iş hacmi ile üretim hattı sayısı 2017
+yılında 5'e çıkmıştır. Pandemi döneminde Şirket ürünlerine olan talebin artmasıyla
+2021 yılında kapasite artışı yapılmış ve 6. üretim hattı devreye alınmıştır.
+Yücel ve Akbeyaz Aileleri. Yücel ve Akbeyaz Ailelerinin pay sahibi olduğu Şirket'te
+en büyük ortak %25 pay ile Fatih Mehmet Akbeyaz'dır. Şirket'in 30 Haziran 2021
+tarihi itibariyle sermayesi 20.000.000 TL olup, konsolidasyona tabi bağlı ortaklığı
+bulunmamaktadır.
+4. polikarbonat panel hattı
+yatırımı tamam lanmış ve
+gelişmiş Avrupa ülkelerine
+polikarbanot oluklu levha ve
+profil sevkiyatı başlamıştır
+2012
+Çatı paneli üretimine
+Şirket markalı ürünlerin King Fisher yapı
+marketi zincirinin Avrupa'nın farklı
+ülkele rindeki şubelerine sevkiy atı
+başlam ıştır
+2017
+Faaliyet alanının
+değişikliği ve ilk
+polikarbonat üretim
+hattının devreye
+alınması
+1995'te Kayseri'de
+kuruldu
+Ortaklık Yapısı (TL)
+Ortklar
+Faüh Mehmet Akbeyaz
+Yücel
+Ekrem Akbeyaz
+Fatih Yücel
+Selahattin Yücel
+Cenneö Mualla Yücel
+Alaaüin Yücel
+Emre Yücel
+Ceren Yücel
+Akgül Akbeyaz
+Toplam
+2011
+2015
+5. polikarbonat panel
+hattı üretime başlamıştır
+YAT:n:
+2021
+6. polikarbonat üretim hattının
+devreye alınmasına rağmen
+artan talep nedeniyle halka arz
+ile birlikte kapasite artış kararı
+2. polikarbonat
+üretim hattının
+devreye alınması
+Nominal
+5,000.ooc
+3.600.000
+2.400.000
+2.000.000
+2.000.000
+1.000.000
+ı .ooo.ooo
+ı .ooo.ooo
+ı .ooo.ooo
+ı .ooc.ooo
+20.000. wo
+başlanması
+2021106
+Oran
+25,00/0
+18,096
+12,096
+10,096
+5,096
+1000/0
+13
+Ort. Yapısı (2021/06)
+Diğer
+%10
+Selahatön Yücel
+Faüh Yücel
+alınmıştır
+s.
+%25
+Faöh AkhmetXbeyaz
+%18
+Hüseyin Yücel
+%12
+Ekrem Akbeyaz
+===== PAGE 14 =====
+RAINBOW
+Şirket Profili
+11.200 m2'si kapalı ve 8.600 m2'si
+açık olmak üzere toplam 19.800
+m2 alanda üretim yapılmakta
+Personel sayısında yıllara sari
+İnfo Yatmm Kurumsal Finansman
+2 Üretim Tesisi. Kayseri'de Şirket'e ait 5 bin m2 açık alan 5 bin m2 kapalı alan
+olmak üzere toplam 10 bin m2 alanda kurulu olan fabrikasında ve Kayseri Organize
+Sanayi Bölgesi'nde kiralık 3.600 ma açık alan 6.200 m2 kapalı alan olmak üzere
+toplam 9.800 m2 alanda kurulu iki üretim tesisinde 6 farklı üretim hattında
+polikarbonat levha, panel ve profil üretimi yapılmaktadır. Üretiminin önemli bir kısmı
+ihraç edilmekte ya da ihracat kayıtlı olarak yurtiçine satılmaktadır. Şirket'in ürünleri
+tarım sektöründe seralarda, kamu ve belediyelerin her tür altyapı yatırımlarında,
+inşaat sektöründe konut, fabrika, alışveriş merkezi, sosyal tesis, spor ve kültür
+tesisleri inşaatlarında yaygın olarak yap; malzemesi ve ara mamul olarak
+-kullanılmaktadır. Şirket'in potansiyel müşteri tabanını sadece inşaat ve yapı
+şirketleri, tarımsal işletmeler, kamu kurumları değil yatırım yapan her tür şirket,
+işletme ve bireysel teşebbüsten oluşmaktadır. Pandemi döneminde Şirket
+ürünlerine olan talebin artrnası 2021 yılında kapasite artışı ihtiyacı doğurmuştur.
+Şirket 12 mn TL yatırım ile 6. polikarbonat üretim hattını 2021 yılının ilk yarısında
+devreye almıştır. Halka arzdan elde edilecek fonun bir kısmı ile de 7. üretim hattı
+devreye alınacak ve 2022 yılında yaklaşık 15 mn TL kapasite artış yatırımı
+gerçekleştirilecektir.
+Personel. 2020 sonunda 73 olan çalışan sayısı 2021 Haziran sonu itibariyle 98e
+Tesis Bilgileri
+7311
+Kuruluş
+Adres
+Sahiplik Durumu
+Toplam Alan
+Kapalı Alan
+Üreülen Ürünler
+anış dikkat çekiyor
+yükselmiştir.
+Rainbow 1
+2010
+OSB!Kayseri
+Mülk
+10.000 m2
+5.000 rn2
+Polikarbon Letha, Kanopi, Mini Hobi Serası
+Polikarbonat Letha.
+• 9.789.200 kg/Y!l
+20,000 adet/yıı
+Kanopi: 24.000 kg/"' —
+20100 adetiyd
+Mini Hobi Serası: 40.000 kgjyı) —
+Tesis Bilgileri
+Adı
+Kuruluş
+Adres
+Sahiplik Durumu
+Toplam Alan
+Kapalı Alan
+Üretişen Ürün!er
+Kapasite
+Ortalama Çalışan Sayısı
+Rainbow 2
+2012
+OSB/Kaysei
+Kiralık
+9.800 rn2
+6 2P0 m2
+Polikathon levha, çatı ietha, profii
+Poiikarbonat Leha: 1.482,600 kg/yıl
+Polikathonat çatı Levha: 1.178.100 kg/yıl
+H Profili: 142.800 kg/yıı: Trapez Letha: 159.600 kg/y;ı
+Personel Eğitim Durumu (2021/06)
+2018-2021T
+%11,9 YBBO
+70
+m18
+Kaynak: Şirket Tahminleri
+98
+Lisans
+82
+149
+73
+98 D
+%2
+ilkokul
+%53
+0/04
+önlisans
+Lise
+14
+===== PAGE 15 =====
+RAINBOW
+Akbcyaz
+YK Başkanı
+Hüseyin Yücel
+YK Başkan Vekili
+Fatih Yücel
+Genel Müdür
+Ekrem Akbeyaz
+YK Üyesi
+Abdullah Gökşin
+Teker
+YK
+Üyesi
+Atilla Topac,
+Bağırışız YK
+Üyesi
+Havuzlar
+I ;eralar
+Info Yatırım Kurumsal Finansman
+Yönetici Kadrosu
+1972'de Kayseri'de doğmuş dup 1995 ydında Kayseri'de Rainbaüun kurtduşunda kurucu ortak olarak görev almç dup, kuruluşundan
+itibaren Şirkette Müdür, Yönetim Kurulu Üyesi, Müdür, YörXim Kundu Başkanlığı gibi görevler amştr. Mewut durumda
+Ranbcw'da Kurulu Başkanı olarak görev yapmakta olan Faüh AEhmet 30 yda yakın iş tecrü&sine sahiğr.
+1968 Kayseri doğumludur. ğk orta öğrenimini Kayseri'de tamamlamıştr. Evli İM çxuk babasıdır. Kayseri Ticaret Odası meslek
+komitesi başkanı Kayseri Plastik Demeği yönetim kurulu b*nı olarak görev yaprnaktadr. yılında
+Pollkarbonat San. Tic. A. Ş.'nin kurucu olmuş ve ythetim kurulu başkan yardımcısı darak görevini sürdürmekedir.
+1987 Yiında Kayseri'de doğmuştur. İş hayatına 2008-2011 ydları arasmda ilişkli taraf Penta Ambalajda aşma sorumlusu
+darak başlayan Yücd, 2011 ydında finansman Xlümünde göreye başlanış olup, Şirkette Finansman Sorumlusu,
+Wi İşlerden Sorum!u Wdür Yardımcdğl ve Yöneüm Kurulu Üyeliği görevlerinde bulunmuştur. Hâen Yön*' arulu
+ve Wdürüdür. 2016-2019 ydlan arasmda Kayseri Beşiktaşliar Demeği B*nlğl yapan Yücel B«iKaş kongre üyesidir.
+1965 yılında Kayser?de doğmuştur. İlkohll öğrenimini Kaysedde, Ortaokul İstanbul'da tamamlamıştır. Eldi ve ik çocuk
+1994-2001 döneminde Fatih Ticaret ortağı olmuştur. 2012 yılında Rainbm•.' Polikarbonat San. Tic. A. Ş. yönetjm kurulu üyesi
+dmuştur.
+yılında Samsun'da d«muş dup 1987 yılında Ankara thiwrsitesi Siyasal Bilgiler Fakültesi'nderı olmuştur. Hairan 1994-
+Ağustos 1996 dönemleri arasında Oki Menkul AŞ.'de Wdür Yardımcısı olarak görev almıştır. Ocak 1997- Ekim 1998
+dönemleri arasında TAIB AŞ. 'de &nel Wdür Yardımcısı olarak portföy alım satıma arxıllk ve araştrma
+yönetmişür. Sonramda A.Ş, Meksa Yatınm Menkul A.Ş. ve Yatırım
+A.Ş.'de üst düzey yöneticffik pozisyonlanm yürütmüştür. Ağustos 2021'den itibaren bağımsz yönetim kundu üyesi
+darak görev
+1971'de Kayseri'de doğmuştur. 1994 yılında ODTÜ Walürji Mühendisliği Bölümünden maun olmuştur. İşlffiıe Birim
+olarak Elbak Elenroliük AŞ. firmasında 1994 ydında başlamıştır. 1999 yılında Dışbank A.Ş.'de Pazarlama
+Wneüci Yardımcısı olarak "Ilık bankacılık hamında, NG Bank, Türkiye Ekonomi Bankxı, Burganbank ve
+Altwnatffbank'ta pazarlama, kurumsal şube müdürlüğü ve krediler grup müdürlükleri yapmıştır. 2019 yılında bankxdık
+seMöründen ayrılmş olup, hden ve Temapol Polimer Plastik ve İnşaat Sanayi Ticaret A.Ş.'de bağımsz yönetim kurulu üyesi
+ve Çavuş*lu Demir Çelik Dön4üm San. Tic. AŞ.'de de yönetim kurulu üyesi olarak görev
+Ürün Kullanım Alanları
+Otoban kenarları
+Hava Alanları
+Ofisler
+Betüin İstasyonları
+Stadyumlar
+Yaşam Alanları
+ş.
+YAT
+-ü
+15
+===== PAGE 16 =====
+RAINBOW
+Kuruluş
+Yücel Akbeyaz aileleri ana ortaklar
+1995 yılında kuruldu
+Fabrika Yeri: Kayxn
+Biri kiralık 2 fabrika
+19.800 m2 toplam fabrika alanı (2 fabrika)
+FAALİYET ÖZETİ
+İhracat
+2021Mda gelirin ihracat
+Toplamda 50 ülkeye ihracat
+AB ağırlıklı yurtdışı müşteri profili
+Hedef pazarlardan biri Amerika & Afrika
+Yatırımlar
+2021 yılında pandemi ile birlikte Şirket ürünlerine
+olan talep artışı nedeniyle 12 mn TL ile kapasite
+anışı yapılmıştır. Halka arzdan gelecek finansman
+ile bir polikarbonat üretim hattı daha alınacak ve 15
+mn TL yatnm yapılacaktır.
+Mali veriler & Büyüklük
+Net Satışlar
+EBITDA
+Özkaynak
+Aktifler
+Net Kar
+1170/0 YBBO
+2019- 2021T
+1380/0
+2019
+EBITDA TL M
+620/0 YBBO
+2019- 2021T
+480/0
+77,7
+2019
+PET SATIŞ TL M
+20214Ç
+163 mn
+37 mn
+70 mn
+183 mTL
+15 mn
+22,8
+2021T
+45 mn
+m.d.
+20 mTL
+Ürünler
+Letha
+Çatı Panelleri
+Profil
+Kanopi
+Mini çatı
+Hobi Serası
+Bazı Müşerller
+Braw Europa SRL
+Radmat Building
+Yak Ged Dönüşüm
+4D Yapı Elemanları
+Penta Ambalaj
+BTM-King Fisher
+Ali Baba Ambalaj
+220/0
+36,8
+2020
+42 %
+115,1
+2020
+16
+2021-4Ç
+26
+163,1
+2021-4Ç
+Info Yatırım Kurumsal Finansman
+Satış
+2020 yılında 4. m ton ürün saışl gerçekieşmiştir.
+2021 yılında yapılan yatırımın etkisiyle %87,1
+ile ydın tonda kapanacağı
+beklenmektedir.
+2022 yılında yapılacak kapasite artışı ile
+2026 yılında 11.722 ton satışa ulaşılabilecektir.
+Se ktör
+Türkiye Plastik Sektörü 201&2020 yıllan arasında
+yıllık ortalama %2,1 büyümüştür. 2020 yılında 34, 1
+milyar $ satışlar, 9,54 milyon ton üretim, 584 bin
+ton ithalat, 2,38 milyon ton 7,74 milyon
+ton iç pazar tüketimi gerçekleştirilmiştir.
+milyon ton dış ticaret falası vehlirken miktar
+bazında ihracatın üretim içindeki payı %25
+olmuştur.
+44,9
+2021T
+205,0
+2021T
+===== PAGE 17 =====
+RAINBOW
+Ürünler
+Polywall ve Polybam 2 ana
+marka
+2017 yılında Şirket ürünlerinin
+Avrupa'nın farklı ülkelerindeki
+King Fisher yapı marketi
+zincirinin şubelerine sevkiyatı
+başlamıştır
+Polikarbonat ürün portföyüne
+2012 yılında çatı paneli, 2018 ve
+2020 yıllannda ise mini çatı ve
+hobi serası eklenmiştir
+İnşaat yapı zincirleri ve tanm
+sektörü ana müşteri olmakla
+birlikte Şirket ürünleri farklı
+birçok sektör ve alanda
+kullanılabilmektedir
+İnfo Yatırım Kurumsal Finansman
+Katma değer yaratan ürünler. Şirket'in ana ürünleri polikarbonat levha, çatı paneli
+ve profilden oluşmaktadır Şirket ürünlerini Türk Patent ve Marka Kurumu'na tescil
+ettirdiği Polywall ve Polybam markaları adı altında pazarlamaktadır. Söz konusu
+markalar Şirket'e aittir. Rainbow Polikarbonat, Türkiye plastik mamul üretimi
+sektörünün inşaat/yapı malzemesi ve tarım (sera malzemesi) alt sektörlerinde faaliyet
+göstermektedir. Şirketin ürünleri termoplastik polimer ürünler grutxyıun polikarbonat
+ürünler segmentindedir. Şirket ithal menşeili polikarbonat granülleri ve Masterbatch
+plastik boya ve katkı malzemelerini işleyerek değişik renklerde, 4-6-8-10 milim ve iki
+duvarlı, 8-10-16 milim üç duvarlı, 8-10 milim 4 duvarlı oluklu polikarbonat levhalar ile
+çatı panelleri, profiller ve diğer ürünler (kanopi/mini çatı, hobi serası) üretmektedir.
+Farklı ürün tipleri. Termoplastik polimerlerden olan polikarbonat mühendislik plastiği
+olarak da bilinen plastikler arasında bulunmaktadır. Polikarbonatın pek çok nihai
+üründe tercih edilen malzeme olmasının nedenleri cam, mika, PMMA, PE ve diğer
+alternatif malzemelere göre sahip olduğu avantajlı kimyasal ve fiziksel özelliklerdir.
+Ürünün Temel Avantajları. Ürünler darbe ve kırılmaya karşı dayanıklıdır. Neredeyse
+cam kadar (%90) olan ışık geçirgenliği ile yapısal eleman olarak kullanıldığı
+ortamlarda aydınlatma olanağı da sağlamaktadır. Yoğunluğu düşük olduğundan aynı
+hacimdeki altematif malzemelerden çok daha hafiftir. Bu durumun bir sonucu olarak
+yapı malzemesi olarak kullanılabildiği alanlar artmakta, taşıma, işçilik ve kurulumda
+kolaylık sağlamaktadır. Polikarbonatlar zararlı ultraviyole Işınlara karşı %100 koruma
+sağlayacak şekilde tasarlanabilmektedir. Kimyasal dayanımı nispeten yüksektir. 135
+OC'ye kadar termal bozunuma uğramamaktadır; ısı dayanımı yüksek olup ek kimyasal
+katkıyla ısı daha da artırılabilmektedir. Yapısal olarak yangın yayılımını geciktirici bir
+malzemedir. Elektrik yalıtımı yüksektir. Yüzey aşınmasına karşı cam kadar olmasa da
+dayanıklıdır. Kimyasal katkılarla rengi ve şeffaflığı ayarlanabilmektedir. işleme süreci
+çevre dostudur ve geri dönüştürülebilir bir malzemedir.
+Kullanım Alanları. Tüm bu özellikleri nedeniyle polikarbonat ev eşyaları,
+otomotiv/ulaşım, inşaat, yapı, tüketici ürünleri, elektrik & elektronik, medikal, gıda
+ambalajlama sektörlerinde ara mamul olarak kullanılmaktadır. Şirket'in ürünleri yapı
+malzemesi ve ara mamul olarak: fabrika, depo, fuar alanı, spor salonu, stadyum, sanat
+merkezi ve benzeri alanların çatı kaplamasında; fabrikalar, depo ve benzeri tesislerin
+tavan aydınlatmalarında; tüm yapılar için ses ve ısı yalıtımında; seraların yapımında;
+stadyumlarda, güneşliklerde; otobüs duraklarında; banka ATM'lerinde yapısal unsur
+olarak; departmanlı mağazaların, gösteri merkezlerinin ve telefon kulübelerinin duvar
+ve çatılarında; modern otobanlar, hafif raylı sistemler ve kentsel yolların ses yalıtım
+bariyerlerinde; ofis binaları, oteller, villalar, stadyumlar, okullar, otobüs durakları,
+terminaller, hastanelerin yapısal ihtiyaçlarında; yeraltı tren istasyonu girişleri,
+koridorlar, geçitler ve kaldırımların ışıklandırmalarında; park alanları ve bisiklet
+barınaklarında; müstakil ev tente aydınlatmalarında; ev balkonları ve ofis alanlarının
+bölümlere ayrılmasında; banka güvenlik bankoları, mücevher mağazaları hırsızlık
+önleyici pencerelerde; otobüs durakları ve diğer mekânlardaki reklam panolarında;
+yapı alanları arası yönetim ve donanım güvenliği kalkanlarında kullanılmaktadır.
+Grafik:3 2021 yılında yüksek KKO ile çalışan Şirket'in yeni kapasitenin
+devreye girmesi ile KKO'nı gerileyecek...
+12.000
+10.000
+8496
+8.000
+6.000
+4.065
+4.000
+2.000
+2018
+SATIŞ & KKO
+89%
+7.560
+870/0
+4.201
+2019
+4.190
+2020
+7.000
+2021T
+67T
+2022T
+— KKO
+9.072
+760/
+2023T
+10.433
+830/0
+2024T
+11.059
+849'
+2025T
+100%
+800/0
+6096
+400/0
+200/0
+Satış (ton)
+Kaynak: Şirket Tahminled
+17
+===== PAGE 18 =====
+RAINBOW
+Müşteri & Tedarikçiler
+ihraç kayıtlı satışlar ve KDV
+iadesi süresini kısaltan dış
+ticaret firması üzerinden yapılan
+satışlar müşteri yoğunluğunun
+temel sebepleri
+Şirket'in müşterileri toptan veya
+perakende ticaret yapan
+kurumsal müşterilerdir
+Şirketin perakende veya toptan
+bir bayilik yapılanması yoktur.
+Satışlar yurt dışı ve yurt içindeki
+kurumsal şirketlere alt yüklenici
+ve yüklenici olarak yapılan
+çerçeve sözleşmeler kapsamında
+gerçekleştirilmektedir
+Info Yatınm Kurumsal Finansman
+Temel müşteriler yapı market zincirleri. Şirket'in müşterileri yapı marketi
+zincirleri (Brico Depot, Castorama, B and Q), toptan ticaret şirketleri (Freestar
+Romanya vb.) ve distribütörlerden oluşmaktadır. Yurtdışında toptan alım ihalesi
+açıldığında diğer yurtiçi üreticilerin de koordine olduğu bir yapı içerisinde ihalelere
+katılım sağlanmaktadır. İzmir lojistik ve liman açısından uygun olduğundan
+İzmir'de mukim olan BTM Bitümlü Tecrit Maddeleri Sanayi ve Ticaret A.Ş.
+operasyon merkezi olarak faaliyet göstermektedir. BTM, ihale kapsamında ana
+yüklenici olarak sözleşmeyi imzalamakta, ihale kapsamındaki her bir ürünün
+üreticisi olarak Rainbow da hem BTM hem de yurtdışı alıcı ile alt yüklenici olarak
+sözleşme yapmaktadır. Rainbow, bu ihale kapsamındaki teslimatları BTM'ye
+ihracat kayıtlı satış olarak teslim etmektedir. KDV iadesini hızlandırmak adına
+ihracatın bir kısmı dış ticaret firması ve aynı zamanda ilişkili taraf olan Ali Baba
+Ambalaj iç ve Dış Ticaret Ltd. Şti. aracılığıyla yapılmaktadır. Şirket'in satışları ya
+doğrudan müşterilere yapılmakta ya da yurt dışı distribütör şirketleri aracılığıyla
+gerçekleştirilmektedir. Şirket'in doğrudan müşterilere satışları genelde sera
+kullanımına yönelik polikarbonat levha satışlarıdır. Diğer satışlar yurtiçindeki BTM
+veya yurtdışındaki (Bravo Romanya, Freestar Romanya, Naseem Dubai, AI Amara
+Katar, AI Kanani Irak, Temax Bulgaristan, Arabesque Romanya, Kadra Romanya,
+Orimex Fas, Radmat İngiltere vd.) distribütörler üzerinden gerçekleştirilmektedir.
+BTM kanalıyla yapılan satışlar ihraç kayıtlı olup, Fransa, İspanya, Polonya gibi
+ülkelere gerçekleştirilmektedir. İlk 10 müşterinin toplam satışlardaki payının 2020
+ve 2021/06'da yüksek görülmesine rağmen en büyük hacimli ürün alan BTM ve
+ilişkili taraf dış ticaret şirketi Ali Baba'nın alt kırılımll müşterilere ürün sattığı dikkate
+alındığında müşteri yoğunluğu riski azalmaktadır.
+Tedarikçi yoğunluğu bulunmakta. Hammadde alımları polikarbonat granül,
+masterbatch (boya katkı maddesi) ve geri dönüştürülmüş polikarbonat, ultraviole
+koruma katkısı ve ambalaj malzemelerinden oluşmaktadır. Tedarikçilere ödemeler
+peşin
+yapılmaktadır.
+Hammadde
+alımları
+genelde
+yurtdışından
+gerçekleştirilmektedir. Bazı hammadde alımları daha önceden ithalat yapmış olan
+yurtiçi şirketlerden de yapılabilmektedir. Geri dönüştürülmüş malzeme yurt içinden
+alınmaktadır. Yurt dışı geri dönüştürülmüş malzeme ekseriyetle Kayseri'de mukim
+ithalat yapma hakkı olan Yak Geri Dönüşüm'den alınmaktadır. Alımlarda teminat
+verilmemektedir. Şirket'in polikarbonat granül hammadde aldığı en büyük iki
+tedarikçisi Suudi Arabistan'da kurulu Sabic ve Almanya merkezli ve üretim tesisi
+Belçika'da olan Covestro'dur. Sektörde zaman zaman oluşan arz sıkıntısı söz
+konusu şirketlerle kalıcı ilişkiler kurulmasını ve bir sipariş sürekliliği oluşturulmasını
+gerektirmektedir. Sabic ve Covestro'nun toplam kapasitesi dünyada kurulu toplam
+polikarbonat granül kapasitesinin yaklaşık yarısıdır. Geri dönüşüm polikarbonat
+hammadde Yak Geri Dönüşüm, ASM Geri Dönüşüm, Burkasan, Huzur Plastik gibi
+yurt içi şirketlerden alınmaktadır. Masterbatch, Türkiye'de kurulu Tosaf Türkiye,
+Mine Plastik, Haim Pinhas ve Tisan'dan tedarik edilmektedir. UV koruma maddesi
+Tosaf Compounds Israil, Kafrit Industries Israil ve Covestro Belçika'dan temin
+edilmektedir. Ambalaj malzemeleri Adin Tape, Korozo Ambalaj, Summer Plastik
+gibi' yurtiçi şirketlerden alınmaktadır.
+Müşteri Yoğunluğu (mTL)
+İlk 10 Müşteri Satışı
+Müşteri 1
+Müşteri 2
+Müşteri 3
+Müşteri 4
+Müşteri 5
+Müşteri 6
+Müşteri 7
+Müşteri 8
+Müştp;i 9
+Müşteri 10
+Toplam
+Net Saüşlar
+İlk 10 Müşteri Yoğunluğu
+2019
+24,6
+5,6
+3,8
+2,8
+2,1
+1,7
+1,9
+50,4
+77,7
+64,996
+2020
+28,7
+16,9
+10,7
+4,5
+3,8
+3,2
+3,1
+84,0
+115,1
+73,00/0
+2021/06
+26,8
+9,7
+9,6
+4,4
+3,6
+3,6
+2,2
+2,1
+2,0
+67,1
+90,2
+74,30/0
+18
+Tedarikçi Yoğunluğu (mTL)
+İlk 10 Tedarikçi Satın Alımı
+Tedarikçi 1
+Tedarikçi 2
+Tedarikçi 3
+Tedarikçi 4
+Tedarikçi 5
+Tedarikçi 6
+Tedarikçi 7
+Tedarikçi 8
+Tedarikçi 9
+Tedarikçi 10
+Toplam
+Satı*arın Maliyetl
+İlk 10 Tedarikçi Yoğunluğu
+2019
+332
+24.0
+6,2
+1,9
+1,7
+1,0
+71,4
+66,7
+107,1
+2020
+19,8
+11,7
+10,0
+8,2
+1,0
+0,9
+61,4
+95,5
+64
+2021/06
+26,0
+23,3
+2,1
+1,9
+1,5
+67,2
+72,4
+===== PAGE 19 =====
+RAINBOW
+Satışlar
+İhracatın hasılat içindeki payı
+%81,2
+Şirket ihracat odaklı büyüme
+hedeflemekte
+Satışlann önemli kısmı
+distribütörler aracılığıyla
+gerçekleştirilmekte
+Cari dönemde miktarsal ve
+tutarsal gelir büyümesi dikkat
+çekici boyutta
+Genel olarak yılın ikinci
+dönemindeki satışlar ilk yarısına
+göre daha yüksek
+Net Satışlar (mn TL)
+Info Yatırım Kurumsal Finansman
+İhracat odaklı satış politikası. Şirket ağırlıklı olarak dış pazara yönelik çalışmakta
+ve faaliyetine bu şekilde devam etmeyi planlamakta, iç pazara yönelik bir büyüme
+stratejisi benimsememektedir. Bununla birlikte olası fırsatları değerIendirebilmek
+adına iç piyasadaki bağlantılar ve ilişkilerini sürdürmek amacıyla mevcut müşteriler ile
+ilişkiler canlı tutulmaktadır. Dış pazara satışlar ihracat, ihraç kayıtlı olarak veya ihracat
+yapan firmalara satış şeklinde gerçekleştirilmektedir.
+Latin Amerika ve Afrika önemli bir potansiyel. Özellikle Afrika ve Latin Amerika
+gibi bölgelerde konvansiyonel tarımın yetersiz kalması nedeniyle sera tarımı için
+polikarbonat levhaların önemi artrnaktadır. Polikarbonat levhaların seralarda
+kullanımının yaygınlaşma aşamasında olması ile bilinirliğinin artmasının doğal sonucu
+olarak ürünün yapı malzemesi olarak diğer alanlarda kullanılmaya başlanması
+kaçınılmazdır. Dolayısıyla özellikle Latin Amerika ve Afrika'da polikarbonat levha
+kullanımının zamanla önemli oranda artması beklenmektedir. Diğer bir ifade ile
+polikarbonat levha kullanımının hem coğrafi hem de sektörel yaygınlaşması ve
+pazarın hem organik hem de çeşitlenme yoluyla büyüme beklentisi nedeniyle Latin
+Amerika ve Afrika odaklı büyüme önemli bir fırsat olarak görülmektedir.
+BTM ve distribütörler üzerinden satış yapılmakta. Şirket'in perakende veya toptan
+bir bayilik yapılanması bulunmamaktadır. Satışların önemli bir bölümü yurt dışı ve yurt
+içindeki kurumsal şirketlere alt yüklenici ve yüklenici olarak yapılan çerçeve
+sözleşmeler kapsamında gerçekleştirilmekte olup, doğrudan satışların oranı nispeten
+daha düşüktür. Şirket'in doğrudan müşterilere satışları genelde sera kullanımına
+yönelik polikarbonat levha satışlarıdır. Yurt içi ve yurt dışı alt yüklenici ve yüklenici
+firmalar ile sözleşmeler çerçevesinde yapılan satışlar yurtiçindeki BTM veya
+yurtdışındaki (Bravo Romanya, Freestar Romanya, Bravo Romanya, Naseem Dubai,
+Al Amara Katar, AI Kanani Irak, Temax Bulgaristan, Arabesque Romanya, Kadra
+Romanya, Orimex Fas, Radmat İngiltere vd.) gibi distribütörler üzerinden
+gerçekleştirilmektedir. Söz konusu satışların bedeli yaklaşık 90 günde tahsil
+edilmektedir. Vadeli satışların büyük kısmı Eximbank şemsiyesi altında sigortalıdır.
+2021/06'da %114 satış büyümesi. 2018 yılında 82,7 milyon TL olarak gerçekleşen
+net satışlar 2019 yılında %6 azalışla 77,7 milyon TL'ye gerilemiştir. 2020 yılında ise
+2019 yılına göre %48 artışla 115 milyon TL seviyesine yükselmiştir. 2018-2020
+arasında TL bazlı satış anlamında meydana gelen yıllık bileşik büyüme %18'dir.
+2020/06 döneminde gerçekleşen gelir 42,1 milyon TL olup, 2021/06 döneminde ise
+net satışlar önceki senenin aynı dönemine göre %114 artışla 90,2 milyon TL'ye
+yükselmiştir. 2020/06 ile 2021/06 dönemlerine ait ton bazlı satış rakamları
+karşılaştırıldığında 2021/06 döneminde ton bazlı satış rakamının %85 artışla 1.817
+tondan 3.353 tona çıktığı görülmektedir.
+Yılın ikinci yarısında satışlar daha yüksek. 2020/06'da elde edilen gelir 2020
+gelirinin oluşturmaktadır. 2020/06'da gerçekleşen ton bazlı satışlar ise
+1.817 ton olup 2020 yılının tamamında gerçekleşen 4.189 ton satışın %43,3'ünü
+oluşturmaktadır. Ton bazlı ve tutar bazlı bakıldığında yılın ikinci yarılarının mevsimsel
+açıdan daha iyi bir dönem olduğu dikkat çekmektedir. İnşaat ve tarım sektörlerinin
+yılın ikinci yarısında canlanması bu durumda ethili olmaktadır.
+Net Satışlar (mn TL)
+140
+120
+100
+80
+60
+40
+20
+Kaynak: Şirket
+83
+2018
+2018 -2020
+YBBO %18
+78
+2019
+Plastik Mamül Satış;
+115'
+2020
+F-
+E
+19
+100
+90
+80
+70
+60
+50
+30
+20
+10
+2020/06 - 2021/06
+YBBO %119
+90
+2021/06
+Kaynak: Şirket
+42
+2020/06
+• Plastik
+ışı
+===== PAGE 20 =====
+RAINBOW
+Satışlar
+2018 yılında am sıkıntısı
+nedeniyle aşın artan fiyatların
+2019 yılında normalize olması
+ton bazlı satış artışına rağmen
+gelir düşüşünün ana sebebi
+Ton bazlı plastik mamül
+satışlannın %95'i polikarbonat
+levha ve çatı panellerinden
+Miktarsa/ satışların %72,5'i
+ihracat kaynaklı
+Direkt yurt dışı satışlar yolu ile
+gerçekleşen ihracatın önemli
+bölümü Avrupa ülkelerine
+gerçekleşirken, 2021/06 itibari ile
+Avrupa'ya yapılan ihracatın en
+büyük kısmı Romanya
+kaynaklıdır
+Şirket'in kuruluşundan beri
+ihracat yapılan ülke sayısı 50
+olup bugüne kadar 5 kıtaya
+ihracat yapılmıştır
+Miktarsal Satış (ton) & KKO (%)
+info Yatınm Kurumsal Finansman
+2019 gelir kaybının sebebi baz etkisi. 2019 yılında ton bazlı satışlar 2018 yılına
+göre %3,4 artarak 4.064 ton seviyesinden 4.200 ton seviyesine çıkmıştır. 2019
+yılında ton bazlı satışlarda artış görülmesine rağmen gelirin 2018 yılına göre
+azalmasının sebebi 2018 yılı başında büyük bir BPA (Bisphenol A-polikarbonat
+hammaddesi) üretim tesisinin ve limanının kasırgadan etkilenmesi ve bir küresel
+tedarikçinin Suudi Arabistan'daki fabrikasının 3 ay bakıma alınması sonucu oluşan
+arz sıkıntısıyla hammadde fiyatları bir anda iki katına yükselmiş, dolar bazında
+ürün satış fiyatları da küresel piyasalarda önemli bir artış sergilemiştir. Ancak
+global pazarlarda hammadde üretiminin nomaiize olmaya başlamasıyla baz
+etkisinden dolayı ürün fiyatlarında 2018'de ulaşılan yüksek seviyelere göre bu sert
+düşüşler gerçekleşmiştir. Bununla birlikte Şirket ürün fiyatlarını ABD doları
+cinsinden belirlediği için 2019 yılı ortalama ABD doları kurunun 2018 yılına göre
+%17,8 artmasıyla ürün fiyatlarındaki TL cinsinden düşüş daha sınırlı kalmıştır.
+2021 'de ton bazlı satışlarda %85 büyüme. 2018 yılında miktarsal satış miktarı
+4.064 ton iken söz konusu rakam 2019 yılında 4.200 ton, 2020 yılında ise 4.194
+ton olarak gerçekleşmiştir. 2018-2020 arası dönemde efektif kapasitenin 4.850 ton
+olduğu düşünüldüğünde Şirket'in 2020 yılındaki kapasite kullanım oranı yaklaşık
+%86 seviyesinde kaydedilmiştir. Bu nedenle Şirket kapasite artışı için yaklaşık 12
+milyon TL bedelle 6. polikarbon üretim hattı yatırımı gerçekleştirmiştir. Söz konusu
+yatırım ile 2021 yılında efektif kapasite 7.850 tona yükselmiştir. 2018-2020 arası
+ton bazlı satışlarda görülen yıllık bileşik büyüme yaklaşık %2'dir. 2020 yılında
+2019'a göre ton bazlı satışlar stabil kalmasına rağmen 2020 gelirinin 2019 yılına
+göre %48 yükselmesinin nedeni ifade edilen dönemlerde ortalama kurun 5,67
+USD/TL seviyesinden 7,04 USD/TL seviyesine yükselmesidir. 2020/06 ile 2021106
+karşılaştırıldığında ton bazlı satış rakamının %85 artarak 1.817 tondan 3.353 ton
+seviyesine çıktığı görülmektedir. Bu durumun en temel sebebi 2021 yılında artan
+kapasitedir.
+Hammadde arzındaki daralma ticari stok satışlarına sebep oldu. Şirket'in
+plastik mamül satışlarının gerek ton bazlı gerekse tutar bazlı önemli bir kısmı
+polikarbonat levha ve çatı panellerinden oluşmaktadır. Yıllar itibari ile plastik
+mamül satışları içerisinde polibarbonat levha ve çatı panellerinin ton bazlı payı
+%95'in üzerindedir. TL bazlı satış rakamları incelendiğinde ise polikarbonat levha
+ve çatı panellerinin satışlar içerisindeki payı 2018 ve 2019 yıllarında sırası ile %92
+ve %93 seviyesinde iken 2020 yılında Pandemi nedeniyle yaşanan global
+hammadde arzı kısıtl soncuu Şirket 2020 yılının ikinci yarısında aynı hammaddeyi
+kullanan grup şirketlerine önemli miktarda hammadde satışı gerçekleştirmiş ve bu
+nedenle polikarbonat levha ve çatı panellerinin toplam satışlar içerisindeki payı
+gerilemiştir. Bu durum kar marjlarına da olumsuz yansımıştır.
+Ton bazlı ihracat, satışların %72,5'i. İhracat rakamları incelendiğinde poiikarbon
+levhaların ihracat tutarları içerisindeki en büyük kalem olduğu görülmektedir. 2019
+yılında gerçekleşen ton bazlı ihracat rakamı 3.403 ton olup, söz konusu rakam
+2020 yılında %7 artışla 3.640 tona yükselmiştir. Bununla birlikte 2021/06
+döneminde gerçekleşen ton bazlı ihracat rakamı geçen senenin aynı dönemine
+göre %54 artış kaydederek 2.439 ton seviyesine ulaşmıştır. İkinci yarıyıl
+satışlarının geçmiş yıllarda ilk yarı yıla göre daha fazla gerçekleştiği
+düşünüldüğünde 2021'in tamamında toplam ton bazlı ihracatın en azından 4.800
+seviyesini geçmesi beklenmelidir. 2021/06 döneminde gerek kur artışı gerekse ton
+bazlı satış rakamında görülen artışın etkisi ile ihracat tutarı 2020/06'ya göre %137
+artarak 73,3 milyon TL seviyesine ulaşmıştır.
+Miktarsal Satış (ton) & KKO (%)
+6.000
+5.000
+4.000
+3.000
+2.000
+ı .coo
+Kaj—5Ş'Ret
+2018
+3 353 m
+YBBO: ya
+2019
+Net Satış
+KKO (Yo)
+2020
+95%
+91 %
+870/3
+81 %
+20
+5.0W
+4.5W
+4.0M
+3.500
+2.5M
+2.ow
+1.5M
+500
+Kam*: Şirket
+1.817-
+Net S
+85,496
+3 353
+1/06
+88 %
+860/2
+84 %
+74 %
+72%
+3.

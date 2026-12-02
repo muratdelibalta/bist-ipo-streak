@@ -1,0 +1,88 @@
+{
+ "code": "BYDNR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1184402,
+   "publishDate": "11.08.2023 12:15:52",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Baydöner Restoranları A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1184402_1.pdf",
+     "name": "Baydoner_TSSD.pdf",
+     "id": "4028328c89555ba90189e3dec39277be",
+     "bytes": 224316
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1184403,
+   "publishDate": "11.08.2023 12:17:21",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Baydöner Restoranları A.Ş. paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1184403_1.pdf",
+     "name": "Baydoner_FTR_09082023.pdf",
+     "id": "4028328c89555ba90189e3e152bb7829",
+     "bytes": 4172469
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1184374,
+   "publishDate": "11.08.2023 11:33:05",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Baydöner Restoranları A.Ş. paylarının halka arzına ilişkin izahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1184374_1.pdf",
+     "name": "Baydöner_İzahname-1.Kisim.pdf",
+     "id": "4028328c89555ba90189e3b7efba72ba",
+     "bytes": 4737547
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1184599,
+   "publishDate": "11.08.2023 18:10:21",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1186348,
+   "publishDate": "17.08.2023 13:00:43",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Baydöner Restoranları Anonim Şirketi Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1186348_1.pdf",
+     "name": "1-HalkaArzaIliskinSonuclar.pdf",
+     "id": "4028328c89555baa018a02edf531356e",
+     "bytes": 210896
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

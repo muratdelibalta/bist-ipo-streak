@@ -1,0 +1,85 @@
+{
+ "code": "MOBTL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 977424,
+   "publishDate": "12.11.2021 16:58:31",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mobiltel İletişim Hizmetleri Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_977424_1.pdf",
+     "name": "Mobiltel Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7bf4b5e3017d146d88fb416b",
+     "bytes": 174456
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 977456,
+   "publishDate": "12.11.2021 17:47:10",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mobiltel İletişim Hizmetleri Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_977456_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7bf4b5e3017d1482eacd436a",
+     "bytes": 4639631
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 977449,
+   "publishDate": "12.11.2021 17:43:48",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mobiltel İletişim Hizmetleri Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_977449_1.pdf",
+     "name": "Mobiltel İletişim İzahname 1. Bölüm.pdf",
+     "id": "4028328c7bf4b5e3017d1485106843a4",
+     "bytes": 4977975
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 978867,
+   "publishDate": "22.11.2021 08:02:39",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mobiltel İletişim Hizmetleri Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_978867_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328c7d3c2e72017d45fc79730b2a",
+     "bytes": 219592
+    },
+    {
+     "n": 2,
+     "file": "sonuc_978867_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımı.pdf",
+     "id": "4028328c7d3c2e72017d45fc79820b2b",
+     "bytes": 367606
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

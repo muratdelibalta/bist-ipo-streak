@@ -1,0 +1,965 @@
+===== PAGE 1 =====
+-edikYatırım
+I SANICA
+Sanica Isı Sanayi AŞ
+Halka Arz Fiyat Tespit Raporu
+07.10.2022
+enkuö Değe er
+===== PAGE 2 =====
+I
+a ırım
+İçindekiler
+1. Yönetici Özeti
+Z Şirket ve Faaliyetleri Hakkında Bilgiler
+2.1 Şirket'in Genel Bilgileri
+22 Şirket'in Faaliyetleri
+2.3 Sanica Isı'nın Satışları Hakkında Genel Bilgi
+2.4 Finansal Bilgiler
+2.4.1 Gelir Tablosu
+2.4.2 Bilanço
+20
+22
+22
+26
+3. Sektör Hakkında Bilgi
+29
+3.1 Dünya İnşaat Malzemeleri Sektörü
+3.3 Sanica Isı'nın Faaliyet Gösterdiği Sektördeki Yeri ve Pazarlardaki Avantajları I
+Dezavantajları
+29
+4. Değerleme Çalışması
+42
+4.1. Değerleme Çalışmasına İlişkin Beyan
+4.2. Değerlemeye İlişkin Veri Kaynakları, Genel Varsayımlar ve Sınırlayıcı Şartlar
+42
+4.3. Değerleme Proje Ekibi
+43
+5. Değerleme Analizi
+43
+5.1 Değerlemede Kullanılan Yöntemler
+5.2 Pazar Yaklaşımı (Çarpan Analizi)
+52.1 Yurt Dışı Benzer Şirketler Çarpan Değerleri
+45
+5.2.2 Yurt İçi Metal Eşya Makina Endeksi Şirketleri Çarpan Değerleri
+46
+5.2.3 Çarpan Analizine Göre Değerleme Sonuçları
+47
+53 İndirgenmiş Nakit Akımları Analizi
+5.3.1 Varsayımlar
+48
+48
+5.3.2 Gelir Tablosu Projeksiyonu
+48
+5.3.3 İşletme Sermayesi İhtiyacı
+49
+5.3.4 Yatırım Harcamaları ve Amortisman
+5.3.5 Net Finansal Borç veya Net Nakit
+5-3.6 Ağırlıklı Ortalama Sermaye Maliyeti (AOSM)
+5.3.7 İndirgenmiş Nakit Akımları
+49
+50
+51
+5.4 Sonuç
+51
+ım
+enkuğ Değ de
+===== PAGE 3 =====
+-e ı a ırım
+1. Yönetici özeti
+07.10.2022 tarihli ve 2022/03 sayılı bu rapor, 03.11.2021 ve 07.09.2022 tarihlerinde Sanica işl Sanayi Anonim Şirketi
+("Sanica", "Sanica Isın, "İhraççı” veya "Şirket") ile Gedik Yatırım Menkul Değerler A.Ş. ("Gedik Yatırım") ve integral
+Yatırım Menkul Değerler AŞ. arasında imzalanmış olan Halka Arz Aracılık Sözleşmesi ile ek protokol kapsamında
+Şirket'in özsermaye değeri ve beher pay değerinin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ"i gereği Uluslararası Değerleme Standartları'na uygun olarak tespiti amacıyla
+ve Sermaye Piyasası Kurulu Karar Organı'nın 11.04.2019 tarih ve 21/500 sayılı kararı çerçevesinde hazırlanmıştır.
+Proje Ekibi: Konusunda uzman çalışma ekibi, Gedik Yatırım Kurumsal Finansman departmanı müdürleri tarafindan
+yönetilmiştir. Ekip, SPK mevzuatları uyarınca hazırlanan bu raporu hazırlayabilmek için gerekli kalite, ehliyet ve
+toplamda 26 yıllık tecrübeye sahiptir.
+Seda Demirelli Küçükmeral, Gedik Yatırım Kurumsal Finansman Müdürü, aracı kurumların ve bankaların kurumsal
+finansman ekiplerindeki 8 yıllık deneyiminde, yerli ve yabancı çok sayıda şirketin halka arzı, borçlanma araçları
+ihraçları ve birleşme ve devralma projelerinde finansal danışmanlık vermiştir. Gedik Yatırım'daki görevi esnasında 3
+halka arzın başarıyla tamamlanmasında görev almıştır. Seda Demirelli Küçükmeral, Koç Üniversitesi Ekonomi ve
+İşletme Lisansları ile aynı okulda işletme Yüksek Lisans mezunudur (SPL Düzey 3 lisans, sicil no.207205).
+Recep Bozkurt, Gedik Yatırım Kurumsal Finansman Müdürü, aracı kurumların ve bankaların kurumsal finansman
+ekiplerindeki 11 yıllık deneyiminde, yerli ve yabancı çok sayıda şirketin halka arzı, borçlanma araçları ihraçları ve
+birleşme ve devralma projelerinde finansal danışmanlık vermiştir. Recep Bozkurt, Erciyes Üniversitesi İktisadi ve İdari
+Bölümler Fakültesi İşletme Lisansları ile New York Institute of Technology (N YİT) İşletme Yüksek Lisans mezunudur
+(SPL Düzey 3 lisans, sicil no.206166).
+İsmail AY, Gedik Yatırım Kurumsal Finansman Müdürü, kurumsal finansman ekiplerindeki 1 yıllık deneyimi ile
+Sermaye Piyasası Kurulu Uzmanlığı'ndaki 6 yıllık deneyimi ile, birden çok sayıda şirketin halka arzı, borçlanma araçları
+ihraçları ve birleşme ve devralma projelerini sonuçlandırmıştır. İsmail AY, Ankara Üniversitesi Siyasal Bilgiler Fakültesi
+Siyaset Bilimi ve Kamu Yönetimi Mezunudur. (SPL Düzey 3 lisans, sicil no. 917085).
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının, SPK'nın Sermaye Piyasasında Değerleme
+Standartları Hakkında Tebliğ (III-62.1) ve Uluslararası Değerleme Standartları dikkate alınarak 4.1 no.lu başlıkta yer
+alan etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+Değerlendirmemizde kullanılan veriler, Şirket adına Güreli Yeminli Mali Müşavirlik ve Bağımsız Denetim Hizmetleri
+AŞ. tarafından 31.12.2019, 31.12.2020, 31.12.2021 ve 30.06.2022 için hazırlanan özel bağımsız denetim raporları,
+kamuya açık olan kaynaklardan edinilen bilgiler, Şirket yönetiminin 2022-2032 yılları pro forma finansal tahminleri ve
+Gedik Yatırım'ın bulguları ve tahminlerine dayanmaktadır.
+Gedik Yatırım, değerleme çalışmasındaki analizlerin kendi bilgisi dahilinde doğru ve güvenilir olduğunu beyan
+etmektedir.
+Gedik Yatırım, değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır. Gedik Yatırım,
+değerleme çalıŞmasındaki analizlerine esas verilerinin doğru ve güvenilir olduğunu özen ve dikkatle sorgulamakta ve
+araştırmaktadır. Bilgi ve belgeler makul ölçüde değerlendirildiğinde bariz şekilde gerçeğe aykırı olduğuna ilişkin bir
+şüpheye ulaşılmamıştır. Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız deneümden geçmiş finansal
+tablolar ve dipnotları) Şirket yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak
+olduğu varsayılmıştır. Ayrıca, Şirket tarafindan sağlanan veya Gedik Yatırım tarafından geçmiş yılların finansal
+performansına ilişkin Şirket yönetimi ile görüşülerek yapılan analizler neticesindeki tüm tahminler (projeksiyon verileri)
+Gedik Yatırım değerleme ekibinin sorgusundan geçmiştir. Bu sorgulama neticesinde en iyi gayret ile oluşturulan tahmin
+ve projeksiyonların makul olduğu değerlendirilmektedir. Şirket'in rekabet ettiği spesifik pazar ve ürüne ilişkin bağımsız
+bir kuruluş tarafından gerçekleştirilmiş bir ticari inceleme raporu bulunmamaktadır. Dolayısıyla, verilen tahminleri
+bağımsız bir rapor ile kıyaslamak mümkün değildir. Gedik Yatırım olarak, Şirket'in geçmiş finansal performansı da
+dikkate alınarak projeksiyonlarda kullanılan varsayımlar mümkün olduğunca muhafazakâr bir bakış açısıyla
+değerlendirilmiştir.
+enkui Değerğ r
+===== PAGE 4 =====
+Şirket'in halka az ediiscek pay başına değerinin tespitinde aşağıdaki iki temal yöntem kuiianıimıştır.
+1. Pazar Yaklaşımı: Çarpan Anaiizi
+Z Gelir Yaklaşamrm İndirgenmiş Nakit Akımları ("fNAR) Analizi
+Değerleme metodolojileri sektörün ve Şirka?in spesifik özelliklerine uygun olarak seçilmiştir. Uluslararası kabul görmüş
+olan bu iki yöntemin Şirketin değerinin belirlenmesinde uygun olduğu kanaatindeyiz
+Şirket'in değerlemesinde İNA ve Çarpan Anaiizleri eşit ağriıklandrılmşş olup, 2,503767700 TL özsermaye değerine
+ulaşımıştır, Buna göre; çıkarılmşş sermayesi 100.000,000 TL olan Şirket'in halka arz pay başına değeri 25,04 TL
+olarak hesaplanmıştır. %20 haka arz iskontosu sonrasında ise özsermaye değeri 2.003.014.160 TL, pay başına değer
+ise virgülden sonra ikinci basamağa yuvarlanarak 20,03 TL olarak hesaplanmıştır. Sermaye artırımı (%35) ve ortk
+satışı (%5) yoluyla halka arz şdjiscek nominal payların toplamı 402000,000 TLldira Buna göre, halka arzın büyüklüğü
+801200.000 TL olup, halka açıklık oranı %29363 olarak hesaplanmıştr. Şirket'in halka az sonrası çşkarıimış sermayesi
+135.000.000 TL? ise 2.704.050.000 TL'ye tekabül
+Özkaynak
+Değerleme Sonucu
+İndirgenmiş Nakit Akışlar;
+Piyasa Yaklaşımı Yurt içi Benzer Şirket Çarpanları
+Piyasa Yaklaşımı - Yurt diş Benzer Şirket Çarpanları
+Ağrilkiandtnlmşş Özkaynak Dağad
+Pay Adedi
+Ağıd;klandınimış Pay Değed
+Halka ilişkin Bilgiler (TL)
+Halka Arz öncesi Özkaynak Değeri
+Halka Arz Iskontosu
+Halka Arz İskontoiü Özkaynak Değeri
+HaikE Arz Öncesi Ödenmiş Sarmaya
+Halka AR Pay Başma Değer
+Sermaye Arttım Oranı
+Sermaye ANrımr (Pay Adedi)
+Sermaye Artırımı OL Tutar)
+Ortk Satişl Oram
+Ortak Satış; (Pay Adedi)
+Halka Arz Edilecek Pay Adedi
+Halka Arz Büyüklüğü
+Halka Arz Sonrası Piyasa Değeri
+Halka Arz Sonrası Ödenmiş Sarrnaye
+Halka Açıklık Oram
+500/0
+100%
+3606,2022
+12 A
+2.503,767-700
+2.003.014.160
+100.000.000
+20703
+35,0096
+35.000,000
+701 ,050zooo
+59ö0%
+5.n.ooo
+100:1502000
+40.000.000
+801200,000
+2.704.050.000
+135.000.000
+2.710.120.645
+2.289.047.156
+2.305.782.354
+2.503,7671700
+100.000.000
+25,04 TL
+t Arz Pay Başına virgülden sonra ikinci tasam* yuvadanmı#ır.
+at
+kül
+===== PAGE 5 =====
+a ırım
+2. Şirket ve Faaliyetleri Hakkında Bilgiler
+21 Şirket'in Genel Bilgileri
+Genel Bakış
+Sanica Isı'nın kuruluş esas sözleşmesi 29.01.1982 tarihinde tescil edilmiş olup, Şirket 40 yıllık kurumsal yapısıyla
+Türkiye'de ve Dünya'da sektörün bilinen firmaları arasında yer almaktadır. Şirket'in merkezi Kavaklı Mahallesi İstanbul
+Caddesi Sanica Blok No:10 İç Kapı No:1 Beylikdüzü/istanbul adresinde bulunmaktadır. Bunun yanı sıra, işbu rapor
+tarihi itibarıyla Şirket'in Manisa Akhisar OSB'de, Elazığ OSB'de ve Beylikdüzü Kavaklı'da olmak üzere üç farklı
+lokasyonda üretim tesisleri de bulunmaktadır.
+Akhisar OSB
+Beylikdüzü Boru Fabrikası
+Elazığ OSB
+Şirket Merkezi Be likdüzü
+Esas Sözleşme'nin "Amaç ve Konu" başlıklı 4'üncü maddesi uyarınca Şirket, rulo sacdan yapılan her türlü panel
+radyatör ve kombi ile plastik hammadde ve yardımcı hammaddelerden yapılan her türlü plastik boru ve türevleri ile
+bağlantılı parçalarının üretimi, alımı, satımı ve ihracatı faaliyetlerini yürütmektedir.
+Sanica Isı tarafından üretimi gerçekleştirilen ürün grupları aşağıdaki gibidir.
+Panel Radyatör Grubu Ürünleri
+• Boru ve Bağlantı Parçaları Grubu Ürünleri
+Kombi Grubu Ürünleri
+Sermaye ve Ortaldık Yapısı
+enku! Değer
+===== PAGE 6 =====
+ı
+a ırım
+Unvanı/Adı: Soyadı
+Hüseyin Nesimi Fatinoğlu
+Ali Fatinoğlu
+Uğur Fatinoğlu
+Emre Faünoğlu
+Saadet Fatinoğlu
+Halka Açık Kısım
+Toplam
+Grubu
+Halka Arz Öncesi
+Nominal Sermaye (TL)
+12.000.000
+48.000.000
+6.000.000
+23.900.000
+ı .ooo.ooo
+4.000.000
+ı .ooo.ooo
+4.000.000
+100.000
+*şıouoöonoö
+12,00
+48,00
+6,00
+23,90
+1 00
+4,00
+1100
+4 00
+0,10
+Halka Arz Sonrasg.
+Nominal Sermaye (TL)
+12.000.000
+48.000.000
+6.000.000
+22.400.000
+1.000.000
+2.250.000
+1.000.000
+2.250.000
+100.000
+40.000.000
+8,89
+35,56
+4,44
+16,59
+0,74
+0,74
+1,67
+0,07
+29,63
+2,2 Şirket'in Faaliyetleri
+Ürünler
+a) Panel Radyatör Grubu Ürünleri
+Radyatör grubu ürün yelpazesinde dizayn radyatör, süpürgelik radyatörü ve panel radyatör gibi birçok ürün çeşidi
+bulunmaktadır. Sanica Isı söz konusu ürün yelpazesi içerisinde yer alan panel radyatör üretimini birçok farklı boyut ve
+tipte gerçekleştirerek, Sanica Isı adına tescilli olan Sanica ve Energy markaları ile müşterilerine sunmaktadır. Bununla
+birlikte, müşterilerinin talebi doğrultusunda özel markalı ürünlerin de üretimini gerçekleştirmektedir.
+Panel radyatörler, panel ve konvektörlerin bir araya getirilmesi ile oluşmaktadır. Paneller otomatik preslerde su kanalı
+için form verilmiş iki sac levhanın, otomatik tezgahlarda punta, dikiş ve direnç kaynağı ile birleştirilmesiyle oluşmaktadır.
+Konvektörler ise preslerle kanat şekfinde form verilen sac levhalardan oluşmakta ve yine preslerle panellere
+kaynatılmaktadırlar. Sistem (kazan, kombi vs) tarafindan tesisat aracılığıyla iletilen sıcak su panel radyatör su kanalı
+içerisinde dolaşmakta ve bu yolla sıcak su panel yüzeylerini ısıtmaktadır. Oda içerisindeki panel radyatör içerisine
+soğuk ortamdan gelen hava paneller içerisinde dolaşan sıcak su ile temas eden konvektörle birleşerek ısınır ve
+yoğunluk farkından dolayı yükselerek doğal bir sirkülasyon oluşturur. Doğal konveksiyon denilen fiziksel ve termal hava
+hareketi ile ortam sıcaklığı yükselmeye başlar ve böylece oda konfor sıcaklığına ulaşır. Sanica Isı tarafından üretimi
+gerçekleştirilen panel radyatörü oluşturan parçaların görseline aşağıda yer verilmektedir.
+Radyatörü oluşturan parçalar
+Panel radyatörler panel "P" ve konvektörlerin "K” bir araya getirilmesi ile oluşmakta olup, Sanica Isı tarafından üretilen
+panel radyatör modelleri kullanılan panel ve konvektör sayısına göre isimlendirilmektedir.
+- Panel radyatör modelleri, modelde kullanılan panel ve konvektör sayısına göre ayrılmaktadır.
+- Paneller "P"; konvektörler "K" ile gösterilmektedir. Ömeğin "PKKP" modeli sırası ile "Panel-Konvektör-
+Konvektör-Paneın parçalarından oluşmaktadır.
+- Model isimleri ise rakam ile gösterilmektedir. İki haneden oluşan rakamların ilk hanesi panel sayısını ikinci
+hanesi konvektör sayısını belirtmektedir. Örneğin "PKKP" modeli 2 adet panel ve 2 adet konvektörden oluştuğu
+*enkuk Değer!
+===== PAGE 7 =====
+-e
+ı
+a ırım
+için Tip 22 olarak isimlendirilmiştir. "PKP" modelinde ise panel sayısı 2 adet ve konvektör sayısı 1 adet
+olduğundan Tip 21" olarak isimlendirilmiştir.
+Panel ve Konvektör Birleşiminin Görünümü
+KOXVşrÖR
+Sanica Isı tarafından üretilen panel radyatörler Tip 10, Tip 11, Tip 21, Tip 22 ve Tip 33 modellerinden oluşmaktadır.
+Buna ek olarak, Sanica Isı müşteri talebi doğrultusunda ilgili modellere kompakt ventil de uygulayabilmektedir.
+Kompakt ventilli panel radyatör yüksek ısıl güç, hassas sıcaklık ayarı, termostatik kontrol ve estetik görünümüyle zemin
+döşemesine alttan da bağlanabilmekte ve klasik tesisat bağlantı sistemleri için en uygun çözümü sunmaktadır.
+Radyatör Modelleri
+Söz konusu radyatör modellerine ilişkin teknik özellikler aşağıdaki gibidir.
+Tip 10
+BOYUTLAR
+Radyatör
+Yüksekliği
+(H)
+300
+400
+500
+600
+750
+900
+Tip 11
+Branşman
+Aralığı (A)
+245
+345
+445
+545
+695
+845
+BOYUTLAR
+Radyatör
+Yüksekliği
+(H)
+300
+400
+500
+600
+750
+900
+Branşman
+Aralığı
+(A)
+245
+345
+445
+695
+845
+A IRLIK
+Kapaklı
+(kg/m)
+12,1
+14,5
+17,1
+20,6
+AGRLIK
+Kapaklı
+(kg/m)
+8,6
+11,5
+14,6
+15,1
+21,6
+25,5
+SU
+HACMI
+(l/m)
+17
+2,6
+3,6
+SU
+HACMİ
+(l/m)
+1,7
+3,1
+3,6
+Standart Genişlik: a 50 mm
+Standart Genişlik: a 60 mm
+nku! Değe
+===== PAGE 8 =====
+-e
+• • : 103-
+ı
+a ırım
+Tip 21
+BOYUTLAR
+Radyatör
+Yüksekliği
+(H)
+300
+400
+500
+600
+750
+900
+Tip 22
+Branşman
+Aralığı (A)
+245
+345
+445
+545
+695
+845
+A IRLIK
+Kapaklı
+(kg/m)
+15,8
+20,8
+24,7
+30,7
+38,4
+46,1
+AGIRLIK
+Kapaklı
+(kg/m)
+17,20
+22,70
+26,05
+32,10
+42,60
+51
+A IRLIK
+Kapaklı
+(kg/m)
+23,37
+31326
+36,69
+45,11
+51
+68,06
+SU
+HACMİ
+(I/m)
+4,2
+5,2
+6,2
+7,2
+8,2
+SU
+HACMİ
+(lim)
+3,4
+4,2
+5,2
+7,2
+8,2
+SU
+HACMİ
+(I/m)
+06,20
+07340
+08185
+10,40
+12,20
+14,90
+Standart Genışlık a
+70 mm
+BOYUTLAR
+Radyatör
+Yüksekliği
+(H)
+300
+400
+500
+600
+750
+900
+Tip 33
+Branşman
+Aralığı (A)
+245
+345
+445
+545
+695
+845
+BOYUTLAR
+Radyatör
+Yüksekliği
+(H)
+300
+400
+500
+600
+750
+900
+Branşman
+Aralığı (A)
+245
+345
+445
+545
+695
+845
+Standart Genişlik: a 103 mm
+II Ilı II
+Standart Genişlik: a 162 mm
+Sanica Isı tarafından üretilen her bir panel radyatör için ayrıca sabitleme aparatlarına uygun olacak şekilde bir kurulum
+kiti de üretilerek ambalajlı bir şekilde panel radyatörle birlikte müşterilere sunulmaktadır. Bu sayede panel radyatörler
+sağlam ve uygun bir şekilde montajlanabilmektedir.
+Kurulum Kiti
+Sanica Isı tarafından üretilen panel radyatörler içindeki özel kompakt bağlantı sistemi sayesinde tesisat borularına
+alttan veya tek yönden bağlanabilmektedir. Bağlantı yönü, tesisat koşullarına göre sav
+a sol tar ftan olacak şekilde
+enkub Değeri A.
+===== PAGE 9 =====
+-e
+ı
+a ırım
+de ayarlanabilmektedir. Tüm panel radyatörler aşağıdaki şekilde gösterilen biçimde bağlantı olanağı sunmaktadır (4'lü,
+6'[1 sağ/sol ve ortadan 6'11 bağlantı).
+Bağlantı Şekilleri
+Panel radyatörlerin duvara monte edilmesine ilişkin alternatifler ve modellere göre oluşan sıcaklık dağılımı aşağıda
+gösterilmektedir.
+Duvara Asma Şekilleri
+ili'
+ııııııı
+ııııııı
+10
+11
+Modellere Göre Sıcaklık Dağılımı
+22
+b) Boru ve Bağlantı Parçaları Grubu Ürünleri
+Sanica Isı, plastik hammaddeler kullanarak boru ve bağlantı parçaları ile perde rayı üretimi gerçekleştirmekte olup,
+Sanica Isı tarafından üretilen borular kullanım alanlarına göre altyapı ve üstyapı ürünleri olarak ayrılarak Sanica Isı
+adına tescilli Sanica markası ile müşterilere sunulmaktadır. Sanica Isı tarafından üretilen boru ve bağlantı parçaları
+yapısı, çapı, uzunluğu, kullanım alanı itibarıyla farklılık göstererek 800Jden fazla çeşit ile müşterilere sunulmaktadır.
+Sanica Isı tarafından üretim ve satışı gerçekleştirilen boru ve bağlantı parçaları ile perde raylarına ana hatlarıyla
+aşağıda yer verilmektedir.
+PPRC Borular ve Bağlantı Parçaları
+Üst yapı boru grubunda yer alan PPRC boruları pürüzsüz ve kaygan yapısı ile kireçlenme ve paslanma yapmaması,
+hijyenik olması ve montajının kolay olması gibi avantajlı yönleriyle temiz su tesisatlarında, bina içi sıcak ve soğuk sıhhi
+tesisat sistemlerinde, basınçlı hava sistemlerinde, klima sistemlerinde ve endüstriyel boru sistemlerinde
+kullanılmaktadır. Polipropilen Random Kopolimer hammaddesinden üretilen bu bo r yüksek çekme mukavemeti
+sayesinde içinde dolaşan suyun kimyasal özelliklerinde herhangi bir değişim olm
+ektedir.
+enkuE Değerle
+===== PAGE 10 =====
+a ırım
+PPRC boruların 200C'de ve 25 bar basınç altındaki çalışma ömrü 50 yıldır. -200C ila +950C aralığında kullanımı
+uygundur. Kimyasal maddelere karşı yüksek direnç sağlar. Korozyona dayanıklıdır. Kireçlenme ve paslanma yapmaz.
+Suyun rengini, kokusunu ve tadını değiştirmez. Kaygan ve parlak iç yüzeye sahiptir. Kaynak yerlerinde çap daralması
+meydana gelmez. Yüksek kaynak performansı gösterir. Montajda %80 tasarruf sağlar ve montaj firesi yoktur. Isı ve
+ses yalıtımı sağlar. Zor alev alır ve çevre dostudur.
+PPRC
+PPRC Cam Elyaflı
+PPRC Bağlantı Parçaları, üst yapı grubunda yer alan PPRC ve PPRC Cam Elyaflı boruların bağlantılarını
+gerçekleştirmek üzere üretilen ekleme parçalarından oluşmaktadır. PPRC Bağlantı parçaları 230C'de ve 30 bar
+basınçta 60 yıl çalışma ömrüne sahiptir. -230C ila +960C aralığında kullanımı uygundur.
+PPRC Boru Bav lantı Par alan
+PVC/PP Borular ve Bağlantı Parçalan
+Üst yapı grubunda yer alan PVC boruları ve bağlantı parçaları şebeke suyu kullanımı sonucu açığa çıkan atık suların
+bina dışındaki kanalizasyon ya da rögarlara iletilmesi amacıyla kullanılmaktadır. Polivinil Klorür hammaddesinin sert
+yapısı nedeniyle PVC borular kırılmalara ve aşınmalara karşı oldukça dayanıklıdır.
+Polipropilen hammaddesinden üretilen PP boruları ve bağlantı parçaları ise evsel atık sular, evsel atık su hatları için
+havalandırma sistemleri ve bina yağmur suyu tesisatlarında kullanılmaktadır.
+PVC
+Sanica Isı tarafından üretilen Silenzio Mineral takviyeli modeli Polipropilenden yapılmış yüksek kaliteli ses geçirmeyen
+boru sistemidir. Silenzio ürünleri bina yapımının her alanında (ev, konut, endüstriyel bina ve hastaneler, otel vs.)
+kullanım için ideal koşullar yaratarak ses yalıtımı olanağı sağlamaktadır. Ses yalıtımlı boru sistemleri yaşam kalitesiyle
+birlikte mülk değerinin artmasında katkıda bulunmaktadır. Günümüzde iskan alanlarındaki yüksek talepler göz önünde
+bulundurulduğunda Silenzio modeli boru sistemleri teknolojik ve ekonomik beklentileri tam anlamıyla
+karşılayabilmektedir. Silenzio yüksek moleküler ağırlıktaki özel formülü ve 3 kath yapısıyla atığın boru iç yüzeyine
+çarpmasıyla oluşan sesin tesisatın dışına çıkmasını engellemektedir. Aynı zamanda özel yapısı sayesinde tesisat
+yapısı üzerindeki titreşimleri büyük oranda azaltmaktadır. Böylece bina içerisinde
+imler so cu meydana gelen
+ı ar
+enkü! Değer
+===== PAGE 11 =====
+a ırm
+temas sesleri ve uğultular engellenmiş olmaktadır.
+Mobil Borular
+Mobil borular, mobil ısıtma sistemlerinde tek kolon hattı çekilerek radyatörlere kollektörden doğrudan dağıtım
+yapılmasını sağlamaktadır. Böylelikle klasik radyatörlü ısıtma sistemlerinde görülen 3-4 ayrı kolon borusu kullanımı,
+montaj ve çalışma problemleri ortadan kaldırılmaktadır. Ayrıca, yaşam alanlarında gereksiz plastik boru görüntülerinin
+oluşmasının önüne geçilmektedir. Tesisatın döşenmesinde kılıf kullanıldığı için herhangi bir hasar durumunda döşeme
+bozulmadan plastik boruların kolaylıkla değiştirilmesi mümkün olmaktadır.
+PEX
+PERT
+Polietilen esaslı PEX borular sıcak ve soğuk su tesisatlarında, zeminden ısıtma, mobil ve temiz su sistemlerinde
+kullanılmaktadır.
+PERT borular ise residance binalar, toplu konutlar, oteller, hastaneler, alışveriş merkezleri, spor salonları, statlar,
+sinemalar, havalimanları, sanayi yapıları vb. alanlarda kullanılmaktadır. PERT borular sıcaklık basıncı dayanımı
+arttırılmış özel hammaddeden üretilmektedir.
+Koruge Borular
+Koruge Borular hafif olduğundan döşeme esnasında ağır donanımlara ihtiyaç duyulmasını ortadan kaldırmaktadır.
+Kolay birleştirme metotları sayesinde diğer boru malzemelerine göre projeler daha hızlı bir şekilde
+sonuçlandırılabilmektedir. Koruge boruların iç yüzeyi açık renkli olarak imal edildiğinden, istendiğinde şebeke içinin
+kamera ile kontrol edilebilmesine olanak sağlamaktadır. İç yüzeyinin pürüzsüz olması sistemdeki katı parçacıkların
+boru yüzeyine yapışmasına engel olmakta ve zamanla oluşabilecek kesit daralmalarını engellemektedir.
+Koruge Boru
+Koruge borular diğer boru malzemelerine göre hidrolik pürüzlülüğü çok düşük olduğu için kanalizasyon sisteminde çap
+optimizasyonuna gidilerek bir düşük çap seçilip kullanılabilmektedir. Böylelikle proje maliyetleri düşürülebilmektedir.
+Koruge borular esnek olduğundan yer hareketlerinden etkilenmemekte ve deforme olmamaktadır. Sanica Isı tarafından
+üretilen koruge boruların ömrü asgari 50 yıldır.
+Polietilen Borular (PE)
+Sanica Isı tarafından polietilen borular PE 40 (LDPE-Alçak Yoğunluklu), PE 63, PE 80 ve PE 100 (HDPE-Yüksek
+Yoğunluklu) şeklinde, TS EN 12201-2, TS EN 1555-2 ve DİN 8074-8075 standartlarına göre san (gaz boruları), mavi
+ya da siyah (mavi çizgili) renklerde, 120-110 çapları kangal, 0110-1000 çapları ise 6, 12 ve 13,5 m boylarında
+üretilmektedir.
+-enku; Değer
+===== PAGE 12 =====
+-e
+ı
+a ırım
+PE Boruları
+Esneme kabiliyeti yüksek olduğundan kanal dışında birleştirilebilir ve yer altı hareketlerinden etkilenmemektedir. Dere,
+nehir, göl, maden alanları vb. bozuk ve hareketli zeminlerde güvenle kullanılabilmektedir. Boru dönüşlerinde et
+kalınlığına bağlı olarak 200C'de çapın 20 ila 40 katı radiusle bükülebildiğinden daha az dirsek kullanımı ile paradan ve
+zamandan tasarruf sağlamaktadır. PE borular döşenmesi sırasında arazi şekline iyi uyum sağlamakta ve daha az
+dolgu ile firesiz montaj avantajı sunmaktadır. Etkili birleştirme metotları sayesinde basınç altında ekleme yerlerinden
+çıkma ve kopma gerçekleşmemekte ve sızdırmazlık sağlamaktadırlar. Akışkana molekül geçişi söz konusu
+olmadığından suyun kokusu ve tadını değiştirmemekte, kir veya yosun tutmamakta, bakteri üremesine imkan
+tanımamakta ve hiçbir toksit madde içermemektedirler. PE borular kimyasal maddelerden etkilenmez, korozyona
+uğramaz, çürümez ve aşınmazlar. Ayrıca, UV katkısı sayesinde güneşin zararlı ışınlarından etkilenmemektedirler. PE
+borularının asgari servis ömrü 50 yıldır.
+Drenaj ve Tünel Tipi Drenaj Boruları
+TS 9128 ve DİN 1187 normlarına uygun olarak Sanica Isı tarafindan üretilen PVC-U Drenaj boruları 80, 110, 125, 160
+ve 200 mm çaplarında müşterilere sunulmaktadır. Sert PVC-U hammaddesinden üretilen PVC-U Drenaj borularının
+deliklerinin su giriş genişlikleri TS 9128 standardından belirtilen orta büyüklükteki (12 0,2 mm) boyutlarındadır. Ağır
+kimyasal şartlarda dahi güvenle kullanılan PVC-U Drenaj borularının ömrü asgari 50 yıldır.
+Drenaj Boruları
+Tünel tipi drenaj boruları tam otomatik (extruder-korigatör-kesme) ekstrüzyon teknolojisi ile üretilmektedir. Alman norm
+ve standartlarına uygun olarak şekil formu itibarıyla Tip CI modelinde üretilmektedir. Birçok farklı altyapı ve drenaj
+işlerinde yaygın olarak kullanılmaktadır. T.C. Karayolları Genel Müdürlüğü şartnamesine uygundur. 150 mm ve 200
+mm çap ve 6000 mm boy seçenekleriyle yapılardaki her türlü zemin suyunun tahliye edilmesini sağlamaktadır. Kolayca
+takılabilmesi sayesinde drenaj tahliye sisteminin montajı hızlıca yapılabilmektedir. Ayrıca bükme ve yapıştırma gibi
+zahmetli işçilikler de gerektirmemektedir.
+Tünel Tipi Drenaj Boruları
+Diğer Bağlantı Parçalan
+PPRC, PVC ve PP boruları haricindeki boruların birbirine eklenebilmesi amacıyla üretimi erçekleştirilen ürünlerden
+Şar
+enküş Değe r
+===== PAGE 13 =====
+a ırım
+oluşmaktadır.
+Perde Rayı
+Diğer Bağlantı Parçaları
+Sanica Isı tarafından üretimi gerçekleştirilen PVC perde rayı ve ek parçalarında kullanılan hammadde dünyanın en
+kaliteli üreticilerinden temin edilmektedir. Gelen tüm hammaddeler Sanica Akredite Laboratuvarında testlere tabi
+tutulmaktadır. PVC hammaddesinden üretilen perde rayı ve ek parçalarının insan sağlığına herhangi bir olumsuz etkisi
+yoktur.
+Perde Rayı
+c) Kombi Grubu Ürünleri
+Isınma ve sıcak su ihtiyacını giderme için kullanılan kombiler, farklı mekânlara ve farklı beklentilere uygun çeşitleriyle
+müşterilere sunulmaktadır. Kombi çeşitleri arasında yoğuşmalı kombi, hermetik kombi, bacalı kombi ve elektrikli kombi
+gibi farklı seçenekler bulunmaktadır. Sanica Isı tarafından bu kombi çeşitlerinden hermetik ve yoğuşmalı kombiler
+üretilmektedir. Bunun yanında, elektrikli kombi üretimi yapılması için fizibilite ve pazar araştırması çalışmalarına
+başlamıştır.
+Hermetik kombiler ateşleme için gerekli olan havanın kombi içerisindeki fan ile alındığı ve oluşan atık gazın da aynı
+sistem üzerinden dışarıya atıldığı kombi türüdür. Yani hermetik kombiler doğal gazın yanması sonucu oluşan su
+buharını olduğu gibi atmosfere salmaktadır. Oksijeni dış ortamdan alan ve yanma sonucu ortaya çıkan gazları aynı
+sistem üzerinden atmosfere bırakan hermetik kombiler hava sirkülasyonu olmayan yerlerde de kullanılabilmekle
+birlikte, özellikle küçük alanlar için ideal kullanım alanı sunmaktadır.
+Öte yandan, yoğuşmall kombilerde yanma tepkimesi sonucu ortaya çıkan çıkan su buharı dışarıya atılmadan önce
+barındırdığı ısı enerjisinden bir kez daha yararlanmak üzere kullanılmaktadır. Yoğuşmalı kombiler doğalgazın yanması
+sonucunda ortaya çıkan ve bacadan dışarı atılacak su buharındaki enerjiyi özel ısı eşanjörü sayesinde geri kazanarak
+toplam verimi artırmaktadır. Yoğuşmalı kombiler diğer kombilere göre daha verimli çalışmakta ve su buharı yoğuşmalı
+kombilerde sisteme geri kazandırıldığı için enerji tasarrufu sağlamaktadırlar.
+Bu bağlamda, heçmetik kombiler ilk yatırım olarak daha ekonomikken, yoğuşmalı kombiler uzun vadede daha fazla
+tasarruf sağlamaktadırlar. Sanica Isı tarafından üretimi gerçekleştirilen hermetik ve yoğuşmalı kombileri oluşturan
+parçaların görseline aşağıda yer verilmektedir.
+Hermetik Kombi
+Yoğuşmalı Kombi
+Yukarıda da belirtildiği üzere yoğuşmalı kombilerin hermetik kombilere daha verimli çalışmasını sağlayan ana parca
+elenkul Değeri
+===== PAGE 14 =====
+a ırım
+Sanica Isı'nın da geliştirerek 2021 yılında patent başvurusunu yapmış olduğu eşanjördür. Eşanjörün geliştirilmesine
+ilişkin detaylı bilgiye izahnamenin 7.1.2 numaralı bölümünde yer verilmektedir.
+Hermetik Kombiler
+Sanica Isı tarafından üretilen hermetik kombi Sanica ve Energy markaları altında Fiji modeli ile 24 ve 28 KW ısıl güç
+tiplerinde müşterilere sunulmaktadır. Fiji Modeli yüksek sıcaklıklara ve aşınmalara dayanıklı boya teknolojisi sayesinde
+uzun ömre sahiptir. Yasal sınırlandırmalar gereği hermetik kombilerin Türkiye'de kullanımı mümkün olmadığından, Fiji
+modelinin satışı yurtdışında gerçekleştirilmektedir.
+Fiji modeli
+1
+Yoğuşmall Kombiler
+Sanica Isı tarafindan üretilen yoğuşmalı kombiler Sanica ve Energy markaları altında 24 KW, Gold ve Kral modelleri 24,
+28, 35 ve 45 KW ısıl güç tiplerinde müşterilere sunulmaktadır. Buna ek olarak, Sanica Isı tarafindan geliştirilen ve 2021
+yılında patent başvurusu yapılan eşanjörün kullanılacağı yoğuşmalı kombi olan Zirve modelinin de 2022 yılında piyasaya
+sürülmesi planlanmaktadır.
+24 Modeli
+Gold Modeli
+Kral Modeli
+Zirve Modeli
+24 modeli sade ve modern tasarımı sayesinde dekor bütünlüğünü bozmadan şık bir görüntü elde edilmesini
+hedeflemektedir. 24 modeli ışıklı LCD ekranı sayesinde karanlık ortamlarda kullanım kolaylığı sunmaktadır. Gold
+modeli elektrik tasarrufu sağlayan pompa teknolojisi, akıllı ısıtma sistemi ve düşük ses seviyesi ile müşterilerin
+beğenisine sunulmaktadır. Kral modeli 40 db'e varan ses seviyesi ile gürültü kirliliğini engellerken, A sınıfı ısıtma
+verimliliği sayesinde düşük gaz tüketimi sağlamaktadır. Zirve modeli bağımsız polite özelliği, paslanmaz çelik eşanjörü,
+çevre dostu olması, hava tahliye fonksiyonu, servis ve bakım kolaylığı ve akıllı ısıtma sistemi ile Sanica Isı tarafından
+kullanılan son teknolojileri içermekte ve düşük gaz tüketimi ile müşterilerin beğenisine sunulmaktadır.
+Üretim Süreçleri
+a) Panel Radyatör Üretim Süreci
+Panel radyatör üretiminin gerçekleştirildiği tesis, Manisa ili Akhisar ilçesinde konumlanmıştır.
+enku! Değ
+m
+===== PAGE 15 =====
+ı
+a ırım
+Rad atör Tesisi Görünümü
+Sanica Isı'nın panel radyatör üretim tesisinde sermaye yoğun üretim teknolojisi kullanmaktadır. Tesis 35.000 m2'si
+kapalı alan olmak üzere toplam 57.000 m2'Iik açık alan üzerine kurulmuştur. Söz konusu üretim tesisinde sadece panel
+radyatör üretimi gerçekleştirilmektedir. İzahname tarihi itibarıyla Şirket'in panel radyatör üretim tesisinde 282'si mavi,
+12'si beyaz yaka olmak üzere toplam 294 kişi istihdam edilmektedir.
+Panel radyatör üretim tesisinde sürdürülen üretim sürecine aşağıda gösterilen şemada yer verilmiştir.
+Panel Radyatör Üretim Süreci
+SAC
+SAC DEPOLAMA
+KAYNAK
+YÛZC%•• VE
+Üretim sürecinde soğuk haddelenmiş çelik saclar sac dilme tezgahında istenilen ölçülerde dilimlenmekte, panel ve
+konvektör preslerinde şekillendirildikten sonra tam otomatik panel radyatör kaynak hatlarına (Süper, Yeşil ve Mavi
+hatlar) girmektedir. Üretim hatları boyunca sırasıyla ring çakma, panel yaprağı eşleme, panel punta kaynak, konvektör
+punta kaynak, boyuna dikiş kaynak, enine dikiş kaynak, kenar kesme, ütüleme ve fittings kaynağı yapılmaktadır.
+Üretimi tamamlanan panel radyatörler hatların sonunda yer alan test-kontrol ünitesinde %100 sızdırmazlık testine tabi
+tutulmaktadır. Ardından sırasıyla temizleme, yağ alma, astar boya ve epoxy-polyester toz boya işlemi yapılarak yan
+kapak ve diğer duvar montaj aksesuarlarıyla birlikte balonlu naylonlarla paketlenmekte ve üretim süreci
+tamamlanmaktadır.
+30.10.2020 tarihinde hazırlanan kapasite kullanım raporuna göre, ölçüleri 60x100 cm (Tip 22 ortalama boyut olarak
+dikkate alınmıştır) olan panel radyatörün 8 saatlik vardiyadaki yıllık üretim kapasitesi %90 verimle hesaplanmıştır.
+Mevcut üretim hatlarının (Süper, Yeşil ve Mavi hat) 8 saatlik vardiyadaki yıllık üretim kapasitesi 907.200 mtül'dür.
+Üretim tesisinde üç vardiya halinde çalışılmakta olup, teorik kapasite yıllık 2.721.600 mtül olarak hesaplanmaktadır.
+- Süper Hat: 518.400 mtül/yıl
+Yeşil Hat: 194.400 mtül/yıl
+- Mavi Hat: 194.400 mtül/yıl
+Buna ek olarak, Alarko Carrier Sanayi ve Ticaret A.Ş.'den alınan
+(kurulumunun 2022 yılının ikinci yarısında
+at
+nkui Değerler
+===== PAGE 16 =====
+gerçekleştirilmesi planlanmaktadır) üretim hattının 8 saatten oluşan tek vardiyadaki yıllık üretim kapasitesi de 194.400
+mtül/yıl'dır. Yeni hattın devreye girmesi ile 8 saatlik vardiyadaki yıllık üretim kapasitesi %90 verimle 1.101.600 mtül/yıl'a
+çıkacaktır. Üretim tesisinde 3 vardiya halinde çalışma ile teorik kapasite 3.304.800 mtül/yıl olarak hesaplanmaktadır.
+Söz konusu kapasite artışı yatırımının 2022 yılı Eylül ayı içerisinde devreye alınmış olup, 2022 yılının kalanında
+kapasite artışından faydalanılabilecektir.
+b) Boru ve Bağlantı Parçaları Üretim Süreci
+Boru ve bağlantı parçalarının üretiminin gerçekleştirildiği tesisler Elazığ ve İstanbul illerinde konumlanmıştır.
+Boru Grubu Ürünleri Tesislerinin Görünümü
+Elazığ OSB
+Beylikdüzü Boru Fabrikası
+Sanica Isı'nın boru ve bağlantı parçaları üretiminde sermaye yoğun üretim teknolojisi kullanmakta olup, Elazığ ili
+Organize Sanayi Bölgesinde 45.000 m2'lik kapalı alan sahip olan, toplam 172.500 m2 açık alan üzerine kurulu tesisinde
+altyapı ve üstyapı boru grubu ürünleri üretim faaliyeti gerçekleştirilmektedir. Bununla birlikte, rapor tarihi itibarıyla
+İstanbul ili Beylikdüzü ilçesi Kavaklı mahallesinde bulunan ve Sanica Banyo ve inşaat Sanayi ve Ticaret A.Ş.'nin
+(Sanica Banyo) mülkiyetinde olan 9.000 m2'lik kapalı, 13.500 m2'lik açık alana sahip üretim tesisinde de üstyapı boru
+ürünü üretimi gerçekleştirilmektedir. Ancak, boru üretim faaliyetinin tamamının bir arada toplanarak Elazığ tesisinin
+entegre bir şekilde faaliyetlerine devam etmesi ve bu sayede maliyet avantajı yaratılması için Beylikdüzü ilçesinde
+bulunan boru üretim tesisinin 2025 yılı sonuna kadar Elazığ ili Organize Sanayi Bölgesinde bulunan üretim tesisine
+taşınmasına karar verilmiştir.
+Rapor tarihi itibarıyla Elazığ ve Beylikdüzü'nde bulunan boru üretim tesislerinde 161'i mavi, 8'i beyaz yaka olmak üzere
+toplam 169 kişi istihdam edilmektedir.
+Boru ve bağlantı parçalarının üretildiği Elazığ ve İstanbul'da bulunan tesisler üretilen boru ve bağlantı parçalarının
+tiplerine göre kendi içinde departmanlara ayrılmış olup, aşağıdaki şemada tesislerde yer alan departmanlara ve
+departmanlarda üretimi gerçekleştirilen ürünlere ilişkin bilgiler yer almaktadır.
+PRE
+ARNA
+ku*hrpka
+Elazığ ve İstanbul'da bulunan üretim tesislerinde PE Boru, Koruge Boru, Drenaj Boru, PVC Ek Parça, PVC Boru,
+PPRC Boru ve PPRC Ek Parça olmak üzere toplam 7 departman altında boru ve bağlantı parçaları üretim faaliyeti
+gerçekleştirilmektedir. Elazığ'da bulunan üretim tesisinde 47; İstanbul'da bulunan üretim tesisinde ise 29 adet üretim
+hattı bulunmaktadır.
+Sanica Isı tesislerinde borular ekstrüzyon metodu ile üretilirken; bağlantı parçaları ise enjeksiyon metodu ile
+üretilmektedir. Aşağıda bu metodlara ilişkin üretim süreci ve açıklamalar yer almaktadır.
+Ekstrüzyon
+Ekstrüzyon metodu, kapalı bir bölmede bulunan malzemeye basınç uygulanması il
+İze e
+ir kalıp açıklığında
+eşenkuâ Değ r
+===== PAGE 17 =====
+a ırım
+akışa zorlanması olarak tanımlanabilir. Malzeme kalıp boşluğunun belirlediği biçimde akışa zorlanarak yekpare bir
+ürün elde edilir. Bu yöntemle termoplastik ve elastomer malzemelerden boru, hortum, profiller, film, levha, sürekli lifler,
+kaplı elektrik telleri vb. ürünler elde edilebilir. Yekpare olarak elde edilen bu ürünler daha sonra istenilen boylara
+kesilerek müşterilerin kullanımına sunulmaktadır.
+Ekstrüzyon Metodunun Temsili
+-k peteÜQr
+isttctıar
+iper
+Silindir
+Bak Bktmt
+(Kuma
+örünü
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx•ş
+Enjeksiyon
+Enjeksiyon metodunda polimer/plastik ısıtılarak şekil alabilir bir duruma getirilir ve yüksek basınç uygulanarak bir kalıp
+boşluğuna dolması sağlanır. Kalıplarda katılaşan parça süreç sonunda kalıptan çıkarılmaktadır. Bu metotla istenilen
+son boyutlara çok yakın hassas parçalar üretmek mümkündür. Bir parça için üretim süresi yaklaşık 10 ila 30 saniyedir
+ancak, bazı durumlarda bu süre 1 dakika veya daha yukarı çıkabilir. Kalıp içerisinde birden fazla boşluk
+bulunabildiğinden, her seferinde birden fazla parça üretilmesi mümkündür.
+Enjeksiyon Metodunun Temsili
+Besteme huniş
+Vidalı müin pist«ıu
+Isrtıcılar
+Silindir
+Vidalı mil
+Nozu;
+pl"ar
+Hareketli plaka
+Kalıp
+(4) KlitZ•ne
+ızg
+ayt döndüren motor
+ve dişi kutusu
+09.07.2020 ve 17.11.2021 tarihli kapasite kullanım raporlarına göre Sanica Isı tarafından üretimi ve satışı
+gerçekleştirilen boru ve bağlantı parçalarının kullanım amaçlarına ve 8 saatlik iki vardiya halinde erişilen ürün grubu
+bazındaki teorik üretim kapasitelerine aşağıdaki tabloda yer verilmektedir.
+ürün Grubu
+p pRC
+PPRC Ek Pa a
+PVC/PP Ek Pa
+Mobil
+Koru e
+Drena-
+Di-er Ek Par
+Perde Ra I
+Kullanım Amaeı
+Üst Ya ı-Sıhhi Tesisat emiz Su ve Ba lantı Boruları
+Sıhhi Tesisat Boruları Ek Pa ları
+Üst Ya su
+Atık Su Boruları Ek Par lan
+Yerden Isıtma Boruları
+Alt Ya r-Atlk Su Boruları
+Alt Ya ı-i me Su uve DÜ al az Boruları
+Alt Ya ı-Su Tahli e Boruları
+PPRC ve PVC Ek Par aları hari tüm Ek Par alar
+Perde Ra ı
+c) Kombi Üretim Süreci
+Kombi üretiminin gerçekleştirildiği tesis, Manisa ili Akhisar ilçesinde konumlanmıştır.
+Teorik Kapasite (Ton)
+48.668
+14.424
+33.788
+20.496
+8.640
+120.380
+98.480
+11.312
+2.000
+ı .504
+enkui Değ
+===== PAGE 18 =====
+-e
+ı
+a ırım
+Kombi Tesisi Görünümü
+Sanica Isı'nın kombi grubu ürünlerinin üretiminde sermaye yoğun üretim teknolojisi kullanılmaktadır. Kombi üretim
+tesisi Manisa ili Akhisar ilçesinde bulunan 14.400 m2'lik kapalı alana sahip olan toplam 20.000 m2'lik alan üzerine
+kuruludur. Şirket'in kombi üretim tesisinde rapor tarihi itibarıyla 37 'si mavi, 5'i beyaz yakalı olmak üzere toplam 42 kişi
+istihdam edilmektedir,
+Manisa ili Akhisar ilçesinde bulunan kombi üretim tesislerinde, Sanica Isı tarafından 24, 28, 35 ve 45 KW ısıl güçlerinde
+doğalgaz yakıtlı kombi üretimi gerçekleştirilmektedir. Üretim planlaması müşteri talebine göre yapılmaktadır. Üretim
+sürecinde kullanılan ve kombiyi oluşturan sac aksamlar Şirket'in tesislerinde kesilip, büküm, pres, kalıp, şekillendirme
+ve boyama işlemlerinden sonra yarı mamül olarak kombi üretim sürecinde kullanıma hazır hale gelmektedir. Bunun
+yanı sıra, kombi üretiminde kullanılan diğer ana parçalar olan plastik enjeksiyon parçaları, kablo grupları, bakır borular,
+hidroblok grupları da yarı mamül olarak Şirket bünyesindeki makine ve ekipmanlar kullanılarak üretilmektedir. Kombi
+üretim sürecine aşağıda yer verilmektedir.
+Siparişe Göre İş Emri
+Oluşturma
+EmriheGöreYan
+'Mâmü!jerin DepoAlaşimdâ3e
+Çıkağılmasİî
+Kombi Üretim Süreci
+37.
+ŞcşkAahina üeğöiama
+'Sevkiyat
+Müşteriler tarafından iletilen siparişlere ilişkin yan mamüller depo alanından çıkarılarak kalite kontrol süreçlerinden
+geçmekte ve ön hazırlık işlemleri tamamlanarak daha sonrasında montaj istasyonlarına iletilmektedirler. Kombi üretim
+hattında ön hazırlık süreci dahil olmak üzere sekiz adet montaj istasyonu bulunmakta olup, istasyonlarda sac gövde
+kabininin montajı ve ana bileşenler olan pompa, ana eşanjör, fan, brülor, borular, gaz valfi, su giriş ve çıkış blokları,
+yanma odası ve davlumbaz grubu montajları yapılarak, her bir ürünün elektronik kart bağlantıları oluşturulmaktadır.
+Daha sonrasında, montaj esnasında çeşitli kalite kontrol aşamalarından geçen kombilerin her biri final test cihazına
+girerek testler (su kaçak testi, gaz kaçak testi, gaz ayarı, emniyet sistemleri testleri ve modülasyon testleri vb.) ve
+ayarlamalara tabi tutulmaktadır. Testten başarılı bir şekilde geçen kombiler paketleme istasyonuna gönderilirken; varsa
+sorunlu olanlar tamir istasyonuna gönderilerek üretim süreci tamamlanmaktadır. Üretim süreci sonunda kombilerin
+ambalajlanması ve paketlenmesi de üretim tesisinde tamamlanmaktadır. Son olarak, üretilen her paletten bir kombi
+alınarak 10 saat boyunca çeşitli fonksiyon testlerine tabi tutulmakta ve böylelikle üretile mbiler final kalite onayı
+at
+âenkut Değeri
+===== PAGE 19 =====
+a ırım
+sonrası sevkiyata hazır hale gelmektedir.
+30.10.2020 tarihli kapasite raporuna göre kombi üretim tesisinin yıllık teorik kapasitesi 8 saatlik bir vardiyada %90
+verimlilikle 12.960 adet olarak hesaplanmaktadır. Kombi tesisinde iki vardiya halinde çalışılmakta olup, yıllık teorik
+üretim kapasitesi 25.920 adet olarak hesaplanmaktadır. Detaylarına İzahnamenin 6.2.4 numaralı bölümünde yer
+verilen teşvik kapsamında, kombi üretim tesisinin tek vardiyadaki 12.960 adet olan kapasitesi, 2020 yılı itibarıyla hat
+dizaynlarının değiştirilmesi ve ikinci bir test cihazı yatırımının yapılması suretiyle yine %90 verimlilikle 26.000 adede
+çıkarılmıştır. Buna ek olarak, montaj istasyonlarının bağlanabileceği test cihazlarının sayısı üç olacak şekilde üretim
+hatları konumlandırılmış ve yeni test cihazı alınması suretiyle kapasite artırımına hazır hale gelinmiştir. Bu bağlamda,
+kombi üretim tesisinin %90 verimle yıllık teorik üretim kapasitesi iki vardiya olarak çalışılması halinde 52.000 adet
+olarak hesaplanmaktadır.
+Kalite Kontrol Süreçleri
+Giriş Kalite Kontrol Süreci: Hammadde veya yarı mamul girişi öncesi gelen malzemeler, miktarına göre ömekleme
+yapılarak kontrol edilmektedir. Ardından fiziksel, kimyasal veya görsel testlere tabi tutulmaktadır. Bunun sonucunda,
+herhangi bir uygunsuzluk durumu satın alma birimi, planlama birimi ve tedarikçiye bildirilerek kalite güvence süreci
+gerçekleştirilmektedir. Malzemeler istenen standartlara uygun olması durumunda onaylanarak üretim sürecine
+alınmaktadır.
+Proses Kalite Kontrol Süreci: Üretim süreci başlayan malzemeler iş akışında belirtilen her adım sırasında ve işlem
+adımı sonlarında kontrol edilerek bir sonraki sürece ilerlemektedir. Yapılan kontroller, üretim ve işlem adımı kontrol
+kayıtları 10 yıl boyunca saklanmaktadır. Panel Radyatör ve kombi üretim tesislerinde hatalı ayrılan ürünler
+kurtarılabilecek durumda ise tamir edilmekte; değil ise hurdaya ayrılmaktadır. Boru ve bağlantı parçaları üretim
+tesisinde uygunsuz şekilde ayrılan ürünler ise tekrar işlenmek üzere geri dönüşüme tabi tutulmaktadır.
+Cıkış/Son Kalite Kontrol Süreci: Üretimi tamamlanan ürünler kalite kontrol teknisyenleri tarafından fiziksel testlere tabi
+tutulmaktadır. Panel Radyatör ve kombi üretim tesislerinde ürünler uygun olması durumunda paketlenmek üzere
+ambalajlama hattına gönderilirken; boru ve bağlantı parçaları üretim tesisinde sevk edilmek üzere kapalı ve/veya açık
+stok sahasına gönderilmektedir. Panel Radyatör ve kombi üretim tesislerinde uygun olmayan ürünler, tamir edilmesi
+için üretime teslim edilirler ve tamir olamayacak durumdaki ürünler hurdaya ayrılırken; boru ve bağlantı parçaları üretim
+tesisinde uygun olmayan ürünler tekrar işlenmek üzere geri dönüşüme tabi tutulmaktadır. Panel Radyatör ve kombi
+üretim tesislerinde ambalajlamaya gönderilen ürünler son kontrole tabi tutularak müşteriye sevki için depoya
+taşınmaktadır.
+Kalite Güvence Sistemi
+Tedarikçi Uyqunsuzlukları/Tedarikci Geliştirme: Giriş kalite kontrol süreci sırasında saptanan uygunsuzluklar satın
+alma birimi, planlama birimi ve kalite güvence birimi ile paylaşılarak, ilgili tedarikçi uygunsuzluk hakkında
+bilgilendirilmekte ve uygunsuzluğun düzeltilmesi talep edilmektedir. Getirilen çözümlerin etkili olması ve malzemelerin
+hatasız bulunması durumunda uygunsuzluk kapatılmaktadır. Uygunsuzluğun giderilememesi durumunda ilgili
+departmanlar haberdar edilerek alternatif tedarikçiler ile tedarik sürecine devam edilmektedir.
+Müşteri Şikayeti Yönetimi: Müşteri şikayetinin alınmasının ardından, müşteri mağduriyetini engellemek adına hızlı bir
+şekilde aksiyon alınmaktadır. Öncelikle, şikayetin kök nedeninin bulunması için numune ya da ürün fabrikaya
+çağırılmaktadır. Ardından fiziksel, kimyasal testler gerçekleştirilerek, raporlama yapılmaktadır. Rapor sonuçlarına göre
+düzeltici faaliyetler planlanıp uygulanmaya başlanmaktadır. Müşteri şikayet sonuç raporu ile bilgilendirilmekte ve alınan
+aksiyonlar düzenli olarak kontrol edilmektedir.
+Hata Azaltıcı/Önleyici Metotlar: Kalite kontrol süreçlerinden elde edilen veriler doğrultusunda hata veya hasara neden
+olan noktalarda kök neden belirlenip düzeltici/önleyici faaliyetler aracılığıyla çözümlenmesi amaçlanmaktadır. Sanica
+Isı üretim tesislerinde T PM ve Yalın Üretim araçlarının uygulanması ile sıfır hata, sıfır ıskarta ve sıfır iş kazası oluşması
+hedeflenmektedir.
+Akreditasyon Laboratuvarı
+Sanica Isı'nın Elazığ OSB'de konumlu boru ve bağlantı parçaları üretim tesisinde bulunan Sanica Deney Laboratuvarı,
+Türkiye'nin Doğu Anadolu Bölgesi'nde kurulan ilk akredite laboratuvar olma özelliğini taşmakta tr. Ar-Ge ve Ür-Ge
+enkuğ Değer
+===== PAGE 20 =====
+a ırım
+çalışmalarını etkin deney metotları ve iyi teknik uygulamaları ile tarafsız ve bağımsız şekilde sürdürmektir.
+Sanica Deney Laboratuvarı, konusunda sürekli olarak eğitilen uzman personel, yüksek teknoloji cihazları ve TS EN
+ISO/IEC 17025: 2017, İLAC G8, EA 2/17, İLAC PİO ve İLAC G24 standartlarına uygun olarak hazırlanmış politika ve
+prosedürleri ile çalışmalarını sürdürmektedir. Sanica Deney Laboratuvarı kalite yönetim sistemlerini etkin bir şekilde
+uygulayarak deney sonuçlarını olumsuz yönde etkileyen tüm faktörleri en indirgemektedir.
+2.3 Sanica Isı'nın Satışları Hakkında Genel Bilgi
+Satış ve Dağıtım Kanalları
+Şirket tarafından üretimi gerçekleştirilen ürünlerin yurt içi satışı ana bayiler ve toplu satış kanalı aracılığıyla
+gerçekleştirilmektedir. Ana bayiliğin bulunmadığı bölgelerde ana bayilerin üstlendiği görevi Sanica Isı depo kurulması
+suretiyle yerine getirmekte ve alt bayilere dağıtımı gerçekleştirmektedir. Rapor tarihi itibarıyla Şirket tarafından işletilen
+Ankara, Diyarbakır ve Bartın illerinde kurulu üç adet depo sahası bulunmaktadır.
+Şirket tarafından üretimi gerçekleştirilen ürünlerin yurt dışında satışı ise ana bayiler kanalı ile gerçekleştirilmektedir.
+Ana bayiliğin bulunmadığı ülkeler olan Macaristan ve İngiltere'de ise Şirket'in ilişkili tarafı olan Sanica Hungary KFT ve
+Sanica Building Materials'e ait iki adet depo sahasından faydalanılmaktadır.
+Yurt içinde gerçekleştirilen satışlar Türkiye'nin her bölgesinde yaygın olarak yapılırken; yurt dışı satışlarda ise kıtasal
+ayrım yapılmış olup, 2021 yılı itibarıyla Doğu Avrupa, Asya, Batı Avrupa, Afrika ve Güney Amerika kıtalarında bulunan
+toplam 54 ülkeye ihracat gerçekleştirilmektedir.
+Satışlar üç farklı kanal üzerinden gerçekleştirilmekte olup, bunlar bayi, toplu satışlar ve yurt dışı satışlar kategorileri
+altında izlenmektedir. Söz konusu satış kanalları hakkında bilgiler aşağıda yer almaktadır.
+Bayi Kanalı: Sanica ve Energy markaları ile yurtiçinde bölgesel toptancılık sistemi kapsamında oluşturulan bayilik
+yapısıdır. Bölgesel ayrıma tutulan toptancı bayiler alt bayilere ve tesisatçılara, nalburlara, mekanik mühendislik
+şirketlerine ve müteahhitlere Sanica Isı tarafından üretilen ürünlerin dağıtım ve satışını gerçekleştirmektedir. Söz
+konusu ana bayiler ayrıca yapı marketlere ve e-ticaret kanallarına da ürün sağlamaktadır.
+Toplu Satışlar Kanalı: Toplu satışlar kanalında büyük ölçekli projelerin yüklenicisi olan müteahhitler ve inşaat
+şirketlerine (Kamu ve/veya özel sektör tarafından üstlenen) Sanica Isı tarafından üretimi gerçekleştirilen ürünlerin
+dağıtım ve satışı yapılmaktadır.
+Yurtdışı Satışlar Kanalı: Yurtdışı satış kanalında yurt içindeki bayilik yapısına benzer şekilde ülke bazlı bayilik sistemi
+oluşturulmuş olup, söz konusu bayilere Sanica ve Energy markalı ürünlerin yanı sıra müşterilerin ihtiyacı doğrultusunda
+özel markalı olarak üretim gerçekleşürilmekte ve satılmaktadır.
+Müşteriler ve Tedarikçiler
+Müşteriler
+Panel radyatörün müşterileri dış ticaret şirketleri, yurt içi ve yurt dışı distribütörler, yurt içi ve yurt dışında faaliyet
+gösteren yapı marketleri, müteahhit ve inşaat şirketleridir. 2021 yıllık hesap dönemi içerisinde panel radyatör
+satışlarının %76'Sl ihracat ve ihracat kayıtlı satışlardan oluşmakta iken; 2022 yılının ilk altı aylık dönemi itibarıyla panel
+radyatör satışlarının % 66'sı ihracat kayıtlı satışlardan oluşmaktadır. Panel radyatör ürünleri toplam 31 ülkeye ihraç
+edilmektedir. Sanica Isı tarafından panel radyatör ürünü ihracı yapılan ülkelerin başında Macaristan, Romanya,
+Ukrayna ve Sırbistan gelirken; yurt içi satışlarda en fazla paya sahip şirketler distribütörler olmaktadır.
+Boru ve bağlantı parçalarının müşterileri; yurt içi ve yurt dışı distribütörler, yurt içi ve yurt dışı yapı marketleri, müteahhit
+ve inşaat şirketleri, mekanik mühendislik şirketleri, devlet kurumları (Belediyeler, Karayolları, DSİ, iller Bankası, TOKİ),
+gaz dağıtım şirketleri ve tesisat malzemeleri toptancıları ile ısıtma malzemeleri toptancılarından oluşmaktadır. 2021
+yıllık hesap dönemi içerisinde boru ve bağlantı parçaları satışlarının %24'ü ihracat ve ihracat kayıtlı satışlardan
+oluşmakta olup, boru ve bağlantı parçaları toplam 23 ülkeye ihraç edilmektedir. Sanica Isı tarafından boru ve bağlantı
+parçaları ihracı yapılan ülkelerin başında Romanya, Nijerya, Gürcistan, Makedonya ve Cezayir gelirken; yurt içi
+satışlarda en fazla paya sahip şirketler distribütörler olmaktadır.
+Başlıca kombi müşterileri diş ticaret şirketleri, yurt içi ve yurt dışı distribütörler, yurt içi ve yurt dışında faaliyet gösteren
+yapı marketleri, müteahhit ve inşaat şirketleridir. 2021 yıllık hesap dönemi içerisinde ko bi satışlarının %27'si ihracat
+enkuğ Değ

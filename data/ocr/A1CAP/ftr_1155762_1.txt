@@ -1,0 +1,784 @@
+===== PAGE 1 =====
+ı1
+ı\1 Cc4)ital
+M CAPITAL YATIRIM MENKUL DEERLER A.Ş.
+FİYAT TESP(T RAPORU
+27.03.2023
+Vakıf Yatırım Menkul Değerler A.Ş.
+YATIRİ MENUL DEEL]
+Eb' la Marci7ıCad. P k a
+ok :188e rtaş3 IS A
+12) 52 7 fFax:0 ,
+. ki irim. m r
+bt a t iciI N 7228
+.oğ çI / t
+to.
+922 008 8359
+M t o 9 00883 5900017
+
+===== PAGE 2 =====
+İçindekiler
+1. Giriş.................................................................................................. 4
+1.1.Raporun Amacı .................................................................................. 4
+1.2.Proje Ekibi ....................................................................................... 4
+1.3. Etik İlkeler....................................................................................... 5
+1.4. SınırlayıcıŞartlar............................................................................... 5
+2. Şirketve FaaliyetleriHakkında Bilgiler.................................................... 6
+2.1.Kuruluş ............................................................................................ 6
+2.2. Sermaye ve Ortaklık Yapısı ................................................................... 8
+3. Sektörel Bilgiler................................................................................ 9
+3.1.TUrkiye'de Sermaye Piyasaları.............................................................. 9
+4. Finansal Veriler ............................................................................... 1 5
+4.1.Bilanço........................................................................................... 15
+4.2. Gelir Tablosu .................................................................................. 17
+5. Değerleme ..................................................................................... 19
+5.1. Değerleme Yöntemleri ...................................................................... 19
+5.1.1. Özsermaye Artık Getiri Modeli ............................................... 19
+5.1.1.1. Varsayımlar ...................................................................... 19
+6.1.1.1.3. Sermaye Maliyeti..................................................................... 28
+5.1.2. Özsermaye Artık Getiri Modeli Sonucu ..................................... 29
+5.1.3. Çarpan Analizi ................................................................... 31
+5.1.4. Çarpan Analizi Sonucu ......................................................... 34
+5.2. Değerleme Sonucu ......................................................................................... 35
+6. Ekler 36
+6.1. EK
+-
+1
+-
+Fiyat Tespit Raporu Sorumluluk Beyanı ..................................... 36
+6.2. EK
+-
+2
+-
+Fiyat Tespit Raporu Yetkinlik Beyanı ......................................... 37
+2
+I f'A,' .ı.' "n IR3.S9OOO17
+
+===== PAGE 3 =====
+Kısaltmalar ve Tanımlar
+ABD 7 Amerika BirLeşikDevLetleri
+ABD DoLarı : Amerika BirLeşikDevLetleri'nin resmi para birimi
+A.Ş. : Anonim Şirket
+BIST : Borsa İstanbuL Anonim Şirketi
+Cad 7 Cadde
+FAVÖK 7 Faiz, Amortisman, Vergi Öncesi Kr
+FD 7 Firma Değeri
+F/K 7 Fiyat/Kazanç
+GSYH 7 GayrisafiYurt İçiHasıla
+iVSC ULusLararası DeğerLeme StandartLarı Konseyi
+KAP 7 Kamuyu AydınLatma Platformu
+K/Z Kar/Zarar
+Mah. : MahaLle
+No : Numara
+PD/DD İ Piyasa Değeri/DefterDeğeri
+San. Tic. : Sanayi Ticaret
+SGMK 7 Sabit GetiriLi MenkuL Kıymet
+SPK T Sermaye PiyasasıKuruLu
+SPL T Sermaye PiyasasıLisansLama Sicil ve Eğitim Kuruluşu
+Anonim Şirketi
+_______________________________________
+Şirket,Al CapitaL : Al Capital Yatırım MenkuL DeğerlerArionim Şirketi
+TL Türk Lirası
+TSPB : Türkiye Sermaye PiyasaLarıBirLiği
+TTK : 6102 sayılıTürk Ticaret Kanunu
+TÜFE : Tüketici Fiyat Endeksi
+UDS : ULusLararası DeğerLeme StandartLarı
+Vakıf Yatırım : Vakıf Yatırım MenkuL DeğerlerAnonim Şirketi
+VİOP : Vadeli İşLemLerve Opsiyon Piyasası
+i KuruıIar V.0. 922 008 8359
+Çı1 is No. 9220.0883.59OOoı7
+
+===== PAGE 4 =====
+1. Giriş
+Sermaye Piyasası Kurulu'nun Vll -128.1 sayılıPay Tebliği'nin29.maddesinin 1.fıkrası uyarınca, halka
+arz ediLecek payların satış fiyatınınborsa fiyatından farkLı veya nominaL değerinden yüksek oLması
+durumunda, söz konusu satış fiyatıve bu fiyatınhesaplanmasında kuLLanılan yöntemlere ilişkinolarak
+fiyattespitraporu hazırLanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortakLıkLarın,sermaye piyasası kurumlarının ve ihraççıların,
+sermaye piyasasımevzuatı uyarınca yaptıracakLarıdeğerLeme faaLiyetLerindekulLanıLacak değerleme
+standartlarına iLişkinesasları düzenleyen Sermaye Piyasası KuruLu'nun 111-62.1 sayılı Sermaye
+Piyasasında Değerleme Standartları Hakkında Tebliğ'in3.maddesinin 1 .fıkrası uyarınca, sermaye
+piyasasımevzuatı uyarınca yapılan değerLeme faaliyetlerinde,Türkiye Değerleme UzmanLarı Birliğive
+Türkiye Sermaye PiyasaLarı BirLiğitarafından yayımLanan UlusLararası Değerleme Standartlarına
+uyulması zorunLudur. .
+Türkiye Sermaye PiyasaLarıBirliği'nin23 Haziran 2017 tarih ve 38 sayıLıGeneLgesi ile ULusLararası
+Değerleme Standartları Konseyi (IVSC) tarafından yayımlanan Uluslararası Değerleme Standartları
+2017 çaLışmasıçerçevesinde, Türkiye Sermaye PiyasaLarıBirliğive Türkiye DeğerLeme UzmanLarı BirLiği
+tarafından yayımlanan "UlusLararası DeğerLeme Standartları"nın günceLLendiğive KuruL'un 22.06.2017
+tarih ve 25/856 sayılıkararı ile uygun görüLdüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu, Al CapitaL Yatırım Menkul DeğerlerA.Ş.'nin (bundan böyLe
+aşağıda "Şirket"veya "Al CapitaL" olarak anıLacaktır)haLka arz edilecek payLarınınsatış fiyatıve bu
+fiyatın hesapLanmasında kuLlanıLan yöntemLere ilişkinolarak Vakıf Yatırım MenkuL Değerler A.Ş.
+(bundan böyle aşağıda "Vakıf Yatırım" olarak anılacaktır) tarafından Uluslararası Değerleme
+StandartLarı 2017'ye uyumLu şekiLde, Al CapitaL ile Vakıf Yatırım arasında 06.01.2023 tarihinde
+imzalanmış oLan Fiyat Tespit Raporu SözLeşmesi kapsamında, rapor tarihi itibarıylaedinilen biLgive
+veriler çerçevesinde, bilinen ve geneL kabul görmüş değerleme yöntemleri kuLLanıLarak hazırlanmıştır.
+Al Capital ile Vakıf Yatırım arasında çıkar çatışması veya herhangi bir menfaat çatışması
+buLunmamaktadır. Vakıf Yatırım ve Al Capital arasında herhangi bir sermaye ilişkisiyoktur. Vakıf
+Yatırım'ın haLka arz işlemi nedeniyle doğrudan ya da dolaylıolarak halka arzın başarısınabağlanmış
+bir ekonomik çıkarıbuLunmamaktadır.
+1.1. Raporun Amacı
+Bu rapor, Vakıf Yatırım ile Al Capital arasında 06.01 .2023 tarihinde imzalanmış olan Fiyat Tespit
+Raporu SözLeşmesi kapsamında, Şirket paylarının halka arzında fiyata esas teşkiLedecek değerin
+Sermaye Piyasası Kurulu'nun 111-62.1 sayı Lı Sermaye Piyasasında DeğerLeme Standartları Hakkında
+TebLiğ'i gereği Uluslararası DeğerLeme Standartları'na uygun olarak beLirLenmesi amacıyLa
+hazırlanmıştır.
+1.2. Proje Ekibi
+Değerleme çaLışması,Vakıf Yatırım'ın konusunda uzman çaLışma ekibi tarafından yürütülmüştür. Proje
+Ekibi üyeLeri,SPK mevzuatı uyarınca hazırLanan bu raporu hazırLayabilmek içingereklibilgibirikimine
+sahiptir.
+Mehtap ILBI,Kurumsal Finansman Birimi Direktörü, aracı kurumların araştırma birimlerinde hisse
+senedi analisti oLarak çaLışmışoLup pek çok sektöre yöneLik analiz, değerLeme ve raporlama süreci
+yürütmüştür. Mart/2018'de Vakıf Yatırım Araştırma ve StratejiBiriminde hisse senedi. anaListi oLarak
+göreve başlayan ILbi,Mart/2020'den itibaren aynı kurumda Kurumsal Finansman Biriminde görev
+aLmaya başlamış oLup, mevcut durumda birim Direktörü oLarak görev yapmaktadır. ILbi,IstanbuL
+Universitesi IngiLizceIşletme böLümünden Lisans derecesine sahip olup, Sermaye PiyasasıFaaLiyetleri
+Düzey 3 Lisansı ve Türev Araçlar Lisansı sahibidir (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı Belge
+Numarası 209086, Türev Araçlar Lisansı BeLge Numarası 305418).
+VA YATIR Er'ğçuLDEĞERLER A.ŞAk/abui MarjınCad. Rarl' Ma .Iit»i
+4
+J:35
+İ t 8ğiffKuruır V.0. 922 008 8359
+ı/ No
+
+===== PAGE 5 =====
+1.3. Etik İlkeler
+Şirket'inişbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının,Sermaye Piyasası KuruLu'nun
+111-62.1 sayıLıSermaye PiyasasındaDeğerleme Standartları Hakkında TebLiğ'ive UlusLararası DeğerLeme
+StandartLarı dikkate alınarak aşağıdakietik iLkeler çerçevesinde hazırLandığınıbeyan ederiz.
+o
+YapıLan değerLeme çaLışması sırasında dürüst ve doğru davranılmış ve çaLışmalar Şirketve
+ŞirkethissedarLarına zarar vermeyecek bir biçimde yürütülmüştür.
+o
+Değerleme işiniaLabiLmek içinbilerek yanLış,yanıLtıcıve abartılı beyanLarda butunuLmamış ve
+bu şekilde reklam yapıLmamıştır.
+. BiLerek aldatıcı, hatalı, önyargıLı görüş ve analiz içeren bir rapor hazırlanmamış ve
+bildiriLmemiştir.
+. Vakıf Yatırım, önceden belirLenmiş fikirLeri ve sonuçLarıiçeren bir görevi kabul etmemiştir.
+Değerleme işigizLiLikiçinde ve basiretli bir şekiLdeyürütüLmüştür.
+. Görev, bağımsızLıkve objektifLikiçinde kişiselçıkarLarıgözetmeksizin yerine getirilmiştir.
+.
+Değerteme ücreti,raporun herhangi bir yönüne bağlıdeğiLdir.
+. Görevle ilgiliücretLer, değerlemenin önceden beLirlenmiş sonuçLarına yahut değerleme
+raporunda yer alan diğerbağımsız,objektiftavsiyelerebağlıdeğildir.
+o DeğerLeme çaLışmasında kuLLanılan yaklaşım ve yöntemler değerLemenin amacına uygun
+şekildedeğerlendiriLmişve belirlenmiştir.
+1 .4. SınırlayıcıŞartlar
+DeğerLeme çalışmasında kuLlanıLan veriLer, Şirket bağımsız denetim raporLarı, Şirket Yönetim
+SunumLarı, kamuya açık oLan kaynaklardan edinilen biLgiLer,talebimiz üzerine Şirket tarafından
+sağLanmış bilgilerve Vakıf Yatırım'ın anaLizLerine ve tahminlerine dayanmaktadır. Vakıf Yatırım
+değerLeme çalışmasıkapsamında Şirket'inaktifLerinin fiziki mevcudiyeti ve kanuni mülkiyetine iLişkin
+herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumLuluğu buLunmamaktadır.
+Vakıf Yatırım, değerleme çalışmasındaki analizLerine esas verilerinin doğru ve güvenilir oLduğunu,
+özen ve dikkatle sorguLamakta ve araştırmaktadır.DeğerLeme kapsamında kuLlanılan geçmiş yıLLaraait
+finansal bilgiLer(bağımsızdenetimden geçmiş finansal tabloLar ve dipnotLar)Şirket yönetiminin ve
+bağımsız denetim firmasının görüşünden geçmiş olup güvenilirbir kaynak olduğu varsayılmıştır.Bilgi
+ve belgeLer makul ölçüde değertendirildiğindebariz şekildegerçeğe aykırıoLduğuna iLişkinbir şüpheye
+uLaşılmamıştır;bununla birLikte,Vakıf Yatırım elde ediLmişolan bilgive belgelerindoğru oLduğunu ve
+ticari ve hukuki oLarak gizlive beklenmedik herhangi bir durum veya engelin oLmadığınıtaahhüt
+edememektedir.
+Vakıf Yatırım tarafından projeksiyon dönemine ait verilerin oluşturulmasında,Şirket'ingeçmiş faaLiyet
+ve finansal sonuçLarı ile geLecek yıLLarailişkinbeklentileri dikkate aLınmıştır.Vakıf Yatırım oLarak,
+Şirket'ingeçmiş finansaL performansı da dikkate aLınarak projeksiyonlarda kulLanılan varsayımLar
+mümkün olduğunca muhafazakar bir bakış açısıyLadeğerlendiriLmiştir.
+Elde edilen biLgiLerinobjektif ve bağımsız bir şekildesorgulanması sonucunda oLuşturuLanve makul
+oLdukları düşünülen veriLere göre hazırlanan bu raporda, veriLerin benimsenmesinde gösterilenözene
+rağmen, şartlar ve oLayLarın bekleniLdiğigibi geLişmemesi ve gelecekte yaşanabilecek olumsuz
+gelişmeler doLayısıylaŞirket değerinin öngörüLen şekilde oluşmaması halinde Vakıf Yatırım ve
+çalışanlarıhiçbirşekildesorumlu olmayacaktır.
+
+===== PAGE 6 =====
+2. Şirket ve FaaliyetleriHakkında Bilgiler
+2.1. Kuruluş
+Al Capital Yatırım Menkul Değerler Anonim Şirketi,1990 yıLında İstanbul,Türkiye'de Form Menkul
+Değerler A.Ş. adıyla kurulmuş ve tescil edilmiştir.Şirket'inunvanı 26 Şubat 2008 tarihinde Credit
+AgricoLe Cheuvreux MenkuL DeğerlerA.Ş. olarak 10 Mayıs 2013 tarihinde ise Al CapitalMenkul Değerler
+A.Ş. olarak değiştirilmiştir.21 Mayıs 2015 tarihinde Al Capital Yatırım Menkul Değerler A.Ş unvanını
+almıştır.
+ŞirketTürkiye'de kayıtlıolup kayıtlımerkez adresi, Meydan Sok No:l Beybi Giz PLaza Kat: 2 D:5-6
+MasLak/Sarıyer/ISTANBUL' dur.
+Şirket,2014 yıLındaaynı sektörde faaLiyettebulunan ULus Menkul DeğerlerA.Ş.'ninpaylarının
+tamamını satın almaya karar vermiş olup, Pay Devrine Kurulun 23.01.2015 Tarih ve 2015/2
+sayılıtoplantısında izin verilmiştir.Daha sonra Sermaye PiyasasıKuruLunun 28.04.2015 tarih
+ve 11 sayılıtoplantısında Şirket tarafından ULus Menkul Değerler A.Ş.'nin %100 oranında
+devraLınması suretiyLeTTK'nın 155 ve 156'ncı maddeLeri uyarınca kolayLaştırılmışbirLeşmesine
+izin veriLmiş olup, Söz konusu birleşme sözLeşmesi IstanbuL Ticaret SiciL MüdürLüğünce
+14.05.2015 tarihinde tescil edilmiş oLup, 21.05.2015 tarih ve 8824 sayıLıTicaret Sicil
+Gazetesinde iLan edilmiştir.
+Şirket,2015 yılındaaynı sektörde faaliyettebulunan Ay Borsa MenkuL DeğerlerTicaret A.Ş.'nin
+paylarınıntamamını satın aLmaya karar vermiş olup, Pay Devrine Kurulun 29.01.2016 Tarih ve
+32992422-205.01.07-E.1153 sayılıyazısıyLa izin veriLmiştir.Daha sonra Sermaye Piyasası
+Kurulunun 15.02.2016 tarih ve 05 sayılıtoplantısında Şirket tarafından Ay Borsa Menkul
+DeğerLer Ticaret A.Ş.'nin %100 oranında devralınması suretiyLe TTK'nın 155 ve 156'ncı
+maddeleri uyarınca koLayLaştırılmışbirleşmesine izin verilmiş oLup, söz konusu birleşme
+sözleşmesi İstanbulTicaret SicitMüdürLüğünce 19.07.2016 tarihinde tescil ediLmiş,25.07.2016
+tarih ve 9122 sayılıTicaret Sicil Gazetesinde iLan edilmiştir.
+Şirket,2018 yıLındaaynı sektörde faaliyettebuLunan Alkhair CapitalMenkul Değerler A.Ş.'nin
+payLarınıntamamını satın almaya karar vermiş oLup, Pay Devrine Kurulun 20.07.2018 Tarih ve
+32992422-205.01.01 -E.7993 sayılıyazısıyla izin verilmiştir.Daha sonra Sermaye Piyasası
+Kurulunun 20.12.2018 tarih ve 64 sayılıtoplantısındaŞirkettarafından Alkhair Capital Menkul
+Değerler A.Ş.'nin %100 oranında devraLınması suretiyleTTK'nın 155 ve 156'ncı maddeleri
+uyarınca koLaylaştırılmışbirleşmesine izin verilmiş olup, söz konusu birleşme sözLeşmesi
+Istanbul Ticaret SiciL Müdürlüğünce 27.12.2018 tarihinde tescil edilmiş,03.01 .2019 tarih ve
+9737 sayıLıTicaret Sicil Gazetesinde ilan edilmiştir.
+6362 sayıLıyeni Sermaye Piyasası Kanunu çerçevesinde, Al Capital Yatırım Menkul Değerler Anonim
+ŞirketiSermaye Piyasası Kurulu'na Faaliyet BeLgeLeriniyenilemek amacıyLa başvurmuş 26 Ocak 2016
+tarihinde "Geniş Yetkili" Aracı Kurum Yetki Belgesi aLmıştır.
+Sermaye PiyasasıKurulu'ndan alınmış yetki / izin beLgesinin kapsamı aşağıda sunuLmaktadır:
+Portföy AracılığıFaaliyeti
+BireyseLPortföy YöneticiLiğiFaaliyeti
+Yatırım DanışmanlığıFaaliyeti
+HaLka Arza Aracılık FaaLiyeti
+Sınırlı Saklama Hizmeti
+Kaynak: Şirket
+26 Ocak 2016 G-038 (412)
+26 Ocak 2016 G-038 (412)
+26 Ocak 2016 G-038 (412)
+26 Ocak 2016 G-038 (412)
+26 Ocak 2016 G-038 (412)
+VAF YATIR MENK£LDEĞEAk -4Mah.şbu!a Mar'tJ Cad. Park
+#2!4. k18 elaş 34
+6 J7gg(zl
+A.ş
+!ffl'arç SicU No: p7228
+Kurur4arV.0. 922 008 8359
+No 0i22O-0SS3.ssoooı7
+
+===== PAGE 7 =====
+.
+.
+İrtibatOfisi Adres
+İstanbulBeyLikdüzü Vetro City Sitesi. No:16 Kat:9 Daire No: 203 Esenyurt
+-
+Beytikdüzü / İstanbul
+İstanbulGöztepe Bağdat Cad. Pamir Apt. No:251/10 Caddebostan, Kadıköy / İstanbul
+İstanbulKadıköy Osmanağa Mahallesi Osmancık Sokak Emin Han N12/105 Kadıköy
+-
+İstanbuL
+İstanbulAtaşehir Barbaros Mah. Gelincik Sok. UphiLlCourt C Ada C3 Daire:1 Ataşehir/ İstanbul
+Ankara Tunus Cad.2-3.Kat No:14/4 -14/5 Çankaya / Ankara
+Tekirdağ ÇınarLımah. Kemal Sunal Sok. No:1 Kat:1 Süleymanpaşa/Tekirdağ
+Mustafa Kemal Mahallesi Dumlupınar Bulvarı No:266 Tepe Prime İşMerkezi B
+Ankara Çankaya Blok No:62, Çankaya / Ankara
+Mustafa Kemal Mahallesi Dumlupınar Bulvarı No:266 Tepe Prime İşMerkezi C
+Ankara Dumlupınar Blok No:69, Çankaya / Ankara
+Bursa Kükürtlü Mah. Başaran Sokak Güney Apt. No:6 Osmangazi / Bursa
+İzmir Cumhuriyet Bulvarı No:33 D:2 Alsancak / İzmir
+Mersin Çankaya Mah. Atatürk Cad. 4701 Sok. No:13 K:5 D:17-18 Akdeniz / Mersin
+Antalya ŞirinyalıMah. Lara Cad. No:100 K:1 0:4 Muratpaşa / Antalya
+Kayseri Nish Kayseri İşMerkezi 10. Kat No: 19 Tacettin Veli MeLikgazi / Kayseri
+Denizli Sky City Kat:17 Bağımsız Bölüm No:149 -150 Merkezefendi / Denizli
+Hoşnudiye mahallesi İsmet İnönü 1 caddesi No:13 Yalçın KılıçoğluPlaza K:5
+Eskişehir D:508 Tepebaşı / Eskişehir
+Çanakkale Barbaros Mah. Atatürk Cad. KıyıAVM No: 25 Merkez/Çanakkale
+Kırıkkale Yenidoğan Mahallesi İstanbulCaddesi 608. Sokak No:7 0:1 Merkez / KırıkkaLe
+Zorlu Center Levazım Mah. Koru Sokak Zorlu Center No:2 R3 Kule T242 Beşiktaş / İstanbul
+Soğanyemez Mah. Cumhuriyet Meydanı Cumhuriyet Plaza K:4 D:211
+Edremit Edremit/Balikesir
+KaraciğanMahallesi Ali Ulvi Kurucu Caddesi Enn Tepe Mall Office K:9 No:91 1
+Konya Karatay / Konya
+Kaynak: Şirket
+VAKYA!EN1JL DEĞER
+Ak3t h.'luIu/j'MarcJfCad. Par< M
+F ifU'IiR
+7
+'I
+ou- Ç uruinÇ/rV.D. 922 008 8359
+I
+
+===== PAGE 8 =====
+2.2. Sermaye ve OrtakhkYapısı
+--
+Grup Oran (%) Pay Adedi Pay Tutarı (TL)
+GüLer Yatırım Holding A.Ş. A Grubu %6,0720 6.072.000 6.072.000
+GüLer Yatırım Holding A.Ş. B Grubu %37,9279 37.927.900 37.927.900
+RTA Laboratuvarları BiyoLojikÜrünLer
+İLaçve Makine San. Tic. A. Ş. A Grubu %5,6760 5.676.000 5.676.000
+RTA Laboratuvarları BiyoLojikÜrünLer
+ilaçve Makine San. Tic. A. Ş. B Grubu %37,3240 37.324.000 37.324.000
+icg FinansaL Danışmanlık A.Ş. A Grubu %1,4520 1 .452.000 1.452.000
+icg FinansaL Danışmanlık A.Ş. B Grubu %8,5480 8.548.000 8.548.000
+Fatma Karagözlü B Grubu %3,0000 3.000.000 3.000.000
+Murat Güler B Grubu %0.0001 100 100
+A Grubu Toplam %13,20 13.200.000 13.200.000
+B Grubu Toplam %86,80 86.800.000 86.800.000
+Genel Toplam %100,00 100.000.000 100.000.000
+Kaynak: irket
+vAK$yATıRır.EMIuL DEERLER A.Ş
+AKafğah.,b"IufMardfCad. P(k f3y sAtesi
+F A Bi No 8 eş taş 34 IS t
+I:Z,l23 7 ax: ..
+. if irirn. in t
+8 I an ' .t icii N . 57228
+oıa ' uruml V.D. 922 008 8359
+is flo 0.9 0.0863.5900017
+
+===== PAGE 9 =====
+3. Sektörel Bilgiler
+3.1. Türkiye'de Sermaye Piyasaları
+Türkiye'de sermaye piyasalarınıtemsil eden, kamu tüzel kişiliğinehaiz, özdüzenleyici bir meslek
+örgütü olan Türkiye Sermaye PiyasalarıBirliği(TSPB) Nisan 2001'de kurulmuş, 2014 yıLındayeniden
+yapılanarak üyeliktabanı genişlemiştir.TSPB, Sermaye PiyasasıKurulu denetimi altında olup, üyeleri
+sermaye piyasaLarındafaaliyetebulunan tüm banka, aracı kurum, portföy yönetim şirketlerive yatırım
+ortaklıklarıdır. TSPB'nin yayımLadığıTürkiye Sermaye PiyasasıGenel Görünümü (Aralık2022) raporuna
+göre, Türkiye'de sermaye piyasasıkurumları aşağıdakişekildedir.
+Kaynak: TSPB
+TSPB verilerine göre, 2022/12 itibarıylaTSPB'ye üye 231 kurum olup, bunun 71 'i aracı kurumlar, 59'u
+portföy yönetim şirketleri,55'i yatırım ortaklığıve 46'sı bankalardan oluşmaktadır.
+n Aracı Kurum a Portföy Yönetim Şirketi o Yatırım Ortaklığı Banka
+44 44 45 46
+49 I I
+I I
+' '
+I I
+F 1
+52
+j
+I
+56I 1541 50I I53 591
+78 74 71 71 71
+2018 2019 2020 2021 2022/12
+VAKI£,.YATIRUflJıEN}ÇJLDEERLER
+Akatğ'jh. uI"JMardi(jCad. Park Mııa 5
+qıj.y '-iJFM'JtI 'M' '.t' '? '
+9 1rinı.corn r
+is a _aıcit No: 3 7_28
+tırumlar V.0. 922 CO 359
+No
+
+===== PAGE 10 =====
+TSPB'nin Borsa İstanbul kaynakLı verilerine göre, 2018'de 795 milyar TL oLan Borsa İstanbuL piyasa
+değeri 2022 yılıKasım ayı itibarıyLa5,6 triLyonTL seviyesine yükselmiştir.Borsa Istanbul'un piyasa
+değeri itibarıylatarihsel gelişimiaşağıdakigrafiktegösterilmektedir.
+6.000
+5.000
+4.000
+3.000
+2.000
+1 .109
+1.000
+______
+0' ( . __
+2018 2019 2020 2021
+5.647
+2022/11
+Kaynak: TSPB, Borsa Istanbul
+100 %
+90°İo
+80%
+70%
+60%
+50%
+40%
+30%
+20%
+10%
+0%
+Teknoloji
+Mali
+Hizmetler
+n Sinai
+2017 2018 2019 2020 2021
+Kaynak: TSPB, Borsa Istanbul
+10
+2ıah.ıaiaP
+rumlar .0. 922 008 8359
+Morsis No 0.9220.0883-5900017
+
+===== PAGE 11 =====
+Borsa Istanbul'un dünya borsaLarı arasındaki yerine baktığımızda2022 yıLıKasım ayı itibarıyla216
+miLyar ABD DoLarı seviyesindeki piyasa değeriile 30.sırada yer aldığıgözükmektedir.
+Viyana
+Varşova
+Taipei
+Kuveyt
+Şili
+Dubai
+I-toChiMinh
+Filipinler
+Borsa Istanbul
+Iran
+Tel Aviv
+Malezya
+Meksika
+Tayland
+Singapur
+Ispanya
+Moskova
+Abu Dabi
+Brezilya
+G. Afflika
+Tahran
+Tayvan
+Güney Kore
+Avustralya
+OMX Nordic
+Deutsche Börse
+Isviçre
+Toronto MX
+Londra Grubu
+Suudi Arabistan
+Hong Kong
+Ulusal Hindistan
+Şenzhen
+Tokyo
+Euronext
+Şanghay
+Nasdaq OMX
+NYSE
+Kaynak: TSPB, Dünya Borsalar Federasyonu
+*Dünya Borsalar Federasyonu tanımı yatırım fonları,borsa yatırım fonları,yatırım ortaklıkları,kote olmayan
+şirketlerive holding şirketleriniiçermemektedir.
+Borsa İstanbuL pay piyasasındakişirketsayısı 2018 yıLında401 adet oLup, 2022 yıLıKasım ayı itibarıyLa
+478 adet seviyesineyükseLmiştir.
+.--- .
+Yıldız Pazar nAna Pazar
+Yakın İzleme Pazarı Piyasa Öncesi İşlemPlatformu
+500 Diğer*
+400
+______
+300
+200
+100
+0
+2018 2019 2020 2021 2022/11
+Kaynak: TSPB, Borsa Istanbul
+*yatırım ortaklıkları 2019 yılından itibaren diğer pazarlarda kote olmaktadır.
+ıl
+VAK ATIRlMJıflENJL DEĞER E A
+oğaz rumlar .0. 922 008 8359
+Me'sis No 0.9220-0883-5900017
+0 1.000 2.000 3.000 4.000 5.000 6.000
+
+===== PAGE 12 =====
+Borsalara kote oLan şirketsayısı itibarıyLaBorsa IstanbuL'undünya borsaLarı arasında 2022 yıLıKasım
+ayı itibarıyla25.sırada olduğu görüLmektedir.
+Suud, Arabistan
+Filipinler
+Kolombo
+ŞIIiElektronik
+Şili
+G. Afrika
+Ohaka
+Brezilya
+Tahran
+HoChiMinh
+Borsa Istanbul
+Deutsche B&se
+Tel Aviv
+Buıga'istan
+Varşova
+Tayland
+Taipei
+Viyana
+Moskova
+Malezya
+Tayvan
+OMX Nordic
+Londra Grubu
+Euronext
+Ispanya
+Avustralya
+Şanghay
+Güney Kore
+NYSE
+Hong Kong
+Şenzhen
+Toronto MX
+Nasdaq OMX
+rokyo
+Çin NEEQ
+Kaynak: TSPB, Dünya Borsalar Federasyonu
+*Borsa Istanbul verilen yatırım fonlar;,menkul kıymet yatırım ortaklıklar; ve Piyasa Öncesi işlemPlatformu
+hariçtir.
+Borsa IstanbuL'uişlem hacmi bakımından incelediğimizdeise,pay piyasasıişlem hacminin 2018 yıLında
+1,99 trilyonTL seviyesindeyken 2022 yıLıKasım ayı itibarıyLa14,56 trilyonTL seviyesine yükseldiği
+görüLmektedir. Borsa IstanbuL'un pay senedi işlem hacmi bakımından 2021 yıLıitibarıyla794 milyar
+ABD Doları ile dünya borsaLarı arasında 20.sırada olduğu görüLmektedir.
+.
+16. 000
+14.000
+12.000
+10. 000
+8.000 7.463 6.544
+6.000
+I
+I
+4.000 I I
+1.993 2.130 t
+2.000
+I I I I I0 ___
+14.557
+0 500 1.000 1.500 2.000 2.500 3.000
+2018 2019 2020 2021 2022/11 .
+
+===== PAGE 13 =====
+Abu Dabi
+Meksika
+HoChiMinh
+Malezya
+Endonezya
+Singapur
+Tahran
+G. Afrika
+Ispanya
+Moskova
+Lusaka
+Suudi Arabistan
+Tayl and
+Miami Borsası
+. Taipei
+Borsa Istanbul
+Isviçre
+CMX Nordic
+Avustralya
+Brezilya
+Deutsche Börse
+Toronto MX
+Ulusal Hin<listan
+Euronext
+Tayvan
+CBOE Avrupa
+Hong Kong
+Londra Grubu
+Güney Kore
+Tokyo
+Şanghay
+CBOE Global ABD
+Şenzhen
+NYSE
+Nasdaq CMX
+Kaynak: TSPB, Dünya Borsalar Federasyonu
+TSPB verilerine göre, aracı kurumların toplam biLanço büyüklükteriniinceLediğimizdedönen varlıklar
+toplamının 2018 yıLında20,4 milyar TL lIen 2022 yılıEylülsonu itibanyLa94,6 miLyar TL'ye yükseldiği,
+toplam varlıkLarının 2018 yılında21,9 milyar TL iken 2022 yılıEyLüL sonu itibarıyla100 milyar TL'ye
+yükseldiğive toplam özkaynakLarının2018 yıLında6,2 milyar TL iken 2022 yılıEyLüLsonu itibarıyla23,6
+milyar TL'ye yükseldiğigörülmektedir.
+120,0
+100,0
+80,0
+60,0
+40,0
+20,0
+0,0
+o Dönen Varlıklar n Toplam Varlıklar ÖzkaynakLar
+100,0
+OA (..
+20,4 21,9
+6,2
+2018
+25,1 27,2
+7,6
+2019
+38,6 41,3
+fl
+11,6
+2020
+57,6
+61
+H
+16,8
+2021
+13
+Akat
+F.
+2022/09
+(ATIRIM MENL DEERLI
+.E Iul
+ard'cad.
+rk IIa
+31 .No: e aş3 35l TAi
+ca
+arırn.c
+"31228
+rumlar D 922 008 8359
+Marsis No 0220.0833 -5990oı7
+0 1.000 2.000 3.000 4.000 5.000 6.000
+
+===== PAGE 14 =====
+TSPB veriLerine göre, aracı kurumLarın topLam dönem karı 2018 yıLında1,3 miLyar TL iken 2021 yıLında
+5,8 miLyar TL'ye yükseLmiştir.2022 yıLınıniLk 9 ayLık döneminde ise bir önceki yıLınaynı dönemine
+göre topLam dönem karı %95,1 artışLa7,6 milyar TL'ye uLaşmıştır.
+8,0
+7,0
+5,8 '
+6,0
+_______
+5,0 4,4 I I ı
+' 3,9
+4,0 I I I lı ___
+il I
+3,0 I I I 'i Iıl
+2,0 1,7 I I I 1,1 I 1,3 I I 'ıl I
+1,0
+I
+______ ______ ______ ______
+'I '
+______ ______ ______ ______
+'' I0,0
+2018 2019 2020 2021 , 2021/09
+Kaynak: TSPB
+2022/09
+VAKlFJ7ATjM &ENK)'L DEE
+Akat PIİ. EFjÇIuIaM1ardjdĞad PrI'
+7,6
+14 acilNo 7228
+I 6oğazı rurnIaı.D. 922 008 8359
+ğ Mersis No O -220.O83.59Oooı7
+
+===== PAGE 15 =====
+4. FinansaL Veriler
+4.1. Bilanço
+Şirket'inbağımsız denetimden geçmiş biLanço kalemleri aşağıdayer aLmaktadır.
+I iii I
+BILANÇO (TL)
+VARLIKLAR 31.12.2020 31.12.2021 31.12.2022
+Dönen Varlıklar
+Nakit ve Nakit BenzerLeri 16.639.770 138.616.535 365.280.907
+Finansal Yatırımlar 6.004.075 51 .078.955 434.489.875
+Ticari AtacakLar 386.119.734 657.136.685 1.623.290.408
+DiğerALacakLar 25.621 .371 3.489.822 15.057.664
+Peşin Ödenmiş GiderLer 370.835 1.186.756 832.574
+Diğer Dönen VarlıkLar 17.708.190
+-
+321.633
+TOPLAM DÖNEN VARLIKLAR 452.463.975 851.508.753 2.439.273.061
+Duran Varlıklar
+FinansaL YatırımLar 6.085.216 6.085.216 6.085.265
+DiğerAlacakLar 1 .702.113 2.526.568 6.532.863
+Yatırım AmaçLı Gayrimenkuller 2.205.000 2.205.000 11.220.000
+Maddi Duran VarLıkLar 2.060.079 27.244.796 34.566.404
+Maddi OLmayan Duran VarLıklar 562.160 143.192 2.711.378
+KuLLanım Hakkı VarLıkLarı 2.449.269 3.840.953 3.823.085
+TOPLAM DURAN VARLIKLAR 15.063.837 42.045.725 64.938.995
+TOPLAM VARLIKLAR 467.527.812 893.554.478 2.504.212.056
+KAYNAKLAR
+Kısa Vadeli Yükümlülükler
+Kısa Vadeli BorçlanmaLar 133.340.530 224.452.003 816.409.657
+Uzun Vadeli BorçLanmaLarın Kısa Vadeli KısımLarı 732.047 8.157.606 4.261.029
+Ticari BorçLar 128.585.191 330.388.489 661 .378.536
+ÇaLışanLaraSağLanan Faydalar Kapsamında BorçLar 960.565 1.738.082 3.040.488
+Diğer Borçlar 37.181.768 3.595.712 11.787.973
+ErteLenmiş Gelirler 2.966 274.882 315.880
+Dönem Karı Vergi YükümLüLüğü 22.272.529 12.955.475 24.643.943
+Kısa Vadeli KarşıLıkLar 2.852.756 6.670.834 42.939.247
+TOPLAM KISA VADELİ YUKUMLULÜKLER 325.928.352 588.233.083 1.564.776.753
+Uzun Vadeli Yükümlülükler
+Uzun Vadeli BorçLanmaLar 2.092.204 6.343.936 6.865.573
+Uzun Vadeli KarşıLıkLar 678.404 1.193.247 2.881.721
+ErteLenmiş Vergi YükümLüLüğü 36.209 1.158.407 61 .769.834
+TOPLAM UZUN VADELi YÜKÜMLÜLÜKLER 2.806.817 8.695.590 71.517.128
+ÖZKAYNAKLAR
+Ödenmiş Sermaye 50.000.000 100.000.000 100.000.000
+Paytara İLişkinPrimLer 47.991 47.991 47.991
+KrveyaZarardaYenidenSınıfLandınLmayacak
+-63.99 5
+F -VA k : ktaş 34335 I >TANB L
+15
+Tej.Fa;0f36Merss No 0 20 0883 5900017
+
+===== PAGE 16 =====
+Kar veya Zararda Yeniden Sınıftandırılacak Birikmiş
+DiğerKapsamLı GelirLer veya GiderLer 3.855.678 3.855.678 3.855.678
+Kardan AyrıLan KısıtLanmışYedekler 1.364.512 5.210.932 10.461.754
+Geçmiş YıLLar Kar / ZararLarı 10.418.879 79.742.037 182.338.453
+Net Dönem Karı / Zararı 73.169.578 107.847.238 571 .394.385
+ÖZKAYNAKLAR 138.792.643 296.625.805 867.918.175
+TOPLAM KAYNAKLAR 467.527.812 893.554.478 2.504.212.056
+Kaynak: Bağımsız Denetim Raporu
+Al Capital'intopLam varlıkLan 2020 sonu itibarıyla467. 527.812 TL, 2021 sonu itibarıyla893.554.478
+TL ve 2022 sonu itibarıyLa2.504.212.056 TL seviyesinde gerçekLeşmiştir.TopLam varlıkların ağırLıkLı
+kısmı dönen varLıklardan oLuşmaktadır. Buna göre dönen varLıkların toplam varlıkLar içerisindekipayı
+2020 sonu itibarıyla%96,8, 2021 sonu itibarıyLa%95,3 ve 2022 sonu itibarıyla%97,4 seviyesinde
+gerçekleşmiştir.
+Şirket'indönen varlıklar topLamı 2020 sonu itibarıyla452.463.975 TL, 2021 sonu itibarıyla851.508.753
+TL ve 2022 sonu itibarıyLa2.439.273.061 TL seviyesinde gerçekleşmiştir.Dönen varlıkLar içerisinde
+ağırlığıticari alacakLar kalemi oLuşturmaktadır.Ticari alacakların toplam dönen varLıkLar içerisindeki
+ağırlığı2020, 2021 ve 2022 yıLLarındasırasıyla%85,3, %77,2 ve %66,5 seviyesindegerçekleşmiştir
+Şirket'intopLam duran varLıkları 2020 sonu itibarıyLa15.063.837 TL, 2021 sonu itibarıyLa42.045.725
+TL ve 2022 sonu itibarıyLa64.938.995 TL seviyesindedir.Duran varlıkLar içerisindeağırlığıyüksek olan
+maddi duran varlıkLar kalemi 2020 sonu itibarıyLa2.060.079 TL, 2021 sonu itibarıyLa27.244.796 TL ve
+2022 sonu itibarıyLa34.566.404 TL seviyesinde gerçekLeşerek, toplam duran varLıkLarda yıLlar
+içerisindeyaşanan artışta etkili olmuştur.
+Şirket'intoplam kaynakLarıiçerisindeağırLığıkısa vadeli yükümLüLükLer oLuşturmaktadır.Kısa vadeli
+yükümLüLükler 2020 sonu itibarıyLa325.928.352 TL, 2021 sonu itibarıyLa588.233.083 TL ve 2022 sonu
+itibarıyla1.564.776.753 TL seviyesinde gerçekleşmiş oLup, toplam kaynakLar içerisindekiağırlığısöz
+konusu yıLlaritibarıylasırasıyla%69,7, %65,8 ve %62,5 seviyesinde gerçekleşmiştir. Kısa vadeli
+borçLanmaLar ve uzun vadeli borçLanmaLarın kısa vadeLi kısımlarından oluşan toplam kısa vadeli
+borçLanmaLar 2020 sonu itibarıyla134.072.577 TL, 2021 sonu itibarıyLa232.609.609 TL ve 2022 sonu
+itibarıyLa820.670.686 TL seviyesindegerçekLeşmişoLup, kısa vadeLi yükümLüLükler içerisirıdekiağırlığı
+söz konusu yıLlaritibarıylasırasıyla%41,1, %39,5 ve %52,4 seviyelerindegerçekLeşmiştir.Kısa vadeli
+ticari borçLar ise 2020 sonu itibarıyla128.585.191 TL, 2021 sonu itibarıyla330.388.489 TL ve 2022
+sonu itibarıyLa661.378.536 TL olup, kısa vadeli yükümLülükler içerisindekipayı sırasıyla%39,5, %56,2
+ve %42,3 oLmuştur.
+Şirket'inuzun vadeli yükümlülükterinin toplam kaynakLarı içerisindekipayı oLdukça düşüktür (2020
+sonu itibarıyla%0,6, 2021 sonu itibarıyla%1,0, 2022 sonu itibarıyLa%2,9). Uzun vadeli yükümLülükler
+2020 sonu itibarıyLa2.806.817 TL, 2021 sonu itibarıyLa8.695.590 TL ve 2022 sonu itibarıyla71.517.128
+TL olmuştur. Uzun vadeLi yükümLülüklerde 2022 yıLında yaşanan yükseLişte erteLenmiş vergi
+yükümLüLüğündeki artış etkili oLmuştur (erteLenmiş vergi yükümLülüğü 2021 yılında 1.158.407 TL iken
+2022 yılında61.769.834 TL olmuştur).
+Şirket'inözkaynaklarının toplam kaynakLar içerisindekipayı 2020 sonu itibarıyla%29,7, 2021 sonu
+itibarıyLa%33,2 ve 2022 sonu itibarıyla%34,7 seviyesindegerçekLeşmiştir.Şirket'inödenmiş sermayesi
+2020 sonu itibarıyla50.000.000 TL iken 2021 -ve 2022 sonu itibarıyLa100.000.000 TL seviyesindedir.
+Geçmiş yıllark&rında yıllaritibarıylaartış yaşanmış olup, 2020 sonu itibarıyla10.418.879 TL, 2021
+sonu itibarıyla79.742.037 TL ve 2022 sonu itibarıyLa182.338.453 TL olmuştur.
+VAKıFI'ATIRM MEAKUL DEG RL .R A.Ş
+Akat Mfrh. Ebuluia Malihn Cad. Park a • Stes
+F.2fB Nfi18 iktaş 34 TA 8 L
+T(J2ı5W ıa
+16 yatirirn.c teta et Sicil No: 57228
+o4p uru ar V.D. 922 008 8359
+Merss No 9220.0833-5900017
+
+===== PAGE 17 =====
+4.2. Gelir Tablosu
+Şirket'inbağımsız denetimden geçmiş geLirtablosu kaLemleri aşağıdayer almaktadır.
+L.t1J J( JiUJiW "}d L! TILİI LİU I
+GELİR TABLOSU (TL) 2020 2021 2022
+Hasılat 3.258.373.175 6.383.982.336 15.159.066.695
+SatışLannMaliyeti (-) -3.110.426.796 -6.112.774.232 -14.158.730.436
+BRÜT KARI (ZARAR) 147.946.379 271.208.104 1.000.336.259
+Genel Yönetim Giderleri (-) -35.416.787 -58.936.746 -113.099.813
+Pazarlama Giderleri (-) -30.188.215 -40.223.782 -75.469.378
+Esas FaaLiyetlerdenDiğer GeLirler 34.991.047 57.187.567 126.861.602
+Esas FaaliyetlerdenDiğer GiderLer (-) -11.276.521 -27.901.735 -67.748.918
+ESAS FAALİYET KAR / (ZARARI) 106.055.903 201.333.408 870.879.752
+Yatınm FaaLiyetlerindenGeUrLer 449.296 777.230 10.183.521
+Yatırım FaaliyetLerınden Giderler (-)
+- - -
+FİNANSMAN GELİR GİDERİ ÖNCESİ FAALİYET KAR/ZARARI 106.505.199 202.110.638 881 .063.273
+FinansaL Gelirler 3.252.775 6.928.908 6.922.275
+Finansal Giderler (-) -14.052.233 -59.348.374 -159.282.434
+SÜRDÜRÜLEN FAALİYETLER VERGİ ÖNCESİ KARI / (ZARARI) 95.705.741 149.691.172 728.703.114
+Sürdürülen FaaliyetlerVergi Gelir / (Gideri) -22.536.163 -41.843.934 -157.308.729
+-
+Dönem Vergi Gelir I (Gideri) -22.272.529 -40.718.217 -96.671.798
+-
+Ertelenmiş Vergi Getir I (Gideri) -263.634 -1.125.717 -60.636.931
+DÖNEM KARI / (ZARARI) 73.169.578 107.847.238 571 .394.385
+Kaynak: Bağımsız Denetim Raporu
+Al Capital'innet satış gelirleri2020 yıLında3.258.373.175 TL, 2021 yılında6.383.982.336 TL ve 2022
+yıLında15.159.066.695 TL olmuştur. Net satış geLirLerii)hizmet gelirLeri,ii)diğer hizmet gelirlerive
+iii)satışlar(kurum portföyü satışları)oLmak üzere üç ana kalemden oluşmaktadır. 2022 yılında net
+satışgelirlerindeyıllıkbazda %137,5 oranında artışyaşanmış olup, hizmet gelirleri%55,9, diğer hizmet
+geLirleri%380,9 ve kurum portföyü satışları%132,6 artmıştır. Hizmet geLirlerindeağırlığıaracıLık
+gelirlerioluşturmakta olup, 2022 yılında yıLLık bazda %63 artışla 143.808.477 TL seviyesinde
+gerçekleşmiştir.AracıLık geLirLerihisse senedi, türev işLemLeri,SGMK, kaldıraçLıişlemler ve yabancı
+menkul kıymet aracılık gelirLerindenoLuşmakta olup, söz konusu geLirleriçerisindeağırlığıoluşturan
+hisse senedi aracıLık gelirleri2022 yıLındayıllıkbazda %109 artarak 103.582.912 TL'ye yükselmiştir.
+Kurumsal finansman ve diğer geLirlerden oluşan diğer aracılık geLirLeriise 2022 yılındayılLıkbazda
+%25,5 artarak 34.822.798 TL seviyesinde gerçekLeşmiştir.Diğer hizmet gelirleri2022 yılında yıllık
+bazda %380,9 artarak 767.030.745 TL'ye yükseLirken,söz konusu yükseLiştekredi faiz geUrLerindeki
+artışve hisse senedi gerçekLeşmemiş değerleme artışlarıetkili olmuştur.
+Şirket'inbrüt karı 2022 yılındayıLLıkbazda %268,8 artarak 1.000.336.259 TL olurken, kurum portföyü
+brüt karı 61.324.469 TL (2021 yıLında1.372.376 TL) oLmuştur.Faaliyetgiderlerininnet satışgeLirLerine
+oranı 2021 yıLında%1,6 iken 2022 yıLında%1,2'ye gerilemiş,faaLiyetgiderLeri2022 yıLındayıLlıkbazda
+%90,2 ile net satış gelirleribüyümesinin altında artış göstermiştir.Böylece esas faaliyetkarı 2022
+yılındayılLıkbazda %332,6 artarak 870.879.752 TL seviyesindegerçekLeşmiş,artan esas faaliyetkarının
+desteğiyLenet dönem karı yıllıkbazda %429,8 artışLa571 .394. 385 TL olmuştur.
+VA K VAT İR E KUL D EG ERL Ş
+F/A N .18 iktaş3 t TA8 L
+1 2 Fax 't •
+17 İst car t icil No. 57228
+8oç, 'ı uru ar V D 922 008 8359
+'/lirsç No 0 220 088i 5C(<" 7

@@ -1,0 +1,88 @@
+{
+ "code": "SEGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1033160,
+   "publishDate": "27.05.2022 23:05:31",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Şeker Gayrimenkul Yatırım Ortaklığı A.Ş.?nin Paylarına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1033160_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c80e9178f018106e774602948",
+     "bytes": 431878
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1033179,
+   "publishDate": "28.05.2022 15:45:35",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Şeker Gayrimenkul Yatırım Ortaklığı A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1033179_1.pdf",
+     "name": "Şeker GYO Fiyat Tespit Raporu_İmzalı.pdf",
+     "id": "4028328c80e9178f01810ab16f0134dd",
+     "bytes": 4023249
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1033109,
+   "publishDate": "27.05.2022 22:50:32",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Şeker Gayrimenkul Yatırım Ortaklığı A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi - 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1033109_1.pdf",
+     "name": "İzahname 1 (Sayfa 1-49).pdf",
+     "id": "4028328c80e9178f0181067e86012651",
+     "bytes": 4503854
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1033395,
+   "publishDate": "30.05.2022 18:03:15",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1034528,
+   "publishDate": "03.06.2022 14:27:28",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Şeker Gayrimenkul Yatırım Ortaklığı A.Ş.Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1034528_1.pdf",
+     "name": "Halka_Arz_Satis_Sonuclari_SEGYO.pdf",
+     "id": "4028328d80e917920181294ce07f2cbf",
+     "bytes": 225678
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

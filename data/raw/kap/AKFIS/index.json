@@ -1,0 +1,60 @@
+{
+ "code": "AKFIS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1378680,
+   "publishDate": "10.01.2025 17:56:06",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Akfen İnşaat Turizm ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1378680_1.pdf",
+     "name": "Akfen İnşaat Turizm ve Ticaret A.Ş. TSSD.pdf",
+     "id": "4028328c944ba53e019450b685b04c88",
+     "bytes": 2150669
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1378656,
+   "publishDate": "10.01.2025 17:48:22",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Akfen İnşaat Turizm ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname 1. Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1378656_1.pdf",
+     "name": "Akfen İnşaat Turizm ve Ticaret A.Ş. İzahname 1.Kısım.pdf",
+     "id": "4028328c944ba53e019450a74d6149e5",
+     "bytes": 4040165
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1382478,
+   "publishDate": "20.01.2025 11:14:56",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Akfen İnşaat Turizm ve Ticaret A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1382478_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c944ba53d019482c6bc20584d",
+     "bytes": 146863
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

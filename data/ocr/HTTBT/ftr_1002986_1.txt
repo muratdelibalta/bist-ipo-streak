@@ -1,0 +1,1369 @@
+===== PAGE 1 =====
+o
+o
+xxx
+HİTİT BİLGİSAYAR HİZMETLERİ A.ş.
+Fiyat Tespit Raporu
+11.02.2022
+UNLU&C0
+ÜNLÜ Menkul Aş
+===== PAGE 2 =====
+ÖNEMLİ
+Sermaye Piyasası Kurulu'nun VII-128.1 sayılı Pay Tebliği'nin 29. maddesinin 1. fıkrası uyarınca halka arz edilecek
+payların satış fiyatının borsa fiyatından farklı veya nominal değerinden yüksek olması durumunda, söz konusu satış
+fiyatı ve bu fiyatın hesaplanmasında kullanılan yöntemlere ilişkin olarak halka arzda satışa aracılık eden yetkili
+kuruluşça fiyat tespit raporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortaklıkların, sermaye piyasası kurumlarının ve ihraççıların, sermaye piyasası
+mevzuatı uyarınca yaptıracakları değerleme faaliyetlerinde kullanılacak değerleme standartlarına ilişkin esasları
+düzenleyen Sermaye Piyasası Kurulu'nun 111-62.1 sayılı Sermaye Piyasasında Değerleme Standartları Hakkında
+Tebliği'nin 3. Maddesinin 1. fıkrası uyarınca Sermaye Piyasası Mevzuatı uyarınca yapılan değerleme faaliyetlerinde,
+Türkiye Değerleme Uzmanları Birliği ve Türkiye Sermaye Piyasaları Birliği tarafından yayımlanan Uluslararası
+Değerleme Standartlarına uyulması zorunludur.
+Türkiye Sermaye Piyasaları Birliği'nin 23 Haziran 2017 tarih ve 38 sayılı Genelgesi ile Uluslararası Değerleme
+Standartları Konseyi (IVSC) tarafından yayımlanan Uluslararası Değerleme Standartları 2017 çalışmasının Kurul'un
+22.06.2017 tarih ve 25/856 sayıli kararı ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu Hitit Bilgisayar Hizmetleri A,Ş.'nin halka arz edilecek paylarının satış fiyatı ve
+bu fiyatın hesaplanmasında kullanılan yöntemlere ilişkin olarak Ünlü Menkul Değerler A.Ş, tarafından Uluslararası
+Değerleme Standartları 2017'ye uyumlu şekilde, Hitit Bilgisayar Hizmetleri A.Ş ile Ünlü Menkul Değerler A.Ş.
+arasında 25.11.2021 tarihinde imzalanmış olan Halka Arz Aracılık Yetki Sözleşmesi kapsamında, rapor tarihi itibarıyla
+edinilen bilgi ve veriler çerçevesinde, bilinen ve genel kabul görmüş değerleme yöntemleri kullanılarak
+hazırlanmıştır.
+enkuj
+===== PAGE 3 =====
+KISALTMA VE TANIMLAR
+KISALTMALAR
+A.ş.
+AB
+ABD
+A.D.
+ADS
+Amadeus
+AOSM
+AR-GE
+Bayrak Taşıyıcı
+BİST
+Bulut
+Charter
+Check-in
+Crane
+Crane ALM
+Crane APP
+Crane BP'
+Crane CA
+Crane CCL
+Crane CGO
+Crane CREW
+Crane DCS
+TANIMLAR
+Anonim Şirketi
+Avrupa Birliği
+Amerika Birleşik Devletleri
+Anlamlı Değil
+Acente Dağıtım Sistemi
+Amadeus IT Group S,A.
+Ağırlıklı Ortalama Sermaye Maliyeti
+Araştırma - Geliştirme Faaliyetleri
+Bir ülkenin resmi havayolu
+Business Intelligence - İş Zekası
+Borsa İstanbul
+Bilgisayarlar ve diğer cihazlar için istendiği zaman kullanılabilen ve istemciler
+arasında paylaşılan bilgisayar kaynakları sağlayan, internet tabanlı bilişim
+hizmetlerinin genel adıdın
+Coşt Accounting (Gider Muhasebesi); Havayollarının farklı gider kalemlerinin
+takibi, raporlaması, muhasebeleşmesi ve mahsuplaşması için kullanılan sistem
+Havayollarının senelik sefer tarifesi dâhilinde sürekli icra ettikleri "tarifeli planlı
+uçuşları haricinde, ihtiyaç doğrultusunda sezonluk veya geçici icra ettikleri
+"tarifesiz” seferler
+Uçuş biletine sahip bir yolcunun internet veya mobil cihazı üzerinden kendisinin
+gerçekleştirdiği veya havalimanında servis bankosundan gerçekleştirilen uçağa ön
+kabul işlemi
+Hitit'in havacılık ve seyahat endüstrilerine yönelik geliştirdiği bilişim ürün ve
+hizmetlerinin tescilli markası
+Allotment Manager (Charter Yönetim Sistemi); Crane çozümünün charter uçuşları
+ve bunların tur operatörlerine dağıtımını, satışını, takibini sağlayan sistemi.
+Agent Portal Plus (Acente Portali); Crane Seyahat Çözümleri altında yer alan ve
+seyahat acentelerinin GDS muadili işlevlerini destekleyen sistem.
+Business Performance Index (İş Performansı Endeksi); Crane Muhasebe çözümü
+altında yer alan ve havacılık sektörünün ihtiyaçlarına göre özelleştirilmiş iş zekası
+sistemi.
+Coşt Accounting (Gider Muhasebesi); Crane Muhasebe çözümü altında yer alan
+gider muhasebesi sistemi.
+Customer Care Layer (Müşteri Hizmetleri Katmam); Crane çözümünün müşteri
+ilişkileri yönetimi ve akıllı iletişim sistemi.
+Crane Cargo (Rezervasyon ve Kargo Hizmetleri); Çözümleri altında havayolları ve
+kargo taşıyıcıların uluslararası kargo satışı, kabulü, takibi gibi işlevlerini
+destekleyen sistem.
+Crew Management (Ekip Planlama); Crane Operasyonel Planlama altında yer alan
+uçucu ekiplerin görevlendirmeleri için planlama ve takip sağlayan sistem.
+Departure Control System (Kalkış Kontrol Sistemi); Crane çözümünün yer
+hizmetleri sistemi.
+Ü Lüyıg
+===== PAGE 4 =====
+Crane DOM
+Crane IBE
+Crane LL
+Crane MA
+Crane OCC
+Crane OTA
+Crane PAX
+Crane PSS
+Crane RA
+Crane SP
+Crane WB
+Crew
+DCS
+Düşük Maliyetli Havayolu
+EUR/Avro
+FAVÖK
+FTR
+FVöK
+GDS
+Domestic Cargo (yerel Kargo Hizmetleri); Crane Kargo Çözümleri altında yer alan
+ve havayolları ve kargo taşıyıcıların yerel kargo satış, kabulü, takibi gibi işlevlerini
+destekleyen sistem
+Internet Booking Engine (İnternet Rezervasyon Motoru); Crane çözümünün
+internetten ve mobil cihazlardan satış ve hizmet sağlayan sistemi.
+Loyalty Layer (Sadakat Katmanı); Crane çözümünün müşteri sadakati yönetim ve
+promosyon sistemi.
+Mobile Application (Mobil Uygulama); Crane çözümünün mobil uygulama
+üzerinden satış ve hizmet sağlayan sistemi
+Operation Control Center (Operasyon Kontrol); Crane Operasyonel Planlama
+altında yer alan operasyonel kontrol sistemi
+Online Travel Agency (İnternet Üzerinden Seyahat Acentesi); Crane Seyahat
+Çözümleri altında yer alan ve OTA firmalarının Crane PAX muadili işlevlerini
+destekleyen sistem
+Passanger Rezervation and Ticketing System (Rezervasyon ve Biletleme); Crane
+çözumünün yolcu rezervasyon, biletleme ve satış sistemi
+Passanger' Service System (Yolcu Hizmetleri Sistemi)
+Revenue Accounting (Gelir Muhasebesi); Crane muhasebe çözümleri altında yer
+alan gelir muhasebesi sistemi
+Schedule Planning (Tarife Planlama); Crane Operasyonel Planlama çözümleri
+altında yer alan tarife planlama sistemi
+Weight and Balance (Ağırlık ve Denge); Crane çözumünün ağırlık ve denge sistemi
+Havayollarında görev alan uçUcU (kabin 4 kokpit) ekipler
+Departure Control System (Kalkış Kontrol Sistemi); Havayolundan uçuş bileti almış
+yolcuların havalimanında kontrolleri ve uçağa kabulleri, bagajlarının yüklenmesi,
+tekerlekli sandalye / özel yemek / refakatçi gibi ihtiyaçlarının tesisi ve takibi, vize
+/ gümrük gereksinimlerinin kontrol ve takibi gibi işlevleri yerine getiren yer
+hizmetleri sistemi
+Defter Değeri
+Geleneksel havayolu iş modelinden farklı olarak düşük birim maliyetle faaliyet
+göstererek uçuş biletini en ucuz şekilde satmayj hedefleyen, ek hizmetlerin ek
+ücret karşılığı satıldığı ve satış kanali olarak doğrudan kanallara ağırlık veren
+havayolu modeli.
+Avrupa Birliği Para Birimi
+Faiz-Amortisman-Vergi Öncesi Kar
+Fiyat Tespit Raporu
+Faiz Vergi Öncesi Kâr
+Global Dağıtım Sistemi
+Sivil havacılığ'n ilk dönemlerinden beri kullanılan geleneksel yaklaşım
+kapsamında, genellikle uzun mesafe ve gidiş-dönüş paket biletler satmaya
+yönelik, içerisinde yolcunun koltuğunu seçebilmesi, bagajım taşıyabilmesi, uçakta
+Geleneksel Havayolu
+ikram alabilmesi vs. gibi imkânları hali hazırda barındıran, ekonomi ve business
+gibi farklı kabin sınıflarında hizmet veren ve satışlarını ağırlıklı olarak acenteler,
+aracılar ve GDS üzerinden gerçekleştiren havayolu iş modeli
+4
+ÜNLÜ YIQnlcul
+7
+===== PAGE 5 =====
+Hibrit Bulut
+Hibrit Havayolu
+IATA
+JBE
+laaS
+ICAO
+İTÜ
+NDC
+occ
+OTA
+p AX
+Pegasus
+PSS
+Sabre
+saas
+SOA
+Start-up
+Şirket/Hitit/İhraççl/
+İhraççı Şirket
+şD
+T2RL
+Teknopark/Teknokent
+TERS
+THY
+TIM
+TL
+TÜFE
+USD/ABD doları
+Bir firmanın yazılım ve bilişim sistemlerinin bir kısmı bulut alt yapısı üzerinde
+çalışırken diğer kısımlarının da özel veri merkezlerinde barındırılması modeline
+verilen isim
+Geleneksel ve Düşük Maliyetli havayolu iş modellerini ihtiyaçlara göre dinamik
+olarak harmanlayarak sunan havayolu iş modeli
+International Air Transport Association (Uluslararası Hava Taşımacılığı Birliği)
+Internet Booking Engine (İnternet Satış Motoru)
+Infrastructure as a Service (Hizmet olarak alt yapı)
+United Nations International Civil Aviation Organization (Birleşmiş Milletler
+Uluslararası Sivil Havacılık Örgütü)
+Bilgi Teknolojileri
+İstanbul Teknik Üniversitesi
+Mevcut değil
+New Distribution Capability (Yeni Dağıtım Kabiliyetleri)
+Operations Control Center (Operasyonel Kontrol Merkezi)
+Operation Planning (Operasyon Planlama)
+Online Travel Agency- Online Seyahat Acentesi
+Passengers; Havacılıkta J'yolcu” veya yerine göre "yolcu adeti”
+kullanılan terim
+Pegasus Hava Taşımacılığı A.Ş.
+Piyasa Değeri
+anlamında
+Passenger Service System (Yolcu Hizmetleri Sistemleri); havayolları ve yolcular
+arasında gerçekleşen tüm işlemleri kapsayan sistemin adi
+Revenue Accounting- Gelir Muhasebesi
+Sabre Corporation
+Software as a Service (Hizmet olarak yazılım)
+Son On iki Ay
+Öncesinde herhangi bir müşteri geçişi gerçekleştirmemiş, operasyonlarına yeni
+başlayan havayollarına verilen isim
+Hitit Bilgisayar Hizmetleri Anonim Şirketi
+Şirket Değeri
+Travel Technology Research Ltd: Londra merkezli ve alanında lider, havayolu
+bilişim sistemleri piyasa araştırmaları, rekabet analizi, ihale ve satın alma, proje
+ve strateji geliştirme gibi alanlarda uzmanlaşmış bir danışmanlık firması
+'2001 yılında yürürlüğe giren 4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu ile
+Araştırma Geliştirme Faaliyetlerini ve Üniversite-şanayi iş birliğini teşvik etmek
+amacıyla kurulmuş teknoloji geliştirme bölgesi
+Türkiye Finansal Raporlama Standartları
+Türk Havayolları A.O.
+Travel In Motion; İsviçre merkezli bağımsız piyasa araştırma kuruluşu
+Türk lirası
+Tüketici Fiyat Endeksi
+Amerika Birleşik Devletleri Para Birimi
+ÜNLÜ
+ONLU
+enk
+===== PAGE 6 =====
+Ünlü Menkul
+XML
+Weight & Balance
+vöK
+YBBO
+4691 sayılı Kanun
+Ünlü Menkul Değerler A.Ş.
+Extensible Markup Language / Genişletilebilir İşaretleme Dili
+Ağırlık ve Denge: Uçakların yüklenen kargolar, yakıt, taşınacak yolcular, uçağın
+üretim modeli gibi özelliklerine göre dinamik olarak ağırlık merkezinin ve denge
+unsurlarının hesaplamasını ve raporlamasını yapan ve bunları uçuş sırasında
+dikkate alınması için pilota ve uçuş ekibine ileten sistem
+Vergi Öncesi Kar
+Yıllık Bileşik Büyüme Oranı
+Teknoloji Geliştirme Bölgeleri Kanunu
+===== PAGE 7 =====
+İçindekiler
+1, Rapor Özeti
+1.1 Raporun Amacı
+1.2 Etik ilkeler
+1.3 Sınırlayıcı Şartlar
+1.4 Sorumluluk Beyanı
+10
+1.5 Yönetici Özeti
+10
+2. Şirket Faaliyetleri Hakkında Bilgiler
+13
+2.1 Genel Bakış
+13
+2.2 Hissedarlık Yapısı
+13
+2.3 Tarihçe
+14
+2.4 Yönetim Kurulu ve Yönetici Kadrosu
+15
+2.5 Şirket Faaliyetleri
+17
+3. Sektör Hakkında Bilgiler
+3.1 Global Sektör Görünümü... ..
+3.1.1 PSS Sektörü.............
+19
+19
+19
+3.1.1.1 Covid-19 Pandemisinin Sektör Üzerindeki Etkisi
+24
+3.1.2 GDS Sektörü
+4. Geçmiş Dönem Mali Tablolar, Önemli Finansal Bilgiler ve Analizler
+4,1 Bilanço
+4,2 Kar veya Zarar ve Diğer Kapsamlı Gelir Tablosu
+4.2.1 Hasılat
+4.2.2 Maliyet ve Diğer Operasyonel Giderler
+26
+.29
+. ...29
+30
+.31
+35
+4.2.2.1 Satışların Maliyeti.„..
+35
+4.2.2.2 Pazarlama ve Satış Giderleri.
+36
+4.2.2.3 Genel Yönetim Giderleri
+36
+4.3 Özet Gelir Tablosu
+5. Değerleme
+5.1 Değerleme Yaklaşımları
+5.2 Değerleme Yöntemleri
+5.2.1 İndirgenmiş Nakit Akımı
+5.2.1.1 Gelir Tablosu Projeksiyonu
+5.2.1.2 Net İşletme Sermayesi Projeksiyonu.
+5.2.1.3 Yatırım Harcamaları ve Amortisman Projeksiyonu
+38
+38
+.39
+39
+42
+50
+51
+5.2.1.4 Ağırlıklı Ortalama Sermaye Maliyeti (AOSM) Hesabı
+52
+5.2.1.5 İNA Değerleme Sonucu
+54
+6,
+5.2.2 Çarpan Analizi Yöntemi
+Sonuçlar ve Görüş
+.56
+65
+ÜNLÜ
+nkul
+===== PAGE 8 =====
+1. Rapor özeti
+1.1 Raporun Amacı
+Bu rapor, ÜNLÜ Menkul Değerler A.Ş. ("ÜNLÜ Menkul") ile Hitit Bilgisayar Hizmetleri A.Ş. (l'Hititw veya "Şirket")
+arasında 25.11.2021 tarihinde imzalanmış olan halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka
+arzında fiyata esas teşkil edecek değerin Sermaye Piyasası Kurulu'nun 111,62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ”i ve Uluslararası Değerleme Standartlarıina uygun olarak belirlenmesi
+amacıyla hazırlanmıştır.
+1.2 Etik ilkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1 sayılı
+"Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ”i ve Uluslararası Değerleme Standartları dikkate
+alınarak aşağıdaki etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+•
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket
+hissedarlarına zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme hizmeti, ilgili mevzuatlar çerçevesinde gerekli lisans belgelerine sahip değerleme uzmanları
+tarafindan Türkiye Değerleme Uzmanları Birliği Meslek Kuralları doğrultusunda yerine getirilmiştir.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde
+reklam yapılmamıştır,
+Bilerek aldatıcj, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve bildirilmemiştir.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme işi gizlilik
+içinde ve basiretli bir şekilde yürütülmüştür,
+Gerçekleşme ihtimali bulunmayan varsayımsal durumlar hakkında rapor istenen görevler kabul
+edilmemiştir,
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarlan gözetmeksizin yerine getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer
+alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan verilerj
+Şirket adına DRT Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş. ("A member firm of Deloitte
+Global / Deloitte Touche Tohmatsu Limited") tarafından 2018-2019-2020 ve 2020-2021 ilk 9 ay için
+hazırlanan bağımsız denetim raporuna,
+Şirket'e ait izahnameye,
+Kamuya açık olan kaynaklardan elde edilen bilgilere,
+Bloomberg - Reuters veri tabanına,
+IATA, T2RL ve Travel in Motioniın piyasa araştırma ve öngörülerine,
+Talebimiz üzerine şirket tarafından sağlanmış bilgilere ve
+ÜNLÜ Menkul'un analizlerine dayanmaktadır.
+ÜNLÜ Menkul değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır.
+91
+===== PAGE 9 =====
+Değerleme çalışmasına esas teşkil etmek üzere ÜNLÜ Menkul'e sunulan bilgi ve belgelerin doğru olduğu, ticari ve
+hukuki olarak gizli ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin guvenilirliği
+ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştın
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket
+yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş olupı güvenilir bir kaynak olduğu varsayılmıştır.
+Tarafımızca Şirket ile ilgili herhangi bir hukuki veya vergisel durum tespit çalışması yapılmamıştır.
+Farklı tarihlerdeki finansal verilerle değerleme yöntemleri ve ağırlıklandırmaların kullanılması durumunda farklı
+değerlere ulaşılabilinir.
+Şirket'in faaliyetlerini ciddi anlamda etkileyen (olağandış mali kriz, doğal afetler, olağandışı siyasi ve yasal
+değişiklikler, öngörülemez hukuki gelişmeler, salgın hastalıklar vb. gibi) alışılagelen dışında bir engel olmadan
+işletmenin surdürülebilirliği esasına göre öngörülebilir gelecekte faaliyet göstermeye devam edeceği varsayılmıştır.
+Ülkemiz ve dünya ekonomisinde yakın gelecekte gerçekleşen olayların bu rapordaki varsayımlar bolümündeki
+ekonomik verilerden ciddi sapma göstermeyeceği varsayılmıştır.
+Rapora konu olan değerleme çalışması, bilinen değerleme yöntemleri kullanılarak uzmanlık bilgisi ile hazırlanmıştır.
+Piyasa koşullarında meydana gelebilecek onemli değişimlerin Şirket'in değerini etkileyerek olumlu veya olumsuz
+yönde değişim yapabileceği bilinmelidir.
+Fiyat Tespit Raporunu ve Değerleme Çalışmasını Hazırlayan Ekibe İlişkin Bilgiler:
+İşbu Fiyat Tespit Raporu 31/08/2015 tarih ve G-011 (409) sayılı Geniş Yetkili Aracı Kurum yetki belgesine sahip,
+halka arza aracılık ve yatırım danışmanlığı faaliyetlerinin her ikisinde de bulunma izni bulunan Ünlü Menkul
+tarafından hazırlanmıştır.
+Ayrı bir kurumsal finansman bölümÜne sahip olan, halka arza aracılık ve yatırım danışmanlığı faaliyetlerinde
+bulunma izinlerinin her ikisine birlikte sahip olan bir aracı kurum olan, Ünlü Menkul Sermaye Piyasası Kurulu'nun
+11/04/2019 tarih ve 21/500 sayılı kararında istenen şartlara haiz olarak gayrimenkuller dışındaki varlıklara ilişkin
+değerleme hizmeti verebilmektedir.
+Fiyat Tespit Raporu 'nu hazırlayan Ünlü Menkul değerlemeyi tarafsız, yansız ve profesyonelce gerçekleştirmek için
+gerekli niteliklerej kabiliyete ve deneyime sahip gerekli personel istihdam etmektedir. Hitit Bilgisayar Hizmetleri
+A.Ş. ile 25.11.2021 tarihi de imzalanan "Halka Arz Aracılık Yetki Sözleşmesi” dışında değerleme konusu Şirket ile
+önemli bir ilişkisi veya bağlantısı bulunmamaktadır.
+Ekip lideri değerlemeyi tarafsız, yansız ve profesyonelce gerçekleştirmek için gerekli niteliklere, kabiliyete ve
+deneyime sahiptir, ek olarak tarafsız ve önyargısız bir değerleme yapabilmesini sınırlayabilecek herhangi bir etmen
+bulunmamaktadır.
+Ekip lideri olarak Fiyat Tespit Raporu'nun hazırlanması sürecini yöneten Ünlü Menkul Kurumsal Finansman
+Direktörü E. Alper Çelik, çeşitli yatırım kuruluşlarında Kurumsal Finansman ve Araştırma bölümlerinde 17 senelik
+İşletme Mühendisliği lisans ve Boğaziçi Üniversitesi —
+tecrübeye sahiptir. İstanbul Teknik Üniversitesi -—
+Ekonomi/Finans yüksek lisans mezunudur. Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı (Belge no: 203052) ve Türev
+Araçlar Lisansı'na (Belge no: 307348) sahiptir,
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri
+hesaplanmıştır.
+cŞa-jl I
+===== PAGE 10 =====
+Değerleme Tarihi
+Değerleme tarihi aynı zamanda rapor tarihi olan 11.02.2022'dir.
+Değerleme Para Birimi
+1 Ocak 2020 tarihinden itibaren Şirket'in fonksiyonel para biriminin Amerikan doları ("USD") olması sebebiyle
+yapılan değerleme çalışmasında para birimi olarak USD kullanılmıştır,
+Değer Esası
+Piyasa Yaklaşımı için Pazar Değeri, Gelir yaklaşımı için Makul Değer dikkate alınmıştır,
+UDYnin 104 Değer Esasları kapsamında Pazar Değeri ve Makul Değer sırasıyla 30,1 ve 50,1 uyarınca aşağıda
+tanımlanmaktadır.
+Pazar Değeri:
+Pazar Değeri, bir varlık veya yükümlülüğün, uygun pazarlama faaliyetleri sonucunda istekli bir satıcı veya istekli bir
+alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri, muvazaasız bir
+işlem ile değerleme tarihi itibarıyla el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Makul Değer:
+Makul Değer, bir varlığın veya Yükümlülüğün bilgili ve istekli taraflar arasında devredilmesi için, ilgili tarafların her
+birinin menfaatini yansıtan tahmini fiyattır. Aynı zamanda 50.4 maddesi ile makul değerin kullanımına örnek olarak
+t'Payları borsada işlem görmeyen bir işletmede pay sahipliği için makul olan fiyatın belirlenmesi” ifadesi
+doğrultusunda Gelir Yaklaşımı'nda kullanılmıştır.
+1.4 Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye Piyasası Kurulu'nun
+11.04.2019 tarih ve 2019/19 sayıli haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar
+Başlığının F Maddesinin 9. Maddesi” çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında
+belirtilen niteliklere sahip olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir
+parçası olan bu raporda yer alan bilgilerin sahip olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve
+bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik bulunmaması için her türlü özenin gösterilmiş olduğunu
+beyan ederiz.
+1.5 Yönetici Özeti
+Hitit'in pay başna değerinin tespit edilmesinde İndirgenmiş Nakit Akımları Analizi (Gelir Yaklaşımı) ve Çarpan Analizi
+(Pazar Yaklaşımı) yöntemlerine yer verilmiştir.
+İndirgenmiş Nakit Akımları Analizi (Gelir Yaklaşımı) yönteminde; 2022-2031 yıllarını içeren 10 yıllık projeksiyonlar
+kullanılarak değer tespiti gerçekleştirilmiştir. İNA analizine göre özkaynak değeri 124.936 bin USD olarak
+hesaplanmıştır.
+-ÜNL"
+Pnlzu
+===== PAGE 11 =====
+uso ('000)
+Hasılat
+Büyüme
+FAVÖK
+FA vöK marjı
+Amortisman
+FVöK
+Vergi
+Vergi oranı
+Net işletme sermayesi ihtiya cı
+Operasyonlardan yaratılan nakit
+Yatırım
+Yatınm / Ciro
+Şirket serbest nakit akış
+İndirgeme dönemi
+İndi rgeme faktörü
+İndirgenmiş nakit akışı
+USD ('000),
+Projeksiyon Dönemi
+Uç Dönem
+Şirket Değeri
+Net Finansal Borç /(Net Nakit)
+Nakit ve Nakit benzerleri
+Finansal Yükümlülükler
+Özkaynak Değeri
+AOSM
+Uç Dönem Büyüme Oranı
+2022T
+20.203
+9.057
+44,895
+3,084
+5.973
+299
+5,096
+(477)
+8.282
+6.151
+30,495
+2.131
+2.018
+2023T
+26.056
+29,095
+11.970
+45,996
+3.627
+8343
+417
+5096
+(410)
+11.143
+7.444
+28,695
+3.699
+3.144
+2024T
+32.068
+23,196
+15.137
+47,296
+4.367
+10.770
+539
+5,096
+(717)
+13.881
+8.718
+27,295
+5.163
+2,5
+3.937
+- 2025T
+40060
+24,996
+19.275
+48,176
+5.787
+13.488
+674
+5,096
+(964)
+17.636
+10.501
+26,296
+7.135
+3,5
+0,7
+4.883
+52.916
+72.142
+125.058
+122
+4.473
+4.595
+124.936
+2026T
+45.642
+13,926
+22.265
+48,896
+6.168
+16.097
+805
+5,096
+(680)
+20.781
+11.043
+9.738
+4,5
+5.980
+2027T
+51.143
+13196
+25.323
+49,525
+6.606
+18,717
+936
+5,095
+(683)
+23.705
+11.880
+23,295
+11.825
+5,5
+6.515
+2028T
+55.364
+8,396
+27.606
+7.088
+20,517
+1.026
+(502)
+26.078
+12.392
+22,496
+13.686
+6.766
+2029T
+59.532
+29.693
+49,976
+7.395
+22.298
+1.115
+5,096
+(505)
+28.073
+13.123
+14.950
+7,5
+6.632
+2030T
+63.708
+7,096
+31.849
+50,096
+7.607
+24.243
+1.212
+(499)
+30.138
+13.582
+21,396
+16.556
+6.590
+2031T
+67.256
+33.674
+50,196
+8.096
+25.577
+1.279
+5,096
+(423j
+31.972
+13.912
+18.060
+9,5
+6.450
+Çarpan analizi 2 grup altında hesaplanmıştır. Birinci Grup olan Yurtdışı ve Yurtiçi Benzer Şirket Çarpan Analizinde,
+Global Havacılık ve Seyahat Yazılım Çözümleri Şirketleri için 2022 ŞD/FAVÖK ve F/K çarpanlarına %50 ağırlık
+verilerek, 140.846 bin USD ağırlıklandırılmış özkaynak değeri bulunmuştur.
+Türk Yazılım şirketleri çarpan analizinde ise, 2022 yılı ŞD/FAVÖK ve F/K çarpanlarına %50 ağırlık verilmiş olup,
+ağırlıklandırılmış özkaynak değeri olarak 164.707 bin USD bulunmuştur.
+Şirket
+Çarpanlar
+Finansalları
+Global Havacılık ve Seyahat
+Yazılım Çözümleri Şirketleri
+ŞD/FAVÖK 2022
+F/K 2022
+Ağırlıklı Toplam
+Türk Yazılım Şirketleri
+ŞD/FAVÖK 2022
+FIK 2022
+Ağırlıklı Toplam
+14,7x
+26,2x
+17,1x
+30,8x
+9.057
+5.675
+9.057
+5.675
+Özkaynak
+Değeri
+133.014
+148.677
+154.541
+174.873
+Ağırlıktan-
+dırma
+500/0
+Ağırlıklandjrj[mjş
+Özkaynak Değeri
+66.507
+74.339
+140.846
+77,271
+87.436
+164.707
+jJNLlJ
+kul
+===== PAGE 12 =====
+Türk Yazılım Şirketlerine %25, Global Havacılık ve Seyahat Yazılımları Çözümleri Şirketleri için hesaplanan özkaynak
+değerine de %75 (sektör anlamında daha yakın olduğu için) ağırlık verilerek Birinci Grup Çarpan Analizi yöntemine
+göre 146.785 bin USD Şirket değeri hesaplanmıştır.
+Global Havacılık ve Seyahat Yazılım Çözümleri Şirketleri
+Türk Yazılım Şirketleri
+Hitit Özkaynak Değeri
+140.846
+164.707
+7596
+250/0
+Özkaynak
+Değeri
+105.634
+41.151
+146.785
+İkinci Grup çarpan analizinde ise, Covid-19 etkisinden ayrıştırılmış potansiyel yıl analizine göre bir Özkaynak değeri
+bulunmuştur. Şirket'in Covid-19 etkisinden arındırılmış 2021 performansı baz alınarak yapılmış ve potansiyel yıl (PT)
+analizi olarak adlandırılmıştır. Bu analizde 2021 yılında Şirket'in hizmet vermekte olduğu müşterilerin pandemi
+evveli 2019 yılı uçuş, iş hacmi ve potansiyel verileri dikkate alınarak Şirket için normalize bir potansiyel yıl analizi
+bulunmuştur. Bu analiz sonucunda ise 131.524 bin USD özkaynak değeri hesaplanmıştır.
+Türk Yazılım Şirketleri
+ŞD/FAVÖK SOA
+F/K SOA
+Ağırlıklı Toplam
+Global Havacılık Yazılım
+Şirketleri
+ŞD/FAVÖK (17-18-19
+ortalaması)
+F/K (17-18-19 ortalaması)
+Ağırlıklı Toplam
+Türk Yazılım Şirketleri
+Çarpanlar
+15,6x
+38,0x
+12,6x
+26,4x
+Şirket
+2021 PT
+Finansalları
+8.872
+5.570
+8.872
+5.570
+Özkaynak
+Ağırlıklandırma
+'jiğ
+Değeri
+137.906
+211.715
+111.586
+147.208
+137.906
+129.397
+100%
+026
+2596
+Global Havacılık Yazılım Şirketleri
+Hitit Özkaynak Değeri
+Ağırlıklandırıimış
+Özkaynak Değeri
+137.906
+137.906
+55.793
+73.604
+129.397
+Özkaynak Değeri
+34.477
+97.048
+131.524
+Sonuç olarak; birinci grup çarpan analizine %25, ikinci grup çarpan analizine %25 ve İndirgenmiş Nakit Akımları
+Analizi'ne %50 ağırlık verilerek Özkaynak Değeri 132.045 bin USD bulunmuş olup, 10,022022 itibarıyla geçerli olan
+kur ile yapılan hesaplama sonucunda TL bazında 1.788.475 bin TL ve Birim Pay Değeri 17,88 TL olarak tespit
+edilmiştir. Söz konusu değerlere %35,7 ve %30,1 halka arz iskontosu uygulanarak Halka Arz değer aralığı 11,50 TL
+ile 12,50 TL olarak belirlenmiştir.
+IlNLÜ8cnı ı
+===== PAGE 13 =====
+Ağırlıklandırılmış
+'Ağır)iklandırma
+Özkaynak Değeri
+İNA
+Çarpan
+1. Grup: Yurtdışı ve Yurtiçi Benzer Şirket Çarpan Analizi
+Z Grup: Covid-19 Etkisinden Ayrıştırılmış Potansiyel Yıl Analizi
+Halka Arz Öncesi Özkaynak Değeri (USD '000)
+10.02.2022 USD/TL kurul
+Halka Arz Öncesi Özkaynak Değeri (TL '000)
+Nominal Sermaye ('000)
+Hesaplanan Halka Arz Öncesi Özkaynak Değeri (TL '000)
+Halka Arz İskontosu Öncesi Pay Değeri
+Halka Arz İskonto Oranı
+Halka Arz İskontolu Özkaynak Değeri (TL '000)
+Halka Arz Fiyatı (TL/pay) (Taban-Tavan)
+2. Şirket Faaliyetleri Hakkında Genel Bilgiler
+2.1 Genel Bakış
+%50
+%50
+%25
+%25
+%35,7
+1.150.000
+11,50
+62.468
+36.696
+32.881
+132.045
+13,5444
+1.788.475
+Sonuç
+100.000
+1.788.475
+17,88
+1.250.000
+12,50
+Hitit, 1994 yılında kurulmuş olup, İstanbul merkezli bir teknoloji firmasıdır. Şirket, ulusal ve uluslararası havacılık ve
+seyahat endüstrisine "Crane” markalı yazılım çözümleri üretmekte, bunları süregelen şekilde geliştirmekte ve ilgili
+yazılımları müşterilerine altyapı barındırma ve bakım hizmetleriyle beraber paket halinde kullandıkça öde (Saas)
+esasına dayalı hizmet olarak sunmaktadır. Şirket'in yazılım çözümleri 5 kıtada ve 38 ülkede faaliyet gösteren toplam
+48 havayolu ve seyahat sektörü firmasına hizmet vermektedir. Covid pandemisi öncesi döneme bakıldığında, 2019
+yılı içerisinde, Crane PSS çatısı altında taşınan toplam yolcu sayısı T2RL tarafından hazırlanan piyasa raporuna göre
+yaklaşık 53 milyon2 olarak gerçekleşmiş, yine aynı yıl içerisinde Şirket kayıtlarına göre Crane PSS üzerinden
+gerçekleşen toplam uçuş sorgulama sayısı 100 milyarın üzerine çıkmıştır ve 30.000 seyahat acentesi Crane acente
+satış ve servis web platformunu ve servislerini kullanmıştır.
+2,2 Hissedarlık yapısı
+Tablo 1:
+İ-lissedarlik Yapısı
+Ortak İsim Sovifiim I Unvanı
+Pegasus Hava Taşımacılığı A.Ş.
+Fatma Nur Gökman
+'Halka Arz Öncesi Pay Sahipliği
+Halka Arz Sonrası Pay Sahipliği
+50.000.000
+31.500.000
+50,096
+31,596
+46.153.846
+29.076.923
+36,2096
+1 Kaynak: TCMB verileri baz alınarak 10.02.2022 tarihli USD/TL alış satış kuru ortalaması kullanılmıştır
+2 Pegasus dahil hesaplanmıştır
+3
+===== PAGE 14 =====
+Dilek Ovacık
+Hakan ünlü
+Özkan Dülger
+Halka Açık
+Toplam
+2.3 Tarihçe
+Tablo 2:
+Tarih
+1994
+1997
+1999
+2000
+2001
+2003
+2005
+2008
+2012
+2013
+2014
+2015
+2016
+2017
+6.500.000
+6.000.000
+6.000.000
+100.000.000
+100,096
+6.000.000
+5.538.462
+5.538.462
+35.192.308
+127.500.000
+27,6096
+100,0096
+Gelişme
+Hitit eski Türk Hava Yolları yöneticileri tarafından 50 TL sermaye ile Hitit Bilgisayar Hizmetleri LTD.
+ŞTİ. unvanı altında 06.06.1994 tarihinde limited şirket olarak kurulmuştur.
+08.05.1997 tarihinde 50 TL'lik Şrket sermayesi, ortaklar tarafından nakden karşılanmak suretiyle
+2.000 TL'ye artırılmıştır.
+Sektörün ilk havacılığa özel geliştirilmiş sadakat yönetim sistemlerinden birisi olan Crane FF, Hitit'in
+ilk ürünü olarak piyasaya sürülmüştür.
+Çekirdek havayolu rezervasyon sistemi olan Crane PSS'in geliştirilmesine başlanmıştır.
+29.11.2001 tarihinde 2.000 TL'lik Şirket sermayesi, ortaklar tarafindan nakden karşılanmak suretiyle
+100.000 TL'ye artırılmıştır.
+Crane PSS geliştirmesi tamamlanmış ve web-tabanll, yeni nesil bir rezervasyon sistemi olarak
+piyasaya sürülmüştür.
+Pegasus Havayollan, Crane PES altında yer alan rezervasyon ve biletleme sistemini kullanmaya
+başlamıştır.
+Şirket SaaS hizmet modeline geçiş yapmıştır.
+Crane FF dünyanın en çok kullanılan havayolu sadakat yönetim sistemi olmuştur.
+• Crane FF ürünü ve ilgili iş birimi, havacılık yazılımı sektörünün en büyük ismi olan İspanya
+merkezli Amadeus tarafından satın alınmıştır. Bu satışın şartları arasında Crane FF'yj PSS
+ürünlerinin içine gömülü olarak kullanma, geliştirme ve sunma hakkının sürmesi ve Amadeus
+Bilgi Teknolojisi Hizmetleri AŞ'ye ve onun FF müşterilerine barındırma hizmeti sunmaya
+devam etmesi gibi Hitit açısından elverişli şartlar yer almaktadır.
+• Aynı sene muhasebe çözümleri arasında yer alan Crane CA, PSYten bağımsız bir havayolunda
+kullanılmaya başlanmıştır.
+19.12.2013 tarihinde, Şirket nevi değişikliği ile Hitit Bilgisayar Hizmetleri AŞ, unvanı altında Anonim
+Şirkete dönüşmüştür.
+31.12.2014 tarihinde Hitit Bilgisayar Hizmetleri A.Ş.'nin 100.000 TL'lik sermayesi, Hitit Yazılım
+A.Ş.'nin devir olma yoluyla birleşmesinden kaynaklı 200.000 TL'ye çıkmıştır.
+Mart 2015 tarihinde Pegasus Hava Taşımacılığı A.Ş tarafından Şirket'in %40 hissesi satın
+alınmıştır.
+Crane PSS'nin istikrarlı büyümesi sonucunda Hitit dünyanın 5. en büyük rezervasyon sistemi
+sağlayıcısı olmuştur.
+Mayıs 2016 tarihinde Pegasus Hava Taşımacılığı AŞ., hisse alım hakkını kullanarak hisse
+oranını %50'ye yükseltmiştir,
+Google Cloud Platform ile Hibrit Bulut sistemine geçiş yapılmıştır.
+ÜNLÜ r%nkul
+Dnğorjor
+===== PAGE 15 =====
+2018
+2019
+2020
+2021
+Büyümesini sürdüren Crane PSS, Pakistan devlet havayolu olan Pakistan Uluslararası Havayolları ile
+o zamana kadarki en büyük çaplı müşterilerden birini almıştır— bu müşterinin sektörün iki
+liderinden biri olan "Sabre" firmasından alınmış olması da ayrıca önem arz etmektedir.
+Hitit'in Karaçi/pakistan'da yeni irtibat bürosu açılmıştır, Hitit'in Türkiye dışındaki ilk ofisidir-
+Hitit'in genişleyen müşteri kitlesinin ihtiyaçlarını daha iyi karşılayabilmek için İstanbul veri
+merkezine ek olarak Frankfurt ve Amsterdam veri merkezleri açılmıştır.
+Havayollarının yanı sıra seyahat acentelerine de hizmet verecek yeni çözüm grubu olarak
+Crane acente portali piyasaya sürüldü, böylece sektördeki diğer büyük rakiplerin de yer aldığı
+bu yeni GDS iş koluna giriş yapıldı.
+Şirket tarihinin en hızlı yıllık büyümesini gerçekleştiren Hitit, bir Yil içerisinde 10 yeni
+havayolunu müşterileri arasına katmıştır,
+Hitit'in Cargo çözümü ilk defa bir havayolunda kullanılmaya başlanmıştır.
+Havacılık sektörünü derinden sarsan Covid-19 krizine rağmen Hitit bir yıl önceki büyüme
+rekorunu kırarak bir yıl içerisinde 12 yeni havayolunu müşterileri arasına katmayı başarmış
+ve Amerika kıtasındaki ilk müşterilerini almıştır. Bunda, krizden ötürü havayollarının daha
+verimli ve geleceğe yönelik büyümeye daha açık sistemlere yönelik ihtiyaçlarının artmasının
+büyük rolü olmuştur.
+Hitit operasyonel çözümlerini ilk defa PSS'den bağımsız olarak bir havayoluna satmış, bu
+alanda da ürünlerini bağımsız olarak rekabet ettirmeye başlamıştır.
+Şirket'in 200,000 TL'lik sermayesi, 30.06.2021 tarihinde iç kaynaklarından/bedelsiz (geçmiş
+yıl kârlarından) karşılanarak 100.000.000 TL'ye artırılmıştır.
+Crane PSYin istikrarlı büyümesi sonucunda Hitit sistemlerinden geçen yolcu sayısı olarak 4,
+en büyük rezervasyon sistemi sağlayıcısı olmuştur. (Halka Arz İzahnamesi'nin 7.2.1
+bölümünde anlatıldığı üzere 3. sırada yer alan firmanın Çin dışında rekabet etmemesinden
+dolayı sektörde 3, sırada anılmaktadır.) (Kaynak: T2RL)
+Şirket, dünyadaki en büyük rakibi Amadeus'tan Crane sistemlerine geçiş yapmak üzere ilk
+havayolu anlaşmasını yapmıştır.
+2A Yönetim Kurulu ve Yönetici Kadrosu
+Tablo 3; Yönetim Kurulu
+Ad' Soyadı
+F.Nur Gökman
+Görevi
+Yönetim
+Kurulu
+Başkam
+iş Adresi
+Reşitpaşa Mah.
+Katar Cad.No:4/1
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer /
+İstanbul
+Son 5 Yılda
+İhraççıda
+Üstlendiği
+Görevler
+YK Başkam
+ve Genel
+Müdür
+Görev Süresi
+Kalan Görev
+Süresi
+Genel Müdür
+olarak
+süresiz.
+Yönetim
+Kurulu üyesi
+olarak
+09.11.2021
+tarihli
+OUGK'da 3
+Sermaye Payı
+31.500.000
+315
+î4ş)k I
+ş.
+===== PAGE 16 =====
+Dilek Ovacık
+Nasuf
+Çetin
+Mahmut
+Barbaros
+Kubatoğlu
+Ali Uzun
+Atilla Lise
+Nazif
+Yönetim
+Kurulu
+Başkan
+Vekili
+Yönetim
+Kurulu
+Üyesi
+Yönetim
+Kurulu
+Üyesi
+Reşitpaşa Mah.
+Katar Cad.No:4/I
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer /
+İstanbul
+Aeropark Yenişehir
+Mah. Osmanlı
+Bulvarı No:11/A
+34912
+Kurtköy/istanbul
+Aeropark Yenişehir
+Mah. Osmanlı
+Bulvarı No:11/A
+34912
+Kurtköy/istanbul
+Aeropark Yenişehir
+Mah. Osmanlı
+Bulvarı No:11/A
+34912
+Kurtköy/istanbul
+Reşitpaşa Mah.
+Katar Cad.No:4/1
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer /
+İstanbul
+İş Adresi
+Reşitpaşa Mah.
+Katar Cad,No:4/1
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer/
+İstanbul
+YK Başkan
+Vekili
+YK Üyesi
+YK (üyesi
+YK üyesi
+YK Üyesi
+yıllığına
+seçilmiştir
+09.11.2021
+tarihli
+OUGK'da 3
+yıllığına
+seçilmiştir
+09.11.2021
+tarihli
+OUGK'da 3
+yıllığına
+seçilmiştir
+09.11.2021
+tarihli
+OUGK'da 3
+yıllığına
+seçilmiştir
+09.11.2021
+tarihli
+OÜGK'da 3
+yıl süre ile
+seçilmiştir.
+Genel Müdür
+Yardımcısı/UI
+aştırma
+Çözümleri
+09.11.2021
+tarihli
+OÜGK'da 3
+yıl süre ile
+seçilmiştir.
+6.500.000
+Yoktur
+Yoktur
+Yoktur
+Yoktur
+Tablo 4: Üst Yönetim
+Adı Soyadı
+Sezer Tuğ
+Özmutlu
+Görevi
+Mali İşler Ve
+Satınalma'dan
+Sorumlu
+Genel Müdür
+Yardımcısı/
+CEO
+Son 5 Yılda İhraççıda
+Üstlendiği Görevler
+Mali İşler Ve Satın
+Alma'dan Sorumlu
+Genel Müdür
+Yardımcısı/
+CEO
+İhraççıda
+Mevcut
+Görevini
+Üstlendiği Yıl
+2015
+Yoktur
+Yoktur
+Yoktur
+Yoktur
+Sermaye
+Payı
+Yoktur
+ul
+===== PAGE 17 =====
+Semra
+Kandemir
+Özgür
+Çuhadar
+Semih Sakız
+ş.
+Nevra
+Onursal
+Karaağaç
+Figen
+Dönder
+Genel Müdür
+Yardımcısı-
+Ürün Stratejisi
+-CSO
+Genel Müdür
+Yardımcısı-
+Teknoloji-CTO
+Genel Müdür
+Yardımcısı-
+Sistem Altyapı
+ve İşletim -
+cıoo
+Genel Müdür
+Yardımcısı-
+Satış&PazarIa
+ma-CMO
+Direktör-insan
+Kaynakları
+Reşitpaşa Mah.
+Katar
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer/
+İstanbul
+Reşitpaşa Mah.
+Katar
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer/
+İstanbul
+Reşitpaşa Mah.
+Katar Cad.No:4/I
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer/
+İstanbul
+Reşitpaşa Mah.
+Katar Cad.No:4/1
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer/
+İstanbul
+Reşitpaşa Mah.
+Katar Cad.No:4/1
+Arı Teknokent 2 İç
+Kapı No:601 Maslak
+34469 Sarıyer/
+İstanbul
+Genel Müdür
+Yardımcısı-ürün
+Stratejisi/
+CSO
+2018 öncesi; Bilgi
+İşlem Direktörü
+Genel Müdür
+Yardımcısı- Teknoloji-
+CTO
+2018 öncesi;
+Teknoloji Direktörü
+Genel Müdür
+Yardımcısı- Sistem
+Altyapı ve İşletim -
+cıoo
+2021 Ocak öncesi;
+Sistem Altyapı ve
+İşletim Direktörü
+Genel Müdür
+Yardımcısı-
+Satiş&Pazarlama/CM
+2018 öncesi;
+Pazarlama Direktörü
+Direktör-insan
+Kaynakları
+2018 öncesi; İnsan
+Kaynakları Müdürü
+2018
+2018
+2021-ocak
+2018
+2018
+Yoktur
+Yoktur
+Yoktur
+Yoktur
+Yoktur
+2.5 Şirket Faaliyetleri
+Hitit, 1994 yılında kurulmuş olup, İstanbul merkezli bir teknoloji firmasıdır. Şirket, ulusal ve uluslararası havacılık ve
+seyahat endüstrisine "Crane" markali yazılım çözümleri üretmekte, bunları sürekli geliştirmekte ve ilgili yazılımları
+müşterilerine altyapı barındırma ve bakım hizmetleriyle beraber paket halinde kullandıkça öde (SaaS) esasına dayalı
+hizmet olarak sunmaktadır. Şirket geliştirdiği yazılım çözümlerine ilişkin müşterilerine danışmanlık ve eğitim
+vermekte, satış sonrası destek ve bakım hizmetlerini de sunmaktadır, Şirket'in müşterileri, havayolları, seyahat
+şirketleri ve havalimanlarıdır; Şirket'in geliştirdiği yazılım çözümleri, aşağıda belirtilen 6 çözüm grubundan
+oluşmaktadır:
+1. Yolcu Hizmetleri Sistemi: "Crane PSY çatısı altında müşterilere sunulan ve Şirket'in amiral gemisi olan
+yazılım çözümleri grubudur. Bu grup içerisinde, havayollarının ana faaliyetlerini yerine getirebilmesi için
+17
+nkül
+===== PAGE 18 =====
+2.
+3.
+4.
+5.
+6.
+ihtiyaç duydukları yazılım çözümleri yer almaktadır. Bu yazılım çözümleri içerisinde, rezervasyon, satış ve
+biletleme, envanter, tarife, ücret yönetimi, havalimanı ve bagaj işlemleri, yolcu sadakati ve müşteri
+yönetimi, internet üzerinden satış, mobil uygulama çözümleri gibi işlevler bulunmaktadır.
+Operasyonel Çözümler: Bu çözüm grubunda, havayollarının temel operasyonel faaliyetlerini destekleyici
+ürünler yer almaktadır. Bu yazılım çözümleri içerisinde, uzun vadeli sefer tarifesi planlama, uçuş ekibi
+yönetimi ve atamaları, uçakların anlık durum takibi ve yönetimi gibi işlevler bulunmaktadır,
+Seyahat Çözümleri: Bu başlık altında yer alan çözümler havayollarından ziyade seyahat acentelerinin
+kullanımı için tasarlanmıştır. Bu yazılım çözümleri, bir seyahat acentesinin hem birden fazla havayolu için
+hem de Sanal Mağazacılık altında yer alan farklı ürünleri birleştirerek seyahat paketleri oluşturup
+satabilmelerini sağlamaktadır.
+Sanal Mağazacılık: Bu başlık altında havayollarının ve seyahat acentelerinin yolcularına uçak bileti haricinde
+farklı ürünlerden oluşan "alışveriş sepetleri" satmasına imkân tanıyan yazılımlar yer almaktadır. Bu sayede
+kullanıcılar örneğin otel, transfer, tur, sigorta vs. gibi pek çok farklı hizmet ve ürünü dinamik paketler
+halinde sunabilmektedir,
+Hava Kargo: Hitit tarafından yakın zamanda hayata geçirilen bu çözüm grubu altında hem havayollarının
+hem de kargo taşımacılarının yurt içi ve uluslararası kullanımına uygun kargo takip ve dağıtım yazılımları ile
+muhasebe çözümleri yer almaktadır.
+Muhasebe Çözümleri: Havayollarının normal bir ticari firmaya ek olarak tabi oldukları ve çeşitli uluslararası
+havacılık kurallarına, endüstri standartlarına veya karşılıklı anlaşmalara dayanan farklı muhasebe ve
+mahsuplaşma ihtiyaçları vardır. Bu başlık altında yer alan özelleşmiş havayolu gelir ve gider muhasebesi
+çözümleri bu ihtiyacı karşılamaktadır, ayrıca havayolunun ilgili birim yöneticilerinin gelir akışı ve karlılık gibi
+anahtar performans göstergelerini gerçek zamanlı olarak takip edebilmesini sağlayan iş zekâsı çözümleri de
+burada yer almaktadır.
+İşbu Fiyat Tespit Raporu tarihi itibariyle, Şirket'in yazılım çözümleri 5 kıtada ve 38 ülkede faaliyet gösteren toplam
+48 havayolu ve seyahat sektörü firmasına hizmet vermektedir. Covid pandemisi öncesi döneme bakıldığında, 2019
+yılı içerisinde, Crane PSS çatısı altında taşınan toplam yolcu sayısı T2RL tarafından hazırlanan piyasa raporuna göre
+yaklaşık 53 milyon olarak gerçekleşmiş, yine aynı yıl içerisinde Şirket kayıtlarına göre Crane PSS üzerinden
+gerçekleşen toplam uçuş sorgulama sayısı 100 milyarın üzerine çıkmıştır ve 30.000 seyahat acentesi Crane acente
+satış ve servis web platformunu kullanmıştır
+Tablo 5: Şirket Faaliyetleri
+Rezervasyon Yolcu l-fızrnet]eui ("IS)
+Havayolları tarafindan kullanılan, rezervasyon, biletleme, check-in, internet ve rnobil rezervasyon, kalkış kontrolü, sadakat programı
+ve müşteri hizmetlerini kapsayan bir dizi kritik sistemden oluşmaktadır
+Rezervasyon ve Biletleme
+İnternet Rezervasyon Motoru
+Mobil Uygulama
+Onerasvmıel Çözümler
+Charter Yönetim Sistemi
+İletişim Yönetim Modülü
+Kalkış Kontrol Sistemi
+Ağırlık ve Denge Modülü
+Tarife Planlama
+Operasyon Kontrol
+Uçuş Ekibi Planlama
+Online Seyahat
+Acentası
+Bagaj Eşleştirme
+Sadakat Katmanı
+Müşteri Hizmetleri Katmanı
+Seyahat Çözümleri
+Acenta Portal Uygulaması
+Hawa Kaıgo
+Sanal Mağazacılık
+Havayolu Sanal Mağazacılığı
+Gelir Muhasebesi
+Rezervasyon ve Kargo
+Hizmetleri
+Muhasebe Çözümleri
+Gider Muhasebesi
+Yerel Kargo Hizmetleri
+ş Performansı Endeksi
+ÂNIL
+en ku
+===== PAGE 19 =====
+3. Sektör Hakkında Bilgiler
+3.1 Global Sektör Görünümü
+3.1.1 PSS Sektörü
+Hava yolcu ve kargo taşımacılığının son derece karmaşık operasyonel gereksinimleri bulunmaktadır. Havayolları,
+mal ve hizmet satan herhangi bir kuruluşun yönetmesi gereken tedarik, envanter, fiyat, dağıtım ve satış kanalları,
+muhasebe ve mahsuplaşma gibi başlıklara ek olarak uçakların ve uçuş ekiplerinin takibi ve planlaması, havalimanı
+ve gümrük otoritelerinin gereksinimlerinin karşılanması ve ilgili veri akışlarının sağlanması, gecikmeler, olumsuz
+hava koşulları ve diğer operasyonel aksaklıkların yönetilmesi, seyrüsefer ve güvenlik mevzuatlarının uygulanması
+gibi pek çok konuda da operasyon gerçekleştirmek ve bunları hem yerel hem de uluslararası kural koyucuların sıkı
+denetimlerine uygun şekilde yapmak zorundadırlar.
+Dolayısıyla dijitalleşme hava taşımacılığı ve havayolları açısından büyük önem taşmaktadın 1960 yılında IBM —
+Amerikan Havayolları iş birliği ile başlayan bu dijitalleşme trendi, günümüzde özellikle İnternet ve mobil
+teknolojilerin de etkin kullanımı ile çok kapsamlı bir hal almıştır. Bu dijitalleşmenin merkezinde PSS adi verilen ve
+havayolunun sunduğu tüm ürün ve hizmetlerin yönetimini, dağıtımını, satışını ve takibini sağlayan sistemler yer
+almaktadır. Havayolları operasyonlarının bir parçası olarak PSS sistemlerine ek olarak örneğin; ekip planlama veya
+uçak bakımı takibi gibi farklı sistemler de kullanıyor olmakla beraber, havayolunun hem operasyonel hem ticari kalbi
+PSS sisteminde yatmaktadır.
+PSS sistemleri binlerce havayolu çalışanı tarafından milyonlarca son müşteriye gecikmeye veya hataya tahammülü
+olmayan şartlarda hizmet vermek amacıyla kullanıldıkları için oldukça gelişmiş ve karmaşık yazılım platformlarıdır.
+Bu gereksinimin üzerine hem havacılığın kendine özgü sektörel ihtiyaçlarb hem de pek çok farklı endüstri standardı
+ve mevzuata tabi olması sebebiyle PSS sistemi geliştirebilmek dünyada diğer yazılım ürünlerine görece çok az sayıda
+firma tarafından sağlanabilen bir uzmanlık seviyesi gerektirmektedir.
+T2RL raporlarına göre dünyada 45 adet PSS sistem sağlayıcısı bulunmakta ve bunların yalnızca yarıya yakını halen
+aktif olarak yeni ürünler geliştirmektedir (https://www.t2rl.net/reports/gen-pss). Bir PSS sağlayıcının büyüklüğü ve
+piyasa hacmini ölçmek için kullanılan endüstri standardı, o PSS sistemini kullanan tüm havayollarının senelik toplam
+yolcu rakamlarıdır, Bu kritere göre 2020 yılsonu rakamları itibariyle dünyadaki en büyük 10 PSS sağlayıcı aşağıdaki
+şekilde sıralanmıştır:
+Tablo 6: pss Sektörü 2020 Pazar paylar13
+tır.UE
+A madeug
+4PŞ'1'Ç.MIC.WC5
+PSS Systems Market Share
+pus
+Vendö'
+Su; j•çtj
+Passanqcrs
+3.411
+İti
+İn House 'T
+DulletP1091 Technologies
+Hitit
+31
+3ieena•TtaVcI
+3 Kaynak: T2RL veritabam (https://www.t2rl.net/reports/gen-pssİ
+en u/
+===== PAGE 20 =====
+Bu sıralama içerisinde yer alan rakip firmalara ilişkin detay bilgilere aşağıda yer verilmektedir:
+Ana Pazar Oyuncuları
+Travelsky
+TravelskyTechnology Limited, Pekin / Çin merkezli ve Çin pazarının seyahat teknolojilerini karşlamak ve bu alanda
+dışarıya bağımlılığı azaltmak amacıyla Çin devleti tarafından 2001 yılında kurulmuş olan bir kamu iktisadi
+teşebbüsüdür.
+Travelskfın PSS iş kolunun yanı sıra, seyahat acentelerine yazılım ve daha da önemlisi satış içeriği olarak uçak / otel
+/ araç vs. envanteri sağladığı ve bunlar üzerinden acente satış komisyonu kazandığı GDS iş kolu da bulunmaktadır.
+(GDS iş kolunun detaylı tanımı için 3.2.1 GDS Sektörü başlığına bakınız) Travelsky hem PSS hem GDS iş kollarında
+faaliyet göstermekle beraber küresel anlamda mevcudiyeti Çin pazarı dışında sınırlıdır.
+https://media-travelskv.todayir.com/202109031348201777988415 en.pdf adresinde yayınlamış olan en güncel
+faaliyet raporuna göre Travelsky yolcu hacimlerinin Çin dışındaki müşterilerden gelmekte olup, faaliyette
+bulunduğu ülkeler Tayvan, Nepal, Kamboçya, Filipinler, İzlanda ülkeleri ile sınırlıdır.
+Travelsky çok büyük yolcu hacimlerine sahip olan Çin pazarında tekel konumundadır ve birinci sıraya oturmasını
+sağlayan yüksek rakamları bu sayede elde etmektedir. 2020 yılındaki toplam yolcu rakamları yaklaşık %96 oranında
+pazarındaki
+hat
+Çin
+iç
+(https://media-
+yolcularından
+gelmektedir
+travelsky.todayir.com/202106251551301727918514 en.pdf, Sayfa 6). Bu çerçevede değerlendirilince Travelsky'ın
+uluslararası pazarda kayda değer bir mevcudiyeti bulunmadığı görülmektedir ve dolayısıyla faaliyette bulunduğu
+alanlar itibarıyla küresel anlamda açılan ihalelerde rakip bir firma olarak yer almamaktadır. Travelsky'ın hacimlerinin
+neredeyse tamamıyla Çin pazarıyla kısıtlı olması ve küresel anlamda kayda değer bir varlığı olmamasına, Halka Arz
+İzahnamesi ekinde sunulan TIM tarafından hazırlanan Ekim 2021 tarihli Raporda da benzer şekilde yer verilmektedir
+(Halka Arz İzahnamesi Ek:9 TIM 2021 Market Study, 5.17).
+Amadeus ve Amadeus Navitaire
+Amadeus IT Holding SA., Madrid / ispanya merkezli bir seyahat teknolojileri firmasıdır ve 1987 yılında aşağıda
+bahsedilen Sabre firmasının ve dolayısıyla ABD'nin piyasadaki hakimiyetini kırmak üzere bir araya gelen Avrupalı
+havayolları tarafından kurulmuştur. Kurucu ortakları arasında Fransız devlet havayolu Air France, Almanya devlet
+havayolu Lufthansaj İspanya devlet havayolu lberia ve İsveç devlet havayolu SAS yer almaktadır. Amadeus, Hitit ile
+rekabet ettiği PSS iş kolu haricinde daha büyük bir GDS iş kolu işletmekte ve buradan elde ettiği gelir ve pazar payı
+gücünü PSS işlerini dışarıdan desteklemek için kullanmaktadır. Amadeus 2016 yılında düşük maliyetli havayolları
+için daha yeni nesil PSS çözümleri üreten Navitaire şirketini satın alarak bünyesine katmıştır.
+Mevcut Amadeus müşterileri arasındaki kayda değer isimler arasında yukarıda sayılan kurucu ortaklarına ek olarak
+KLM, Qatar Airways, ANA gibi havayolları yer almaktadır. Hitit 2021 yılında Amadeus sistemini kullanan Royal Brunei
+havayolunu kendi sistemlerine geçirmek üzere anlaşma sağlamıştır ve proje devam etmektedir. Royal Brunei, Covid
+etkisi hariç tutulduğunda yıllık 1,5 mn yolcu potansiyeline sahiptir.
+Sabre
+Sabre Corporation, Teksas / ABD merkezli bir seyahat teknolojileri firmasıdır. 1960 yılında IBM ile Amerikan
+Havayolları'nın iş birliği neticesinde kurulmuş olan Sabret dünyanın havacılık yazılımı konusunda özelleşmiş ilk
+firmasıdır.
+Sabre de tıpkı Amadeus gibi Hitit ile rekabet ettiği PSS iş kolu haricinde GDS alanında da faaliyet göstermektedir ve
+bugün itibariyle Sabre gelirlerinin büyük bölümü GDS kazançlarından oluşmaktadır. özellikle Kuzey Amerika'daki
+seyahat acenteleri üzerinde büyük GDS egemenliği olan Sabre hem buradan elde ettiği gelirler hem de acente ağının
+pazarlık gücünü kullanarak PSS iş kolunu dışarıdan desteklemektedir. Ve yine Amadeus örneğinde olduğu gibi Sabre
+50
+ÜNLÜ en al

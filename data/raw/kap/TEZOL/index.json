@@ -1,0 +1,78 @@
+{
+ "code": "TEZOL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 961838,
+   "publishDate": "03.09.2021 21:46:46",
+   "kapTitle": "EUROPAP TEZOL KAĞIT SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "TEZOL",
+   "summary": "Europap Tezol Kağıt Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_961838_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7b648589017baccd97621a82",
+     "bytes": 197047
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 961839,
+   "publishDate": "03.09.2021 21:47:24",
+   "kapTitle": "EUROPAP TEZOL KAĞIT SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "TEZOL",
+   "summary": "Europap Tezol Kağıt Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_961839_1.pdf",
+     "name": "Europap Tezol Fiyat Tespit Raporu_1.pdf",
+     "id": "4028328d7b648589017bacd135bb1ab4",
+     "bytes": 3853435
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 961827,
+   "publishDate": "03.09.2021 21:40:46",
+   "kapTitle": "EUROPAP TEZOL KAĞIT SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "TEZOL",
+   "summary": "Europap Tezol Kağıt Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin Sermaye Piyasası Kurulu tarafından onaylanan izahnamedir.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_961827_1.pdf",
+     "name": "İZAHNAME_1.pdf",
+     "id": "4028328c7b648351017bac9c0c240e83",
+     "bytes": 5215354
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 963329,
+   "publishDate": "13.09.2021 09:50:23",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Europap Tezol Kağıt Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_963329_1.pdf",
+     "name": "KAP TEZOL Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328d7b648589017bddd536b26086",
+     "bytes": 221940
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

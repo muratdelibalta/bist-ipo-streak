@@ -1,0 +1,78 @@
+{
+ "code": "GIPTA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1191134,
+   "publishDate": "01.09.2023 22:02:31",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Gıpta Ofis Kırtasiye ve Promosyon Ürünleri İmalat Sanayi A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1191134_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c89555ba9018a521ee6fc7124",
+     "bytes": 322314
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1191135,
+   "publishDate": "01.09.2023 22:05:55",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Gıpta Ofis Kırtasiye ve Promosyon Ürünleri İmalat Sanayi A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1191135_1.pdf",
+     "name": "Gıpta Fiyat Tespit Raporu.pdf",
+     "id": "4028328c89555ba9018a52226a837176",
+     "bytes": 3313300
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1191090,
+   "publishDate": "01.09.2023 20:49:47",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Gıpta Ofis Kırtasiye ve Promosyon Ürünleri İmalat Sanayi A.Ş. paylarının halka arzına ilişkin izahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1191090_1.pdf",
+     "name": "İzahname 1.Kısım.pdf",
+     "id": "4028328c89555ba9018a51dba87f67ae",
+     "bytes": 4146825
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1193570,
+   "publishDate": "11.09.2023 08:59:12",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "GIPTA OFİS KIRTASİYE VE PROMOSYON ÜRÜNLERİ İMALAT SANAYİ A.Ş. HALKA ARZINA İLİŞKİN SONUÇLAR",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1193570_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328d89555d7f018a82cdec7828b1",
+     "bytes": 394219
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

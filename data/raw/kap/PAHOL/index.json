@@ -1,0 +1,78 @@
+{
+ "code": "PAHOL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1513640,
+   "publishDate": "08.11.2025 14:31:43",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Holding A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1513640_1.pdf",
+     "name": "PAHOL_TSSD.pdf",
+     "id": "4028328d998eebe8019a633995550422",
+     "bytes": 566311
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1513641,
+   "publishDate": "08.11.2025 14:38:47",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Holding A.Ş.'nin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1513641_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d998eebe8019a6341ad6a0486",
+     "bytes": 3615103
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1513621,
+   "publishDate": "08.11.2025 13:57:53",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Holding A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1513621_1.pdf",
+     "name": "PAHOL_izahname_sayfa 1-119.pdf",
+     "id": "4028328d998eebe8019a631a9fcf00ba",
+     "bytes": 4135377
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1517184,
+   "publishDate": "17.11.2025 09:39:37",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Holding A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1517184_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c998ee9d5019a9077a7a213ac",
+     "bytes": 395936
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

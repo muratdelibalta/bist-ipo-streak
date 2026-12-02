@@ -1,0 +1,78 @@
+{
+ "code": "ODINE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1257197,
+   "publishDate": "08.03.2024 19:39:32",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Odine Solutions Teknoloji Ticaret ve Sanayi A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1257197_1.pdf",
+     "name": "SPK Onaylı TSSD.pdf",
+     "id": "4028328c8df5d097018e1ed7e2e55e22",
+     "bytes": 256168
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1257198,
+   "publishDate": "08.03.2024 19:39:55",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Odine Solutions Teknoloji Ticaret ve Sanayi A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1257198_1.pdf",
+     "name": "Ek-8 Fiyat Tespit Raporu - 1.pdf",
+     "id": "4028328c8df5d097018e1edb9bee5e51",
+     "bytes": 3304939
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1257188,
+   "publishDate": "08.03.2024 19:30:15",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Odine Solutions Teknoloji Ticaret ve Sanayi A.Ş.'nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1257188_1.pdf",
+     "name": "Odine_SPK Onaylı İzahname_Parça1.pdf",
+     "id": "4028328c8df5d097018e1ea8ceac0028",
+     "bytes": 5151283
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1259847,
+   "publishDate": "18.03.2024 16:41:25",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Odine Solutions Teknoloji Ticaret ve Sanayi A.Ş.  Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1259847_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d8e21d0ec018e51c624e639f0",
+     "bytes": 124950
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

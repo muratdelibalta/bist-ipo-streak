@@ -1,0 +1,114 @@
+{
+ "code": "PCILT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 978837,
+   "publishDate": "19.11.2021 19:33:48",
+   "kapTitle": "PC İLETİŞİM VE MEDYA HİZMETLERİ SANAYİ TİCARET A.Ş.",
+   "stockCodes": "PCILT",
+   "summary": "PC İLETİŞİM ve MEDYA HİZMETLERİ SAN.TİC.A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_978837_1.pdf",
+     "name": "PCILT Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7bf4b5e3017d38ece463483c",
+     "bytes": 1263165
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 978819,
+   "publishDate": "19.11.2021 18:32:21",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "PCILT Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_978819_1.pdf",
+     "name": "PCILT_FTR-1.pdf",
+     "id": "4028328d7bf4b81d017d38c7c43351ef",
+     "bytes": 4887119
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 978834,
+   "publishDate": "19.11.2021 19:32:34",
+   "kapTitle": "PC İLETİŞİM VE MEDYA HİZMETLERİ SANAYİ TİCARET A.Ş.",
+   "stockCodes": "PCILT",
+   "summary": "PCILT İzahname 1.Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_978834_1.pdf",
+     "name": "PCILT İzahname-1.pdf",
+     "id": "4028328c7bf4b5e3017d38e6d1c14745",
+     "bytes": 3871069
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 979032,
+   "publishDate": "22.11.2021 18:46:58",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 979759,
+   "publishDate": "26.11.2021 12:09:33",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "PC İletişim ve Medya Hizmetleri San.Tic.A.Ş. nin Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_979759_1.pdf",
+     "name": "PCILT Halka Arz Sonuçları.pdf",
+     "id": "4028328c7d3c2e71017d5b786bdf735b",
+     "bytes": 172918
+    }
+   ]
+  }
+ ],
+ "rejected_results": [
+  {
+   "kind": "sonuc",
+   "index": 978867,
+   "publishDate": "22.11.2021 08:02:39",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Mobiltel İletişim Hizmetleri Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_978867_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328c7d3c2e72017d45fc79730b2a",
+     "bytes": 219592
+    },
+    {
+     "n": 2,
+     "file": "sonuc_978867_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımı.pdf",
+     "id": "4028328c7d3c2e72017d45fc79820b2b",
+     "bytes": 367606
+    }
+   ]
+  }
+ ]
+}

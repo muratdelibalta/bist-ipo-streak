@@ -1,0 +1,937 @@
+===== PAGE 1 =====
+-
+Meka Beton SantralLeri ImaLat Sanayi ve Ticaret A.Ş.
+FİYAT TESPİT RAPORU
+28.09.2023
+Vakıf Yatırım Menkul Değerler A.Ş.
+F YiaTIRIfI1MENKUL C
+1a Ebut#a Mardin Cad.
+4 fiğoIi8Beşiktaş 3
+fl W53577
+caret S;cil NJ5122ö
+runıIa '(D. 922 008 8359
+0-9220.0883-5900017
+
+===== PAGE 2 =====
+İçindekiler
+1. Giriş.................................................................................................. 4
+1.1.Raporun Amacı .................................................................................. 4
+1.2.Proje Ekibi ....................................................................................... 4
+1.3.Etik İlkeler....................................................................................... 5
+1.4.SınırlayıcıŞartlar............................................................................... 5
+2. Şirketve FaaliyetleriHakkında Bilgiler.................................................... 7
+2.1 .Sermaye ve Ortaklık Yapısı ................................................................... 7
+2.2. FaaliyetlereİlişkinBilgiler................................................................... 7
+3. Sektörel Bilgiler.............................................................................. 25
+4. Finansal Veriler ............................................................................... 28
+4.1.Bilanço............................................................................................. 28
+4.2. Gelir Tablosu .................................................................................. 30
+5. Değerleme ..................................................................................... 33
+5.1. Değerleme Yöntemleri ...................................................................... 33
+5.1.1. İndirgenmişNakit Akımları (iNA)Yöntemi ................................. 33
+5.1.1.1. Projeksiyonlar................................................................... 33
+5.1.1.1.2. Net SatışGelirleri Projeksiyonu .............................................. 33
+5.1.1.1.3. SatışlarınMaliyeti ve FaaliyetGiderleri Projeksiyonu ................... 35
+5.1.1.1.4. Net İşletmeSermayesi Projeksiyonu ........................................ 35
+5.1.1.1.5. Yatırım Harcamaları Projeksiyonu ........................................... 35
+5.1.1.1.6. AğırlıklıOrtalama Sermaye Maliyeti(AOSM) ............................... 36
+5.1.2. İNA Analizi Sonucu .............................................................. 36
+5.1.3. Çarpan Analizi ................................................................... 39
+5.1.4. Çarpan Analizi Sonucu ......................................................... 46
+5.2. Değerleme Sonucu ......................................................................................... 49
+6. Ekler ................................................................................................ 50
+6.1. EK
+-
+1
+-
+Fiyat Tespit Raporu Sorumluluk Beyanı ..................................... 50
+6.2. EK
+-
+2
+-
+Fiyat Tespit Raporu Yetkinlik Beyanı ......................................... 51
+<
+2
+MENKuLOĞ L Rık.şMardin Cad ark ay S as 3 Beşiktaş S I TA B L
+akİfyatj
+2
+Caref Sici: N 57228
+urnla, V.D 922 008 8359
+0.922oog8359şo017
+
+===== PAGE 3 =====
+Kısaltmalar ve Tanımlar
+A.Ş. : Anonim Şirket
+ABD : Amerika BirLeşikDevletLeri
+AOSM : AğırLıklıOrtalama Sermaye MaLiyeti
+Ar -Ge : Araştırma ve GeLiştirme
+AVM : ALışverişMerkezi
+F/K : Fiyat/Kazanç
+FAVÖK : Faiz, Amortisman, Vergi Önceki Kr
+FD/FAVÖK : Firma Değeri/Faiz,Amortisman, Vergi Öncesi Kr
+FD/Satış : Firma Değeri/Net SatışLar
+FVÖK : Faiz,Vergi Önceki Kar
+GSYH : GayrisafiYurt İçiHasıLa
+Inc. : Anonim Şirketi(Incorporated)
+İNA : İndirgenmişNakit AkımLarı
+m3 : Metreküp
+mn : MiLyon
+PD/DD : Piyasa Değeri/DefterDeğeri
+5MM : SatıLan MaLın MaLiyeti
+SPK : Sermaye PiyasasıKuruLu
+Şirket/Meka Beton : Meka Beton SantraLLeri İmaLat Sanayi ve Ticaret A.Ş.
+TL : Türk Lirası
+TOFE : Tüketici Fiyat Endeksi
+TÜİK : Türkiye İstatistikKurumu
+UDS : ULusLararası DeğerLeme StandartLarı
+USD : Amerikan DoLarı (United States DoLLar)
+Vakıf Yatırım : Vakıf Yatırım MenkuL DeğerLerA.Ş.
+vb. : Ve Benzeri
+XMESY : BIST MetaL Eşya Makine Endeksi
+
+===== PAGE 4 =====
+1. Giriş
+Sermaye Piyasası Kurulu'nun VII -128.1 sayılıPay Tebliği'nin29.maddesinin 1.fıkrası uyarınca, halka
+arz edilecek payların satış fiyatınınborsa fiyatından farklı veya nominal değerinden yüksek olması
+durumunda, söz konusu satış fiyatıve bu fiyatınhesaplanmasında kullanılan yöntemlere ilişkinolarak
+halka arzda satışa aracılık eden yetkilikuruluşçafiyattespitraporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortakLıkLarın,sermaye piyasası kurumlarının ve ihraççıların,
+sermaye piyasasımevzuatı uyarınca yaptıracaklarıdeğerLeme faaliyetlerindekuLlanılacak değerleme
+standartlarına ilişkinesasları düzenleyen Sermaye Piyasası KuruLu'nun 111-62.1 sayıLı Sermaye
+Piyasasında Değerleme Standartları Hakkında TebLiğ'in 3.maddesinin 1 .fıkrası uyarınca, sermaye
+piyasasımevzuatı uyarınca yapılan değerleme faaLiyetlerinde,Türkiye Değerteme Uzmanları Birliğive
+Türkiye Sermaye PiyasaLarı Birliğitarafından yayımlanan Uluslararası DeğerLeme Standartlarına
+uyulması zorunludur.
+Türkiye Sermaye PiyasaLarıBirliği'nin23 Haziran 2017 tarih ve 38 sayılıGeneLgesi ile Uluslararası
+Değerleme Standartları Konseyi (IVSC) tarafından yayımLanan Uluslararası Değerleme Standartları
+2017 çalışmasıçerçevesinde,Türkiye Sermaye PiyasaLarıBirliğive Türkiye Değerleme Uzmanları Birliği
+tarafından yayımlanan "ULuslararası Değerleme StandartLarı"nın güncellendiğive Kurul'un 22.06.2017
+tarih ve 25/856 sayılıkararı ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu, Meka Beton Santralleri Imalat Sanayi ve Ticaret A.Ş.'nin
+(bundan böyle aşağıda "Şirket"veya "Meka Beton" olarak anıLacaktır)halka arz edilecek paylarının
+satış fiyatıve bu fiyatınhesapLanmasında kullanılan yöntemlere iLişkinolarak Vakıf Yatırım Menkul
+Değerler A.Ş. (bundan böyle aşağıda "Vakıf Yatırım" olarak anıLacaktır) tarafından Uluslararası
+Değerleme Standartları 2017'ye uyumlu şekilde,Meka Beton ile Vakıf Yatırım arasında 20.10.2022
+tarihinde imzalanmış oLan FiyatTespit Raporu Sözleşmesi kapsamında, rapor tarihi itibarıylaedinilen
+bilgi ve veriler çerçevesinde, bilinen ve genel kabul görmüş değerleme yöntemleri kullanılarak
+hazırLanmıştır.
+Meka Beton ile Vakıf Yatırım arasında çıkar çatışması veya herhangi bir menfaat çatışması
+bulunmamaktadır. Vakıf Yatırım ve Meka Beton arasında herhangi bir sermaye ilişkisiyoktur. Vakıf
+Yatırım'ın halka arz işleminedeniyle elde edeceği aracılık komisyonu haricinde doğrudan ya da dolaylı
+olarak halka arzın başarısınabağLanmış bir ekonomik çıkarıbulunmamaktadır.
+1 .1. Raporun Amacı
+Bu rapor, Vakıf Yatırım ile Meka Beton arasında 20.10.2022 tarihinde imzalanmış olan Fiyat Tespit
+Raporu Sözleşmesi kapsamında, Şirket paylarının halka arzında fiyata esas teşkil edecek değerin
+Sermaye Piyasası Kurulu'nun 111-62.1 sayıLıSermaye Piyasasında Değerleme StandartLarı Hakkında
+Tebliğ'i gereği Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla
+hazırlanmıştır.
+1.2. Proje Ekibi
+DeğerLeme çalışması,Vakıf Yatırım'ın konusunda uzman çalışma ekibi tarafından yürütülmüştür. Proje
+Ekibi üyeLeri,SPK mevzuatı uyarınca hazırlanan bu raporu hazırlayabilmekiçingereklibilgibirikimine
+sahiptir.
+Mehtap ILBİ,Kurumsal Finansman Birimi Direktörü, aracı kurumların araştırma birimlerinde hisse
+senedi analisti olarak çalışmışolup pek çok sektöre yönelik anaLiz, değerleme ve raporLama süreci
+yürütmüştür. Mart/2018'de Vakıf Yatırım Araştırma ve StratejiBiriminde hisse senedi analisti olarak
+göreve başlayan İlbi,Mart/2020'den itibaren aynı kurumda Kurumsal Finansman Birirninde görev
+almaya başlamış olup, mevcut durumda birim Direktörü olarak görev yapmaktadır. Ilbi,Istanbul
+Universitesi İngilizceIşletme bölümünden Lisans derecesine sahip olup, Sermaye PiyasasıFaaliyetleri
+Düzey 3 Lisansı ve Türev Araçlar Lisansı sahibidir (Sermaye Piyasası FaaliyetleriDüzey 3 Lisansı Belge
+Numarası 209086, Türev Araçlar Lisansı Belge Numarası 305418).
+/f.2BjNoj8 Beşiktaş3 3 IS N U
+Ticaret Sicir No: 72284 öğazıçjKuru0,I01V.0. 922 008 8359Mersj No 0.9220.08835900017
+
+===== PAGE 5 =====
+Esra SARI, KurumsaL Finansman Birimi Müdür Yardımcısı, iş hayatına AraLık/2016'da Vakıf Yatırım
+Kurumsal Finansman biriminde başlamıştırve görevine bu kurumda devam etmektedir. Sarı, 6 yılLık
+süre içerisindehalka arz projeLeri,özel sektör bono ve kira sertifikası ihraç süreçLerive sermaye
+artırımLarı gibi birçok birim iş sürecinde görev almıştır.Marmara Universitesi Sermaye Piyasası
+bölümünden Lisans derecesine sahip olan Sarı,Sermaye PiyasasıFaaLiyetLeriDüzey 3 Lisansı ve Türev
+Araçlar Lisansı sahibidir. (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı BeLge Numarası 211522, Türev
+Araçlar Lisansı BeLge Numarası 307948).
+Mehmet Doğa Doğmuş, Kurumsal Finansman Birimi Uzmanı, iş hayatına vergi denetimi alanında
+başlamıştır.Serbest Muhasebeci Mali MüşavirLik stajı başLatma sınavını geçerek hali hazırda Aday
+Meslek Mensubu olarak Tam Tasdik Hizmetleri ve KDV ladesi Tasdik Hizmetleri süreçLerinde aktif rol
+aLmıştır.Haziran/2020'de Vakıf Yatırım Menkul Kıymet işLem AracıLığıBiriminde deaLer olarak göreve
+başlamış,Haziran/2022'den itibaren aynı kurumda Kurumsal Finansman Biriminde görev yapmaktadır.
+Ankara Universitesi SiyasaL BilgiLerFakültesi Çalışma Ekonomisi ve Endüstri ilişkileribölümünden
+Lisans derecesine sahip oLan Doğmuş, Sermaye Piyasası FaaLiyetLeriDüzey 3 Lisansı,Türev AraçLar
+Lisansı ve Kredi DereceLendirme Usansı sahibidir. (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı Belge
+Numarası 924586, Türev Araçlar Lisansı Belge Numarası 927118, Kredi DereceLendirme Lisansı Belge
+Numarası 927244, Kurumsal Yönetim Derecelendirme Lisansı Belge Numarası 927542).
+1.3. Etik İlkeler
+Şirketin işbu Fiyat Tespit Raporu'nda yer alan değerleme çaLışmasının,Sermaye PiyasasıKurulu'nun
+111-62.1 sayılıSermaye Piyasasında DeğerLeme Standartları Hakkında TebLiğ'ive Uluslararası Değerleme
+StandartLarı dikkate alınarak aşağıdakietik ilkeler çerçevesinde hazırLandığınıbeyan ederiz.
+.
+YapıLan değerleme çaLışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve
+Şirkethissedarları na zarar vermeyecek bir biçimde yürütülmüştür.
+.
+Değerleme işinialabiLmek içinbiLerek yanlış,yanıltıcıve abartılı beyanlarda bulunulmamış ve
+bu şekilde rekLam yapılmamıştır.
+o Bilerek aldatıcı, hataLı, önyargılı görüş ve anaLiz içeren bir rapor hazırLanmamış ve
+bildirilmemiştir.
+. Vakıf Yatırım, önceden beLirlenmişfikirLeri ve sonuçlarıiçeren bir görevi kabul etmemiştir.
+DeğerLeme işigizLiLikiçindeve basiretLi bir şekiLdeyürütüLmüştür.
+.
+Görev, bağımsızLıkve objektiflikiçinde kişiselçıkarlarıgözetmeksizin yerine getirilmiştir.
+.
+DeğerLeme ücreti, raporun herhangi bir yönüne bağLıdeğildir.
+. Görevle ilgiliücretLer, değerLemenin önceden beLirLenmişsonuçLarına yahut değerleme
+raporunda yer alan diğer bağımsız,objektiftavsiyelere bağlıdeğiLdir.
+.
+DeğerLeme çalışmasında kulLanıLan yakLaşım ve yöntemler değerLemenin amacına uygun
+şekilde değerLendiriLmişve belirLenmiştir.
+1.4. SınırlayıcıŞartlar
+Değerleme çalışmasında kullanılan veriler, Şirket bağımsız denetim raporları, kamuya açık olan
+kaynaklardan edinilen bilgiler,talebimiz üzerine Şirket tarafından sağLanmış bilgilerve Vakıf
+Yatırım'ın anaLizterine ve tahminlerine dayanmaktadır.
+Vakıf Yatırım, değerLeme çaLışmasındakianalizLerine esas verilerinin doğru ve güvenilir olduğunu,
+özen ve dikkatle sorgulamakta ve araştırmaktadır.Değerleme kapsamında kullanılan geçmiş yıllaraait
+finansal bilgiler(bağımsız denetimden geçmiş finansaL tablolar ve dipnotLar) Şirket yönetiminin
+onayından ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak olduğu
+varsayıLmıştır.Tarafımıza sunuLan bilgive beLgelerindoğru ve eksiksiz oLduğu konusunda makul dikkat
+ve özen gösteriLmişve bunun sonucunda, sunulan bilgive belgeLerin doğru oLduğu, ticari ve hukuki
+oLarak gizLive bekLenmedik herhangi bir durum veya engelin oLmadığı varsayılmışve bu çerçevede
+bilgive beLgeLerindoğruLuğu ayrıca denetLenmemiştir.
+VAKYATIRME'KULDEĞERLER .Ş.Akat ah. u a M din Cad. Pa
+.
+M ya i siF-
+şiktaş343 5 ST N
+7 sax: 0(2
+5 st I ic ret Sıcjı No: 7 28
+v tvatjrım
+. r
+Boğa tur relar V.0. 922 008 8359Mersjs No 0.922oo88359ooo17
+
+===== PAGE 6 =====
+Vakıf Yatırım tarafından projeksiyondönemine ait veriLerin oLuşturuLmasında,Şirket'ingeçmiş faaLiyet
+ve finansaL sonuçlarıIle gelecek yıllarailişkinbekLentileri dikkate aLınmıştır.Vakıf Yatırım olarak,
+Şirket'ingeçmiş finansal performansı da dikkate aLınarak projeksiyonLardakulLanıLan varsayımlar
+mümkün olduğunca muhafazakar bir bakış açısıyladeğerLendirilmiştir.
+Elde edilen bilgiLerinobjektifve bağımsız bir şekildesorgulanması sonucunda oLuşturulan ve makuL
+oldukLarı düşünülen verilere göre hazırLanan bu raporda, verilerin benimsenmesinde gösteriLenözene
+rağmen, şartLar ve olayların bekLenildiğigibi gelişmemesi ve gelecekte yaşanabilecek oLumsuz
+gelişmeler dolayısıyla Şirket değerinin öngörülen şekilde oluşmaması halinde Vakıf Yatırım ve
+çalışanlarıhiçbirşekiLdesorumlu oLmayacaktır.
+VAV.JF YATt 1M EN L DEE L R .ŞAkat ah. E UI lard Cad P rk ay Si esi
+6
+F A Bi k I At B
+Is a r. Sicil No: 357228
+Boğazı <iru Iaı v.D, 922 008 8359
+Mersış No 0.922OO88359OOO17
+
+===== PAGE 7 =====
+2. Şirketve FaaliyetleriHakkında Bilgiler
+2.1. Sermaye ve Ortaklık Yapısı
+Ortaklık Yapısı Pay Yüzdesi Pay Tutarı
+Mehmet KAYBAL %80 40.000.000
+Selma KAYBAL %5 2.500.000
+Şener KÖKEN %5 2.500.000
+Sinan KAYBAL %5 2.500.000
+Kerem KAYBAL %5 2.500.000
+Toptam sermaye %100 50.000.000
+Kaynak: Şirket
+2.2. Faaliyetlere İlişkinBilgiler
+Şirket;inşaat,agrega üretimi, endüstriyel üretim ve madenciLik endüstrilerinin ihtiyacıolan beton
+santralleri ile kırma eleme ve madencilik ekipmanlarının pazarlaması, tasarımı, imalatı,montajı ve
+satış sonrası hizmetlerini gerçekleştirmektedir.Bu üretimleri gerçekleştirmek için gerekli makine,
+teçhizat,hammadde, mamuL ve yarı mamullerin ithaLatı,ihracatı,alımı ve satımı faaliyetlerinide
+yerine getirmektedir. Ayrıca, Şirket ürettiğiürünlerin satış sonrası hizmetler kapsamında saha
+kurulumlannın yapılması, devreye aLınması, saha test hizmetlerinin verilmesi,arıza, bakım ve onarım
+hizmetlerini vermektedir.
+Ana lirün Kategorilerive Diğer Faaliyetler
+Şirket,iki ana ürün grubunda faaliyetgösteren endüstriyeltesis ve ekipman üreticisidir. Bu faaliyet
+alanları;
+1. Beton santralleri ve
+2. Kırma eLeme tesis ve ekipmanlarıdır.
+Şirket'in amaç ve konusu faaliyet alanları kapsamındaki ekipman ve tesislerin mühendislik
+tasarımLarını yapmak, yeni ürün geLiştirmekamacıyLa Ar -Ge faaliyetleriyürütmek, tasarlanan makine
+ve ekipmanların imalatını ve pazartamasını yapmak, satışsonrası hizmetleri sunmak, tüm satışve satış
+sonrası hizmetterdeki verimi ve kaLitesini artırabitmek adına kurumsal örgütlenmesini geliştirmektir.
+Şirket'inana ürün kategorileri kapsamında gerçekLeştirdiğifaaLiyetleriki başLık aLtında aşağıda
+sunulmuştur.
+1- Beton Santratleri ve Ekipmanları
+Beton santralleri,betonun hazırlanması ve karıştırılmasıiçingereken hammaddeLeri (çimento, kum,
+agrega, su, katkı maddesi vb.) depolayan ve bu hammaddeLeri isteniLen reçeteLere uygun biçimde
+otomasyon desteğisayesinde otomatik olarak doğru oranlarda karıştırarakbeton üreten endüstriyeL
+tesisLerdir.
+Şirketinbeton santraLleri ürün grubunda; sabit,kompakt, mobil, şantiyetipibeton santralleri ile beton
+mikserleri,otomasyon yazıLımLarı,diğer beton santrali ekipmanLarı ve beton santrali yedek parça ve
+servis hizmetLerinden oluşan 8 aLt ürün/hizmet grubu bulunmaktadır.
+Vt'IbfJ(ATIRKU DEGEAkat,''ffflE'IuğiM,din Cd Df,
+7
+'(J
+Boğa içi Kurııar V.0 92208359Mersis No -q7ı1nQo
+
+===== PAGE 8 =====
+Sabit Beton Santralleri
+Sabit beton santraLleri genellikLeAVM, hastane kompleksi, baraj, metro projesi gibi büyük öLçekLi
+inşaat projelerialanında faaLiyetgösteren yükLeniciLertarafından tercih edilen veya hazır beton
+üretimi ve pazarlaması yapan ticari işLetmeLerinkullandığısantral tipidir.
+Şirket sabit beton santralLeri başLığındaüretim kapasitesi saatte 60 iLe 200 metreküp arasında
+değişebiLensabit ürün grupLarınınyanı sıra özeL kapasiteLerde ve donanımlarda sabit beton santraLi
+üretmektedir.
+1 .000'in üzerinde sabit beton santrali üretimi ve kuruLumu gerçekLeştirenŞirket'indünyada bazı
+önemLi projeLer içinsağLamışoLduğu sabit beton santraLLerine dair referanslar aşağıdakigibidir.
+2 (HızlıTren Hattı) Projesi (6 tesis
+Kaynak: irket
+Yeni İstanbul Havalimanı İnşaatProjesi (7 tesis)/Tiirkiye
+_
+r
+Kaynak: irket
+YIIRIM 'EN<UL DEĞAkat 'al u la 'ard,n Cad P k ya F. / I Besiktaş3 IS NI
+'3
+. w
+Co
+8
+la bu TicaretSij No 2288 ğaz,ç,Kur&jm'ar".0 922 008 8359Mers, N
+
+===== PAGE 9 =====
+Capital Concrete a Brett Aggregates I Hazır Beton Uretim Tesisi (300 m3/saat kapasitesi ile
+Ingiltere'detesislerinden)/İngiltere
+.
+;1
+'k ' !
+1 •'_...:Jı:' L_ :.
+-2i\ t ,I__-.\_.
+Kaynak: Şirket
+Lyon douard-Herriot Projesi (2 tesis)/Fransa
+Kaynak: Şirket
+t';
+-
+; I_J -
+LI ili
+•;
+.- .
+.
+3
+lj
+-
+-
+Mobil Beton Santralleri
+Mobil beton santraLLeri genelliklekısa sürede tamamLanacak orta öLçekLiinşaat projelerialanında
+faaLiyet gösteren yükteniciLertarafından tercih ediLen veya coğrafi koşuLlar nedeniyLe şantiyede
+üretim yapan veya tesis sahası sınırLıLıkLarıbuLunan hazır beton üretimi ve pazarLaması yapan ticari
+işletmelerin kuLLandığısantraL tipidir.Diğer beton santrali modeLLerinin aksine ürünün üzerinde
+buLunan tekerLekleri sayesinde çekicitır iLe karayolunda sevk edilebilmektedir.
+Şirket mobiL beton santraLLeri başLığındaüretim kapasitesi saatte 30 iLe 120 metreküp arasında
+değişebilenmobiL ürün grupLarınınyanı sıra özet donanımlar ile konfigüre ediLebilen mobil beton
+santrali üretmektedir.
+500'ün üzerinde mobil beton santrali üretimi ve kuruLumu gerçekleştiren Şirket'in bazı
+projeler/şirketLeriçinsağLamışoLduğu tesisLere dair referanslar aşağıdakigibidir.
+4
+.' ıı ır»vj JV1N< OEĞERLR A.Aka ah. ı£ia tVrdin Cad. Pa Ma a taF
+8eşiktaş 343 5 T 8 L21 p73g Fax:
+.
+9
+İt
+228BogazıçıKu Unila, V.0 922 008 8359Mars is No 0.922oo88359ooo17
+
+===== PAGE 10 =====
+İnşaatProjesi / Afrika
+ı'aynaı(:
+Beton Yol İnşa
+i-i:]
+Projesi I
+j1t' Ç]
+;j
+VAKIFYATIRII',1iINK7J[DEERLER A,Akat 1'ah. uJ la M rdın Cad. P k M ya itF- to N .
+051kt8ş343 51ST N UT: 77Fax:
+.
+kityflriy0 .t
+st ıl? Ti are? Sıcıl No: 7228
+BogaziçıIÇu flllOr V.0. 922 008 8359
+Mersis No 0-9220.0883.5900017
+10
+Rüzgar EnerjisiSantrali İnşaatProjesi / İskoçya
+_________________________
+
+===== PAGE 11 =====
+İnşaatProjesi / Nijerya
+Kaynak: Şirket
+Kompakt Beton Santralleri
+Kompakt beton santralleri genellikle orta/büyük öLçekLiinşaat projeleri aLanında faaLiyetgösteren
+yükLeniciLertarafından tercih ediLen veya tesis sahası sınırLıLıklarıbuLunan prekast yapı eLemanı
+üreticiLeri ile hazır beton üretimi ve pazarLaması yapan ticari işLetmelerinkuLLandığısantral tipidir.
+Bu santraLLer özeLLikLe konteyner taşımacıLığınauygun tasarımı iLe nakliye avantajı sağLarkendaha dar
+sahalarda kuruLup çaLışabiLmeimkanı sağLar.
+Şirket kompakt beton santraLLeri başlığındaüretim kapasitesisaatte 30 iLe 120 metreküp arasında
+değişebiLenkompakt ürün gruplarınınyanı sıra özel donanımlar ile konfigüre ediLebilen kompakt beton
+santraLi üretmektedir.
+300'ün üzerinde kompakt beton santrali üretimi ve kurulumu gerçekleştiren Şirketin bazı
+projeLer/şirketleriçinkulLanılan referans santraLLeri aşağıdakigibidir.
+ABD BüyükelçilikKompleksi İnşaatProjesi I Meksika
+Kaynak: Şirket
+11
+VAKIF>MKUL0EGER
+R Ş
+0
+AkatM:EMa
+mOad P
+TeL (
+,, •v fyaNtim.C0
+Ista Ut Ticaret SicitNo: 357228
+BoğaziçiburumIar V.0.9220088359
+Mprsi5 No 8922O083.5900017
+--
+-
+-1
+
+===== PAGE 12 =====
+Hazır Beton Üretim Tesisi I Belçika
+<
+¼.j L.LL
+:'!
+. '._r
+;;
+---- r -;: i->
+'
+----r j,
+-
+vw
+. '
+- . -.-- ¼.
+.
+'
+.
+''':- -.
+.
+, . .
+S. ••i.i'. .. .. .> . --.
+Kaynak: Şirket
+Hazır Beton Üretim Tesisi / Belçika
+1'
+1•
+h12'ı -4r;"
+'çj 7L::. ,..'
+__________
+-
+-
+.
+_
+-
+.
+,-,-----..
+12
+'1
+flf'MM,NKUL DEĞERER&.Ş
+1uta ÇardiflCad. P rk a tes'
+PF(Y eşıktaş 34 3 tS NB
+I#ı 77 Fax:
+.v tdfyatirirn.Cm.
+b Ticaret Sicil No. . 7228
+içi <.uruıUli' V.D. 922 008 8359
+ersS No 0.9220.0883.5900017
+
+===== PAGE 13 =====
+Kaynak: irket
+Prekast Yapı Etemanları Üretim Tesisi / Nikaragua
+Kaynak: irket
+13
+Boga içi uruTUar V.D. 922 008 8359
+Mersis No 0S22OO883 -59000t7
+C
+
+===== PAGE 14 =====
+Beton Mikserleri
+Şirket, beton santralLerinin en önemLi biLeşenLerindenoLan ve beton hammaddelerini karıştırma
+amacıyla kuLLanıLan beton mikserlerinin mühendisLiğive üretimini de tamamıyla kendi bünyesinde
+üretmektedir. Bu ürünler gerek kendi ürettiğibeton santralLerinde kullanıLmakta gerekse farklı beton
+santraLi üretici Len tarafından da kulLanılabi Imektedir. Şirket'in beton mikserlerini kendi üretmekte
+oLması, Şirket'inüretim sürecinde 3. kişiLereolan bağımlılığınıazaLtmakta, ürünlerin teknoLojik
+geLişmelere paralel olarak şirket kaynakLarı ile revizyonLarınınsürekLiUğinisağLamakta, pazardaki
+diğer firmaLar ile uyumLu olması nedeniyLe de tek başına ekipman oLarak satış imknın da önünü
+açmaktadı r.
+Şirket;tek milli,çiftmiLli,pLanet ve pan mikser oLmak üzere dört farklı türde beton mikserini farkLı
+kapasiteLerde üretip pazarlamaktadır.
+EL
+_j_________
+-
+-
+Diğer Beton Santral Ekipmanları
+44
+Şirket,beton santralLerinde kuLlanıLan alt bileşerılerinönemli bir kısmının mühendistiğive üretimini
+de kendi bünyesinde gerçekLeştirmektedir.Bunker, beton geri dönüşüm, agrega besleme sistemleri,
+fiber besleme sistemi üretim gibi diğer beton santraL ekipmanlar başLığındadeğerlendirilebilir.
+Şirket'inbeton mikserLerini kendisinin üretmesi, üretim sürecinde 3. kişilereoLan bağımlılığını
+azaLtmakta, ürünLerin teknoLojik geLişmeLere paralel olarak şirket kaynakları iLe revizyonlarının
+sürekLiLiğinisağlamakta, pazardaki diğer firmaLar ile uyumlu oLması nedeniyle de tek başına ekipman
+oLarak satış imknın da önünü açmaktadır.
+Santral Otomasvon Yazılım ları
+Şirket,beton santraLlerinin otomasyon yazılımLarınıda kendi bünyesindeki yazılım ekibi ile üreterek
+bunu gerek kendi kullandığı tesisLerde gerekse de farkLı santraLlerin yenilenmesi veya yeni
+kurulumlarında kuLLanılmak üzere pazarLamaktadır. Tamamını kendi imkanLarı iLe geliştirdiğibir
+yazıLım oLması sebebiyLe ürün gamına ekLenen yeni modeLLerde ya da eski modellerin
+güncelLenmesinde şirketeavantaj sağLamaktadır.
+11..;... -' -. .. -
+- :
+.-
+14
+B itÇi &ur iwlaf V D 9>2 008 8359
+BerSi NO 0.9220.08835900017
+
+===== PAGE 15 =====
+Beton Santrali Yedek Parca ve Satış Sonrası Hizmetler
+Şirket,kurduğu ve işletmeye aLdığıtesisler iLe kendisinin kuruLumunu yapmadığı tesislere yöneLik
+yedek parça temini ve pazartaması yaparak bu alanda farkLı ülkelerde satış sonrası hizmetler ağı
+oluşturmayı da amaçlamaktadır. Şirket bu faaliyetlerile müşteri memnuniyetini amaçlamakta ve
+girmişolduğu pazarlarda kalıcıLığınıhedeflemektedir.
+2- Kırma Eleme Tesisleri ve Ekipmanları
+Kırma eleme veya mineral işleme makineLeri/tesisleri oLarak adlandırılan ekipmanLar; madencilik, geri
+dönüşüm, agrega üretimi, endüstriyeLproseslergibibirçok sektöre hitap eden makineLerdir.
+Süreç malzemenin tesise besLenmesi, farklı öLçüLerde kırıLması/öğütülmesi,kırılan malzemeLerin
+boyutLarına göre ayrılması(eleme), gerektiğindemalzemelerin yıkanması (ıslakproses) gibi birbirine
+ekLemLenen bir yapıdadır.
+Kırma eLeme tesisLerinin odak hedef kitlesi kayaç, cevher ve mineral işLeme açısından dört başlıkta
+toplanabilir.
+.
+İnşaatsektöründe beton ve asfaLt üretiminde kuLLanılan temeL biteşenolan agrega (kırma taş/çakıL)
+üreten ve haLk diLinde taş ocağı,konkasör tesisi oLarak da adlandırıLan agrega üretim endüstrisi ve bu
+alandaki işletmeler,
+o Yıkıntı ve diğer maLzemelerin kırıLıpişLenmesi iLe tekrar üretimde kuLlanılabilecek hammaddeye
+dönüştüren veya daha kolay bertaraf ediLebilmesi amacıyLa faaliyet gösteren geri dönüşüm
+endüstrisinde faaliyetgösteren işLetmeLer,
+. Maden cevherLerinin çıkarılmasıve işlenmesi alanında faaliyet gösteren işletmeler (aLtın,bakır
+madenleri/işleme tesisleri,çinko izabe tesisLeri vb),
+o Cam ve seramik üreticiLeri,kimya ve boya endüstrileri vb.
+Kırma eleme tesislerinin verimliliğininartırıLması ve eLde ediLen nihai ürünlerin kalitesinin artırıLması
+içintesislerin projeLendirilmesi,işlenecek malzemenin jeolojikve yapısaL özeLLikLerine uygun makine
+ve ekipmanLarın seçimi ve tesisin projeye uygun kurularak devreye alınması önemLidir.
+Şirket;kırma, eLeme ve ısLak proses alanında tesis tasarımı, ekipman üretimi, tesis devreye alma,
+personeL eğitimLeri,ekipman ve hizmet pazarlaması, satış sonrası servis hizmetlerinde tüketicinin
+ihtiyaçLarınıkarşılama konusunda çaLışmaktadır.
+Şirket'inkırma eleme ürün grubunda; kırıcıLar,besleyiciter,eLekLer,ıslak proses ekipmanları, mobil
+tesisler,komple tesisler,diğer tesis ekipmanları ve kırma eleme yedek parça ve servis hizmetLerinden
+oluşan 8 aLt ürün/hizmet grubu buLunmaktadır.
+Kırıcılar
+KırıcıLar;işlenen maLzemeleri isteniLen tane boyutuna getirmek, maLzeme içerisindekimineralLeri
+serbestleştirmekve/veya taşıma depolama koLaylığısağLamak için kullanılan ve mekanik olarak
+ürettiğigüç ile malzemeLeri parçalayan ekipmanLardır.
+Şirket,kırıcıLar ana başlığıaLtında primer, sekonder veya tersiyer kırma süreçlerinde kulLanılabiLen
+farkLı kapasiteLerdeve özeltiklerde;çeneli kırıcılar,darbeli kırıcılar,dik milli kırıcıtar,konik kırıcılar
+ve çekiçlikırıcıLar tasarlayıp,üretip,pazarLamasını ve kurulumunu gerçekLeştirmektedi r.
+15
+yı r'IÇNKULDĞERLER"»Ş.
+ilafliardinCad. P M' a te i
+>#Beşiktaş 34 5 1ST 6 L
+III57 Fax:O
+ak6ya8rmCO '1.
+ca,et Scı NO: 7228
+k ,ruuoa 'iD 922 006 8359
+NO 99220 -Cg23 -5900O17
+
+===== PAGE 16 =====
+[_r_ç..'
+-
+--..---- - -. ... -.--.•
+. -
+-. p.
+-J (t:-._
+i ,-.- (p j-: fL
+-
+jr;L1
+Besleviciler
+: i,..'ıl /
+Besleyiciler; tesislerde kulLanıLan kırıcı, eLek, yıkayıcı gibi ekipmanlara maLzemeLerin
+taşınmasını/aktarılmasınısağLayanekipmanLardır. işLenenmalzemenin boyutu, nem ve kiL miktarı iLe
+beslenen ekipmanın kapasitesigibideğişkenLernedeniyle farkLı tiplerdebesleyiciLerkulLanı Imaktadı r.
+Şirket; kırma eleme süreçlerinde kullanıLan farklı kapasite ve öLçülerde wobbLer besleylci,apron
+besLeyici, titreşimLibesLeyici, bantLı besLeyici, ızgaralı besleyicileritasarLamakta, üretmekte,
+pazarLamasını ve kuruLumunu gerçekleştirmektedir.
+<
+VAKIF)(ATtRHVIPMEIKULDEĞERLER A.
+Akat Mph. uIufaMldin Cad. P M a e.
+F.2,Bı/Nf8jşiktaŞ 343 5 ST B I
+16
+.
+''
+t I afet Sicit No: 7228
+Bo azıçı Kururula! V 0 922 008 8359
+Mersıs No 0-9220-0883-5900017
+
+===== PAGE 17 =====
+•••' •..r
+-
+-
+-.
+Etekler
+Kırma/öğütme işLemisonrasında elde edilen maLzemeLer farkLı fizikseL yapıLarda ve boyutLardadır.Bu
+malzemeLerdeki istenilen boyut sınırları araLığındakimaLzemeLerin ayıklanması, diğer maLzemelerin
+ise ikinciL-üçüncülişLemLere aktarılması gerekmektedir. Elek oLarak adLandırılan ekipmanlar;
+maLzemeLeri oluşturan taneLerin beLirLi açıkLıktakiyüzeylerden geçebiLme veya geçememe
+özelLiğindenfaydalanarak malzemeLeri boyutuna göre ayıklama yapar.
+Şirket;kırma eLeme süreçLerindekulLanılan farklı kapasite ve ölçüLerde yatay eLek, eğimli eLek ve
+ızgaralıelekLeri tasarLayıp,üretip,pazarlamasını ve kurulumunu gerçekleştirmektedir.
+Islak Proses Ekipmanları
+Islak proses ekipmanları; inşaat, madencilik ve geri kazanım sektörlerinde kirli (kil,şiltve organik
+kirlilik)maLzemelerin temizlenerek ve istenilen özelLiklere uLaşması içinkuLLanıLan ekipmanLardır.
+Şirket;kırma eleme süreçLerindekuLlanıLan farklı kapasite ve öLçülerde kum yıkama-susuzlandırma
+tesisi, heLezon yıkayıcıLar,kovalı yıkayıcıLartasarlayıp,üretip, pazarlamasını ve kuruLumunu
+gerçekLeştirmektedir.
+17
+MersS NC O2 J0 3 -CJ't';'
+
+===== PAGE 18 =====
+Mobil Kırma Eleme Tesisleri
+Şirket;kırma eleme süreçlerindekulLanılan farkLı özeLlik,kapasite ve öLçüLerde mobiL kırma eLeme
+tesisleri tasarLayip,üretme kabiuyetinede sahiptir.Bazı mobiL kırma eLeme ekipmanlarının görseLleriaşağıdadır.
+!
+VAKİ YATİ
+rğKuL
+DE ER R
+Akat,4a b la rdııı cade
+Ist bu Sicil No: 7228
+77 Fax: 0
+v kfvatir,m.CO .t18
+eşiktaş 34 35 ST 8
+8oa1iÇ Kuruu1t3 v.0. 922 008 8359
+MersS NO .g22C3(0017
+
+===== PAGE 19 =====
+- .-
+- . - -
+-
+-
+-
+---.-.- .- :
+-
+-
+-
+-
+-
+-'_ ------
+-
+- -.
+- -
+-
+--
+-'
+-
+-
+- -
+-
+---- -
+-
+-
+-
+- L
+------- '..._-- ;_
+Komple Kırma Eleme Tesisleri
+Şirket;kırma eLeme amacıyLa kuLLanıLan ve birçok ekipmandan oLuşan kompLe tesisLerin tasarımı,üretimi, pazarLaması, kuruLması, satış sonrası hizmetLerinin veriLmesi konusunda gLobaL öLçektereferansLara sahip bir üreticidir. Şirket'inbazı projeLer/şirketLeriçin kurduğu kompLe tesisLer
+aşağıdakigibidir.
+IÇ'
+YATf
+M rENKUL C
+Iu J1ordın Cad.
+'
+Beşiktaş 31
+19 4 ,(/" tz!JbuMcaret Scil No?1228
+/ JJ ğaiçi Kurumlar V.0.922 008 8359
+U Mersis No O-9220-0883-590007
+
+===== PAGE 20 =====
+Agrega Üretim Tesisi / Rusya
+Çinko Izabe Tesisi / Türkiye
+:i
+.
+.
+•.t•:
+.
+.
+.
+..,.
+.-Ji.•..• -]
+.
+..
+.
+'..-
+,
+.
+.': -.
+---
+-
+-' ., ...
+::---
+.
+1 -- \'
+-
+-.
+-
+-'-..
+.
+r-.'-- ----
+. -
+;-
+-
+-.---.
+-
+Kaynak: Şirket
+.
+--_--_.__.__..:
+-
+YATIPM MENKUL I
+tb'{ua rdın Cad.
+)iİfl7
+Fax)'&2'
+<ıtatrım.c .tr
+20
+/7
+1buI areı Sıcıl No: 35722B
+,aiçı Ku flt .D. 922 OOB 8359
+Morsıs No O.92?O -O33 -5OOO17
+..- ;. . -- -. -
+---- ---
+- ------,
+-
+Kaynak: Şirket
+
+===== PAGE 21 =====
+Demir Cevheri İşlemeTesisi / Türkiye
+Kaynak: irket
+Kırma Eleme Diğer Tesis Ekipmanları
+Şirket;kırma eleme tesisLerinde kuLlanılan konveyör, bunker vb. diğeryardımcı ekipmanLar ile eLektrik
+aksamı ve otomasyon sistemLeri üretimlerini de gerçekleştirmektedir.
+Kırma Eleme Yedek Parça ve Satış Sonrası Hizmetler
+Şirket, kurduğu ve işLetmeye aldığıtüm tesisLer iLe farkLı tesislere yöneLik yedek parça temini ve
+pazarlaması ile bu aLanda farklı üLkelerde satış sonrası hizmetler ağı oLuşturmak amacıyla da
+faaLiyetLerinisürdürmektedir
+e
+VAKIF YIJIRIM rı1ENfULDEERI1ER
+Akat Ma EbtapıarçŞn Cad. Pi' M4ya
+f/jktaş343fjST4NB
+21
+Tel )
+' atirim.Co r
+stan caret Sicil No: 57228
+oğa Kurumlar V.D. 922 008 8359
+Me ts No 0-9220.0883-5900017
+
+===== PAGE 22 =====
+Uretim Tesisleri
+Şirket,üretim faaLiyetleriniAnkara'da 4 adet, Eskişehir'de1 adet tesiste olmak üzere 2 farkLı coğrafi
+Lokasyonda sürdürmektedir. Bu üretim tesisLeri Şirkettarafından Meka
+-
+1, Meka
+-
+2, Meka
+-
+3, Meka
+-
+4 ve Meka -EskişehirfabrikaLan olarak isimLendiriLmekte olup, detaylarına aşağıdayer verilmiştir.
+Meka
+-
+1 Fabrikası;
+8.488 m2 kapalıalana sahip Başkent OSB Malıköy Mah.Tayyip Erdoğan BuLvarı No:10 Ankara adresinde
+kurulu olup; üretim kapasitesisaatte 60 iLe 200 metreküp arasında değişebilensabit beton santraLleri,
+üretim kapasitesi saatte 60 iLe 135 metreküp arasında değişebiLenmobil beton santraLLeri,üretim
+kapasitesi saatte 30 iLe 120 metreküp arasında değişebilen kompakt beton santralLeri ve özel
+donanımlar ile konfigüre ediLebiLen sabit ve mobiL beton santralleri üretmektedir. Bunun yanında
+müşterilerintalep ve ihtiyaçLarınagöre çeşitlenen ve beton santralLerine ekLenebiLen; beton geri
+dönüşüm, agrega besLeme sistemLeri, fiber besLeme sistemlerinin de üretimi bu fabrikada
+gerçekleştirilmektedir.
+Meka
+-
+2 Fabrikası;
+14.776 m2 kapaLı alana sahip, Başkent OSB Malıköy Mah. Ismet Inönü Cad. No: 12 Ankara adresinde
+kurulu oLup; kırma eleme amacıyLa kulLanıLan ve birçok ekipmandan oluşan kompLe sabit ve mobiL
+tesisLerin aşağıda beLirtiLen bileşenLerininüretimi bu fabrikada gerçekleştiriLmektedir.
+o FarkLı kapasitelerde ve özeLlikLerde;çeneli kırıcılar,darbeli kırıcılar ve çekiçlikırıcıLar,
+o FarkLı kapasite ve öLçüLerde wobbler besleyiciLer,apron besLeyiciLer,titreşimlibesleyiciLer,bantlı
+besleyiciLer,ızgaraLıbesLeyiciLer,
+• Farklı kapasite ve öLçülerdeyatay eLek, eğimLieLek ve ızgaralıeLekler,
+. Farklı kapasite ve öLçülerde kum yıkama-susuzLandırma tesisi, helezon yıkayıcılar,kovalı
+yıkayıcıLar,
+o FarkLı özellik,kapasite ve öLçüLerde mobiL kırma eLeme tesisLeri ana bileşenLeri,
+. SantraL Otomasyon Yazılım ve pano imalatı;
+/Aİ# YTIM 'flENKULDEĞERLER Ş.
+Akz lula iardin Cad P k M aS e
+4fJfo P : Beşiktaş 3 tST NB L
+22 /ğ>P' >. ?,akifatirım.C
+21
+/ / I ntı T,caret SciI N 57228
+Boğaziçikuruıl4laı v.0. 922 008 8359
+Mersis No 0.9220-0883-5900017
+
+===== PAGE 23 =====
+Şirket, kırma eleme tesisleri ve beton santraLlerinin otomasyon yazıLımLarınıve motor kontrol
+panolarınıda kendi bünyesindeki yazıLım ve elektrik otomasyon ekibi ile Meka 2 fabrikasında yer aLan
+eLektrikhane bölümünde üretmektedir. Üretilen kontroL panolarının yazıLım ekibi iLe test işlemi
+yapıLdıktan sonra iLgiLisiparişe ait kontroL kabinine kuruLumu yapıLarak sevkiyat yapıLmak üzere
+sevkiyataLanına transferi gerçekLeştirilmektedir.
+Meka
+-
+3 Fabrikası;
+4.000 m2 kapaLıalana sahip,Başkent OSB MaLıköy Mah. Atatürk BuLvarı No: 13 Ankara adresinde kuruLu
+oLup; şirketinüretipkuruLumunu gerçekleştirdiğitüm tesisLer ile farkLı imaLatçıLarıntesislerine yönelik
+yedek parça temin ve üretim faaliyetleribu fabrikada yürütülmektedir. Ayrıca sevkiyata hazır
+paketLenmiş beton santrali ve kırma eLeme ekipmanLarının depo ve sevkiyatıiçinde kullanılmaktadır.
+.
+.i_ıii
+Meka
+-
+4 Fabrikası;
+10.000 m2 kapaLıalana sahip,Başkent 053 Malıköy Mah. Başkent BuLvarı No: 4 Ankara adresinde kurulu
+olup; Şirket'inüretip kurulumunu gerçekLeştirdiğitüm tesisLerine yöneLik ana şaseler, bunkerLer,
+aktarma bantları gibiyarımamul ürünLerin üretimi yapıLmaya başLanmıştır.
+Meka
+-
+EskişehirFabrikası;
+9.200 m2 kapalıalana sahip, 75. Yıl OSB MahaLlesi smail Kanatlı BuLvarı Meka Beton SantraLleri BLok
+No: 14 Eskişehir adresinde kuruLu oLup; üretim kapasitesi saatte 30 iLe 60 metreküp arasında
+değişebiLensabit beton santralleri,üretim kapasitesisaatte 30 iLe 100 metreküp arasında değişebilen
+kompakt beton santraLleri ve özel donanımlar ile konfigüre edilebilen beton santraLLeri
+üretmektedir. Şirketşantiye tipi beton santralLeri başLığındaüretim kapasitesisaatte 30 metreküp
+olan tesis üretimini Meka Eskişehirfabrikasında yapmaktadır.
+Beton mikserLeri üretimi iLe diğer beton santraL ekipmantarı üretimini de bu fabrikasında
+gerçekLeştirmekte;burada üretiLen söz konusu ürünleri Meka- 1 fabrikasında kendi ürettiğibeton
+santraLLerinde ve bundan başka mevcut tesislerinin yenilenmesi içinkullanmaktadır .
+VAKJ yATli/M JENKLJLDE RLER A Ş.
+Aka bIuIaIPardifl Cad. Pa1Ma1Ş SitJsi
+23 MWBesiktas 34.[I44
+"JI"
+Fax:
+Kurumlar V.0. 922 008 8359
+İ
+XV ,aKifyatırım.c'u1r.,
+I tanbul Trcare Sicil N.4'57228
+Mersrs NC 09220 -0S3 -59000i7
+
+===== PAGE 24 =====
+Şirket,kırma eleme tesisLerinin,alt bileşenLerioLan dik miLLi kırıcı,konik kırıcı,bant konveyör ve
+muhtelif çelikkonstrüksiyonunüretimlerini de bu fabrikada gerçekLeştirmektedir.
+VAKIF IATIRIM NKUL DEGERLER 4Ş
+Akat Cad. P< Ma'a Sijs
+24
+İ t,,
+S anbul CSFO! Sicil Noa%7228
+B açı K urT3 V.0 922 008 8359
+0-9220-0883-5900017
+
+===== PAGE 25 =====
+3. Sektörel Bilgiler
+Şirket'inbeton santraLi ürün grubundaki ürünLerinin kullanıcı kitlesi yüklenici/müteahhitLer, hazır
+beton üreticiLeri ve prekast yapı eLemanları üreticiLeri gibifarkLı işLetmeLeroLsalar da bu işLetmelerin
+ortak hizmet ettiğisektör inşaat endüstrisidir. Kırma eLeme ürün grubundaki ekipman ve tesisLerinin
+önceLikLi hedef kitLesi ise agrega üreticileridir: AsfaLt ve betonun temel hammaddeleri arasında yer
+alan agrega (kırma taş) halk arasında taş ocağı veya konkasör tesisi oLarak da biLinen tesisLerde
+üreti Lmektedi r.
+3.1. Türkiye İnşaatSektörü
+Şirket'ingirdisağLadığısektörLerin başında inşaat sektörü gelmektedir. AşağıdakigrafikLerüzerinden
+de görüLeceğiüzere son yıLlardadaLgalıseyirizLeyen inşaat sektörünün GYSH içindekipayında düşüş
+görüLse de inşaatsektörü Türkiye'de ekonomik aktivitenin en önemli itici güçLerinden biridir.
+.
+.-
+.
+%30,0
+%25,0
+%20,0
+%15,0
+%10,0
+%5,0
+%0,0
+-%5,0
+-%10,0
+-%15,0
+2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
+Zincirlenmişhacim
+Kaynak: TOIK
+Yıl İnşaatsektörünün GSYH içindeki payı
+2010 %6,0
+2011 %6,8
+2012 %7,0
+2013 %7,4
+2014 %7,3
+2015 %7,3
+2016 %7,4
+2017 %7,5
+2018 %7,2
+2019 %6,5
+2020 %6,0
+2021 %5,4
+2022 %4,7
+Kaynak: TUIK
+25
+/1 '1
+VAKIF ATIRI M KUL QgĞRIER ş.
+Akat h ul a rdr' Cad. rk M a Si si
+F- lo N : eşiktaş 3 3 S
+. 77 Fax:
+.v ifyatirim.C ni r
+u Ti ae1 Sicil N 57228
+B a çı Kn miar v.0. 9.2 008 8359
+!I2rsis N 092200853.5900017
+-GSYH (YıLLıkDeğ.)* -İnşaat Sektörü (Yıllıkdeğ.)
+
+===== PAGE 26 =====
+İnşaatsektörünün ana girdiLerindenbiri oLan hazır beton sektörü ise, 105 mn m3ü buLan üretimi, 606
+hazır beton firması ve yurt çapında 1.114 hazır beton üretim tesisi iLe Türkiye ekonomisi ve inşaat
+sektörü için önemli bir yerdedir (Kaynak: Türkiye Hazır Beton BirLiği).Türkiye Hazır Beton Birliği
+veriLerine göre, 2019 yıLında 77 mn m3e düşen hazır beton üretimi sonrasında toparLanma eğiLimine
+girerek2022 yıLında 105 mn m3 seviyesine uLaşmıştır.
+IbU8
+140
+120
+100
+80
+60
+40
+20
+115
+102 1.2
+107 109
+91 93
+80
+-
+100
+105 105
+95
+- -
+77
+2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
+Kaynak: Türkiye Hazır Beton Birliği
+Yıl Hazır Beton Üreten Firma Sayısı Hazır Beton Üretim Tesisi
+2010 500 900
+2011 520 945
+2012 540 980
+2013 580 1.040
+2014 580 1.040
+2015 621 1.098
+2016 570 1.120
+2017 540 1.184
+2018 495 1.100
+2019 450 900
+2020 542 1.032
+2021 600 1.106
+2022 606 1.114
+ıwynaı<: I un<ıy nazır ewn aırııgı
+VAKIF
+AkatP
+26
+4TLIM/V1EIJKULDEĞERL
+j lui M' in Cad. Pa Ma
+o 8 Qlkt8Ş 343 5 TA
+Fax:
+w J . yatirırn.CO .1
+ta u caret Sıcıt No: 3 228
+qa içi ,«un113 V.0. 9_2 008 8359
+Mersis No C -920 -0S3 -500O17
+
+===== PAGE 27 =====
+Şirket'ingirdisağLadığıbir diğer sektör agrega üretim sektörüdür. Beton üretiminde kulLanıLan kum,
+çakıL,kırmataş gibimaLzemelerin genel adı agregadır. Beton içinde hacimsel oLarak %60-75 civarında
+yer işgaLeden agrega önemli bir bileşendir.Türkiye'ninson beş yıLlıkagrega üretimi aşağıdakitabloda
+gösterilmektedir.
+Yıl Türkiye Agrega Uretimi (mn ton)
+2018 450
+2019 225
+2020 270
+2021 300
+2022 300 (tahmini)
+Kaynak: Türkiye Hazır Beton Birliği2022 yılıHazır Beton Sektör Raporu
+VAKIF V (tRIM E <UL DE R R A Ş
+Akat Mab Eb ta jla ıl Cad. P r Ma Sit al
+F -2!A t :1 . iktaş 34 5 TA
+Tel: 2 Fax
+27 st3nt ıcar ScıtNo: 228
+oğ ii 'u ut 3 'r' 9'20088359
+erStS N 0- 22) )o).5)0C017

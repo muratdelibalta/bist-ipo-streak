@@ -1,0 +1,1465 @@
+===== PAGE 1 =====
+I'tcı
+Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım A.Ş.
+FİYAT TESPİT RAPORU
+02. 12.2022
+Tf!EJ1!I/II/I/
+Vakıf Yatırım Menkul Değerler A.Ş.
+I
+WAM NKUL DEERLER A
+bIuıa İardin Cad. Park MySifiJ
+ıIL4ret SicI Noi'/57228
+Kurınar V.0.922008 359
+No: 19220.0883.5900017
+
+===== PAGE 2 =====
+İçindekiler
+1. Giriş.................................................................................................. 6
+1.1.Raporun Amacı .................................................................................. 6
+1.2.Proje Ekibi ....................................................................................... 6
+1.3. Etik İlkeler....................................................................................... 7
+1.4. SınırlayıcıŞartlar............................................................................... 7
+2. Şirket ve FaaliyetleriHakkında Bilgiler.................................................... 8
+2.1.Kuruluş ............................................................................................ 8
+2.2. Sermaye ve Ortaklık Yapısı................................................................... 8
+2.3.FaaliyetlereİlişkinBilgiler................................................................... 8
+3. Sektörel Bilgiler.............................................................................. 10
+3.1.Türkiye Doğal Gaz PiyasasıGenel İşleyişi................................................ 10
+3.2.Turkiye Doğal Gaz PiyasasıGenel Görünümü ........................................... 12
+4. Büyümeyi Desteklemesi Beklenen Unsurlar ............................................. 14
+4.1.Güçlü büyüme dinamikleri ................................................................. 14
+4.2.Türkiye'nin farklı illerinde faaliyetgöstererek riski dağıtan iş modeli ............ 17
+4.3.Tarife Metodolojisi'ne dayalı öngörülebilirliğiyüksek nakit akışı.................. 18
+4.4. Doğal gaz maUyetleri ve kur riskine karşıdirençlioperasyonel yapı .............. 18
+4.5.Güvence bedelleri ile desteklenen nakit akışları...................................... 18
+5. Finansal Veriler ............................................................................... 19
+5.1.Bilanço........................................................................................... 19
+5.2. Gelir Tablosu .................................................................................. 21
+6. Değerleme ..................................................................................... 24
+6.1. Değerleme Yöntemleri ...................................................................... 24
+6.1.1 .İndirgenmişNakit Akımları (İNA)Yöntemi ............................................ 24
+6.1.1.1. Projeksiyonlar........................................................................... 24
+6.1.1.1.2. Net SatışGelirleri Projeksiyonu ................................................... 24
+6.1.1.1.3. Giderlerin (SatışlarınMaliyeti + FaaliyetGiderleri)Projeksiyonu .......... 38
+6.1.1.1.4. Amortisman Giderleri Projeksiyonu .............................................. 38
+6.1.1.1.5. Net İşletmeSermayesi Projeksiyonu ............................................. 38
+6.1.1.1.6 .Güvence Bedelleri Projeksiyonu ................................................... 40
+6.1.1.1.7. Varlık Tabanı Projeksiyonu ........................................................ 40
+6.1.1.1.8. Yatırım Harcamaları Projeksiyonu ................................................ 40
+6.1.1.1.9. AğırlıklıOrtalama Sermaye Maliyeti (AOSM) .................................... 41
+6.1.2. İNA Analizi Sonucu ........................................................................ 49
+6.1.3. Çarpan Analizi ............................................................................. 49
+6.1.4. Çarpan Analizi Sonucu ................................................................... 53
+6.2. Değerleme Sonucu ........................................................................... 54
+7. Ekler ....................................................................... YAJ.YJWJMME$JL ERLER
+Mat Malı. Ebu1uta Mwdin Cad. Park Maya (
+şk Nj18 Şşıktaş3433ŞT2 35M? Fax: O121 -fl
+SicifiNo: 228
+V.0. 922 008 35
+
+===== PAGE 3 =====
+7.1. EK
+-
+1
+-
+Fiyat Tespit Raporu Sorumtutuk Beyanı ....................................... 55
+7.2. EK
+-
+2
+-
+Fiyat Tespit Raporu YetkinUk Beyanı .......................................... 56
+7.3. EK
+-
+3
+-
+Lisans Belgeleri.................................................................... 58
+M(i7ENKUL DEĞERLER A.Ş.
+i1ardin Cad. Parj yae
+:I Beşiktaş 34 IS AN
+25 77 Fax
+akityatirnn.or t
+aret Sicli No: 7228
+K rumlar V.0. 922 008 8359
+NO 0 -9220 -OR
+
+===== PAGE 4 =====
+Kısaltmalar ve Tanımlar
+ABD i Amerika BirleşikDevLetLeri
+AhLatcı DoğaL Gaz, Şirket : AhLatcı DoğaL Gaz Dağıtım Enerjive Yatırım A.Ş.
+AOSM : AğırLıkLıOrtaLama Sermaye MaLiyeti
+A.Ş. : Anonim Şirketi
+BOTAŞ : Boru Hatları İle PetroL Taşıma A.Ş.
+BVT : Baz VarLık Tabanı
+CNG : SıkıştırıLmışDoğal Gaz
+DVT : DüzenLenmiş VarLık Tabanı
+Enerya Aksaray : Enerya Aksaray Gaz Dağıtım A.Ş.
+Enerya Antalya : Enerya Antalya Gaz DağıtımA.Ş.
+Enerya Aydın : Enerya Aydın Gaz DağıtımA.Ş.
+Enerya DenizLi : Enerya DenizLi Gaz DağıtımA.Ş.
+Enerya EreğLi : Enerya EreğLiGaz DağıtımA.Ş.
+Enerya Erzincan : Enerya Erzincan Gaz DağıtımA.Ş.
+Enerya Kapadokya : Enerya Kapadokya Gaz DağıtımA.Ş.
+Enerya Karaman : Enerya Karaman Gaz DağıtımA.Ş.
+Enerya Konya : Enerya Konya Gaz DağıtımA.Ş.
+EPDK : Enerji PiyasasıDüzenLeme Kurumu
+EKS : EndüstriyeLKontroL Sistemi
+FAVÖK : Faiz, Amortisman ve Vergi Öncesi Kar
+FD : Firma Değeri
+FK : Fiyat/Kazanç
+FSRU : Yüzer LNG DepoLama ve GazLaştırma Ünitesi
+HDD : Heating Degree Days
+IVSC : ULusLararası DeğerLeme StandartLarı Konseyi
+İNA : İndirgenmişNakit AkımLarı
+KF : KaLite Faktörü
+KİT : Kamu İktisadiTeşebbüsü
+Km : Kilometre
+LNG : SıvıLaştırıLmışDoğal Gaz
+m3 : Metreküp
+MAPEG : Maden ve PetroL İşleriGeneL Müdürlüğü
+mn : MiLyon
+No : Numara
+PD/DD : Piyasa Değeri/DefterDeğeri
+San. ve Tic. : Sanayi ve Ticaret
+Sm3 : Standart metreküp
+SPK : Sermaye PiyasasıKurulu
+SPL : Sermaye PiyasasıLisansLama SiciL ve EğitimKuruLuşu
+A.Ş.
+___________________________
+Şehir Gazı : Ekonomik ve coğrafisebepLer iLe doğaL gazın
+uLaşamadığıiLçeve beLdetere CNG taşıma üniteLeri
+vasıtası iLe doğaL gazın iLetimi
+_____________________________________
+Tarife MetodoLojisi : DoğaL Gaz Dağıtım ŞirketLeriİçinTarife Hesaplama
+UsuL ve Esasları
+_____________________________________
+TL : Türk Lirası
+TNYG : Tarifeye Esas GerçekLeşen Net Yatırım Tutarı
+TÜFE : Tüketici Fiyat Endeksi
+TÜİK : Türkiye İstatistikKurumu
+UDS : ULusLararası DeğerLeme StandartLarı
+1İF YAT(R(M ME r'JL DEGERLER ..Ş
+at Ebu 'da Mar in Cad. Park M ya ltei
+F. 10k :18 B iktaş34 IS N UI
+.
+2) 5 Fax: ,
+a atirim.c t .
+ta I t Sicli No 7228
+a, V.0. 922 008 8359
+beı' No: 0 220-0883.5900017
+
+===== PAGE 5 =====
+LVakıfYatırım : Vakıf Yatırım MenkuL DeğerLerA.Ş.
+Vb. : Ve benzeri
+XELKT : BIST ELektrik Endeksi
+YBBO : YıLLık BileşikBüyüme Oranı
+YAL4IM 1NKUL C
+ıh. E!Plula ardin Cad.
+BIof1Qj18Jeşiktaş3
+1?1377 Fax:flL
+Sicil No:'7228
+V.D. 9220088353
+
+===== PAGE 6 =====
+1. Giriş
+Sermaye Piyasası Kurulu'nun VII-128.1 sayılıPay Tebliği'nin29.maddesinin 1.fıkrası uyarınca, haLka
+arz edilecek payLarın satış fiyatınınborsa fiyatından farklı veya nominal değerinden yüksek olması
+durumunda, söz konusu satışfiyatıve bu fiyatınhesaplanmasında kuLlanılan yöntemlere ilişkinoLarak
+halka arzda satışa aracılık eden yetkiLikuruluşça fiyattespitraporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortaklıkLarın,sermaye piyasası kurumlarının ve ihraççıların,
+sermaye piyasasımevzuatı uyarınca yaptıracaklarıdeğerleme faaliyetLerindekullanılacak değerleme
+standartlarına ilişkinesasları düzenleyen Sermaye Piyasası Kurulu'nun 111-62.1 sayıLı Sermaye
+Piyasasında DeğerLeme Standartları Hakkında Tebliğ'in3.maddesinin 1 .fıkrası uyarınca, sermaye
+piyasasımevzuatı uyarınca yapılan değerleme faaliyetlerinde,Türkiye Değerleme Uzmanları Birliğive
+Türkiye Sermaye Piyasaları Birliğitarafından yayımlanan Uluslararası Değerteme Standartlarına
+uyulması zorunludur.
+Türkiye Sermaye PiyasalarıBirliği'nin23 Haziran 2017 tarih ve 38 sayılıGenelgesi ile Uluslararası
+Değerleme Standartları Konseyi (IVSC) tarafından yayımlanan Uluslararası Değerleme Standartları
+2017 çalışmasıçerçevesinde,Türkiye Sermaye PiyasaLanBirliğive Türkiye Değerleme Uzmanları Birliği
+tarafından yayımlanan "Uluslararası Değerleme StandartLarı"nın güncellendiğive KuruL'un 22.06.2017
+tarih ve 25/856 sayılıkararı ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu, Ahlatcı Doğal Gaz Dağıtım Enerjive Yatırım A.Ş.'nin (bundan
+böyle aşağıda "AhLatcı Doğal Gaz" veya "Şirket"olarak anılacaktır)halka arz edilecek paylarınınsatış
+fiyatıve bu fiyatınhesaplanmasında kulLanılan yöntemlere ilişkinolarak Vakıf Yatırım Menkul Değerler
+A.Ş. (bundan böyle aşağıda "Vakıf Yatırım" olarak anılacaktır)tarafından Uluslararası DeğerLeme
+Standartları 2017'ye uyumlu şekilde,Ahlatcı Doğal Gaz ile Vakıf Yatırım arasında 13.09.2022 tarihinde
+imzalanmış olan Fiyat Tespit Raporu Sözleşmesi kapsamında, rapor tarihi itibarıylaedinilen bilgive
+veriler çerçevesinde, bilinen ve genel kabul görmüş değerleme yöntemLeri kullanılarak hazırLanmıştır.
+Ahlatcı Doğal Gaz ile halka arzda Konsorsiyum Lideri olarak görev alan Vakıf Yatırım arasında çıkar
+çatışması veya herhangi bir menfaat çatışması bulunmamaktadır. Vakıf Yatırım ve Ahlatcı Doğal Gaz
+arasında herhangi bir sermaye ilişkisiyoktur. Vakıf Yatırım'ın halka arz işleminedeniyle elde edeceği
+aracılık komisyonu haricinde doğrudan ya da dolaylı olarak halka arzın başarısına bağlanmış bir
+ekonomik çıkarıbulunmamaktadır.
+1.1. Raporun Amacı
+Bu rapor, Vakıf Yatırım ile Ahlatcı Doğal Gaz arasında 13.09.2022 tarihinde imzalanmış olan Fiyat
+Tespit Raporu Sözleşmesi kapsamında, Şirketpaylarınınhalka arzında fiyataesas teşkiledecek değerin
+Sermaye Piyasası Kurulu'nun 111-62.1 sayılıSermaye Piyasasında Değerleme Standartları Hakkında
+Tebliğ'i gereği Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla
+hazırlanmıştır.
+1.2. Proje Ekibi
+Değerleme çalışması,Vakıf Yatırım'ın konusunda uzman çatışma ekibi tarafından yürütülmüştür. Proje
+Ekibi üyeleri,SPK mevzuatı uyarınca hazırlanan bu raporu hazırlayabilmekiçingerekli bilgibirikimine
+sahiptir.
+Mehtap İLBİ,Kurumsal Finansman Birimi Direktörü, aracı kurumların araştırma birimleri nde hisse
+senedi anatisti olarak çalışmışolup pek çok sektöre yönelik analiz, değerleme ve raporlama süreci
+yürütmüştür. Mart/2018'de Vakıf Yatırım Araştırma ve StratejiBiriminde hisse senedi analisti olarak
+göreve başlayan Itbi,Mart/2020'den itibaren aynı kurumda Kurumsal Finansman Biriminde görev
+almaya başlamış olup, mevcut durumda birim Direktörü olarak görev yapmaktadır. Ilbi,Istanbul
+ÜniversitesiIngilizceİşletmebölümünden Lisans derecesine sahip oLup, Sermaye PiyasasıFaaLiyetleri
+Düzey 3 Lisansı ve Türev Araçlar Lisansı sahibidir (Sermaye PiyasasıFaaliyetleriDüzey Lisansı BeLge
+Numarası 209086, Türev Araçlar Lisansı Belge Numarası 305418).
+Selahattin AYDIN, Araştırma ve Strateji Birimi Direktörü, çalışma hayatına Şeker Yatırım Menkul
+Değerler A.Ş. bünyesinde başlayan Selahattin Aydın, 2016 yılınakadar Araştırma Bölümünde görev
+almış, 2016 yılıocak ayı itibariyleVakıf Yatırım Araştırma ve Strateji Birimine dahil olmuştur.
+Selahattin Aydın, Marmara Üniversitesi Sermaye Piyasası bölümünden Lisans derecesine sahip olup,
+Sermaye PiyasasıFaaliyetleriDüzey 3 ve Türev Araçlar Lisansı sahibidir (Sermaye PiyasasıFaaliyetleri
+Düzey 3 Lisansı Belge Numarası 201598, Türev Araçlar Lisansı Belge Numara'ı 5/)RM MENKUL DEERLER A.Ş
+kat Mah. buIuIa ardin Cad. Park Maya Sitosi
+-2iA Sb P40:18 eşiktaş 343 S AN UI
+6 0(21 352 77 Fax:
+v .
+kifyatirim.c .t
+İ aret Sicil No: 228
+a unilar V.0. 922 008 835$
+. ' 0-9220-0883.5900017
+
+===== PAGE 7 =====
+1.3. Etik İlkeler
+Şirket'inişbu Fiyat Tespit Raporu'nda yer alan değerLeme çalışmasının,Sermaye PiyasasıKurulu'nun
+111-62.1 sayılıSermaye PiyasasındaDeğerleme Standartları Hakkında TebLiğ'ive ULusLararası Değerleme
+Standartları dikkate aLınarak aşağıdakietik ilkeler çerçevesinde hazırLandığınıbeyan ederiz.
+.
+YapıLan değerleme çalışması sırasında dürüst ve doğru davranıLmış ve çalışmalarŞirket ve
+ŞirkethissedarLarı na zarar vermeyecek bir biçimde yürütülmüştür.
+.
+DeğerLeme işiniaLabilmek içinbilerek yanlış,yanıltıcıve abartılı beyanLarda bulunulmamış ve
+bu şekilde rekLam yapılmamıştır.
+. Bilerek aldatıcı, hatalı, önyargılı görüş ve anaLiz içeren bir rapor hazırlanmamış ve
+biLdiriLmemiştir.
+. Vakıf Yatırım, önceden belirlenmişfikirLeri ve sonuçLarıiçeren bir görevi kabul etmemiştir.
+Değerteme işigizliLikiçindeve basiretLi bir şekildeyürütülmüştür.
+. Görev, bağımsızlıkve objektiflikiçindekişiselçıkarlarıgözetmeksizin yerine getiriLmiştir.
+.
+DeğerLeme ücreti,raporun herhangi bir yönüne bağlıdeğildir.
+. GörevLe ilgiLiücretler, değerLemenin önceden belirlenmiş sonuçlarına yahut değerLeme
+raporunda yer alan diğerbağımsız,objektiftavsiyeLerebağLıdeğiLdir.
+o
+Değerleme çalışmasında kuLLanılan yaklaşım ve yöntemler değerLemenin amacına uygun
+şekildedeğerLendiriLmişve belirLenmiştir.
+1.4. SınırlayıcıŞartlar
+DeğerLeme çalışmasında kuLLanılan veriler, Şirket bağımsız denetim raporLarı, Şirket Yönetim
+Sunumları, kamuya açık olan kaynaklardan edinilen biLgiler,tatebimiz üzerine Şirket tarafından
+sağLanmış bilgiLerve Vakıf Yatırım'ın analizlerine ve tahminlerine dayanmaktadır. Vakıf Yatırım
+değerleme çalışmasıkapsamında Şirket'inaktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibibu konuLarda herhangi bir sorumluLuğu bulunmamaktadır.
+Vakıf Yatırım, değerleme çalışmasındakianalizlerine esas verilerinin doğru ve güvenilir oLduğunu,
+özen ve dikkatle sorgulamakta ve araştırmaktadır.Değerleme kapsamında kullanılan geçmiş yıllaraait
+finansal biLgiler(bağımsızdenetimden geçmiş finansaL tabLoLar ve dipnotlar)Şirketyönetiminin ve
+bağımsız denetim firmasının görüşünden geçmiş olup güvenilirbir kaynak olduğu varsayılmıştır.Bilgi
+ve belgeler makul ölçüde değerLendirildiğindebariz şekildegerçeğe aykırıolduğuna ilişkinbir şüpheye
+uLaşılmamıştır;bununla birlikte,Vakıf Yatırım elde edilmişolan bilgive beLgelerindoğru olduğunu ve
+ticari ve hukuki olarak gizlive beklenmedik herhangi bir durum veya engelin olmadığınıtaahhüt
+edememektedir.
+Vakıf Yatırım tarafından projeksiyondönemine ait verilerin oluşturuLmasında,Şirket'in geçmiş faaliyet
+ve finansal sonuçları ile gelecek yıllarailişkinbekLentileri dikkate alınmıştır.Vakıf Yatırım oLarak,
+Şirket'ingeçmiş finansal performansı da dikkate alınarak projeksiyonlarda kuLLanılan varsayımlar
+mümkün oLduğunca muhafazakar bir bakış açısıyLadeğertendiriLmiştir.
+Elde edilen bilgilerinobjektif ve bağımsız bir şekilde sorguLanması sonucunda oluşturulan ve makul
+oldukları düşünülen verilere göre hazırlanan bu raporda, verilerin benimsenmesinde gösterilenözene
+rağmen, şartlarve olaylarınbeklenildiğigibi gelişmemesi ve geLecekte yaşanabiLecek oLumsuz
+gelişmeler dolayısıylaŞirket değerinin öngörülen şekilde oluşmaması halinde Vakıf Yatırım ve
+çaLışanlarıhiçbirşekiLdesorumlu olmayacaktır.
+VAKIF YArIRIM MENKUL DEERLER A.Ş
+Akat Malı. E lula ardin Cad. Park a a S si
+F-2! la No:1 eşiktaş 343 I U
+-7 el 1 77 Fax:0(
+.
+kifyatirim.co
+.
+n aret Sicli No: 7228
+I mlar V.0. 922 008 83"
+P4 is No 0-9220.0883.59000t7
+
+===== PAGE 8 =====
+2. Şirketve FaaliyetleriHakkında Bilgiler
+2.1. Kuruluş
+Şirket21 Ocak 2004 tarihinde Türk Ticaret Kanunu hükümlerine uygun olarak kurulmuş ve 28 Ocak
+2004 tarih ve 5977 sayılıTicaret Sicil Gazetesinde tescil edilmiştir.30 Kasım 2020 tarihinde Energizer
+Turkey S.A.R.L. ve STFA Yatırım Holding A.Ş. ile Ahlatcı Holding A.Ş. arasında imzalanan "Enerji
+Yatırım Holding A.Ş.'ninSermayesinin Tamamının Satım ve Alımına ilişkinSözleşme" ile Şirket'intüm
+hisseleri AhLatcı Holding A.Ş.'ye satılmış ve hisse devir işlemleri 29 Ocak 2021 tarihinde
+tamamlanmıştır. Hisse devri sonrası Enerji Yatırım Holding A.Ş.'ninunvanı 28 Aralık 2021 tarihli Genel
+Kurul kararı ile Ahlatcı Doğal Gaz Dağıtım Enerji ve Yatırım Anonim Şirketiolarak değiştirilmiştir.
+30 Haziran 2022 tarihi itibarıyla,Şirket'inticari iş merkezi YeşilvadiSokak No: 3 Kat: 11 İçerenköy
+Ataşehir İstanbul'dur.Şirket'intoplam çalışansayısı 846'dır (31 Aralık 2021: 809, 31 Aralık 2020: 734,
+31 Aralık 2019: 703).
+2.2. Sermaye ve Ortaklık Yapısı
+Şirket'intüm hisseleri Ahlatcı Holding A.Ş.'yeaittir. Şirket'in30.06.2022 itibarıylaödenmiş sermayesi
+168.500.000 TL olup, ortaklık yapısı aşağıdagösterilmektedir.
+tŞtlIİQtklikiYapısı .... . ..
+Ortaklar 31.12.2019 % 31.12.2020 % 31.12.2021 % 30.06.2022 %
+Ahlatcı Holding A.Ş.*
+- - - -
+168.500.000 %100 168.500.000 %100
+STFA Yatırım Holding A.Ş. 117.950.000 %70 117.950.000 %70
+- - - -
+Energizer Turkey SARL 50. 550.000 %30 50. 550.000 %30
+- - - -
+NominaL Sermaye 168.500.000 %100 168.500.000 %100 168.500.000 %100 168.500.000 %100
+*STFA Yatırım Holding A.Ş.'nin tüm hisseleri 2021 yılışubat ayında Ahlatci Holding A.Ş.'ye devredilmiştir.
+Kaynak: Şirket
+2.3. FaaliyetlereİlişkinBilgiler
+Şirket'inesas faaliyetkonusu doğal gaz toptan ve perakende dağıtımıve satışıyapmak içinkurulmuş
+veya kurulacak olan bağlıortaklıklarının sermaye ve yönetimine katılmaktır. Bunun yanı sıra Şirket,
+sahip olduğu bağlıortaklıklara operasyonel ve danışmanlık hizmetleri vermektedir.
+ŞirketbağLıortaklıktarı vasıtasıyladoğal gaz dağıtımıfaaliyetigerçekleştirmektedir.Söz konusu Şirket
+bağlı ortakLıkları gaz şebekesi altyapısına yatırım yapmakta ve faaliyet yetkisine sahip olduğu
+şehirlerdekiabonelerine gaz dağıtım hizmeti sağlamaktadır.Şirket tarafından kontrol edilen bağlı
+ortaklıklar ile söz konusu bağlıortaklıklardaki sahiplikoranları aşağıdakitabloda yer almaktadır.
+VAKIF (ATIR(4 MENKUL DEĞ
+'kt Mahgçbuıufl Mardin Cad. Paf
+f F.Z)3JcıNo Beşiktaş 343)
+t I aret Sicil No: 357228
+Ku nıtar V.0. 922 008 8359
+No .9220.0R3.c'O.
+
+===== PAGE 9 =====
+BağlıOrtaklık Faaliyet Alanı
+Kuruluş Yeri ve
+Faaliyet
+Gösterdiği II
+Etkin Ortaklık Oranı (%)
+31.12.2021 30.06.2022
+Enerya EnerjiA.Ş. Holding Şirketi İstanbul 99,70 99,70
+Enerya Denizli Gaz Dağıtım A.Ş Doğal Gaz Dağıtımı DenizLi 90,00 90,00
+Enerya Konya Gaz Dağıtım A.Ş. Doğal Gaz Dağıtımı Konya 75,64 75,64
+Enerya EreğLiGaz DağıtımA.Ş. Doğal Gaz Dağıtımı Konya 89,97 89,97
+Enerya Antalya Gaz Dağıtım A.Ş. Doğal Gaz Dağıtımı AntaLya 90,00 90,00
+Niğde ve
+Enerya Kapadokya Gaz Dağıtım A.Ş DoğaL Gaz Dağıtımı Nevşehir 63,00 63,00
+Enerya Aksaray Gaz Dağıtım A.Ş. Doğal Gaz Dağıtımı Aksaray 89,95 89,95
+Enerya Karaman Gaz Dağıtım A.Ş. Doğal Gaz Dağıtımı Karaman 90,00 90,00
+Enerya Erzincan Gaz DağıtımA.Ş. Doğal Gaz Dağıtımı Erzincan 90,00 90,00
+Enerya Aydın Gaz Dağıtım A.Ş. Doğal Gaz Dağıtımı Aydın 90,00 90,00
+Kuruluş Yeri ve
+Ozsermaye yöntemi ile Faaliyet
+muhasebeleştirilen yatırımlar Faaliyet Alanı Gösterdiği İl 31.12.2021 30.06.2022
+Çorum Doğalgaz DağıtımSanayi ve
+Tic. A.Ş.* DoğaL Gaz Dağıtımı Çorum 30,00
+-
+*
+Çorum Doğalgaz Dağıtım Sanayi ve Ticaret A.Ş.'nin hisseleri,2022 yılındaŞirket'in ve Çorumgaz 'ın ana ortağı
+Ahlatcı Grubu'na 662.700.000 TL satışbedeli karşılığındadevredilmiştir.
+Kaynak: Şirket
+._
+.
+BağlıOrtakLık Lisans BaşlangıçTarihi Lisans Sona Erme Tarihi
+Enerya Denizli Gaz Dağıtım A.Ş. 16 Şubat 2006 16 Şubat 2036
+Enerya Konya Gaz Dağıtım A.Ş. 5 Aralık 2003 5 Aralık 2033
+Enerya EreğLiGaz Dağıtım A.Ş. 22 Haziran 2004 22 Haziran 2034
+Enerya Antalya Gaz Dağıtım A.Ş. 12 Ekim 2006 12 Ekim 2036
+Enerya Kapadokya Gaz Dağıtım A.Ş. 29 Eylül2005 29 EyLül2035
+Enerya Aksaray Gaz Dağıtım A.Ş. 25 Mayıs 2004 , 25 Mayıs 2034
+Enerya Karaman Gaz Dağıtım A.Ş. 14 Temmuz 2006 14 Temmuz 2036
+Enerya Erzincan Gaz Dağıtım A.Ş. 4 Ağustos 2006 4 Ağustos 2036
+Enerya Aydın Gaz Dağıtım A.Ş. 21 Ağustos 2008 21 Ağustos 2038
+Kaynak: Şirket
+'MbÇIF YAflRIM M11trnUL DEERLER A.Ş.at h. E ulula rdirı Cad. Pa k ay S'F. to No:18 eşiktaş34 3 I AN
+9
+.
+fa.co
+C et Sicil No: 357228
+uru lar V.0. 922 008 8359
+Mersıs No, 220-0883.5900017
+
+===== PAGE 10 =====
+3. Sektörel Bilgiler
+3.1. Türkiye Doğal Gaz PiyasasıGenel İşleyişi
+Türkiye'de doğal gaz piyasasınınişleyişiüretim, ithaLat,ihracat,depolama, toptan satış,sıkıştırıLmış
+doğaL gaz (CNG), iletim ve dağıtım alt başLıklarıaLtında aşağıdaözetLenmeye çaLışılmıştır.
+[tTi!T1
+[
+Doğal gaz arama ve üretim faaLiyetLeri,6491 sayıLıTürk Petrol
+Kanununa göre Maden ve PetroL İşleriGenel MüdürLüğü
+(MAPEG) tarafından veriLen arama ve işLetme ruhsatları
+kapsamında gerçekLeştirilmektedir.Üretim faaliyeti,Kanunda
+Ş
+piyasa faaLiyetioLarak sayıLmamakLa birlikte üretim şirketLeri,
+ürettikLeri doğaL gazı EPDK'dan toptan satış Lisansı aLmak
+kaydıyla toptan satış şirketlerine,ithaLatçı şirketLere,
+ihracatçışirketlere,dağıtımşirketlerine,kuyu başından oLmak
+kaydıyLa CNG satış şirketLeriiLe CNG iLetim ve dağıtım
+şirketLerineveya serbest tüketiciLere pazarlayabilir.Ayrıca,
+üretim şirketleriihracat Lisansı almak kaydıyla ürettikLeri
+doğaL gazı ihraç da edebilirLer (Kaynak: EPDK tarafından
+yayımlanan Doğal Gaz Piyasası2021 Yılı Sektör Raporu).
+Türkiye'de toplam doğaL gaz arzının ağırLıklıkısmı ithaLat
+yoLuyLa karşıLanmaktadır.EPDK veriLerine göre, 2021 yılında
+toplam doğal gaz arzının %99,33'ü ithalat yoluyLa
+Ş
+karşıLanmıştır.Türkiye'de doğaL gaz ithaLatı i)boru hatlarıyLa
+ithaLat,ii)sıvıLaştırıLmışdoğaL gaz (LNG) ithaLatı ve iii)spot
+ithaLat şeklinde gerçekLeştiriLmektedir.EPDK veriLerine göre
+Türkiye'de 2021 yıLında ithaL ediLen doğal gazın %44,87'si
+Rusya'dan, %16,07'si Iran'dan, %13,60'ı Azerbaycan'dan,
+%10,20'si Cezayir'den,%2,13'ü Nijerya'dan ve %13,13'ü diğer
+üLkeLerden gerçekteştirilmiştir.
+İthaLediLmişveya yurt içinde üretiLmişdoğaL gazın yurt dışına
+Ş
+ihraç faaLiyeti,ihracat lisansı atmış tüzeL kişilertarafından,
+lisanslarında belirtiLen üLkeLer dahiLinde
+gerçekLeştiriLebiLmektedir.
+DoğaL gaz depolama faaLiyetLerii)yer aLtı doğaL gaz depolama
+ve ii) LNG depoLama oLmak üzere iki şekiLde
+gerçekleştiriLmektedir.EPDK verilerine göre, 2021 yılısonu
+itibarıyLadoğaL gaz yer aLtı depotarının toplam kapasitesi
+4.141 milyon m3 olup, LNG terminalLerinin LNG depolama
+kapasitesi0,964 miLyon m3'tür.
+VAKIF #TIRIİ1MENKUL CEĞERLI
+21A ok N B Beşiktaş 34 Is A!
+A t M
+EbuF
+Mardin Cad.
+I 3 3577 Fax: >10
+)?'iTtcaret
+Sıdı No. 357228
+.vaifyatirim.c<'0#
+a çi urumla' V.0. 922 008 8359
+ıersis o
+
+===== PAGE 11 =====
+ropr
+51iIş
+Iii1
+İthal ediLmiş veya yurt içinde üretilmiş doğaL gazın yurt
+genelinde CNG, ithaLat,ihracat, dağıtım ve diğertoptan satış
+şirketleriile serbest tüketiciLere satış faaLiyeti,EPDK'dan
+toptan satış Lisansı aLmış tüzel kişiler tarafından
+gerçekLeştiriLmektedir.ithalat lisansı sahibi tüzel kişiler,
+toptan satış Lisansı alma zorunLuLuğu oLmadan toptan satış
+faaLiyetLeriniyürütmektedirLer. EPDK veriLerine göre, 2021
+yılında Türkiye'de gerçekLeşen toplam doğal gaz arzının
+%92,80'i BOTAŞ, %6,53'ü diğer ithaLat Lisansı sahibi şirketler
+tarafından (ithalat gerçekleştirmiş olanLar), %0,67'si de
+üretim gerçekLeştiren toptan satış şirketleri tarafından
+karşıLanmıştır.
+SıkıştırılmışDoğaL Gaz (CNG) Lisansı sahibi şirketler,aLmış
+oldukLarı Lisans içeriğinegöre yurt genelinde, doğal gazın kuyu
+başı,ulusaL iLetim şebekesiveya şehiriçidağıtım sisteminden,
+g tedarikçilerdensatın alınıpsıkıştırıLmasıve basınçLıkaplara doLduruLması ve satışı,sıkıştırıLmışhaLdeki doğaL gazın özeL
+vasıtaLarla şehirLerarasında taşınması, CNG satış
+istasyonlarındantemin edilen ve/veya üretim yapan toptan
+satış şirketlerindenkuyu başında satın alınarak taşıma vasıtası
+üzerindeki sıkıştırmaekipmanLarıyLa sıkıştırılanve basınçlı
+kaplara doldurulan sıkıştırıLmış doğaL gazın iLetim
+şebekeLerinin uLaşamadığı yerlerde basıncının düşürüLerek
+satı Lması faaliyetLerinigerçekleştirmektedir (Kaynak: EPDK
+tarafından yayımlanan Doğal Gaz Piyasası 2021 Yılı Sektör
+Raporu).
+Türkiye'de doğaL gazın boru hattı yoluyla iletimi faaliyeti,
+BOTAŞ tarafından yürütülmektedir. BOTAŞ, Türkiye
+Cumhuriyeti iLe İrak Cumhuriyeti HükümetLeri arasında 27
+Ş
+Ağustos 1973 tarihinde imzalanan Ham Petrol Boru Hattı
+AnLaşması çerçevesinde İrak ham petroLünün Iskenderun
+Körfezi'ne taşınmasını gerçekLeştirmek üzere, 7/7871 Sayılı
+Kararnameye istinaden 15 Ağustos 1974 tarihinde
+kuruLmuştur. BaşLangıçta sadece boru hatLarı ile petrol
+taşımacılığıyapan BOTAŞ, ülkemizin artan enerji ihtiyacının
+karşıLanması amacıyLa 1986 yıLından itibaren doğal gazın
+ticareti ve taşımacılığıile ilgilifaaLiyetLerinede başLamıştır.
+Bakanlar KuruLu'nun 8 Şubat 1995 tarih ve 96/6526 sayılı
+kararıyLa 233 sayıLı Kanun Hükmünde Kararname'ye tabi
+karLıLık ve verim lilik ilkeleri doğruLtusunda faaliyetlerini
+sürdüren bir Kamu iktisadi Teşebbüsü (KİT) olarak
+yapı Landı rılmıştır. BOTAŞ haLi hazırda aşağıdaki faaliyetleri
+yürütmektedir.
+•
+PetroL ve DoğaL Gaz Boru Hattı İşletmeciLiği
+• LNG/FSRU Terminali işLetmeciLiği
+•
+Liman Hizmetleri
+•
+PetroL ve Doğal Gaz Boru Hatları, Kompresör
+istasyonlarıile ILgiLiProjelendirme, Mühendislik,Arazi
+Etüt, Kamulaştırma ve Yapım işleri
+•
+Doğal Gaz ve LNG Ticareti
+•
+Doğal Gaz ve LNG Depolama Faaliyetleri
+.
+UlusLararası Doğal Gaz ve Petrol Taşıma ProjeLeri
+VAKIF YA'tIRIMMENKUL DEĞERLER A.Ş
+Akat ah. buluia ardin Cad. Pa, ay Sitesi
+P k No:I
+eşiktaş,ALıl
+. klfyatirim.co
+t aret Sicil No: 357228
+mtar V.0. 922 (0B 8358
+erais N 0.9220-O8'!3-' '
+
+===== PAGE 12 =====
+[ııTıIM
+Doğal gaz dağıtım faaliyeti,Lisans sahibi şirketLertarafından
+yürütülmektedir.EPDK verilerine göre, 2021 yıLındadoğal gaz
+dağıtım Lisansı sahibi şirket sayısı ve dolayısıyla dağıtım
+frŞ
+böLgesisayısı 72 olup, 2021 yıLısonu itibarıylaTürkiye'de 81 iL
+merkezinin tamamı dahil olmak üzere topLamda 594 iLçeve 49
+beLdeye doğaL gaz arzı sağLanmıştır.2021 yıLısonu itibarıyla,
+dağıtım Lisansı almış olan şirketLertarafından inşaediLen çeLik
+boru hattı uzunluğu yaklaşık15.702 km, poLietilenboru hattı
+uzunLuğu yakLaşık 108.617 km, servis hattı uzunluğu 43.292
+km, servis hattı sayısı ise 4.250.875'tir.
+3.2. Türkiye Doğal Gaz Piyasası Genel Görünümü
+EPDK veriLerine göre, 2021 yılındayurt içindetüketiLen doğal gaz miktarı yıLLıkbazda %24,02 artarak
+59.854,17 milyon Sm3 oLarak gerçekLeşmiştir.Aynı dönemde gerçekLeşen 382,89 miLyon Sm3'Lük
+ihracat iLe 2021 yıLındatoplam doğal gaz taLebi 60.237,06 miLyon Sm3 seviyesindegerçekleşmiştir.
+_______
+70.000 -Tüketim -İhracat (sağeks.) 900
+60.000
+50.000
+40.000
+30.000
+20.000
+10.000
+0
+Kaynak: EPDK, Vakıf Yatırım
+800
+700
+600
+500
+400
+300
+200
+100
+0
+EPDK veriLerine göre, 2021 yıLındaTürkiye'de topLam doğal gaz arz miktarı yıllıkbazda %21,68 artarak
+59.098,37 milyon Sm3 olarak gerçekLeşmiştir.Söz konusu topLam arzın %0,67'lik kısmı Türkiye'de
+üretiLen doğal gaz ile,geri kalan %99,33'Lük kısım ise yurt dışından ithaLat Lisansı sahibi şirketLer
+tarafından değişikkaynakLardan gerçekLeştiriLenithaLat iLe karşıLanmıştır.
+MENKUL DEĞERLER
+a Mrdin Cad. Park Maya
+18 eşiktaş 34335 T4N
+12 IA P741i 4aLt'
+4JV
+. T ret Sici! No: 357228
+ar V.0. 922 008 8359
+M
+.
+2016 2017 2018 2019 2020 2021
+
+===== PAGE 13 =====
+%1,40 -Üretim/TopLam Arz -khaLat/TopLam Arz (sağeks.)
+%1,20
+%1,00
+%0,80
+%0,60
+%0,40
+%0,20
+%0,00
+%99, 50
+%99,40
+%99,30
+%99,20
+%99,10
+%99,00
+%98,90
+%98,80
+%98,70
+%98,60
+Kaynak: EPDK, Vakıf Yatırım
+..
+I
+o Rusya a Iran n Azerbaycan a Cezayir a Nijerya a Diğer*
+2021 ' .
+2020 .
+2019 L-_
+_
+-
+'..__.::
+-
+. ,
+2018 ' --. 1
+2017 '_ .
+_________
+2016 ' -L......._.. LJ
+2015 '
+.
+2014 ' -
+'...: ı
+2013 ı__,
+-
+_,
+________
+2012 ' .
+-
+ı.. ı
+2011 '
+.
+%0 %20 %40 %60 %80 %100
+*
+2020 yılınakadar Spot LNG ithalatının yapıldığıülkeleri,2020 yılında spot LNGlboru gazı ithalatının yapıldığı
+ülkeleri temsil etmektedir.
+Kaynak: EPDK, Vakıf Yatırım
+(fİAKIFYflrIRIMPENKUL DEĞERLER A.Ş
+kat a butu Mardin Cad. Park May Sitesi
+II F- o No 8 Beşiktaş 343 I TA B L
+III> 3 3577 Fax:0
+13 V IfW vakifyatirim.c
+.
+il N I icaret Sicil No: 7228
+"1
+a t K rumlar V.0. 922 008 8359
+I, •...,•'.'.. ........
+2016 2017 2018 2019 2020 2021
+
+===== PAGE 14 =====
+4. Büyümeyi Desteklemesi Beklenen UnsurLar
+4.1. Güçlü büyüme dinamikieri
+Şirket'in geLecek dönemde büyüme performansını destekleyici güçlü dinamikLere sahip oLduğu
+düşünülmektedir. Bunların başında faaliyet gösterilen bölgeLerdeki nüfus artış beklentisine bağlı
+olarak abone sayısındayükselişöngörüsü yer aLmaktadır. Aşağıdakitabloda gösterildiğiüzere, TÜİK
+verilerine göre Türkiye nüfusunun 2015-2021 döneminde yıllıkortalama %1,2 büyüdüğü, aynı dönemde
+Şirket'infaaLiyet gösterdiğiillerin toplam nüfusunun ise yılLıkortaLama %1,5 oranında büyüdüğü
+görülmektedir. Buradan da görüleceğiüzere, Şirket'infaaliyetgösterdiğiiLterin toplam nüfusunun
+Türkiye nüfusunun üzerinde bir büyüme performansı sergilediğive bu eğilimindevam edeceği tahmin
+edilmektedir. Söz konusu nüfus artışınınŞirketabone sayısındakiartışıdestekleyerek, büyümesinin
+önemli destekleyicilerindenoLacağıöngörülmektedi r.
+Faaliyet Gösterilen İlNüfusları
+(mn) 2015 2016 2017 2018 2019 2020 2021:
+YBBO*
+(2015-2021
+Aksaray 0,4 0,4 0,4 0,4 0,4 0,4 0,4 %1,8
+Antalya 2,3 2,3 2,4 2,4 2,5 2,5 2,6 %2,3
+Aydın 1,1 1,1 1,1 1,1 1,1 1,1 1,1 %1,2
+Denizli 1,0 1,0 1,0 1,0 1,0 1,0 1,1 %0,9
+Erzincan 0,2 0,2 0,2 0,2 0,2 0,2 0,2 %1,1
+Karaman 0,2 0,2 0,2 0,3 0,3 0,3 0,3 %1,1
+Konya 2,1 2,2 2,2 2,2 2,2 2,3 2,3 %1,1
+Nevşehir 0,3 0,3 0,3 0,3 0,3 0,3 0,3 %1,2
+Niğde 0,3 0,4 0,4 0,4 0,4 0,4 0,4 %0,8
+Faaliyet gösterilen ilLerin
+toplam nüfusu 8,0 8,1 8,2 8,3 8,5 8,5 8,7 %1,5
+Türkiye Nüfusu 78,7 79,8 80,8 82,0 83,2 83,6 84,7 %1,2
+Kaynak: TÜIK, Vakıf Yatırım
+*YBBO: Yıllık BileşikBüyüme Oranı
+Türkiye genelinde ortalama hanehaLkı büyüklüğünün yıllaritibarıyladüşüş eğilimiiçerisindeolduğu
+görülmektedir. TÜİK verilerine göre, Türkiye'de 2008 yılında4 kişiolan ortalama hanehalkı büyüklüğü
+yıllaritibarıylaazalma eğilimigöstererek 2021 yılında 3,23 kişi olmuştur. Türkiye'de ortalama
+hanehalkı büyüklüğü 2008-2021 döneminde yıllıkortalama %1,6 oranında (YBBO) düşüş göstermiştir.
+Şirket'in faaLiyet gösterdiği illere baktığımızda, 2008-2021 döneminde ortaLama hanehaLkı
+büyüklüğünün Erzincan'da yıllıkortaLama %2,3, Aksaray'da %1 ,9, Niğde'de %1,7, Nevşehir'de %1,6,
+Antalya'da %1,5, Konya'da %1,4, Karaman'da %1,3, Aydın'da %1,2, DenizLi'de %1,2 oranlarında
+düştüğü görüLmektedir. Bunun yanı sıra, Türkiye'de tek kişilikhanehalklarının oranının yıLlaritibarıyla
+artış eğilimigösterdiğigörüLmektedir. TUIK verilerine göre, 2014 yılında%13,9 olan yalnız yaşayan
+fertLerden oluşan tek kişiLikhanehalklarının oranı 2021 yıLında%18,9'a yükselmiştir.Sonuç olarak
+Türkiye genelinde ortalama hanehaLkı büyüklüğünün yıllaritibarıyladüşüş eğiLimiiçerisindeolmasının
+ve tek kişilikhanehatklarının oranının yılLaritibarıylaartış eğilimi göstermesinin, Şirket abone
+sayısındakiartışıve dolayısıylabüyümesini destekLeyeceğiöngörülmektedir.
+14
+Y TIRM LIENULOEÖERLER A.Ş.h butu IMardinCad. Park a Sttasi
+B kNo: 8eşiktaş34 I TA B I
+2 5
+r
+ta TicaretSicli No: 57228
+'t İçi ujumtarV.0. 922 008 8359
+M is No: 0.9220.0883.5900017
+
+===== PAGE 15 =====
+1
+4,50
+4,00
+3,50
+3,00
+2,50
+2,00
+1,50
+1,00
+0,50
+0,00
+Kaynak
+4,00 4,00 3,84 3,76 3,69 3,63 3,57 3,52 3,48 3,45 3,41 3,35 3,30 3,23
+. - -
+r-.. 00 0'
+N
+-
+U %00
+- - -
+Nm
+50
+N N
+Vakıf Yatırım
+YBBO*
+2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 (2008-2021
+Aksaray 4,30 4,30 4,16 4,07 4,02 3,91 3,76 3,65 3,59 3,54 3,53 3,47 3,43 3,37 -%1,9
+Antalya 3,60 3,60 3,43 3,36 3,30 3,26 3,23 3,19 3,17 3,13 3,11 3,06 3,02 2,96 -%1,5
+Aydın 3,30 3,30 3,21 3,16 3,12 3,08 3,04 3,01 2,98 2,96 2,92 2,89 2,86 2,81 -%1,2
+DenizLi 3,40 3,40 3,28 3,22 3,17 3,14 3,12 3,08 3,07 3,04 3,02 2,98 2,95 2,89 -%1,2
+Erzincan 3,90 3,80 3,59 3,49 3,37 3,31 3,21 3,15 3,10 3,06 3,04 3,00 2,95 2,89 -%2,3
+Karaman 3,60 3,60 3,49 3,42 3,37 3,33 3,29 3,24 3,23 3,20 3,17 3,12 3,08 3,02 -%1,3
+Konya 4,00 4,00 3,80 3,74 3,67 3,63 3,58 3,54 3,51 3,49 3,46 3,42 3,38 3,31 -%1,4
+Nevşehir 3,80 3,70 3,63 3,57 3,48 3,42 3,37 3,32 3,28 3,24 3,22 3,18 3,15 3,08 -%1,6
+Niğde 3,90 3,90 3,76 3,69 3,63 3,57 3,49 3,42 3,37 3,32 3,29 3,23 3,18 3,11 -%1,7
+Türkiye 4,00 4,00 3,84 3,76 3,69 3,63 3,57 3,52 3,48 3,45 3,41 3,35 3,30 3,23 -%1,6
+Kaynak: TOIK, Vakıf Yatırım
+*yBBO: Yıllık BileşikBüyüme Oranı
+I
+YA!RIM MINKUL DEĞERLER AŞ.
+fğAkat ah. uluta ardin Cad. P r May SI?
+II F-. 8 No:1 eşiktaş 34 I TA
+2 77 Fax:0
+15 ifyatirim.co
+ret S<ctl No: 357229
+u miar V.D. 922 008 8351
+8' is No: -9220-0883-5900017
+
+===== PAGE 16 =====
+Toplam hanehalkı içindekioranı
+Hanehalkı tipleri 2014 2015 2016 2017 2018 2019 2020 2021
+Tek kişilikhanehaLkı 13,9 14,4 14,9 15,4 16,1 16,9 17,9 18,9
+Tek çekirdek aiLeden oluşan hanehaLkı 67,4 66,9 66,4 66,1 65,3 65,1 65,2 64,4
+Sadece eşlerden oLuşan çekirdek aile 14,1 14,3 14,2 14,2 14,1 13,9 13,5 13,5
+Eşlerve çocukLardan oluşan çekirdek aile 45,7 44,8 44,0 43,5 42,3 42,0 42,0 40,8
+Tek ebeveyn ve çocuklardan oluşan çekirdek aiLe 7,6 7,8 8,2 8,5 8,9 9,2 9,7 10,1
+Baba ve çocukLardan oluşan çekirdek aile 1,5 1,6 1,7 1,8 1,9 2,0 2,2 2,3
+Anne ve çocuklardan oluşan çekirdek aile 6,1 6,2 6,5 6,7 7,0 7,2 7,5 7,8
+En az bir çekirdek aile ve diğer kişilerdenoLuşan hanehalkı 16,7 16,5 16,3 16,0 15,8 15,0 14,0 13,5
+Çekirdek aile buLunmayan birden fazla kişidenoluşan hanehalkı 2,1 2,2 2,4 2,5 2,8 3,0 2,8 3,2
+Kaynak: TÜ!K, Vakıf Yatırım
+*Tablodaki rakamlar, yuvarlamadan dolayı toplamı verme yebilir.
+Faaliyet gösteriLenböLgeLerdeki nüfus artışınınyanı sıra Şirket'ini) devam eden yatırımtartaşebeke
+penetrasyonunda artışın, ii) mevcut durumda tamamlanmış dağıtım aLtyapısıyLa abone
+penetrasyonunda yükseLişinve iii)potansiyel kapsam genişlemeLeri iLe sağlanacak abone sayısındaki
+artışın,büyümeyi destekleyiciunsurLar arasında yer aLacağıöngörüLmektedir. OzeLLikLe de Şirket'in
+dağıtım Usansına sahip oLduğu iLLerdeki kapsam genişLemeLerininŞirket abone sayısındakibüyümeyi
+desteklemesi bekLenmektedir. Bu noktada örneğin Şirket'indağıtım Lisansına sahip olduğu AntaLya
+iLinde ALanya ve Manavgat gibi nüfus açısından önemli iLçeLerindağıtım kapsamına girmesi iLe
+büyümeye olumlu katkıda buLunacakLarı öngörüLmektedir (işbu rapor tarihi itibarıyLaALanya Lisans
+kapsamına dahil ediLmiştir).ALanya ve Manavgat iLçeLerininnüfus açısından neredeyse Şirket'in
+mevcut durumda faaliyetgösterdiğibazı ilterin nüfusu kadar büyüklüğe sahip oLduğu görüLmektedir.
+TUIK veriLerine göre, 2021 yıLındaALanya'nın nüfusu 350.636 ve Manavgat'ın nüfusu 245.740 oLup,
+örneğin Şirket'indağıtım bölgeleriarasında yer aLan Nevşehir iLinin nüfusu 308.003, Niğde'ninnüfusu
+363.725, Karaman'ın nüfusu 258.838 ve Erzincan'ın nüfusu 237.351 'dir.
+AşağıdakitabLoda Şirket'in2021 sonu itibarıyladağıtım şirketlerininşebeke ve abone penetrasyon
+oranları yer almaktadır. Şebeke penetrasyonu, ilgilidağıtım şirketitarafından gerçekleştiriLmiş
+yatırımlarta ulaşıLan potansiyeLmüşteri sayısını gösterirken,abone penetrasyonu, dağıtım altyapısının
+ulaşabildiğipotansiyeL müşteri sayısının aboneye dönüşüm oranını göstermektedir. Şebeke ve abone
+penetrasyonLarındakiartış ile kazanıLacak yeni aboneLerin yanı sıra, kapsam genişlemesiyle (faaliyet
+gösterilen il sınırLarı içerisindeeklenme potansiyeLiolan böLgeLerLe)kazanıtacak yeni aboneLerLe de
+büyümenin destekLeneceği öngörülmektedir.
+VAKIF Y4T#RIM /ENKULDEGERLER A.ŞAka atjbutuıa/ardjnCad. Park 1ayŞSitesi
+.1: .
+k 4o:8eşıktaş 34" ITAMBUL
+.
+kifyatiriıiı.t.J,fl16
+ı are, SİCH No: 357228
+K mtar V.0. 922 008 8359
+eris N
+
+===== PAGE 17 =====
+.
+Şebeke Penetrasyonu Abone Penetrasyonu
+(Konut ve Ticari Iş1etme)* (Konut ve Ticari Işletme)*
+Enerya DenizLi Gaz DağıtımA.Ş. %78,0 %76,1
+Enerya Konya Gaz Dağıtım A.Ş. %66,4 %79,9
+Enerya EreğLiGaz Dağıtım A.Ş. %77,3 %86,9
+Enerya Antalya Gaz Dağıtım A.Ş. %62,7 %39,1
+Enerya Kapadokya Gaz Dağıtım A.Ş. %78,1 %85,6
+Enerya Aksaray Gaz Dağıtım A.Ş. %80,4 %81,9
+Enerya Karaman Gaz Dağıtım A.Ş. %77,2 %86,2
+Enerya Erzincan Gaz Dağıtım A.Ş. %80,8 %90,1
+Enerya Aydın Gaz Dağıtım A.Ş. %54,6 %51,4
+Kaynak: Şirket,Vakıf Yatırım
+*2021 sonu itibarıyla
+4.2. Türkiye'nin farklı ilierinde faaliyetgöstererek riski dağıtan iş modeli
+Şirket,bünyesinde bulunan doğal gaz dağıtım şirketlerivasıtasıylaTürkiye'nin farklı şehirlerinde
+faaLiyet göstermektedir. Şirket'in birden çok şehirde faaLiyet göstermesi, tek bir şehrin
+operasyonLarda ve finansaLtarda yaratacağıpotansiyeLrisklere karşıkorunaktı haLe getirmektedir.
+Kaynak: Şirket
+17
+1 ret SciI No: 357228
+i Ku far V.0. 922 008 8359
+;is No: 0-9220-0883.5900017
+
+===== PAGE 18 =====
+4.3. Tarife Metodolojisi'ne dayalı öngörülebilirliğiyüksek nakit akışı
+Şirket bünyesinde bulunan doğal gaz dağıtım şirketlerininana gelir kaynağı olan doğal gaz satış
+gelirLerinintemelini, EPDK tarafından beLirlenen Tarife MetodoLojisi'ne göre hesapLanıp EPDK
+tarafından onaylanarak uygulamaya konan sistem kuLLanım bedelleri oluşturmaktadır.Sistem kullanım
+bedellerinin hesaplanmasında çalışmalara esas yılbazında gerçekleşen, içinde bulunutan yıla iLişkin
+öngörülen ve tarife uygulama dönemindeki her bir yıl için planlanan i) şebeke yatırım miktarı ve
+harcamaları, ii)bağLantıgelirleri,iii)abone sayıları,tüketimLeri ile dağıtım şirketindenveya bir
+tedarikçidendoğal gaz alan serbest tüketicilerin tüketim miktarları,iv)müşteri grubu bazında tüketici
+sayılarıve tüketim miktarları ve v) işletme giderleri gibi pek çok bilgininEPDK'ya sunuLması
+gerekmektedir. Doğal Gaz dağıtımşirketLeriiçinEPDK tarafından onaylanan sistem kullanım bedelleri,
+operasyonel giderLer,yatırım harcamaları vb. veriLerin olması, Şirket'ingelecek yıLLardayaratacağı
+nakit akışlarınınöngörülebiLirliğiniartırmaktadır.
+4.4. Doğal gaz maliyetlerive kur riskine karşıdirençlioperasyonel yapı
+Şirketbünyesinde faaliyetgösteren doğal gaz dağıtım şirketleri,doğal gazın alım maLiyetinidoğrudan
+müşterilere yansıtmaktadır. Dolayısıyla doğal gaz fiyatlarında yaşanacak olası daLgaLanmalar
+nedeniyLe Şirketfaaliyetleridoğal gaz maliyetLeriaçısından herhangi bir riske maruz kalmamaktadır.
+Ayrıca Şirket'insatış gelirlerive faaLiyetLeriyleilgiligiderleriTL bazlı olup, bu yönüyle operasyonel
+olarak kur riskine maruz kalmamaktadır.
+4.5. Güvence bedelleri Ile desteklenen nakit akışları
+Güvence bedelleri,dağıtım şirketlerininalacakları nı garanti altına alabilmek amacıyla, müşterilerden
+sözleşmenin imzalanması sırasında bir defaya mahsus olmak üzere aLınan bedellerdir. AboneLiğin
+sonlandı rı Iması halinde ise abonelere endeksLenmiş bedelleri üzerinden iade edilmesi gerekmektedir.
+Her yeni aboneyle birLikte artan güvence bedeLleri,Şirket bünyesinde bulunan doğal gaz dağıtım
+şirketLeriiçinbir gelirunsuru olmasa da nakit akışlarınaolumlu katkıda bulunmaktadır.
+YAM PNKUL DEĞ
+Lh t1jiuia Aardin Cad. Paj
+18
+Sicil No: 357228
+V.0. 922 008 8359
+No:
+
+===== PAGE 19 =====
+5. Finansal Veriler
+5.1. Bilanço
+Şirket'inbağımsız denetimden geçmiş konsolide biLanço kaLemLeri aşağıdayer almaktadır.
+.
+BİLANÇO (TL) 31.12.2019 31.12.2020 31.12.2021 30.06.2022
+Dönen Varlıklar 747.637.146 749.890.492 1.625.478.320 2.534.564.298
+Nakit ve nakit benzerleri 200.190.641 243.633.827 269.886.357 335.946.233
+Finansal yatırımlar 0 0 0 8.351.824
+Ticari aLacaklar 466.656.454 441.793.823 835.903.327 797.915.710
+Diğeralacaklar 346.045 506.706 431.928.922 1.316.271.933
+Türev araçlar 29.171.742 16.355.413 0 0
+Stoklar 13.591.112 12.653.896 22.000.649 32.454.914
+Peşin ödenmiş giderler 12.772.340 14.659.933 20.481.099 26.139.327
+Cari dönem vergisiyleilgilivarlıklar 4.651.248 2.224.562 1.365.020 2.803.486
+Diğerdönen varlıklar 20.257.564 18.062.332 43.912.946 14.680.872
+Duran Varlıklar 1.234.167.568 1.450.216.896 1.923.385.623 4.600.802.174
+Diğeralacaklar 1.321.987 1.368.490 1.393.874 420.812
+Maddi duran varlıklar 968.502.978 1.151.759.943 1.370.648.672 4.481.769.033
+Peşin ödenmiş giderler 23.754 23.754 0 0
+Kullanım hakkı varlıkları 15.060.951 12.191.998 8.529.693 15.903.809
+Maddi olmayan duran varlıklar 35.239.397 45.583.014 61 .713.736 66.711.701
+Ertelenmişvergivarlığı 198.339.958 226.887.375 481.099.648 35.996.819
+Diğerduran varlıklar 15.678.543 12.402.322 0 0
+TOPLAM VARLIKLAR 1.981.804.714 2.200.107.388 3.548.863.943 7.135.366.472
+Kısa Vadeli Yükümlülükler 1.594.721.475 1.729.502.574 2.383.892.937 3.228.132.739
+Kısa vadeli borçlanmalar 40.000.000 40.000.000 0 0
+Uzun vadeli borçlanmalarınkısa vadeli
+kısımları 143.685.954 148.857.383 120.459.617 157.136.771
+Ticari borçlar 534.499.159 494.530.830 886.977.144 900.947.906
+Çalışanlarasağlananfaydalar kapsamında
+borçlar 11.885.880 8.128.938 11.285.880 14.257.165
+Diğerborçlar 819.088.441 987.806.005 1.271.269.739 1.990.791.422
+Ertelenmişgelirler 33.230.487 41.391.035 54.727.686 64.537.449
+Dönem karı vergiyükümlülüğü 5.912.059 93.934 5.170.049 73.971.662
+Kıs a vadeli karş ılıklar 6.419.495 8.694.449 7.881.319 14.231.228
+DiğerKısa Vadeli Yükümlülükler 0 0 26.121.503 12.259.136
+Uzun Vadeli Yükümlülükler 920.385.706 970.853.558 1.509.093.744 1.608.155.898
+Uzun vadeli borçlanmalar 426.913.758 398.369.283 813.828.260 810.045.762
+Diğerborçlar 100.000 100.000 0 1.257.294
+Ertelenmişgelirler 476.671.005 557.206.283 676.039.065 774.378.196
+Uzun vadeli karşılıklar 7.331.643 9.697.155 15.446.129 20.338.447
+Ertelenmişvergiyükümlülüğü 9.369.300 5.480.837 3.780.290 2.136.199
+Özkaynaklar -533.302.467 -500.248.744 -344.122.738 2.299.077.834
+Ana ortaklığaait özkaynaklar -498.031.048 -469.247.579 -330.873.652 2.090.067.893
+Ödenmiş sermaye 168.500.000 168.500.000 168.500.000 168.500.000
+Sermaye düzeltme farkları 49.355 49.355 49.355 49.355
+Paylara ilişkinprimler 3.245.000 3.245.000 3.245.000 3.245.000
+Kardan ayrılankısıtlanmışyedekler 14.499.479 16.975.488 VAKlFlV,If'M NKUL'bER A.Ş
+t Mah. Ebulula rdin Cad. P r Ma Stesi
+F -VA lo o:1 eşiktaş 343 i TA L
+19
+'
+21 52
+fya.co
+57228
+e
+•
+?arV922OO8835
+
+===== PAGE 20 =====
+Kar veya zararda yeniden
+sınıflandırılmayacakbirikmişdiğerkapsamlı
+geLirlervegiderLer -1.505.900 -1.391.456 -2.100.679 1.990.812.049
+Kar veya zararda yeniden
+sınıfLandırıLacak birikmişdiğerkapsamLı
+gelirLerve giderLer -8.596.803 -8.322.153 0 0
+Geçmiş yıLlarzararLarı -666.035.249 -676.698.188 -643.154. 371 -512.393.374
+Net dönem karı I (zararı) -8.186.930 28.394.375 130.760.997 428.028.817
+KontroL gücü olmayan paylar -35.271.419 -31 .001.165 -13.249.086 209.009.941
+TOPLAM YUK(JMLULİJKLER VE ÖZKAYNAK 1.981.804.714 2.200.107.388 3.548.863.943 7.135.366.472
+Kaynak: irket
+Şirketin "Dönen VarlıkLarı" 2019 yıLsonuitibarıyla747.637.146 TL, 2020 yıLsonuitibarıyla749.890.492
+TL, 2021 yıtsonu itibarıyLa1.625.478.320 TL ve 30.06.2022 tarihi itibarıyla2.534.564.298 TL
+seviyesindedir.30.06.2022 tarihi itibarıyla"Dönen VarLıklar" içerisindeağırlığı1.316.271.933 TL ile
+"Diğer ALacakLar" kaLemi oluşturmaktadır. "Diğer ALacakLar"ın 1.314.392.566 TL'lik kısmı Şirket'in
+AhLatcı Holding A.Ş.'den oLan aLacaklarından kaynakLanmakta oLup, bu aLacakLarın 662.700.000 TL'lik
+kısmı Çorumgaz'ın satışından, kalan atacak tutarı ise finansman amaçlı veriLen tutarLardan
+kaynaklanmaktadır.
+Şirket'in "Duran VarLıkları" 2019 yıLsonu itibarıyla 1.234.167.568 TL, 2020 yılsonu itibarıyla
+1.450.216.896 TL, 2021 yılsonu itibarıyLa 1.923.385.623 TL ve 30.06.2022 tarihi itibarıyla
+4.600.802.174 TL seviyesindegerçekleşmiştir.30.06.2022 tarihi itibarıyLa"Duran Varlıklar"da ağırlıkLı
+kısmı 4.481.769.033 TL ile "Maddi Duran Varlıklar" kaLemi oLuşturmaktadır. "Maddi Duran Varlıklar"
+içerisinde ise 30.06.2022 itibarıyLaağırLığı4.405.974.999 TL iLe doğal gaz şebekesi ve altyapı
+yatırımLarıoLuşturmaktadır.
+Şirket'in"Kısa Vadeli YükümLülükleri" 2019 yıtsonuitibarıyla1.594.721.475 TL, 2020 yıLsonuitibarıyla
+1.729.502.574 TL, 2021 yılsonu itibarıyLa 2.383.892.937 TL ve 30.06.2022 tarihi itibarıyla
+3.228.132.739 TL'dir. 30.06.2022 itibarıyla "Kısa VadeLi YükümLülükLer" içerisinde ağırLığı
+1 .990.791.422 TL ile "Diğer Borçlar" kaLemi oluşturmaktadır. Bu tutarın 1 .987.899.691 TL'lik kısmı
+güvence bedeLi ve alınan teminatlardan kaynaklanmaktadır. Şirket,dağıtım şirketlerininaLacakLarını
+garanti aLtına aLabilmek amacıyLa, müşteriLerden sözLeşmenin imzaLanması sırasında bir defaya mahsus
+oLmak üzere güvence bedeli almaktadır. Aboneliğin sonLandırıtması halinde ise aboneLere
+endekslenmiş bedelleri üzerinden iade ediLmesi gerekmektedir. Mevcut aboneLerin güvence bedelLeri
+Tüketici FiyatlarıGenel IndeksLeri kuLlanıLarak konsolide finansaL durum tablosu tarihi itibarıyla
+enflasyona göre düzeltiLmişdeğerleriile "Kısa Vadeli DiğerBorçlar" altında izLenmektedir.
+"Kısa VadeLi YükümLüLükler" içerisindebir diğer önemLi kalem "Ticari BorçLar" olup 30.06.2022
+itibarıyla900.947.906 TL seviyesinde gerçekleşmiştir.Kısa vadeli ticari borçlarınağırlıklıkısmı ise
+doğal gaz aLımları ile ilgiLiborçLardan kaynakLanmaktadır (30.06.2022 itibarıyla628.609.629 TL).
+Şirket'in"Uzun VadeLi YükümLülükLeri" 2019 yıLsonuitibarıyla920.385.706 TL, 2020 yılsonu itibarıyLa
+970.853.558 TL, 2021 yıLsonuitibarıyla1.509.093.744 TL ve 30.06.2022 tarihi itibarıyla1.608.155.898
+TL seviyesindedir.
+Şirket'infinansaL borçLarınıntopLamı 30.06.2022 itibarıyla967.182.533 TL seviyesinde olup, bunun
+%83,8 iLe ağırlıklıkısmı uzun vadeLi finansal borçlardan kaynakLanmaktadır. Buna göre, Şirket'in
+30.06.2022 itibarıyla622.884.476 TL net borç pozisyonu buLunmakta olup, finansal borçlulukyapısına
+ilişkinbilgiLeraşağıdakitabloda gösterilmektedir.
+VÇIF YATIR MEİJkUL D
+Ajt Mabt't4a Marjn Cad.
+20 I8 Be'ktaş34
+ğr4ğelSicflNo: 57228 Kurwnfr V.0. 922 008 8359
+>o 0 -9l?0 -0883 -s9nt"7
+
+===== PAGE 21 =====
+. -
+- .
+I
+TL 31.12.2019 31.12.2020 31.12.2021 30.06.2022
+Finansal borçLartopLamı 610.599.712 587.226.666 934.287.877 967.182.533
+Kısa vadeLi finansaL borçLar 183.685.954 188.857.383 120.459.617 157.136.771
+Uzun vadeli finansal borçlar 426.913.758 398.369.283 813.828.260 810.045.762
+Nakit ve nakit benzerLeri 200.190.641 243.633.827 269.886.357 335.946.233
+FinansaLyatırımlar 0 0 0 8.351.824
+Net borç 410.409.071 343.592.839 664.401.520 622.884.476
+Kaynak: Şirket
+5.2. GeLir Tablosu
+Şirket'inbağımsızdenetimden geçmiş konsolide getirtabLosu kalemleri aşağıdayer aLmaktadır.
+GELİRTABLOSU(TL) 2019 2020 2021 6A21 6A22
+Hasılat 2.211.300.236 2.689.962.540 3.700.025.016 1.778.446.476 5.277.244.805
+SatışLannmaLiyeti (-) -1.989.145.780 -2.369.955.987 -3.21 5.316.577 -1.500.427.519 -4.822.862.027
+Brüt kar 222.154.456 320.006.553 484.708.439 278.018.957 454.382.779
+GeneL yönetim giderLeri(-) -65.170.587 -74.364.059 -123.673.618 -65.074.428 -47.152.622
+PazarLama giderleri(-) -4.832.027 -6.343.058 -7.933.902 -3 .268.424 -2.156.545
+Esas faaLiyetLerdendiğergelirLer 40.312.802 39.535.984 60.795.200 26.547.508 48.179.353
+Esas faaliyetlerdendiğergiderler(-) -9.042.761 -6.504.209 -18.551.395 -5.151.841 -13.837.586
+Yatırım faatiyetlerindengelirler 102.242 1.046.133 1.538.353
+-
+661 .264.173
+Yatınm faaLiyetterindengiderLer(-) -83.112 -15.420 -133.330 -140.439 -489
+Finansman geLirleri 8.488.280 7.677.515 81.015.806 18.725.171 47.326.056
+Finansman giderlen (-) -189.669.874 -233.238.663 -529.496.600 -204.001.350 -805.212.103
+VERGİ ÖNCESİ KAR / (ZARAR) 2.259.419 47.800.776 -51.731.047 45.655.155 342.793.016
+Sürdürülen faaLiyetLervergi geliri/
+(gideri) -5.425.974 -7.949.905 206.500.343 -12.901.246 22.314.269
+Dönem vergi gideri(-) -27.334.068 -40.419.546 -49.154.757 -6.946.797 -103.750.315
+ErteLenmiş vergi geLiri 21 .908.094 32.469.641 255.655.100 -5.954.449 126.064.584
+DÖNEM KARI -3.166.555 39.850.871 154.769.296 32.753.909 365.107.285
+Dönem karı! (zararı)dağıLımı -3.166.555 39.850.871 154.769.296 32.753.909 365.107.285
+KontroL gücü olmayan paylar 5.020.375 11.456.496 24.008.299 -6.176.341 -62.921.532
+Ana ortaklık payLan -8.186.930 28.394.375 130.760.997 38.930.250 428.028.817
+Kaynak: Sirket
+KUL DEĞERLEL A.
+in Cad. Paok Mavaitp
+21
+I V4fi4et
+SicH NO; 7228
+Rğaz1i Xurulİar V.0. 922 OG 935
+Mesi N '. .
+
+===== PAGE 22 =====
+Şirket i)doğal gaz satışLarı,ii)münferit bağlantıbedelLeri,iii)abone bağlantıbedelleri,iv) taşıma
+hizmeti gelirLerive v) diğer satış/hizmet geLirLeriolmak üzere söz konusu beş kaLemden satış geLiri
+elde etmektedir. Şirket'innet satışgeUrLerinde ağırlığıdoğaL gaz satışlarıoluşturmaktadır.
+Şirket'innet satış geLirleri2019 yılında 2.211.300.236 TL, 2020 yıLında 2.689.962.540 TL ve 2021
+yılında 3.700.025.016 TL seviyesinde gerçekLeşmiştir. Buna göre net satış gelirleri2019-2021
+döneminde yıLLıkortaLama %29,4 oranında (YBBO) büyümüştür. Söz konusu dönemde toplam abone
+sayısı yıLLıkortalama %11,2 artarken, toplam gaz satış hacmi yıllıkortaLama %17,7 büyümüştür. 2022
+yılınınilk 6 ayLık döneminde ise Şirket'innet satış gelirlerinde yıllıkbazda %196,7 oranında artış
+yaşanırken,toplam abone sayısı ve topLam gaz satışhacminde sırasıyla%11,6 ve %2,6 artışyaşanmıştır.
+2022 yılınınilk 6 aylık döneminde topLam abone sayısı ve topLam gaz satış hacmindeki büyüme
+oranlarının oLdukça üzerinde artış gösteren net satış gelirLerindegaz fiyatlarındakiartışlaretkili
+oLmuştur.
+Şirket'insatışlarınınmaliyetininağırlıklıkısmı satıLan doğal gaz maliyetinden oluşmaktadır. Satışların
+maLiyeti2019 yılında1.989.145.780 TL, 2020 yılında2.369.955.987 TL, 2021 yılında3.215.316.577 TL
+oLurken, 2022 yılınıniLk 6 ayLıkdöneminde yıllıkbazda %221,4 artarak 4.822.862.027 TL seviyesinde
+gerçekLeşmiştir.2022 yıLınıniLk 6 aylık döneminde satışLarınmaliyeti içerisindesatılan doğal gaz
+maLiyetinin payı %96,1 olmuştur.
+I
+TL 2019 2020 2021 6A21 6A22
+Doğal gaz satışLan 2.151.341.328 2.610.574.922 3.585.037.583 1.728.921.448 5.213.898.076
+Münferit bağlantıbedeLleri geLirLer 7.163.777 10.361.602 12.652.035 5.715.679 8.692.841
+Abone bağLantıbedeLleri gelirLeri 22.444.642 27.443.959 34.396.849 15.904.857 20.803.241
+Taşıma hizmet geurLeri 22.933.274 31.457.270 50.744.680 21.594.279 24.388.057
+Diğersatış / hizmet geUrLeri 18.215.330 10.147.159 17.232.717 6.315.794 9.468.275
+Brüt satışLar 2.222.098.351 2.689.984.912 3.700.063.864 1.778.452.057 5.277.250.490
+Satışiade veindirimleri -10.798.115 -22.372 -38.848 -5.581 -5.685
+Net satışlar 2.211.300.236 2.689.962.540 3.700.025.016 1.778.446.476 5.277.244.805
+Satılan doğaL gaz maLiyeti -1.823.733.615 -2.183.279.682 -2.997.224.419 -1.390.522.050 -4.635.671.483
+Diğer hizmet maLiyetLeri -165.412.165 -186.676.305 -218.092.158 -109.905.469 -187.190.544
+Satışlarınmaliyeti 1.989.145.780 2.369.955.987 3.21 5.316.577 1.500.427.519 4.822.862.027
+Kaynak: Şirket
+I. 1iUt8 •t)
+- -I
+BağlantıAdet 2019 2020 2021 6A21 6A22
+Aksaray 79.442 88.430 101.197 94.293 104.163
+Antalya 122.297 143.996 173.455 153.730 187.813
+Aydın 82.092 99.295 120.386 105.503 132.962
+Denizli 244.754 262.694 282.307 274.491 292.082
+EreğLi 38.112 40.391 45.056 41.174 46.249
+Erzincan 49.567 54.236 64.540 63.018 65.928
+Nevşehir 65.477 69.631 78.755 73.436 80.384
+Niğde 68.647 72.420 78.086 74.367 79.044
+Karaman 63.330 66.977 73.945 68.120 75.351
+Konya 419.950 462.414 508.277 472.970 521.756
+Toplam 1.233.668 1.360.484 1.526.004 1.421.102 1.585.732
+Kaynak: Şirket -
+V F YATIRIM MEt KUL DEGERLL
+t Malı. Eb la Ma in Cad. Park tay
+V Blok :188 iktaş34ajl$Al
+22 212 35 Fax.94* .va yatirim.co
+t SicifiNo: 3 7228
+I lar V.0. 922 008 8359
+e o. 0 22oCfl3.5rflh1
+A.Ş
+Sitesi
+
+===== PAGE 23 =====
+Bağlantı BBS*
+M1iDiliB1liD
+2019 2020
+((1)
+2021 6A21 6A22
+Aksaray 93.656 102.875 114.201 109.053 117.386
+AntaLya 129.911 152.466 183.153 162.865 197.924
+Aydın 84.841 102.587 124.146 109.018 137.302
+DenizLi 272.463 290.598 315.875 299.836 326.193
+EreğLi 43.089 45.079 48.154 46.250 49.365
+Erzincan 55.698 60.475 67.829 63.434 69.309
+Nevşehir 69.385 73.647 82.128 77.794 83.808
+Niğde 72.745 76.597 81.430 78.780 82.411
+Karaman 70.231 74.039 80.042 76.415 81.594
+Konya 491.037 534.494 584.906 551.825 599.342
+Toplam 1.383.056 1.512.857 1.681.864 1.575.270 1.744.634
+*Bağımsız Birim Sayısı (BBS): Mevzuata göre her 200 m2 bir bağımsız birim (BBS) kabul edilmekte, 200 m2y1
+geçtiğindede her 100 m2 bir BBS kabul edilmektedir.
+Kaynak: Şirket
+EH lriflI (L
+2018 2019
+.,
+2020 2021 6A21 6A222017Gaz Hacmi (mm3)
+Konut 847 820 976 1.074 1.170 701 882
+Konut dışı 210 203 222 212 237 133 199
+Serbest 256 377 388 357 435 199 247
+Taşıma 2.069 1.548 1.368 1.774 2.250 1.017 777
+Toplam 3.382 2.948 2.954 3.417 4.092 2.051 2.105
+l<aynak:
+LIi . .
+.
+.
+Ooerasvonel KrLılık (TU 2019 2020 2021 6A21 6A22
+Brüt Kr 222.154.456 320.006.553 484.708.439 278.018.957 454.382.779
+Brüt KrMarjı 10,0% 11,9% 13,1% 15,6% 8,6%
+FVÖK* 152.151.842 239.299.436 353.100.9191209.676.105 405.073.612
+FVÖKMarjı 6,9% 8,9% 9,5% 11,8% 7,7%
+FAVÖK** 221.779.114 318.061.481 449.877.887254.891.864 480.431.978
+FAVÖKMarjı 10,0% 11,8% 12,2% 14,3% 9,1%
+Kaynak: Şirket
+*PİÖK: Brüt Kdr
+-
+Faaliyet Giderleri
+**FAvÖK: FYÖK ~ Amortisman Giderleri
+VA9F YATUM ME"KULDEERLE A Ş
+Ak)/MatfbtiIaMain Cad. Park
+atirim.co
+23
+418Biktaş
+343 S
+t Sicli No: 35 228
+.
+rn rV.D.9220088359
+e No. 0-. 20 -0R33.5Ç("C1
+
+===== PAGE 24 =====
+6. Değerleme
+6.1. Değerleme Yöntemleri
+İşbuFiyat Tespit Raporu'nun hazırlanması kapsamında Uluslararası Değerleme Standartları (UDS) 105
+Değerleme Yaklaşımlarıve Yöntemleri'nde belirtilen temel değerleme yaklaşımlarınıntamamı dikkate
+alınmıştır.Söz konusu temel değerLeme yaklaşımlarıaşağıdayer almaktadır.
+•
+Pazar Yaklaşımı: UDS 105 Değerleme Yaklaşımlarıve Yöntemleri'nin 20.1. maddesi uyarınca
+pazar yaklaşımı varlığın,fiyatbilgisielde edilebilir olan aynı veya karşılaştırılabilir(benzer)
+varlıklarla karşıLaştırılmasısuretiylegösterge niteliğindekideğerinbelirlendiğiyaklaşımıifade
+eder.
+• Gelir Yaklaşımı: UDS 105 Değerleme Yaklaşımlarıve Yöntemleri'nin 40.1. maddesi uyarınca
+geliryaklaşımı,gösterge niteliğindekideğerin,gelecekteki nakit akıştarınıntek bir cari değere
+dönüştürülmesi ile belirlenmesini sağlar.Gelir yaklaşımında varlığındeğeri,varlık tarafından
+yaratılan gelirlerin, nakit akışlarınınveya maliyet tasarruflarının bugünkü değerine
+dayanılarak tespitedilir.
+Maliyet Yaklaşımı: UDS 105 DeğerLeme Yaklaşımlarıve Yöntemleri'nin 60.1. maddesi uyarınca
+maliyet yaklaşımı,bir alıcının,gereksiz küLfet doğuran zaman, elverişsizlik,risk gibi etkenler
+söz konusu olmadıkça, belli bir varlık için,ister satın alma, isterse yapım yoluyla edinilmiş
+olsun, kendisine eşitfaydaya sahip başka bir varlığıelde etme maliyetinden daha fazla ödeme
+yapmayacağı ekonomik ilkesinin uyguLanmasıyla gösterge niteliğindekideğerin belirlendiği
+yaklaşımdır. Bu yaklaşımda, bir varlığın cari ikame maliyetinin veya yeniden üretim
+maliyetinin hesaplanması ve fiziksel bozulma ve diğer biçimlerde gerçekleşen tüm yıpranma
+paylarınındüşülmesi suretiylegösterge niteliğindekideğer beli rlenmektedir.
+Şirket'inkuruluş döneminde olmaması ve bir yatırım ortaklığıveya holding şirketiolmaması nedeniyle
+Maliyet Yaklaşımı dikkate alınmış ancak değer tespitinde kullanılmamıştır.Diğer yandan, Şirket
+Ozsermaye Değerinin tespitinde "Gelir Yaklaşımı" ve "Pazar Yaklaşımı" dikkate alınmış ve
+kullanılmıştır.UDS 105 Değerleme Yaklaşımlarıve Yöntemleri'nin 50.1. maddesinde belirtildiğiüzere
+geliryaklaşımının çok sayıda uygulama yolunun buLunmasına karşın,geliryaklaşımı kapsamındaki
+yöntemler fiilen gelecekteki nakit tutarların bugünkü değere indirgenmesine dayanmakta olup, Şirket
+değerlemesinde "Gelir Yaklaşımı" kapsamında indirgenmişNakit Akımları (iNA)yöntemi kullanılmıştır.
+Şirket'inTarife Metedolojisi'ne dayanarak tespit edilipEPDK tarafından onaylanarak yürürlüğe giren
+sistem kullanım bedelleri,yatırım harcamaları, işletme giderlerivb unsurlar ile gelecek dönem nakit
+akışlarınınöngörülebilirolduğu düşünüldüğünden, "Gelir Yaklaşımı" kapsamında INA yönteminin
+kullanılmasının uygun olacağı değerlendirilmektedir."Pazar Yaklaşımı" kapsamında ise "Borsadaki
+Kılavuz Emsaller Yöntemi" (Çarpan Analizi)dikkate alınmıştır.
+6.1.1. İndirgenmişNakit Akımları (İNA)Yöntemi
+6.1.1.1. Projeksiyonlar
+İNA yöntemi kapsamında Şirket bünyesindeki doğal gaz dağıtım şirketlerininlisans dönemlerinin
+sonuna kadar nakit akışlarıtahmin edilmiştir.Buna ek olarak Enerya EnerjiA.Ş.'ninsolo bazda nakit
+akışlarıtahmin edilmiş ve söz konusu bağlıortaklıkların tahmini nakit akışlarıgerekli düzeltmelere
+tabi tutularak Ahlatcı Doğal Gaz'ın konsolide nakit akışlarınaulaşılmıştır.Şirket gelirlerininve
+giderlerinin TL cinsinden olması nedeniyle iNA yöntemi kapsamında TL bazlı değerleme çaLışması
+yapılmıştır.
+6.1.1.1.2. Net Satış Gelirleri Projeksiyonu
+Şirket'in başLıca hasılat kalemleri Doğal Gaz Satışları,Taşıma Hizmet Gelirleri,Abone Bağlantı
+Bedelleri GeLirleri,Münferit BağlantıBedelleri Gelirleri ve DiğerSatış/Hizmet Gelirleridir. Söz konusu
+hasılat kalemlerine ilişkinprojeksiyonlaraait özet bilgileraşağıdaaçıklanmıştır.
+yArııW>MEf<uL DEĞE
+h.buI'A Maritn Cad. Par
+24
+jaiı Sicli No: 357228
+u4>J4arV.0. 922 0G8 8359
+
+===== PAGE 25 =====
+Doğal Gaz Satışları:Şirket'inana gelirkalemi dağıtım şirketlerivasıtasıylaelde ettiğidoğal gaz satış
+gelirleridir.Doğal gaz satış gelirlerinin temelini doğal gazın satış fiyatıoluşturmaktadır. Doğal gazın
+satış fiyatı,BOTAŞ'tan alınan doğal gazın alım maliyeti üzerine belirlenen sistem kullanım bedelinin
+eklenmesiyle elde edilmektedir. Sistem kullanım bedeli ise,EPDK tarafından 22.06.2017 tarih ve 7139
+numaralı karar ile açıklanan Doğal Gaz Dağıtım ŞirketleriiçinTarife Hesaplama Usul ve Esasları'na
+("Tarife Metodolojisi")göre hesaplanmaktadır. Tarife Metodolojisi'negöre sistem kullanım bedeli,
+doğal gaz dağıtım şirketininyaptığıve hesaplamaya konu ilgilitarife dönemi içinyapacağı yatırımlar
+karşılığıelde etmesi gereken gelirgereksinimini temel almaktadır. Söz konusu getirgereksinimi özetle
+i) ortalama varlık tabanı getirisi,ii)tarifeye esas amortisman, iii)tarifeye esas net operasyonel
+giderlerve iv)tarifeyeesas işletme sermayesi bileşenterindenoluşmaktadır. ilgilitarife dönemi için
+müşteri gruplarına göre hesaplanan gelirgereksiniminin aynı dönem içinöngörülen tüketim miktarına
+bölünmesi ile müşteri gruplarıiçintarife dönem başı sistem kullanım bedeli tespit edilmekte ve her
+ay TÜFE'ye göre güncellenmektedir. EPDK tarafından yayımlanan Tarife Metodotoji'ne iLişkindetaylı
+bilgiye www.epdk.gov.tr internet sitesinde yer alan EPDK tarafından 22.06.2017 tarih ve 7139
+numaralı karar ile açıklanan Doğal Gaz Dağıtım ŞirketleriiçinTarife Hesaplama Usul ve Esasları'ndan
+ulaşılabilmekteolup ayrıca özeti aşağıdaverilmektedir.
+Doğal Gaz Dağıtım Sirketleri İçinTarife Hesaplama Usul ve Esasları (Tarife Metodolojisi) Özeti:
+Tarife belirleme süreci
+(1)Dağıtım şirketlerinin,yeni tarifeuygulama dönemine ilişkintarifeçalışmalarınabaz olacak veri,
+bilgive belgeler ile bu Usul ve Esaslara uygun olarak hazırloyacaklorıtarife önerilerini bir önceki
+tarife uygulama döneminin tamamlanmasını müteakip 4 (dört) ay içerisindeEPDK evrakına girecek
+şekilde sunmaları esastır. Söz konusu süre EPDK tarafından gerek görülmesi halinde değiştiritebilir.
+(2) Tarifelerin belirlenmesine yönelik olarak dağıtım şirketleritarafından aşağıdaki bilgi ve
+belgelerinEPDK tarafından istenen kapsamda ve şekildesunulması zorunludur.
+a) Tarife çalışmalarınaesas yılbazında gerçekleşen, içindebulunulan yılailişkinöngörülen ve
+tarifeuygulama dönemindeki her bir yıliçinplanlanan;
+i. ebeke yatırım miktar ve harcamaları,
+ii. Bağlantıgelirleri,
+iii. Abone sayıları,tüketimleri ile dağıtım şirketinden veya bir tedarikçidendoğal gaz alan
+serbest tüketicilerin tüketim miktarları,
+iv. Müşteri grubu bazında tüketici sayılarıve tüketim miktarları.
+b) Geçmiş yıllaraait bilanço,gelir tablosu, nakit akım tablosu, mizanlar,
+c) Geçmiş yıllaraait gerçekleşen, içinde bulunulan yıla ilişkinöngörülen ve tarifeuygulama
+dönemindeki her bir yıliçinplanlanan olmak üzere;
+i. Alt faaliyetlerbazında personel sayılarıve giderleriniiçeren istihdam verilen,
+ii. Hizmet kat itesiyle ilgiliveriler,
+iii. İşletmegiderleri.
+ç) Geçmiş yıllaraait aboneler ve serbest tüketicilere yönelikdoğal gaz alım ve satış miktarları,
+birim gaz alım bedelleri ve toplam gaz alım tutartarı ile tedarikçilerdendoğal gaz alan
+serbest tüketicilere yönelik doğal gaz taşıma miktarları,
+d) Geçmiş yıllaraait aboneler, dağıtım şirketimüşterisi serbest tüketiciler ve tedanikçilerden
+doğal gaz alan serbest tüketiciler ana başlıklarıaltında ve müşteri grubu bazında istenen
+detaydo, günlük ve/veya aylıkbazda gerçekleşen doğal gaz çekişmiktarları,
+e) Dağıtım faaliyetikapsamında tesis edilen sayaçlara yönelik geçmiş döneme ait satın alınan,
+sökülen, takılan, muayeneye gönderilen ve hurdaya ayrılan sayaç sayıları,sayaç alım ve
+muayene bedellenine ilişkinbilgive belgeler,
+f) Bağlantıgelirleriharicinde geçmiş dönemde elde edilen sistem kullanım ge(irlenive diğer
+gelirler v'<IF YATIRIM ME<UL DEGERLER A.Ş'
+A'MaV»Eb'Ia Main Cad. P k ay Sites
+If-VA kJ:18 B4Iiktaş343 I AN L
+25 Fax
+JJt Sicil No: 357228
+KoIar V.0. 922 008 8359
+,0 o -aao.o'-'
+-
+
+===== PAGE 26 =====
+g) Geçmiş dönemde tahsil edilen ve iade edilen güvence bedelleri,
+ğ) EPDK tarafından belirlenen tarihten tarife uygulama dönemi sonuna kadar her bir yıl için
+varsa devralınan veya devralınacak hatlar ve tesislere ilişkinbilgive belgeler.
+(3) Dağıtım şirketleri,tarifeçalışmalarınındevam ettiğisüreçte EPDK tarafından istenen her türlü
+ilave veri, bilgive belgeleribelirtilen süre, kapsam ve şekilde EPDK'ya sunmakia yükümlüdür.
+(4) Yeni tarife uygulama dönemi içingeçerliolacak sistem kullanım bedelleri belirleninceyekadar
+mevcut sistem kullanım bedellerinin uygulanmasına devam edilir ve bu sürede oluşan gelirfarkları
+tarifehesaplamalarında ayrıca dikkate alınır.
+(5) Ihalelişirketleriçinbu Usul ve Esaslar uyarınca yeni sistem kullanım bedelleri belirleninceye
+kadar ihale sonucunda belirlenen sistem kullanım bedellerinin uygulanmasına devam edilir,oluşan
+gelirfarklarıtarifehesaplamalarında ayrıca dikkate alınır.
+(6) Enerji PiyasasıDüzenleme Kurulu bu maddenin dördüncü veya beşincifıkrasınagöre hesaplanan
+gelir farklarınıntamamının veya bir kısmının etkilerinin cari ve/veya bir sonraki tarifeuygulama
+dönemine yansıtılmasınakarar verebilir.
+Yıllık gelirgereksinimi hesaplamaları
+Yıllık gelirgereksinimi, her tarifeyılıiçinaşağıdakişekilde hesaplanır.
+GG = YB ± İGB
+t : Tarife uygulama dönemindeki her bir tarifeyılını,
+GG : t tarifeyılınailişkinyıllıkgelirgereksinimini,
+YB : t tarifeyılınailişkinyatırım bileşenini,
+!GB : t tarifeyılınailişkinişletme gideribileşeninigösterir.
+Yatırım bileşenihesaplamaları
+Yatırım bileşeni,her tarifeyılıiçinaşağıdakişekilde hesaplanır.
+YB =
+(oDvı
+x RMGOd)± + YDB
+t : Tarife uygulama dönemindeki her bir tarife yılını,
+YB : t tarifeyılınailişkinyatırım bileşenini,
+ODVT : t tarifeyılındakiortalama düzenlenmiş varlık tabanı değerini,
+RMGOd : Tarifeuygulama dönemi içinbelirlenen düzeltilmişreel makul getirioranını (%),
+It : t tarifeyılındayatırımlarınitfasıiçinayrılantutarı,
+YDB : (ud) tarife uygulama döneminin her bir t tarifeyılınailişkinyatırım bile şeni
+hesaplamalarında dikkate alınan yatırım düzeltme bileşeninigösterir.
+Varlık tabanı hesaplamaları
+(1) Tarife uygulama dönemi başı düzenlenmiş varlık tabanı değeri; baz varlık tabanı, tarifeye esas
+gerçekleşen net yatırım tutarı ve bu unsurlara ilişkinitfa tutarları dikkate alınarak belirlenir.
+(2) Tarife uygulama dönemi başı DVT'si aşağıdakişekilde hesaplanır.
+F BVT
+______
+!x(n_i±1) xDVT0
+=[BvT_Lı x(n_r±1)]]x
+TOFEb Y TOFEb
+TÜFEBVT i [ is ] TÜFE
+: BVT belirlenen yıldan itibaren yılları, )'AKF MENKUL DLEA.Ş
+26
+F- ok :18 Beşiktaş 34
+23577 Fax: 0(2• 352 3620
+buta Mardin Cad. Par aya Sit S1
+.vaklfyatirim.co
+• d Ticaret Sscli No: 357228
+aziç Kurumlar V.0.922008 8359
+Mersi No. 0-9720.0883.5900017
+
+===== PAGE 27 =====
+r : BVT belirlenen yılı,
+n : (ud-1) tarifeuygulama döneminin son yılını,
+DVT0 : Tarife uygulama dönemi başı DVT değerini,
+BVT : BVT değerini,
+: i yılıTNYG değerini,
+IS : itfasüresini,
+TUFEb : (ud) tarife uygulama dönemine ait gelir gereksinimi hesaplamalarında yer alan
+tutarlara baz olan TUFE'yi,
+TÜFE8- : BVT hesaplamalarında esas alınan TUFE'yi,
+TUFE, : i yılınınhaziran ayı içinaçıklanan TUFE'yi gösterir.
+(3) BVT değeri 1/1/2012 tarihinden önce belirlenen dağıtım şirketleriiçin bu maddenin ikinci
+fıkrasındayer alan BVT değeri ile 1/1/2012 tarihi öncesine ait ve BVT hesaplamalarına dahil olmayan
+TNYG değerlerinin1/1/2012 tarihine kadarki dönem içingüncellenmesinde, bu şirketlerden birinci
+uygulama döneminde tarifesibelirlenenler içinuygulanan yöntem esas alınır.
+(4) Gerçekleşen bağlantı gelirleri;ilgilitarifeyılında dönem net karı oluşması halinde vergi yükü
+dikkate alınarak, dönem net zararı oluşması halinde ise doğrudan düşülmek suretiyle TNYG
+hesaplamalarına dahil edilir.
+(5) /haleli şirketlerin ihale şartnamesinde belirtilen süre dolduktan sonra yapılacak ilk tarife
+düzenlemelerinde kullanılacak BVT hesaplama yöntemi ilgilimevzuat uyarınca belirlenir. Hesaplama
+sürenin dolduğu takvim yılınınsonu itibarıylagerçekleştirilir.
+(6) Tarife uygulama dönemindeki ilk tarife yılıhariç müteakip her bir tarifeyılıiçin tarifeyılıbaşı
+DVT değeri aşağıdakişekilde hesaplanır.
+DVI =
+DV11 ±
+t : ilk yıl hariç (ud) tarife uygulama dönemindeki yıllarıve (ud±1) tarife uygulama
+döneminin ilk yılını,
+DVT : t tarifeyılıbaşı DVT değerini,
+DVTI : t tarifeyılındanbir önceki tarifeyılıbaşı DVT değerini,
+: t tarifeyılındanbir önceki tarifeyılınailişkinTNYö değerini,
+l- : t tarifeyılından bir önceki tarifeyılınailişkinitfa tutarını gösterir.
+(7) Yukarıdaki hesaplamada yer alan her bir tarifeyılıbaşı DVT değeri bir önceki tarifeyılısonu DVT
+değerine eşittir.Gelir gereksinimi hesaplamasında dikkate alınacak ODVT değeri yılbaşıve yılsonu
+D'/T değerlerinden hareketle aşağıdaki şekilde hesaplanır.
+ODVT =
+(DvT + DVT±1)
+2
+: (ud) tarifeuygulama dönemindeki yıllarıve (ud± 1) tarifeuygulama döneminin ilk
+yılınıgösterir.
+Düzenlenmiş şebeke yatırım harcamaları
+(1) Tarife uygulama dönemi düzenlenmiş şebeke yatırım harcamalarının tespitinde dikkate alınan
+şebeke yatırım harcamaları, Doğal Gaz PiyasasıDağıtım FaaliyetiYatırımlarına IlişkinUsul ve Esaslar
+kapsamında belirlenir.
+(2) EPDK, (ud-1) tarife uygulama dönemine ait düzenlenmiş şebeke yatırım harcamalarını, sektör
+verilerinden hareketle elde edilen kabul sınırlarını kullanarak ve/veya teknik ve ekonomik açılardan
+inceleyerek gerekli düzeltmeleri yapabilir.EPDK tarafından dağıtım şebekesi yatırımları içinbirim
+bedel belirlenmesi halinde, düzenlenmiş şebeke yatırım harcamalarının tespitinde bu bedeller
+kullanılır.
+YATU.4.M MEIKUL DEĞ
+b. EbJIia Ma5lin Cad. Pa
+27
+1Jet SicifiNo: 357228
+.VuIar V.0. 922 008 835
+PJ' l -70 -O? -77
+
+===== PAGE 28 =====
+(3) Düzenlenmiş şebeke yatırım harcamalarının hesaplanmasında Enerji Piyasası Düzenleme
+Kurulunca gerekligörülmesi halinde verimlilik parametresi kullanılabilir.
+(4) TNYG değerinin hesaplanmasında aşağıda sıralanan gelirler düzenlenmiş şebeke yatırım
+harcamalarından düşülür.
+a) Bağlantıgelirleri,
+b) ebeke yatırımı kapsamında kullanıma hazır hale getirilerekaktifleştirilmişvarlıkların
+satışından elde edilen gelirler,
+C) Dağıtım şebekesinde ortaya çıkan deplase işlerineyönelik olarak oluşan ve şebeke yatırım
+harcamaları kapsamında dikkate alınan yatırım maliyetlerikarşılığındailgilisinetahakkuk
+ettirilen deplase hat gelirleri.
+(5) ebekenin devreye alınmasından sonra ortaya çıkan hasarların giderilmesikapsamında tahakkuk
+eden giderlerbakım onarım gideriolarak düzenlenmiş işletme giderihesaplamalarında dikkate alınır.
+(6) Düzenlenmiş şebeke yatırım harcamalarına esas yatırımların dağıtım şirketipersoneli eliyle
+yürütülmesi halinde, söz konusu personel için katlanılan giderler düzenlenmiş işletme gideri
+hesaplamalarında değerlendirilir.
+Yatırımların itfası
+Yatırımların itfasıiçinayrılan tutar, DVT'ye dahil ve henüz itfasüresi dolmamış olan BVT ve TNYG
+değerleri üzerinden Enerji Piyasası Düzenleme Kurulunca belirlenen itfa süresi kapsamında tespit
+edilir. TNYö içinde aynı şekildeitfatutarı ayrılır.
+Makul getiritutarı ve reel makul getirioranı hesaplaması
+(1)Bir tarifeyılınaait makul getiritutarı, söz konusu tarifeyılınaait ODVT değerine düzeltilmişreel
+makul getirioranının uygulanması suretiylehesaplanır.
+(2) Düzeltilmiş reel makul getiri oranına esas hesaplamalarda, ağırlıklıortalama sermaye maliyeti
+(405M) yöntemi kullanılır. 405M, yatırımların finansmanı kapsamında kullanılan kaynakların
+maliyetleri olan, borç maliyet oranı ve özkaynak maliyet oranı ile bu kaynaklar içinEnerji Piyasası
+Düzenleme Kurulu tarafından uygun bulunan ağırlıklardanhareketle aşağıdakişekilde hesaplanır.
+NMGO = AOSM [kd X Wd X(1-V)+k X W]İ(1V)
+NMGO : Nominal makul getirioranını,
+kd : Borç maliyeti oranını (%),
+Wd : Kaynaklar içerisindeborçlarınağırlığını,
+v : Kurumlar vergisioranını (%),
+ke : ozkaynak maliyeti oranını (%),
+We : Kaynaklar içerisindeözkaynakların ağırlığınıgösterir.
+(3) Yukarıda yer alan borç maliyet oranı aşağıdakişekildehesaplanır.
+kd=rf±m
+: Risksiz getirioranını (%),
+m : Risksiz getiriyeeklenecek sektör borçlanma risk primini (%) gösterir.
+(4) Özkaynak maliyet oranının hesaplanmasında genel kabul görmüş olan sermaye varlıklarını
+fiyatlandırma modeli kullanılır. Bu kapsamda, özkaynak maliyet oranı aşağıdakişekilde hesaplanır.
+k = r ± I3x (r -r) VAF YAI$Ri ME/KUL DEGERLER A. e f M f Akd/MaIbu Ma din Cad. Park Maya site
+28
+Şet Sicil No: 357228
+i41ar V.0. 922 008 83S
+0-92200883.5900017
+
+===== PAGE 29 =====
+8 : Doğal gaz dağıtım sektörünün piyasa bütününe göre göreceliriskini yansıtan ve Beta
+katsayısıolarak isimlendirilen faktörü,
+rM : Piyasa getirisini(%),
+(rM
+-
+r) : Piyasa risk primini (%) gösterir.
+(5) NMGO belirlenirken,piyasalardakiborçlanma maliyetleri ile sermaye getirisibeklentisi dikkate
+alınır. EPDK bu çerçevede yatırımcılar,yatırım ve kurumsal finansman kuruluşlarıile istişarede
+bulunabilir.
+(6) NMGO'nın, beklenen enflasyon kullanılarak reel hale getirilmesiyleRMGO hesaplanır. RMGO
+aşağıdakişekilde hesaplanır.
+RMGO= (ı±NMGo)1
+(1+BE)
+BE : Türkiye Cumhuriyet Merkez Bankası tarafından açıklanan beklenen enflasyon
+oranını (%) gösterir.
+(7) ODVT değeri ile reel makul getiri oranlarının aynı dönemsel bazda değerlendirilebilmesini
+teminen, ODVT değerine uygulanacak getirioranı aşağıdakişekildehesaplanır.
+RMGO =
+RMGO
+d
+(ı±RMGo/2)
+(8) Reel makul getiri oranının hesaplamasında kullanılan değişkenlere ilişkinvarsayımlar Enerji
+PiyasasıDüzenleme Kurulu tarafından belirlenir.
+(9) Bu Usul ve Esaslar kapsamında bir tarifeuygulama dönemi içinhesaplanan makul getiritutarının,
+verimlilik parametresi uygulanması ile bulunan sabit ve değişken işletme gideri bileşenleri
+toplamının %20'sine tekabül eden tutardan daha düşük olması durumunda, söz konusu iki tutarın
+ortalaması ilgilitarifeuygulama dönemine ilişkintoplam makul getiri tutarı olarak dikkate alınır.
+Bu fıkra kapsamındaki hesaplama, her tarife uygulama dönemi başı itibariylebir defaya mahsus
+olmak üzere yapılır.
+Yatırım tavanı
+(1) Dağıtım şirketleri,tarifehesaplamalarına esas yatırım tavanı tekliflerini EPDK'ya sunar. Dağıtım
+şirketleritarafından sunulan yatırım tavanı teklifleri,ilgilimevzuat, öngörülen bağlantı gelirlerive
+tekliftutarının tarifeyeetkisi dikkate alınarak Enerji Piyasası Düzenleme Kurulu tarafından aynen
+veya değiştirilerekonaylanır. Tarife hesaplamalarında Enerji Piyasası Düzenleme Kurulu tarafından
+onaylanan yatırım tavanı dikkate alınır.
+(2) Yatırım tavanı teklifIerinin dağıtım şirketitarafındanEPDK tarafından verilen sürede ve belirtilen
+şekilde sunulmaması halinde tarife hesaplamalarında Enerji Piyasası Düzenleme Kurulu tarafından
+re'sen belirlenen yatırım tavanı kullanılır.
+(3) Bu Usul ve Esaslar kapsamındaki tarife hesaplamalarında Enerji Piyasası Düzenleme Kurulu
+tarafından onaylanan yatırım tavanının yıllarbazında eşit olarak dikkate alınması esastır. Ancak,
+dağıtım şirketitarafından talep edilmesi ve Enerji Piyasası Düzenleme Kurulu tarafından uygun
+görülmesi halinde, yatırım tavanı yıllarbazında farklılaştırılabilir.Bu durumda, yatırım tavanı tarife
+hesaplamalarında Enerji PiyasasıDüzenleme Kurulu tarafından onaylandığışekliyledikkate alınır.
+(4) Dağıtım şirketi,bir tarife uygulama dönemi için Enerji Piyasası Düzenleme Kurulu tarafından
+onaylanmış yatırım tavanını yıllararasında aktarım yaparak kullanabilir. Ancak tarife uygulama
+döneminin her bir tarife yılında, ilgiliyıl dahil, önceki yıllara ait gerçekleşen toplam yatırım
+harcamalarının aynı döneme ilişkinyatırım tavanının %65'inden daha az olduğunun tespi edilmesi
+VA F YATIRIt'%M JL A
+Ak Malt. UI a Ma ir Cad. Pa P4a
+A N 188 'iktaş 3435frS18N U-
+29 ' 35 Fax: O<1'I2 a
+I jatirim,colğ
+Is I ar t Sicli No: 357228
+ğa I ar V.0. 922 008 8359
+0: 0- 220-0883-5900017
+
+===== PAGE 30 =====
+halinde Enerji Piyasası Düzenleme Kurulu tarafından söz konusu tarife uygulama dönemi için
+belirlenmiş olan parametrelerde değişiklikyapılabilir.
+(5) Bir tarifeuygulama dönemi içinonaylanmış yatırım tavanının, %5 oranındaki ilave kısım da dahil,
+%75'ine tekabül eden kısmının kullanılmasını müteakip, kalan kısmının yeterli olmadığınındağıtım
+şirketitarafından tarifeuygulama dönemi içerisindegerekçeleriylebirlikte sunularak ilave yatırım
+talebinde bulunulması halinde, söz konusu yatırım tavanı ilgilitarifeuygulama dönemi içerisinde
+Enerji PiyasasıDüzenleme Kurulu tarafından artırılabilir.
+(6) (ud-1) tarifeuygulama dönemi içinhesaplanan düzenlenmiş şebeke yatırım harcamalarının (ud)
+tarife uygulama dönemi başı DVT değerine baz olan TUFE üzerinden güncellenmiş değerleri
+toplamının, ilgilitarife uygulama dönemine ilişkin-Enerji Piyasası Düzenleme Kurulu tarafından
+beşincifıkra kapsamında onaylanan ilave yatırımlar da dahil- (ud) tarifeuygulama dönemi başı DVT
+değerine baz olan TUFE ile güncellenmiş yatırım tavanının üzerinde olması durumunda, fazla yapılan
+yatırımın yatırım tavanının %5'ine kadar olan kısmı (ud) tarife uygulama dönemi başı DVT
+hesaplamalarında dikkate alınır. Gerçekleştirilenfazla yatırımın %5'i aşan kısmı ise (ud-1) tarife
+uygulama döneminin son yılından başlamak üzere her bir tarife yılıdüzenlenmiş şebeke yatırım
+harcamalarından düşülmek suretiyle (ud) tarife uygulama dönemi başı DVT hesaplamalarına dahil
+edilmez.
+(7) Sayaç, servis hattı ve münferit hat yatırımları ile bu yatırımlarla doğrudan ya da dolaylıolarak
+ilişkilendirilenyatırım harcaması niteliğindekidiğer yatırımlardan EPDK tarafından belirlenenler
+yatırım tavanı içerisindedeğerlendirilmez.
+Yatırım düzeltme bile şefi hesaplamaları
+(1) Yatırım düzeltme bileşeni; (ud) tarife uygulama dönemine yönelik gelir gereksinimi
+hesaplamalarında TNYö değerleri dikkate alınarak elde edilen reel makul getiri ve itfa tutarları ile
+söz konusu tarifeuygulama dönemine ait TNYH değerleridikkate alınarak hesaplanan olması gereken
+reel makul getirive itfa tutarları arasındaki farka, yıllaritibarıylareel makul getirioranı ve TUFE
+uygulanarak bulunan tutarların toplamından oluşur. (YDBUd),aşağıdakişekilde hesaplanır.
+n
+YDBUd
+=
+(L'RMG,+ x (1+RMGo)"' >< TÜFEb TÜFE
+: (ud-1) tarifeuygulama döneminin ilk yılından (dühil)başlayarak son yılıolan n
+yılına(dıhil)kadar olan yılları,
+n : (ud-1) tarifeuygulama döneminin son yılını,
+ud : Tarife uygulama dönemini,
+ıiRMG, : Bu maddenin ikinci fıkrası çerçevesinde hesaplanan TNYH değerleri dikkate
+alınmak suretiyle i yılıiçin hesaplanan olması gereken makul getiri tutarı ile i
+yılıiçin gelir gereksinimi hesaplamalarında dikkate alınan makul getiri tutarı
+arasındaki farkı,
+/il1 : Bu maddenin ikinci fıkrası çerçevesinde hesaplanan TNYH değerleri dikkate
+alınmak suretiyle i yılıiçinhesaplanan olması gereken itfa tutarı ile i yılıiçin
+gelirgereksinimi hesaplamalarında dikkate alınan itfa tutarı arasındaki farkı,
+RMGO, : i tarifeyılıiçingeçerliolan reel makul getirioranını (%) gösterir.
+(2) Yukarıdaki hesaplamalarda esas alınan (ud-1) tarifeuygulama döneminin her tarifeyılınailişkin
+TNYH değeri, aşağıdakiesaslar çerçevesinde tespitedilir.
+a) TNYH değerininhesaplanmasında, ilgilitarifeuygulama döneminin her tarifeyılınaait TNYG
+değeri dikkate alınır.
+b) (ud-1) tarife uygulama döneminin ilk yılıiçin,söz konusu yıla ait TNYG değerinin TNYö
+değerini aşan kısmı müteakip tarifeyılınaaktarılır. Aksi durumda, söz konusu yılaait TNYG
+değeri doğrudan dikkate alınır. *
+KIF YATIIM MEIJKUL DEĞERLER A
+at Ma ula M in Cad. Par M ya it
+F -2jAB 018 iktaş 3433 N UI
+30 jr7( jj5Pax ,
+1/aft Sicil No: 312Z8
+Kurunjiar'&D. 922 008 8359
+Pio 0-9220-0883.5900017

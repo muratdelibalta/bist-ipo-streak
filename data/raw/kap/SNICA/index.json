@@ -1,0 +1,78 @@
+{
+ "code": "SNICA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1079665,
+   "publishDate": "11.11.2022 23:38:11",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Sanica Isı Sanayi A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1079665_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8467f55201846843b57d03ec",
+     "bytes": 171859
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1079654,
+   "publishDate": "11.11.2022 23:34:34",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Sanica Isı Sanayi A.Ş.Fiyat Tespit Raporu ve Sorumluluk Beyanı Sayfa 1-24",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1079654_1.pdf",
+     "name": "Ek-4 Fiyat Tespit Raporu 1 -24.pdf",
+     "id": "4028328c84399748018467d7852521b3",
+     "bytes": 4606795
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1079646,
+   "publishDate": "11.11.2022 23:32:01",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Sanica Isı Sanayi A.Ş. İzahname Sayfa 1-50",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1079646_1.pdf",
+     "name": "0a- İzahname (Sayfa 1-50) (1).pdf",
+     "id": "4028328d8467f552018468337cee02bb",
+     "bytes": 4094731
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1081256,
+   "publishDate": "21.11.2022 09:44:38",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Sanica Isı Sanayi A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1081256_1.pdf",
+     "name": "SANICA PAYLARININ HALKA ARZINA ILISKIN SONUCLAR.pdf",
+     "id": "4028328c84686b400184961dc0d01cda",
+     "bytes": 542169
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

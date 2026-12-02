@@ -1,0 +1,88 @@
+{
+ "code": "OZSUB",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1080538,
+   "publishDate": "16.11.2022 20:34:18",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Özsu Balık Üretim A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1080538_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu .pdf",
+     "id": "4028328d84686d1101848170646a6b39",
+     "bytes": 212145
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1080537,
+   "publishDate": "16.11.2022 20:29:45",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Özsu Balık Üretim A.Ş. Fiyat Tespit Raporu ve Sorumluluk Beyanı",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1080537_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c84686b40018481640ca96d64",
+     "bytes": 3301310
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1080526,
+   "publishDate": "16.11.2022 20:25:06",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Özsu Balık Üretim A.Ş. İzahname Sayfa 1-60",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1080526_1.pdf",
+     "name": "Izahname (Sayfa 1 -60) - .pdf",
+     "id": "4028328d84686d10018480f029a2603b",
+     "bytes": 4153359
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1081166,
+   "publishDate": "18.11.2022 18:02:43",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1082213,
+   "publishDate": "25.11.2022 10:31:36",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Özsu Balık Üretim A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1082213_1.pdf",
+     "name": "ÖZSU BALIK PAYLARININ HALKA ARZINA İLİŞKİN SONUÇLAR.pdf",
+     "id": "4028328c84686b400184ad8dbb0f01db",
+     "bytes": 555400
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,78 @@
+{
+ "code": "ZERGY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1523902,
+   "publishDate": "05.12.2025 18:14:52",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Zeray Gayrimenkul Yatırım Ortaklığı A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1523902_1.pdf",
+     "name": "TSSD -imzalı.pdf",
+     "id": "4028328d9aaa2dfa019aef0a6dab539e",
+     "bytes": 440396
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1523985,
+   "publishDate": "05.12.2025 19:06:51",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Zeray Gayrimenkul Yatırım Ortaklığı A.Ş.'nin paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1523985_1.pdf",
+     "name": "INM_Zeray GYO_Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9aaa2df9019aef4166d67813",
+     "bytes": 5922712
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1523871,
+   "publishDate": "05.12.2025 18:08:50",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Zeray Gayrimenkul Yatırım Ortaklığı A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1523871_1.pdf",
+     "name": "Zeray GYO Onaylı İzahname Bölüm-1.pdf",
+     "id": "4028328d9aaa2dfa019aeedfeca14bd6",
+     "bytes": 3638896
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1526429,
+   "publishDate": "15.12.2025 08:58:24",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Zeray Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1526429_1.pdf",
+     "name": "ZERAY GYO -Halka Arz Sonuçları.pdf",
+     "id": "4028328d9af24265019b190606f42843",
+     "bytes": 128005
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

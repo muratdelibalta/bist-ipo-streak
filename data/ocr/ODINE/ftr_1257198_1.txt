@@ -1,0 +1,926 @@
+===== PAGE 1 =====
+Odine Solutions Teknoloji Ticaret Ve Sanayi Anonim Şirketi
+FİYAT TESPİT RAPORU
+26.02.2024
+===== PAGE 2 =====
+İçindekiler
+1.
+3.
+4.
+6.
+8.
+9+
+Rapor Bilgileri ...a...
+Yönetici özeti
+Odine Hakkında Bilgi
+Pazar Hakkında Bilgi
+Finansal Bilgiler
+Değerleme Yöntemleri
+Değerleme
+Değerleme Sonucu
+Kalınma B
+4
+10
+16
+24
+. 29
+33
+52
+53
+2
+===== PAGE 3 =====
+Kısaltmalar ve Tanımlar
+Kısaltmalar
+"ABD"
+'"A Grubu Pay/larp
+"Aracılık ve Danışmanlık Sözleşmesi"
+"Ar-Ge”
+"Bağlı Ortaklıklar"
+"B Grubu Pay/lar"
+"BİST", "Borsa" veya "Borsa İstanbul"
+"Bulut Sistemi"
+veya "SPK"
+"Odine CZH'J
+"Odine
+"Odine Şirketler Grubum
+"TCMB"
+"TERS"
+Tier-ı
+"TMS”
+'TurkcelV'
+"TÜBİTAK"
+*'TİjİK”
+"TürkTeiekomO
+"UDHAM”
+"USD*' veya "ABD$"
+Tanımlar
+Amerika Birleşik Devletleri
+Şirket'in sermayesini oluşturan A Grubu pay/lar
+0303+2023 tarihinde Türkiye Sınai Kalkınma Bankası A.Ş.,
+Yatırım Finansman Menkul DeğerEer A..Ş„ ve ihraççı
+arasında imzalanan Halka Arza Aracılık ve Danışmanlık
+Hizmetleri Yetkilendirme Sözleşmesi
+Araştırma geliştirme
+Odine Solutions FZ-LLC ve Odine Engineering Services CZH
+Şirket'in sermayesini oluşturan B Grubu pay/lar
+Borsa İstanbul AŞ.
+Şirket'in fikri mülkiyet haklarınm sahibi olduğu Odine
+Nebula platformu ve Odine ORİON yazılmı üzerine kurulu
+bulut platformu
+Sermaye Piyasası Kurulu
+Odine Engineering Services CZH s.r.o.
+Udine Solutions FZ-LLC
+Odine Solutions Teknoloji Ticaret ve Sanayi A.Ş., Odine
+Engineering Services CZH s.r.o. ve adine Solutions FZ-LLC
+Türkiye Cumhuriyeti Merkez Bankası
+Türkiye Finansal Raporlama Standartları
+Kürese] bir varlığa ve geniş bir ağ altyapjsına sahip büyük
+telekom operatörleri
+Türk Lirası
+Türkiye Muhasebe Standartları
+Turkcell İletişim Hizmetleri AŞ,
+Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+Türkiye İstatistik Kurumu
+Türk Telekom
+Ulaştırma, Denizcilik ve Haberleşme Araştırmaları Merkezi
+Amerika Birleşik Devletleri resmi para birimi
+Yılık Bileşik Büyüme Oranı
+ai Kejkrnma Ba
+===== PAGE 4 =====
+1. Rapor Bilgileri
+Raporun Amacı
+Bu rapor, Türkiye Sınai Ka[kınma Bankası A.Ş.'nin ("TSKB't) ile Odine Solutions Teknoloji Ticaret ve Sanayi
+Anonim şirketi ("Şirket") arasında 03.03.2023 tarihinde imzalanmış olan Halka Arza Aracılık Yetkilendirme
+Sözleşmesi kapsamında Şirket paylarınm halka arzında fiyata esas teşkil edecek değerin Sermaye Piyasası
+Kurulu'nun III, 62-1 sayılı Sermaye Piyasasında Değerleme Standartları Hakkmda Tebliğ hükümleri
+çerçevesinde Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla Sözleşme
+kapsamında halka anda lider yatırım kuruluşlarından biri olarak yetkilendirilmiş olan ve 05.10.2015 tarih ve
+3NK-005 (007) sayıl] yetki belgesi ile halka arzda aracılık faaliyetinde bulunma iznine sahip TSKB tarafından
+hazırlanmıştır.
+Ayrı bir kurumsal finansman bölümüne sahip olan, halka arza aracılık ve yatırım danışmanlığı faaliyetlerinde
+bulunma izinlerinin her ikisine de sahip otan TSKB Sermaye Piyasası Kurulu'nun tarih ve 21/500
+sayılı Gayrimenkul Dışındaki Vatlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak
+Esaslar Hakkındaki İlke Kararı ile 13.01.2022 tarih ve 2/56 sayılı karar uyarınca "Gayrimenkul Dışındaki
+Varlıkları Değerlemeye Yetkili Kuruluşlar" ile Makine ve Ekipmanları Değerlemeye Yetkili Kuruluşlar" olmak
+üzere iki ayrı listenin oluşturulması kapsamında, 06.10.2022 tarih ve 58/1477 sayılı Kurul onayı ile
+Gayrimenkul Dışındaki Varlıkları Değerlemeye Yetkili Kuruluşla' listesine alınmış olup, istenen şartlara haiz
+olarak gayrimenkuller dışındaki varlıklara ilişkin değerleme hizmeti vermektedir,
+Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1
+sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ" i gereği Uluslararası Değerleme
+Standartları dikkate alınarak aşağıdaki etik ökeler çerçevesinde hazırlandığını beyan ederiz.
+0
+6
+Yapılan değerbeme çatışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket'in
+pay sahiplerine zarar vermeyecek bit biçimde yürütülmüştür.
+Değerleme hizmeti, ilgili mevzuat hükümleri çerçevesinde gerekli lisans belgelerine sahip değerleme
+uzmanı tarafından Türkiye Değerleme Uzmanları Birliği Meslek Kurulları doğrultusunda yerine
+getirilmiştir.
+Değerleme işini alabilmek için bilerek yanlışj yanıltıcı Ve abartılı beyanlarda bulunulmamış ve bu
+şekilde reklam yapılmamıştır.
+Bilerek aldatıcç hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve bildirilmemiştir,
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir,
+Değerleme işi gizlilik içinde ve basiretli' bir şekilde yürütülmüştür.
+Müşterinin talimatları yerine getirmek için zamanında ve verimli şekilde hareket edilmiştir,
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir,
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler,. değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda
+yer alan diğer bağımsız, objektif tavsiyelere bağlı değildin
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır,
+Kalkınma 89 AS
+Türkiye
+===== PAGE 5 =====
+Sınırlayıcı Şartlar
+Değerlendirmemizde kullanılan veriler, Şirket'in 2021, 2022 ve 2023 yıl sonu finansal tabloları ile bu finansal
+tablolara ilişkin BDO Denet Bağımsız Denetim ve Danışmanlık Aş, tarafından hazırlanan bağımsız denetim
+raporlarından, kamuya açık olan kaynaklardan edinilen bilgiler, Şirket tarafından sağlanan geleceğe yönelik
+tahminler ile diğer bilgiler ve TSKBfnin analizlerine dayanmaktadır,
+TSKB değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmad ğ' gibi bu konularda herhangi bit sorumluluğu bulunmamaktadır.
+Değerleme çalışmasına esas teşkil etmek üzere TSKB'ye sunulan bilgi ve belgelerin doğru ve eksiksiz olduğu
+konusunda makul dikkat ve özen gösterilmiş ve bunun sonunda sunulan bilgi ve belğelerin doğru olduğu,
+ticari ve hukuki alarak gizli ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış ve bu
+çerçevede bilgi ve belgelerin güvenilirliği ve doğruluğu ayrıca teyit edilmemiştir. Bu çerçevede TSKB, elde
+edilmiş olan bilgi ve belgelerin doğru olduğunu taahhüt edememektedir,
+Elde edilen bilgilerin objektif ve bağımsız bir şekilde sorgulanması sonucunda oluşturulan ve makul oldukları
+düşünülen verilere göre hazırlanan bu raporda, verilerin benimsenmesinde gösterilen özene rağmeny şartlar
+ve olayların beklenildiği gibj gelişmemesi ve gelecekte yaşanabilecek olumsuz gelişmeler dolayısıyla Şirket
+değerinin öngörülen şekilde oluşmaması halinde TSKB ve çalışanları hiçbir şekilde sorumlu olmayacaklardır.
+Şirket'in pay sahiplerinin basiretli hareket ettiği, Şirket yönetiminin konusunda uzman kişilerden oluştuğu
+varsayılmıştrr,
+Ülkemiz ve dünya ekonomisinde yakın gelecekte gerçekleşen olayların bu rapordaki varsayımlar bölümündeki
+ekonomik verilerden ciddi sapma göstermeyeceği varsayılmıştır.
+Rapora konu Olan değerleme Çalışması, bilinen değerleme yöntemleri kullanılarak uzmanl[k bilgisi ile
+hazırlanmıştır. Piyasa koşullarında meydana gelebilecek önemli değişimlerin ŞirkeVjn değerini etkileyerek
+olumlu veya Olumsuz yönde değişim yapabileceği bilinmelidir,
+Tarafımızca Şirket ile ilgili herhangi bir hukuki veya vergisel durum tespit çalışması yapılmamıştır.
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotları)
+Şirket yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak olduğu
+varsayılmıştır.
+BU raporda, çarpan analizleri için kullanılan halka açık şirketlerin mali yapılarına ve piyasa değerlerine ilişkin
+veriler için ilgili şirketlerin internet sayfalan, diğer kamuya açık ilgili kaynaklar ite Bloomberg ve Thomson
+Reuters adlı veri platformları kullanılmıştır.
+Farklı tarihlerdeki finansal veriler ile değerleme Yöntemleri ve ağırl]klandırmalarııi kullanılması durumunda
+farklı değerlere ulaşılabilir.
+A.ŞI
+Sınai Kafkınmg AŞ.
+===== PAGE 6 =====
+Fiyat Tespit Raporunu Hazırlayana İlişkin Bilgiler;
+Fiyat Tespit Raporu'nun hazırlanmasını çeşitli yatırım bankalarında 18 yıl kurumsal finansman tecrübesi olan
+TSKB Kurumsal Finansman Müdürü Onur Aksoy ve 4 yıl kurumsal finansman tecrübesj olan Gürkan Yasin
+Özcan yönetmiştir.
+Onur Aksoy, Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı'na (Belge No: 204694), Gürkan Yasin Özcan,
+Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı'na (Belge No: 920049) sahiptir.
+Değerlemesi Yapılacak Varlık* Değerleme Tarihi ve Para Birimi
+Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır. Değerleme
+çalışmasmda para birimi olarak Şirket4jn operasyonlarında ağırlıklı olarak kullanılan ve TMS 21 uyarınca
+Şirket'in finansal tablolarında geçerli para birimi olan USD kullanılmıştır. Değerleme tarihi aynı zamanda rapor
+tarihi alan 26.02.2024'tür.
+İşbu rapor halka arz edilecek Olan Şirket paylarının satış fiyatının (30,00 TL hesaplanmıştır) nominal değeri
+olan 1 TL*f1in üzerinde olmasından dolayı, söz konusu satış fiyatı ve bu fiyatın hesaplamasında kullanılan
+yöntemlere ilişkin olarak görüş bildirmek dışmda hiçbir amaca hizmet etmemektedir.
+Kullanılan Değer Esası
+• Piyasa Yaklaşmı için Pazar Değeri,
+• Gelir Yaklaşımı için Makul Değer
+dikkate alınmıştın
+UDYnin 104 Değer Esasları kapsamında Pazar Değeri ve Makul Değer sırası 30,1 ve 50,1 uyarınca aşağıda
+tanımlanmaktadır.
+Pazar Değeri:
+Pazar Değeri, bir varlık veya yükÜmlüIÜğün, uygun pazarlama faaliyetleri sonucunda, istekli bir satıcı ve istekli
+bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri*
+muvazaasız bir işlem "ile değerleme tarihi itibarıyla el değiştirmesinde kullanılması gerekli görülen tahmini
+tutardır.
+Makul Değer:
+Makul değer, bir varlığın Veya yükümlülüğün bilgili ve istekli taraflar arasında devredilmesi için, ilgili tarafların
+her birinin menfaatini yansıtan tahmini fiyattır, Aynı zamanda 50.4 maddesi ile makul değerin kullanımına
+örnek olarak "Payları borsada işlem görmeyen bir işletmede pay sahipliği için makul olan fiyatın belirlenmesi"
+ifadesi doğrultusunda Gelir Yaklaşımı'nda kullanılmıştır.
+Türkiye
+Gi Kalkmma
+===== PAGE 7 =====
+2.
+Yönetici Özeti
+Şirket'in halka arz edilecek pay başına değerinin tespitinde indirgenmiş nakit akımları analizi ve halka açık
+benzer şirket çarpanları analizi kullanılmıştır,
+2.1 İndirgenmiş Nakit Akımları Analizi
+Odine'in özsermaye değeri hesaplamasında kullanılan İndirgenmiş Nakit Akımları Analizi özet tablosu
+aşağıdaki tabloda gösterilmektedir:
+Söz konusu metodun detaylı analizi raporun 7.1. indirgenmiş Nakit Akımları Analizi başlığı altmda yer
+almaktadır,
+Bin USD
+Net Satışlar
+FVöK
+f-vöK Mart %
+FAVöK
+FAVÖKMa
+Net işletme
+Sermayesi
+De i imi
+Yatırım
+Harcamaları
+Vergi
+Serbest Nakit
+Akımlat' 5NA)
+AOSM
+indi eme Oranı
+İndirgenmiş Nakit
+Akımla'* İNA
+İNA Toplamı
+Terminal Büyüme
+Oranı
+Te rm I Değer
+Bugünkü
+Değeri
+Firma Değeri
+Net i'43kit
+(31,12.2023 *
+Öısermaye
+De eri
+Serbest Nakit Akımları
+2024
+28.432
+6,400
+9+259
+308
+2.816
+1.600
+4.535
+4,001
+42+929
+129.279
+47,489
+90.419
+10,597
+101.014
+2025
+38.512
+10.086
+13,021
+2,155
+3.815
+2,521
+4,530
+3.527
+2026
+48.712
+14.124
+17.640
+2.180
+4,825
+3.531
+7+103
+%1334
+4.879
+2027
+58.912
+17,859
+22.274
+%371
+2.180
+5,835
+4.465
+9.794
+5:935
+2028
+60.112
+18,265
+22.832
+-257
+5954
+4,556
+12,055
+6.447
+2029
+70+432
+22,460
+%319
+27.525
+2.206
+6.976
+5.615
+12,728
+6.005
+2030
+71872
+%2,0
+22A39
+28,251
+308
+7,119
+5,610
+15,214
+%1314
+6-334
+2031
+73312
+%2,0
+22,631
+29.017
+308
+7.262
+5.658
+15,790
+%35 7
+5.800
+Kaynak: YSKB Kurvmscl Finansman
+Net ötakjt Hesaplaması bölümünde gösterilmektedir,
+lİi['etİ AŞ
+nai Kalkınma
+Terminal
+Yıl
+15,948
+7
+===== PAGE 8 =====
+2.Z Çarpan Analizi
+Firma Değeri / FAVÖK Çarpan Analizi
+Odine'in özsermave 'değeri, Firma Değeri/FAVÖK çarpanı kullanılarak aşağıdaki tabloda gösterilen çarpana
+göre hesaplanmaktadır.
+Söz konusu çarpanların detaylı analizinin gösterimi, raporun 7 Piyasa Çarpanları Analizi başlığı altında yer
+almaktadır.
+Şirket Grupları
+Yurt Dış Benzer Şirketler (%1001
+Yurt Benzer Şirketler
+*Medyan
+2.2.2. Çarpan Analizi Özeti
+FD/FAVÖK
+11,72x
+9,38x
+Odine'in çarpan analizi metoduna konu edilen FAVÖK'ü aşağıdaki tabloda gösterilmektedir
+şirket Finansalları (USDI
+FAVÖK
+31+12,2023
+12,679, 834
+Odine'in özsermaye değeri hesaplamasında kullanılan çarpan analizinden hesaplanan değeri aşağıdaki özet
+tabloda gösterilmektedir:
+Fırma Değeri
+Net Nakit
+özsermayğ Değeri
+Koynak: TSKB Kurumsal Finansman
+Türkiye
+Çarpan Analizi Özeti (Bin USDI
+118.9351
+10.596,8
+129.531,9
+Kalınma
+===== PAGE 9 =====
+2.3. Değerleme Sonucu
+Odine'nin Özsermeye değeri İndirgenmiş Nakit Akımları analizinden elde edilen özsermaye değerinin %50,
+halka açık benzer şirketlerden elde edilen piyasa çarpanları analizinden elde edilen özsermaye değerinin %50
+ağırlıklandırılması suretiyle elde edilmiştir,
+Değerleme Özeti (Bin USDI Öz Sermaye Değeri*
+Ağırlık [Ağır" klandı römış Öl Sermaye Değeri
+İndirgenmiş Nakil Akımları
+Piyasa Çarpanları Analizi*
+101.014,3
+129531,9
+Ağırlıklandınlmış Özşermaye Değeri
+* FD/FA vöK 31.12.2023 ulayıcın değerdir.
+Kaynak,' TSKB KWumsaJ finansman
+Değerleme SQfiUCU
+Ağırlıklandırılmış Özsermaye Değeri (Bin USDI
+23.02.2024 Tarihli TCMB Aliş Kuru
+Ağırlıklandınlmış Özsermawe Değeri (Bin TL)
+Ödenmiş Sermaye (TL)
+Birim Pay Değeri (TL)
+Halka Arz İskontosu 1TL)
+İskontolu Birim Pay Değeri (TL)
+Kaynak; TSKB Kurumsal Fingnsmgn
+115.273,1
+31,0047
+3.574.0089
+88.400,000
+40,43
+%2580
+30,00
+50.507,2
+64,7659
+115.213,1
+ınai Kalkınma ş! AS.
+===== PAGE 10 =====
+3. Odine Hakkında Bilgi
+Genel Bakış
+Odinet 2000 yılında kurulmuş olup, bilgi teknolojileri sektörü ve bu sektörÜn alt bileşenleri olan yazılım,
+hizmet ve donanım alanlarında faafiyet göstermektedir. 31 Aralık 2023 itibarıyla toplam çalışan sayısı 96 olan
+Odine, ulusal ve uluslararası telekomünikasyon şirketlerine şebeke yazılım çözümleri ve telekomünikasyon
+mühendislik hizmetlerj sunmaktadır. şirket Veko Giz Plaza Maslak, Sarıyer, İstanbul adresindeki kayıtıy
+merkezinde faaliyet göstermektedir. Ar-Ge faaliyetleri ise İstanbul Teknik Üniversitesi Ayazağa Kampüsü Arı.
+3 Teknokent Binası, Maslak, Sarıyer, İstanbul adresindeki Ofiste yürütülmektedir. Ayrıca, Çek Cumhuriyeti ve
+Birleşik Arap Emir[ikleri'nde iki Bağlı Ortaklık'la birlikte adine Şirketler Grubu olarak faaliyetlerine devam
+etmektedir,
+Odine, kurumsal olarak faaliyet süreçlerini ISO 9001 Toplam Kalite Yönetim Sistemi, ISO 14001 Çewe Yönetim
+Sistemi, ISO 20000-1 Bilgi Teknolojileri Hizmet Yönetim Sistemii ISO 27001 Bilgi Güvenliği Yönetim Sistemi ve
+ISO 22301 iş Sürekliliği Yönetim Sistemi sertifikasyonlarına uygun ve denetimli olarak sürdürmektedir,
+Odjnejin müşteri' portföyü ağırlıklı olarak telekomünikasyon sektöründe faaliyet gösteren firmalardan
+oluşmaktadır.
+Odine'in sunduğu çözümler/ürünler iki ana başlık altında toplanmaktadır.
+II Telekomünikasyon Ses Şebekesi Çözümleri
+2) Telekomünikasyon Veri Şebekesi Çözümleri
+Telekomünikasyon Ses Şebekesi Çözümleri:
+Şirket kendi geliştirdiği Odine Nebulae ve Odine Orion' yazılım ve altyapı çözümleri üzerine kurulu alan bulut
+platformu ile telekom operatörü ve toptan ses/veri taşıyıcısı müşterilerine; Amerika Birleşik Devletleri
+("ABD") ve Birleşik Krallıktta bulunan bölgesel veri merkezleri aracılığıyla PaaS/$aaS (PaaS: Hizmet Olarak
+Platform, SaaS: Hizmet Olarak Yazılım) şeklinde platform ve yazılım çözümleri sunmaktadır. Bu hizmetler,
+operatörlerin toptan ses trafiği operasyonlarını esnek* verimli ve yüksek performanslı bir biçimde uçtan uca
+yönetmelerini, operasyonel maliyetlerini- düşürmelerini ve tüm iş süreçlerinde verimliliği en üşt düzeye
+çıkarmalarını sağlamaktadırı Ek olarak ses şebekesi çözümleri altında geliştirdiği Odine Gatekeeper• ve Odine
+Pathfinder@ ürünleriyle müşterilerine tamamlayıcı ürünler sunmaktadır,
+Odjneiin telekomünikasyon ses şebekesi çözümleri aşağıdaki ürÜn/hizmetIerden oluşmaktadır,
+Odine Orion"; Kendi geliştirdiği yazılım ile ses yönetimi çözümü alanında kural tabanlı çağrı yönlendirme,
+trafik yönlendirme optimizasyonu, teklif yönetimi, derecelendirme, faturalandırma, numara taşınabilirliği,
+teknik ve operasyon raporlaması ve analitiği, ihtilaf yönetimi özellikleri ile firmaların toptan ses trafiğini
+kolaylıkla yönetmelerine yardımcı olmaktadır,
+Odine Nebula@: Eski nesil yerinde/fiziki uygulamalardan tamamen bulut dönüşümünü mümkün kılan bulut
+tabanlı ses yönetim platformudur. Odine*nin Platform Hizmeti Odine Odinejnin toptan şeş
+trafiği yönetimi yazılımı olan Odine Orion' (SaaS) ile birlikte çalışmaktadır.
+Odine Nebula+•: Esnek H[brit Ses Yönetim Platformu, hibrit seçenekler arayan operatörler için, verind ve
+genel bulut çözümü seçenekleri sunmaktadır,
+Türkiye AŞ.
+===== PAGE 11 =====
+Odine Gatekeeper@: Telekom operatörlerinin olası toptan ses trafiği dolandırıcılığı olaylarına karş önceden
+tedbir almak için vaka tespiti, veri güvencesi ve sürekli testlerle telekom şebekesinin yönetilmesini
+sağlamaktadır- Gatekeeper, yurt dışından başlatılan uluslararası çağrıların vasal yönlendiriciler üzerinden
+Mobil Operatör şebekesine tesliminde yaşanan dolandırıcılık faafiyetlerinin önüne geçilmesi amacıyla
+geliştirilen bir sistemdir. Makul bir hata payı ile Arayan Hat Tanımlama (CLI -Catljng Line Identifıcation) elde
+edilmesi, çağrı kurulumlarındaki gecikmeler ile ses kalitesinde düşüşün önüne geçilerek müşteri
+memnuniyetinin artırılması ve uluslararası çağrı sonlandırma gelirinde yaşanan kayıpların ortadan
+kaldırılmasını hedefleyen bir üründür.
+Odine Pathfinder Operatörlerin yüksek çağrı hacimlerini, karmaşık yönlendirmeyi ve sürekli artan ara
+bağlantı sayısını desteklemek için mevcut altyapıların dönüştürülmesini sağlayan merkezi yönlendirme
+sunucusudur (Centralized Routing Server- CRS),
+Firma, EMEA, APAC ve Amerika bölgelerinde satış personeli bulundurarak 2023 yılında 11 farklı ülkede ses
+şebekesi çözümleri kategorisinde ürün satışları gerçekleştirmiştin Odinet pazarlama stratejisi doğrultusunda
+2018 yılında markasını ve ürünlerini lanse etmiş ve 2020-2022 yılları arasında önemli müşterilere ürün
+satışları gerçekleştirerek Tier-l operatör segmentine giriş yapmıştır.
+Ayrıcaj Türkiye'de Turkcell tarafından Odine Orion@ ses yönetimi çözümü, sabit, ulusal ve uluslararası ara
+bağlantılar için yüksek performanslı, gerçek zamanlı dinamik çağrı yönlendirme, kalite ve maliyet
+optimizasyonu için kullanılmaktadır.
+Telekomünikasyon Veli Şebekesi Çözümleri
+Odine, Telekomünikasyon Veri Şebekesi Çözümleri alanında özel ve hibrit bulut telekom şebekelerinin
+tasarımı ve üretiminde uzman [aşmış bir şirkettin Bu alanda Tier-l telekom operatörlerinin fiziksel altyapılarını
+sanal[aştırmaya odaklanan bulut bilişim çözüm ortağı ve yazılım çözümleri üreticisidir. Odine, yurt içi ve yurt
+dışındaki teknoloji tedarikçileri ile iş birlikleri kurarak telekom operatörlerinin bulut tabanlı altyapılara
+dönüşüm ihtiyaçlarını karşılayabilen bir ekosistem oluşturmakta ve uzman ekibiyle donanımdan yazılıma,
+tasarımdan bakıma kadar olan dönüşüm sürecinde hizmet vermektedir. Şirket, bulutlaşma, 5G servisleri, akıllı
+teknolojiler ve uç ağ (edge) uygulamalarının servi5 merkezli modellerle hayata geçirilmesinde önemli bir rol
+oynamaktadır. Sanallaşma platformlarının sanal makinelerden mikroservislere dönüştürülmesi sürecinde
+danışmanlık sağlayarak şirketlere uçtan uca sorunsuz bir geçiş şunmaktadrrr Odine, telekom operatörlerinin
+şebeke ve servislerini devreye almak için bütünleşik sanallaştırılmış şebeke fonksiyonları yöntemini
+kullanarak çözümler sunmaktadır. Turkcell için Türkiye'nin ilk ticari bulut telekom altyapısını kurmuş ve bu
+altyapıya mühendislik hizmetleri vermeye devam etmektedir. Şirket, global telekom piyasasında büyük ses
+getiren bu altyapı projesi ile uluslararası alanda benzer projeleri gerçekleştirebilecek teknik kapasiteye
+sahiptir. Udine, OrionS ve Nebula@ ürünleri ile hizmet verdiği yurt dışındaki müşterilere ek olarak* Birleşik
+Krallıkj Yeni Zelanda ve ABD'de satış personeli istihdam ederek global telekom operatörlerine laaS modeliyle
+çekirdek ve uç şebekelerinin bulut dönüşümünü gerçekleştirmek üzere satış ve pazarlama faaliyetlerine
+odaklanmıştır, Şirket ayrıca Ukraynaiğa Lifecell'in ilk L TE geçişinin bir- parçası olarak, teknoloji partneri
+ile birlikte sanal EPC alt yapışını kurmuş ve başarılı bir şekilde devreye almıştır. Odine, uluslararası projeler
+için mühendislik hizmeti sunma yeteneği ile kendi teknoloji Ortaklarına destek sağlamaktadır, kısa, orta ve
+uzun vadeli mühendis tahsis edebilmektedir.
+ai Bank' JA.Ş[
+11
+===== PAGE 12 =====
+Odilü% 5G ekosisteminde ve yazılım tanımlı şebeke (software defined networks) çözümleri kapsamında,
+birçok iş ortağı ile Telekom Operatörlerine yeni nesil teknoloji çözümleri de sunmakta, bu çözümleri mevcut
+şebekelere entegre etmekte, gerektiğinde dönüşüm sağlamakta ve sonrasında mühendislik ve bakım
+hizmetleri vermektedir, Bu kapsamda Şirket'in sunduğu başlıca çözümler aşağıda verilmektedir.
+-SEBA: Yazılım Tanımlı Fiber Genişbant Erişim Sistemi* SEBA (Software Defined Network Enabled Broadband
+Access), operatörlerin bulut bilişim teknolojileri ile sanal sunucular üzerinde çalışarak donanm altyapı
+maliyetinin düşürülmesini sağlar.
+-SD-WAN (Software-Defined Wide Area Network- Yazılım tanımlı geniş alan ağ): Firmaların geniş alan ağı
+yönetimine yeni nesil yazılım tabanlı çözümler sunan
+-5G FWA: Sabit Kablosuz Erişim (FWAj, kısıtlı fiber ağ altyapısını kullanarak ağ operatörlerinin banliyö ve kırsal
+alanlara ultra yüksek hızlı geniş bant sunmasını sağlayarak, fiberin döşenmesi ve bakımının son derece pahalı
+olduğu ev ve iş yerlerine yüksek hızlı internet ulaştırılmasını sağlar,
+-Open RAN: Open Radio Access Network birden fazla tedarikçiden sağlanabilen ağ bileşenleri arasında
+kullanılacak arayüz tanımlamalarının yapıtmış olduğu sanallaştırılmış açık radyo erişim ağı çözümletj sunar.
+-Servis Orkestrasyönu AÇfk kaynak kodlu ve bulut tabanlı sanallaştırma çözümlerine uçtan uça otomasyon
+sağlayan orkestrasyon servis hizmetidir.
+Satış Modelleri ve Faaliyetler
+Finansal tablo dönemleri itibarıyla satış gelirlerinin ana kategoriler bazında sınıflandırılmasına ilişkin tabloya
+aşağıdaki tabloda yer veriEmektedir:
+Satışlar (TL)
+Telekomünikasyon
+Ses Şebe kesi Çözümleri
+Telekomünikasyon
+Veri Şebekesi Çözümleri
+Satıştan İadeler
+Net Satış Toplam
+Kgynok: Şirket jzohmamesi
+31.12.2020
+14.229.554
+232,706010
+1464917,425
+10
+o
+100
+31.12.2021
+19.142.817
+234.745.186
+195.133,252
+10
+120
+-30
+100
+31,122022
+30.502,696
+297.559.687
+328.072,383
+9
+91
+100
+3112,2023
+40.858.355
+745,364.786
+114.964,482)
+771.258.659
+5
+91
+-2
+100
+Araştırma ve geliştirme süreci devam eden önemli nitelikte ürün ve hizmetler
+Şirketlin araştırma ve geliştirme süreci devam eden önemli nitelikte ürün ve hizmetlerine ilişkin çalışmaların
+tamamı, Şirketlin İstanbul Teknik Üniversitesi ARI Teknokent Teknoloji Geliştirme Bölgesi'nde bulunan ARI-3
+Teknopark şubesinde sürdürülmektedir. Söz konusu ürün ve hizmetlere ilişkin araştırma ve geliştirme
+sürecinde gelinen aşama hakkında ticari sırrı açığa çıkarmayacak nitelikte kamuya duyurulmuş bilgiler Işığında
+aşağıda yer verilmektedir.
+Kalkınma 83
+12
+===== PAGE 13 =====
+• OPCO Karlılık Platformu;
+Global telekom operatörlerinin farklı ülkelerdeki iştiraklerinin denetim sistemlerinin farkh[lkları nedeniyle
+konsolide karlılığınl takip etmekte yaşadığı zorlukları çözmeyi amaçlayan OPCO Karlılık Platformuı Orion
+ürünü üterinde geliştirilen proje Ocak ayında tamamlandı ve önümüzdeki dönemde satışa sunulması
+planlanmaktadır.
+m Ses Güvenlik Duvarı Modülü:
+Telekom operatörlerinin güvenlik şartlarını sağlamayan ve dolandırıcılık şüphesi içeren çağrıları reddetmeyi
+amaçlayan bir ürün modülü geliştirilmesi planlanmaktadır. Analiz süreci ve algoritma geliştirme devam
+etmekte olup, ardından ürün kodlama süreçlerine geçilecektir.
+o Yeni Nesil Ağlar İçin Yapay Zekâ Öğrenmesi Tabanlı Servis Güvence Sistemi:
+Makine öğrenmesi kullanılarak özellikle 56 çözümleri sunan alt yapılar için sistemlerin çalışmasını kontrol
+ederek olası sorunları önceden tespit etmeyi amaçlar, UDHAM onaylı proje kapsamında veri toplama ve
+algoritma geliştirme çalışmaları planlanmıştır.
+Ağ Fonksiyonları Sanal[aştırma Yönetim ve Orkestrasyon ürünü:
+Sanallaşan telekom şebeke fonksiyonları için sanal makineleri yöneten bir ürün geliştirifmesi
+planlanmaktadır, Analiz süreci devam etmekte olup, ardından geliştirme süreçlerine geçilecektir,
+• Konteyner Tabanlı Sanallaşma Fonksiyonların Merkezi Yönetim Sistemi Modülü:
+Konteyner tabanlı farklı telekom sanallaştırma alt yapılarınm tek bit merkezden yönetilmesini sağlamayı
+hedefler. UDHAM onaylı proje kapsamında veri toplama ve ana[iz sonuçlarına göre geliştirme süreçleri
+planlanmıştır,
+• Yazılım Tabanlı Veri Depolama Fonksiyonların Merkezi Yönetim Sistemi Modülü:
+Yazılım tabanlı veri depolama ürünlerinin telekom sanallaşma fonksiyonları ile entegrasyonunu sağlamayı ve
+farklı yapıdaki ürünlerin sorunsuz entegrasyonunu hedefler. UDHAM onaylı proje kapsamında veri toplama
+ve analiz sonuçlarına göre geliştirme süreçleri planlanmıştır.
+Ağ Altyapı Otomatikleştirme Ürünü Geliştirilmesi:
+Telekom operatörlerinin ağ fonksiyonlarını otomatik olarak yönetmeyi amaçlayan UDHAM onaylı proje
+kapsamında ürün için analiz süreci ve algoritma geliştirme devam etmekte olup, ardından ürün kodlama
+süreçleri başlanacaktın
+i Ban
+===== PAGE 14 =====
+Sermaye ve Ortaklık Yapısı;
+Udine Solutions Ticaret ve sanayi A.Ş.'nin halka arz sonucunda sermaye yapısının aşağıdaki şekilde olması
+planlanmaktadır:
+Hissedar
+Alper Tunğa Sağu Burak
+Fırat Kerim Ersoy
+Odine International Holding UK
+LLP
+Hidayet Didem Zapsu Bilvay
+Deniz Han Bilyav
+Doğu Kaan Bilyay
+Halka Açık
+TOPLAM
+Kaynak: Şirket İzahnumesj
+Tarihçe ve Kurumsal Yapı:
+Pay
+Gru
+A
+E
+A
+B
+Halka Arz Öncesi
+Pay
+(TL nominal)
+15.188.727,00
+24,591173+00
+3315273,00
+1748.856,00
+9.945,ooopo
+14.917.500,00
+14.917.500,00
+88.400.000,00
+Oran
+%420
+%100
+Pay
+Grubu
+B
+B
+Halka Arz Sonrası
+(TL nominal)
+3375,27300
+1.748.856,00
+5.348.969,00
+8.023.451,00
+8.023.451,00
+44.200.000,00
+110.500.000
+Oran
+%22,3
+%100
+1999
+Odine Solutions
+2001
+Odine Solutions
+2011
+Odine Solutions
+2014
+Odine Solutions
+Şirket, Yeni Müzik Bilgisayar Ticaret ve Sanayi AŞ. unvanı ile İstanbul'da
+kurulmuştur.
+Şirket ünvanı "Gelgit Bilgisayar Teknoloji Ticaret ve Müzik Sanayi A.Ş."
+olarak değiştirilmiştin
+07.06.2011 tarihli Olağan Genel Kurul'da alınan karar ile "Verscom
+Bilgisayar Teknoloji Ticaret ve Sanayi AŞ." olarak değiştirilmiştin
+Yurt dışı pazarlardaki etkinliği arttırmak için telekom çözümleri sunan
+Dubai'de yerleşik Odine LLC kurulmuştur.
+Şirket Ar-Ge faaliyetlerine 2014 yılında Yılda Teknik üniversitesi (YTÜ)
+Teknoparkında başlamıştır.
+===== PAGE 15 =====
+2016
+Odine Solutions
+2018
+Odine Solutions
+2019
+Odine Sol utions
+2020
+Odine Solutions
+2021
+Odine Solutions
+2022
+Odine Solutions
+Küynok,' Şirket İzahnnmesj
+Faaliyetlerin ve yazılım projelerinin genişlemesi ile birlikte 2016 yılından
+itibaren de İstanbul Teknik Üniversitesi' (İTÜ) An Teknokent'te Ar-Ge
+faaliyetlerine devam etmektedir.
+27.03.2018 tarihli Olağan Genel Kurul toplantısında alınan kararla Şirket
+Esas Sözleşmesi'nin 2'nci maddesi tadil edilerek "Odine Solutions Teknoloji
+Ticaret ve Sanayi AŞ," olarak değiştirilmiştir,
+adine markasını ve bu markaya ait Odine ve Odine Orion'
+ürünlerinin lanşmany gerçekleştirilmiştir.
+Avrupa pazarında Profesyonel Mühendislik Hizmetleri sunmak üzere Çek
+Cumhuriyeti'nde yerleşik Odjne CZH kurulmuştur.
+ŞirkeV Yurt dışındaki Tier— 1 operatöre ilk satışım gerçekleştirmiştir.
+Şirket, Endonezya ve Yeni Zelanda pazarma giriş yapmıştın
+şirket, İngiltere'ye satış yaparak Tief-l pazarına giriş yapmıştır,
+Bank -f AS.
+15
+===== PAGE 16 =====
+Pazar Hakkında Bilgi
+4.
+Küresel Bilgi ve İletişim Teknolojileri Sektörü
+Global Bilgi ve İletişim Teknolojileri pazar büyüklüğü 2021 yılına göre 2022 yılında büyüme ile 4A
+trilyon dolar seviyesine yükselirken alt sektörlere bakıldığında bilgi teknolojileri pazar büyüklüğü %9,3
+büyümüş ve iletişim teknolojileri pazar büyüklüğünde ise bir daralma görülmüştür.
+Küresel Bilgi ve iletişim Teknoloji Sektörü Pazar Büyüklüğü (Milyar
+3.118
+1,974
+2018
+Kaynnk,: Şirket jzahngme5i
+3 840
+2019
+fl-gtjg
+1.843
+2020
+1936
+2,324
+2021
+2.540
+2022
+Bilgi es ] letişim Teknolojileri
+2023 Yılında küresel bilgi ve iletişim sektörü pazarının %55 oranında büyüyerek yaklaşık trilyon USD
+seviyesine ulaştığı tahmin edilirken 2023-2026 dönemi arasında yıllık ortalama %56 büyüyerek 5,8 trilyon
+USD seviyesine ulaşması öngörülmektedir.
+Bilgi ve İletişim Teknolojileri Sektörü Pazar Büyüklüğü Büyüme Beklentileri (Milyar USD)
+5.785
+5.418
+s,d4ğ
+2023
+Kaynak: Şirket izahnnme5i
+m 3ilzi Teknolojileri iletişim Teknolojileri
+Ekonomik büyümenin hızlanmasından dolayı son kullanıcı pazarlarına yatırımların ve analitik, bulut bilişim,
+akıllı şehir teknolojileri, sektörel platformlar ve dijital dönüşüm farkındalığının artmasının bu büyümeyi
+tetikleyeceği öngörülmektedir,
+I fi
+===== PAGE 17 =====
+Türkiye'de Bilgi ve iletişim Sektörü
+TÜBİSAD 2022 Türkiye Bilgi ve İletişim Teknolojileri pazar veriİerj raporuna göre, 2018 yılında 131 milyar TL
+Olan pazar büyüklüğü 2021 yılında 2659 milyar TL'ye yükselmiş, 2022 yılında ise 3947 milyar TL olarak
+ölçümlenmiştirl 2022 yılında ölçümlenmeye yeni eklenen şirketlerin 14,2 milyar TL'lik büyüklüğü de eklenince
+toplam pazar büyüklüğü 408,9 milyar TL olarak ölçümlenmiştir. Böylece 2018 ile 2022 yılları arasında yıllık
+birleşik büyüme olarak gerçekleşmiştir. Alt segmentlere bakıldığında, 2022 yılında İletişim Teknolojileri
+213,9 milyar TVlik pazar büyüklüğünü oluştururken Bilgi Teknolojileri 195 milyar TL'fik pazar büyüklüğünü
+yansıtmaktadır. Aynı yıllar içerisinde dolar cinsinden Bilgi ve iletişim Teknolojileri pazar büyüklüğüne
+bakıldığında da sektörün büyüme gösterdiği görülmektedir. 2018 ile 2022 yılları arasında Bilgi Teknolojileri
+segmentinde yıllık birleşik büyüme %4,9 olurken İletişim Teknolojileri 5egmentinde ise daralma
+olmuştur.
+Türkiye Bilgi ve İletişim Teknoloji Sektörü Pazar Büyüklüğü (Milyar USD)
+2018
+Koynak.' Şirket İzchnomes/
+2019
+2020
+2021
+O ISO -TL
+2022
+Bilgi Teknn]ojileri
+iletişim
+Türkiye Bilgi ve İletişim Teknoloji sektörünün 2022 yılı verileri alt kategoriler bakımından incelendiğinde,
+2139 milyar TL'lik kısmı İletişim Teknolojilerl 195 milyar TL'lik kısmını ise Bilgi Teknolojileri oluşturmaktadır,
+İletişim Teknolojileri altında Elektronik Haberleşme alt kategorisi 13043 milyar TL büyüklüğü ile en büyük
+pazarı oluşturmaktadır, USD bazında 2022 yılı Türkiye Bilgi ve iletişim Teknoloji sektörünün alt kategorileri
+incelendiğinde, Elektronik Haberleşme kategorisinin 79 milyar USD*lik bir pazar büyüklüğünü, bilgi
+teknolojileri altında yer atan yazılım kategorisinin işe 4,8 milyar USD*lik bir pazarı temsil ettiği görülmektedir.
+T LİS
+===== PAGE 18 =====
+Türkiye Bilgi ve İletişim Teknoloji Sektörü Alt Segment Büyüklükleri (2022, Milyar USD)
+12,9
+Donanım,
+İletişim Teknolojiler'
+Kgyngk; Şirket İzahılümesi
+Küresel Genel Bulut Sektörü
+Donar11tTı,5y1
+B ilgi Teknolojileri
+Şirket'in ana faaliyeti telekomünikasyon sektöründe faaliyet gösteren müşterilerine bulut hizmetleri
+sunmaktır. Gartner firması tarafından genel bulut hizmetlerine yönelik dünya çapında son kullanıcı
+harcamaları konusunda yapılan tahminlere göre 2018 yılında 1967 milyar USD düzeyinde olan genel bulut
+harcamalarının %257 yıllık bileşik büyüme oranı ile 2022 yılında 491 milyar USD düzeyine ulaşmıştır.
+Gartner firması 2023 yılında genel bulut harcamalarının %217 artarak 597,3 milyar USD düzeyine ulaşmasını,
+2024 yılında 'ise 2023 yılına göre artarak 724,6 milyar USD düzeyine ulaşmasını öngörmektedir,
+Küresel Genel Bulut Pazarı (Milyar USD)
+196,7
+2018
+266,4
+2019
+2700
+2020
+412,5
+2021
+421,0
+2022
+Kgvnokj Şirket bahnamesi
+7ÜrkİWf+ Aş.
+591,3
+202]
+Tiİ
+2024
+kalkınma Banka
+===== PAGE 19 =====
+Gartner firmasının analizlerinde genel bulut hizmetleri alt segmentleri araqnda 2020 yılında en yüksek
+harcama yapılan alt segment Bulut Uygulama Hizmetleri (Saas) olup 102,8 milyar USU [ik bir pazar
+büyüklüğüne sahiptir. Bulut Uygulama Hizmetlerine yönelik harcamaların 2020-2024 yılları arasında %22,6
+yıllık bileşik büyüme oranı ile 232,3 milyar dolar büyüklüğe ulaşması tahmin edilmektedir, Bulut Sistemi
+Altyapı Hizmetleri (laaS) ise ikinci en büyük harcama gerçekleştirilen alt segment olup 2020 yılında 59,2 milyar
+dolarlık pazar büyüklüğünün %34,8 yıl[ık bileşik büyüme oram ile 2024 yılında 195,4 milyar dolarseviyesine
+ulaşması tahmin edilmektedir, 2020 yılında 46,3 milyar dolarlık büyüklük ile üçüncü sırada yer alan Bulut
+Uygulama Altyapı Hizmetlerinin (PaaS) ise 2020-2024 yılları arasında yıllık bileşik büyüme oranı ile
+170,4 milyar dolar seviyesine ulaşması öngörülmektedir,
+Küresel Genel Bulut Pazarı Hizmet Türlerine Göre Kırılını (Milyar USD)
+Hizmet Türleri
+Bulut İş Süreci Hizmetleri (BPaaS)
+Bu[ut Uygulama Altyapı Hizmetler] (PaaS)
+Bulut Uygulama Hizmetleri (5aaS)
+Bulut Yönetimi ve Güvenlik Hiztnetlerj
+Bulut Sistemi Altyapı Hizmetleri (laaS)
+Masaüstü Hizmeti
+Toplam
+Kaynak: Şirket İzahnnmesi
+Küresel Telekomünikasyon Bulut Sektörü
+2020
+46,1
+46,3
+102,8
+14,3
+59,2
+270,0
+2021
+55,0
+146,3
+28,5
+90,9
+412,6
+2022
+59,9
+112,0
+167,3
+34,5
+114,8
+491,0
+2023
+65,2
+139,0
+197,3
+42,4
+150,3
+597,3
+2024
+71,1
+170,4
+232,3
+51,9
+195,4
+3ş
+724,6
+YBBO
+Telekomünikasyon sektöründe faaliyet gösteren şirketler günümüzün rekabetçi ortamında kârlılıklarını
+artırabilmek için yatırım harcamalarım azaltmaya çalışmaktadır. Web sitelerinde ve mobil uygulamalarda
+artan veri üretimi hacmi, müşteri memnuniyetini artırmak için müşteri merkezli uygulamalar sunmaya artan
+odaklanmas yatırm ve faaliyet harcamalarının kontrol edilmesi ve azaltılma ihtiyacının artması gelişen
+teknolojilerin büyümesini sağlayan önemli faktörlerdendir. Ölçek ekonomisi, maliyet etkinliği,
+ölçeklenebilirlik, stratejik karar vermede yardım, gelişmiş üretkenlik ve performans, esneklik, daha hızlı
+pazara sürüm süresi, kritik uygulamaların daha iyi kontrolü gibi avantajların yanı sıra iş aksama sürelerinde ve
+kayıplarında azalmalar sağlaması nedeniyle işletmeler arasında elektronik haberleşmede buluta yönelim
+artmıştın Consul People Sektör Raporu'nda atıfta bulunulan MarketsandMarkets Telecom Cloud Market
+raporuna göre, 2020 yılında 7,5 milyar USD düzeyinde olan Telekomünikasyon Bulut Pazarı büyüklüğü, 2021
+yılında %20 oranında büyüme ile 9 milyar USD düzeyine ulaşmış, 2022 yılında ise bir önceki yıla kıyasla %27,8
+oranında büyüme ile IIŞ milyar USD düzeyine çıkmıştır. MarketsandMarkQts, telekomünikasyon bulut
+pazarının 2027 yılma kadar %23,1 yıllık bileşik büyüme oranı ile 32,5 milyar USD düzeyine ulaşmasını
+öngörmektedir.
+Kaikşnma AŞ
+19
+===== PAGE 20 =====
+Telekomünikasyon Bulut Pazarı (Milyon USDI
+1,500
+2020
+Koynak: Şirker izohnomesi
+9.000
+11.500
+2022
+32,500
+2027
+Telekomünikasyon Bulut Pazarı'nın büyümesinde aşağıdaki faktörlerin etkili olduğu düşünülmektedir,
+5G standardının ortaya çıkış ve 5G'de 10T kullanımınım telekomünikasyon bulutu talebini hızlandırması.
+Bulut yerel (Cloud Nativel ortamın sağladığı büyüme,
+• 5G4dekj büyümenin eM8B (Gelişmiş Mobil Geniş Bant), mMTC (Büyük Makina Tipi İletişim ve URLLC 1UEtra
+Güvenilir Düşük Gecikmeli İletişim)'nin önünü açması.
+• Telekomünikasyon bulutunu kullanarak faaliyet ve yatırım giderlerini azaltılması.
+Bileşenlerine göre telekom bulut pazarı platform, çözümler ve hizmetler olarak sınıflandırılmaktadır: Telekom
+bulut çözümleri, iletişim hizmet sağlayıcıların (CSP"lerin) ağ altyapılarmı ve radyo erişim şebekelerini
+sanallaştırmak ve modernleştirmek amacıyla tasarlanmış bir ürün paketi sunmaktadtr, Bu platformlar, çoklu
+bulut platformları, özel 5G ve ş[nır bilişim (Edge computing) gibi teknolojileri kullanarak işletmelerin bulut
+yeteneklerinden faydalanmalarını sağlamaktadır. Çözümler, işletmelerin ağ karmaşıklığını azaltmada önemli
+bir rol oynamaktadır ve yapay zekâ, makine öğrenimi ve büyük veri analitiği gibi teknolojilere dayanarak veri
+toplama, görselleştirme, analiz ve izleme gibi süreçlere odaklanmaktadır. Bu çözümler, telekom
+operatörlerinin maliyetlerini düşürürken müşteri deneyimini iyileştirmektedir. Ağ sanallaştırma,
+bulutlaştırma, otomasyon çözümleri, yönetim ve orkestrasyon ile bulutta lokal çekirdek ve orkestrasyon
+çözümleri gibi alanlarda çeşitli çözümleri içermektedir, Hizmetler segmenti ise telekom bulut çözümlerinin
+uygulanması, devreye alınması ve entegrasyonunda önemli bir rol oynamaktadır, bu segmentfn hızla
+büyümesi beklenmektedir,
+Bileşenlerine göre Telekomünikasyon Bulut Pazarı (Milyon USD)
+Bileşen
+Platform
+Çölümler
+Hizmetler
+Toplam
+2020
+3,171
+2,567
+1.762
+7,500
+2021
+3.807
+3.104
+2.089
+9.000
+2022
+4,856
+3.997
+2.637
+11+500
+2023
+5.925
+4.903
+3,172
+14.000
+2024
+8.464
+7+056
+4,480
+20.000
+2025
+12.269
+10,305
+6.425
+29.000
+1026
+13.113
+11097
+6-791
+31.000
+2027
+13.745
+11+718
+7.037
+32.500
+YBBO 2020-27
+Kaynök: Şrket İzohncmesi
+Şirket, telekomünikasyon bulut hizmetleri üzerine odaklanarak, telekom operatörlerine ekipman satın alma,
+yönetme ve bakam yapma zorunluluğu olmaksızın ticari operasyonlarını yürütme imkâm sunar. Bu model,
+'Türkiye A.Ş

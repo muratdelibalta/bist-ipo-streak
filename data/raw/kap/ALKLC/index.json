@@ -1,0 +1,70 @@
+{
+ "code": "ALKLC",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1291004,
+   "publishDate": "25.05.2024 13:48:05",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Altınkılıç Gıda ve Süt Sanayi A.Ş. TSSD",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1291004_1.pdf",
+     "name": "Altınkılıç  TSSD.pdf",
+     "id": "4028328c8f3f759b018faf3fb3a37a2f",
+     "bytes": 155906
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1290985,
+   "publishDate": "25.05.2024 13:19:49",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Altınkılıç Gıda ve Süt Sanayi A.Ş. izahname 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1290985_1.pdf",
+     "name": "Altınkılıç İzahname(1).pdf",
+     "id": "4028328c8f3f759b018faefbbee17475",
+     "bytes": 4987461
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1291350,
+   "publishDate": "27.05.2024 18:10:49",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1293011,
+   "publishDate": "31.05.2024 12:24:24",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Altınkılıç Gıda ve Süt Sanayi Ticaret A.Ş. Paylarının Halka Arz Sonuçları ve İdari Sorumluluğu Bulunan Kişilerin Pay Alımları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1293011_1.pdf",
+     "name": "KAP Altınkılıç Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328d8f3f7793018fcde95e8967ea",
+     "bytes": 106977
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

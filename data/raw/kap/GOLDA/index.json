@@ -1,0 +1,106 @@
+{
+ "code": "GOLDA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1620969,
+   "publishDate": "26.06.2026 13:01:51",
+   "kapTitle": "GOLDA GIDA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "GOLDA",
+   "summary": "Golda Gıda Sanayi ve Ticaret A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1620969_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d9ec11d42019f02e9e4f7602e",
+     "bytes": 714311
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1620967,
+   "publishDate": "26.06.2026 13:01:15",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Golda Gıda Sanayi ve Ticaret AŞ  Fiyat Tespit Raporu ve Sorumluluk Beyanı Sayfa 1-36",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1620967_1.pdf",
+     "name": "Golda _Fiyat Tespit Raporu_1-36.pdf",
+     "id": "4028328c9ec11d3d019f0047c97c474d",
+     "bytes": 5940956
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1620936,
+   "publishDate": "26.06.2026 12:46:52",
+   "kapTitle": "GOLDA GIDA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "GOLDA",
+   "summary": "Golda Gıda Sanayi ve Ticaret A.Ş.'nin SPK tarafından onaylanan izahnamesinin 1. kısmı",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1620936_1.pdf",
+     "name": "İzahname_1.pdf",
+     "id": "4028328d9ec11d42019f02def5735ee2",
+     "bytes": 9555244
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1621220,
+   "publishDate": "26.06.2026 18:46:42",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1623637,
+   "publishDate": "03.07.2026 14:13:10",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "GOLDA Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1623637_1.pdf",
+     "name": "Golda_Gıda_Halka_Arz_Sonuclari.pdf",
+     "id": "4028328d9f0a0a58019f278d5a4a6854",
+     "bytes": 116013
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1623769,
+   "publishDate": "03.07.2026 15:16:55",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "GOLDA Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1623769_1.pdf",
+     "name": "Golda_Gıda_Halka_Arz_Sonuclari.pdf",
+     "id": "4028328c9f0a085a019f27e6ccba5bf4",
+     "bytes": 116002
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

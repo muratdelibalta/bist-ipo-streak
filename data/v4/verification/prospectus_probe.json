@@ -1,0 +1,20 @@
+{
+ "ipos": 232,
+ "with_pdf": 218,
+ "files": 223,
+ "pages": 17172,
+ "pages_median": 64,
+ "pages_max": 333,
+ "text_layer": 23,
+ "scanned": 192,
+ "attachments": 220,
+ "attachments_one_part": 130,
+ "text_layer_hits": {
+  "borcluluk": 9,
+  "favok": 9,
+  "amortisman": 5,
+  "nakit_akis": 5,
+  "bilanco": 16,
+  "denetim": 17
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "code": "GWIND",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 926374,
+   "publishDate": "09.04.2021 18:49:40",
+   "kapTitle": "GALATA WIND ENERJİ A.Ş.",
+   "stockCodes": "GWIND",
+   "summary": "Galata Wind Enerji A.Ş. Tasarruf Sahiplerine Satış Duyurusu hk.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_926374_1.pdf",
+     "name": "GWIND Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7850aacc0178b745dcaa1b18",
+     "bytes": 156794
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 926376,
+   "publishDate": "09.04.2021 18:49:52",
+   "kapTitle": "GALATA WIND ENERJİ A.Ş.",
+   "stockCodes": "GWIND",
+   "summary": "Galata Wind Enerji A.Ş. Fiyat Tespit Raporu hk.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_926376_1.pdf",
+     "name": "GWIND Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7850aacc0178b7376dbd17c8",
+     "bytes": 1875643
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 926365,
+   "publishDate": "09.04.2021 18:47:36",
+   "kapTitle": "GALATA WIND ENERJİ A.Ş.",
+   "stockCodes": "GWIND",
+   "summary": "Galata Wind Enerji A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi hk.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_926365_1.pdf",
+     "name": "GWIND İzahname 1. Kısım (Sayfa 1 - 50).pdf",
+     "id": "4028328d7850aacc0178b740668618ef",
+     "bytes": 3876070
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 929019,
+   "publishDate": "18.04.2021 22:47:59",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Galata Wind Enerji A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_929019_1.pdf",
+     "name": "GWIND_Halka Arz Sonuclari.pdf",
+     "id": "4028328d7850aacc0178e67fb7f32a9d",
+     "bytes": 285316
+    },
+    {
+     "n": 2,
+     "file": "sonuc_929019_2.pdf",
+     "name": "GWIND_Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328d7850aacc0178e67fb8022a9e",
+     "bytes": 456793
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 929022,
+   "publishDate": "19.04.2021 08:39:07",
+   "kapTitle": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
+   "stockCodes": "DOHOL",
+   "summary": "Bağlı Ortaklığımız Galata Wind Enerji A.Ş. hisselerinin halka arz sonuçları hk.",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_929022_1.pdf",
+     "name": "GWIND_Halka Arz Sonuclari.pdf",
+     "id": "4028328d7850aacc0178e6e4d4552b3e",
+     "bytes": 285099
+    },
+    {
+     "n": 2,
+     "file": "sonuc_929022_2.pdf",
+     "name": "GWIND_Yuzde Besten Fazla Alanlar.pdf",
+     "id": "4028328d7850aacc0178e6e4d45f2b3f",
+     "bytes": 262264
+    },
+    {
+     "n": 3,
+     "file": "sonuc_929022_3.pdf",
+     "name": "GWIND_Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328d7850aacc0178e6e4d46e2b40",
+     "bytes": 458317
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 929033,
+   "publishDate": "19.04.2021 09:37:37",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Galata Wind Enerji A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_929033_1.pdf",
+     "name": "GWIND Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328c7850aacc0178e8d31b20314b",
+     "bytes": 458683
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,85 @@
+{
+ "code": "METEN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1634682,
+   "publishDate": "17.07.2026 19:58:16",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Metgün Enerji Yatırımları A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1634682_1.pdf",
+     "name": "Metgün Enerji - TSSD.pdf",
+     "id": "4028328d9f52dddd019f70f991ec2e65",
+     "bytes": 143879
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1634681,
+   "publishDate": "17.07.2026 19:57:56",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Metgün Enerji Yatırımları A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1634681_1.pdf",
+     "name": "Metgün Enerji - Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9f52dddd019f70c360a62aa2",
+     "bytes": 4664784
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1634673,
+   "publishDate": "17.07.2026 19:54:59",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Metgün Enerji Yatırımları A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1634673_1.pdf",
+     "name": "Metgün Enerji - İzahname - 1. Bölüm.pdf",
+     "id": "4028328d9f52dddd019f70fdbe793000",
+     "bytes": 8843021
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1635923,
+   "publishDate": "23.07.2026 10:19:18",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Metgün Enerji Yatırımları A.Ş. Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1635923_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c9f52dc3f019f8db084387ac4",
+     "bytes": 106674
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1635923_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c9f52dc3f019f8db0843f7ac5",
+     "bytes": 86000
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

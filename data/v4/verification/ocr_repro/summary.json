@@ -1,0 +1,30 @@
+{
+ "gpu/supplied_value": {
+  "pages": 100,
+  "text_identical": 100,
+  "boxes_identical": 98,
+  "numbers_cached": 11098,
+  "numbers_changed": 0
+ },
+ "gpu/other": {
+  "pages": 60,
+  "text_identical": 58,
+  "boxes_identical": 58,
+  "numbers_cached": 2159,
+  "numbers_changed": 0
+ },
+ "cpu/supplied_value": {
+  "pages": 40,
+  "text_identical": 40,
+  "boxes_identical": 40,
+  "numbers_cached": 4471,
+  "numbers_changed": 0
+ },
+ "cpu/other": {
+  "pages": 40,
+  "text_identical": 40,
+  "boxes_identical": 40,
+  "numbers_cached": 1302,
+  "numbers_changed": 0
+ }
+}

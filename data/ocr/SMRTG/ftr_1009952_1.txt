@@ -1,0 +1,1240 @@
+===== PAGE 1 =====
+Smart
+GÜNEŞ TEKNOLOJİLERİ
+Smart Güneş Enerjisi Teknolojileri Araştırma Geliştirme Üretim
+Sanayi ve Ticaret Anonim şirketi
+FİYAT TESPİT RAPORU
+07.03.2022
+Türkiye Sınai Kalkınma Bankası A.Ş.
+i Kalkın
+asıAŞ.
+===== PAGE 2 =====
+İçindekiler
+ı.
+2.
+3.
+4.
+5.
+6.
+7,
+8.
+9.
+10.
+RAPOR BİLGİLERİ
+YÖNETİCİ ÖZETİ
+SMART GÜNEŞ TEKNOLOJİLERİ HAKKINDA BİLGİ
+PAZAR HAKKINDA BİLGİ
+FİNANSAL BİLGİLER
+iLişKiLi TARAFLAR VE iLişKiLi TARAFLARLA YAPILAN İŞLEMLER HAKKINDA BİLGİLER
+DEĞERLEME YÖNTEMLERİ
+DEĞERLEME
+DEĞERLEME SONUCU
+EKLER
+III
+nai Kal
+Türkiye Sınai Kalkınma Bankası A.Ş
+7
+10
+11
+22
+30
+37
+48
+49
+61
+62
+Bankası AŞ.
+2
+===== PAGE 3 =====
+Kısaltmalar
+1/2 ve 1/3 hücreler
+t
+20xx 3.ç.
+ABD
+ABD Doları veya USD
+Anti-damping
+AOSM
+Avrupa Yeşil Mütabakatl
+Bifacial
+Big Celi
+BİST Elektrik Endeksi
+BİST Yıldız Pazar
+ı
+bL
+Bloomberg
+Bloomberg New Energy Finance
+Borsa İstanbul veya Borsa
+BOT
+Busbar, BB
+Canadian Solar
+COVlD-19
+Dünya Bankası
+Enerji ve Tabii Kaynaklar Bakanlığı
+2019-2023 Stratejik Planı
+EPC
+Erciyes Anadolu Holding
+ESG
+ı
+ı
+Yüzde
+Ve
+Yaklaşık
+Hücrelerin lazer kesim ile iki eş ve üç eş parçaya kesilmiş halleri
+20xx yıll 3.çeyreği
+Anonim Şirket
+Amerika Birleşik Devletleri
+Amerika Birleşik Devletleri'nin resmi para birimi
+Damping karşıtı
+Ağırlıklı ortalama sermaye maliyeti
+Araştırma ve geliştirme
+2019 Aralık ayında açıklanan Avrupa'da iklim değişikliği ve çevresel bozulmanın
+önüne geçilmesi için AB'yi modern, kaynak verimli ve rekabetçi bir
+sürdürülebilir ekonomiye dönüştüren yeni bir büyüme stratejisinin temelini
+oluşturan kapsamlı bir politika girişimleri seti
+Kaldıraçsız Beta
+Çift taraflı
+Büyük hücre
+Borsa İstanbul'da işlem gören ve elektrik üretim sektöründe faaliyet gösteren
+firmaların oluşturduğu endeks
+Borsa İstanbul'da ilk kotasyonda halka arz edilen kısmının piyasa değeri 300
+milyon TL ve üzeri olan payların işlem gördüğü pazardır
+Kaldıraçlı Beta
+Finansal hizmet sektöründeki ve diğer endüstrilerdeki profesyonellerin,
+kullanıcıların gerçek zamanlı finansal piyasa verilerini izleyip analiz
+edebilmelerini sağlayan veri dağıtım şirketinin adi
+Bloomberğin enerji sektörüne dair finansal araştırmaları gerçekleştiren birimi
+İnşa Et-İşlet-Projede Kal (Build-Own-Operate)
+Borsa İstanbul A.Ş.
+Yap-İşIet-Devret (Build-Operate-Transfer)
+Oluşturulan stringlerin birbirine seri ve paralel bağlanmalarını sağlayarak
+akımın bağlantı kutusuna iletilmesini sağlayan metal iletkenler,
+Canadian Solar Inc.
+Koronavirüs Hastalığı 2019
+Şirkete özgü Risk Primi
+Borç / (Borç+Öz Sermaye)
+Gelişmekte olan ülkelerde yoksulluğun azaltılması ve ortak refahın artırılması
+amacıyla faaliyet gösteren uluslararası kalkınma bankası
+Öz Sermaye / (Borç+Öz Sermaye)
+enerji verimliliğini
+Sürdürülebilir enerji arz güvenliğini sağlamak,
+önceliklendirmek ve artırmak, kurumsal ve sektörel kapasiteyi güçlendirmek,
+enerji ve tabii kaynaklarda bölgesel ve küresel etkinliği artırmak, enerji ve tabii
+kaynaklar alanında teknoloji geliştirme ve yerlileştirme, piyasalarda
+öngörülebilirliği artırmak, sürdürülebilir madencilik ile üretim kapasitesini
+artırmak amaçlarıyla Bakanlık tarafından hazırlanan strateji planı
+Enerji Nakil Hattı
+Mühendislik Projelendirme inşaat
+and
+(Engineering, Procurement,
+Construction)
+Erciyes Anadolu Holding A.Ş.
+Çevresel, Sosyal ve Kurumsal Yönetişim
+Sınai K
+Türkiye Sınai Kalkınma Bankası A.Ş.
+a Bagkası AŞ
+===== PAGE 4 =====
+ETKB
+EUR veya Euro veya Avro
+EV
+FAVÖK
+First Solar
+Fraunhofer
+Fraunhofer Raporu
+Fotovoitaik
+t
+Gl (158.75 mm)
+ğ G20
+GEPA
+Güneş FV
+jGw
+Half-cut
+Halka Arz Eden Pay Sahibi
+Halka Arza Aracılık Yetkiiendirme
+Sözleşmesi veya Sözleşme
+Ingot
+Intemational Technology Roadmap
+for Photovoltaic Report 2020 veya
+JTRPV 2020 raporu
+ı
+ISO
+ISO/IEC
+ITRPV
+İNA
+ı
+JA Solar
+Jinko
+Kapasite Raporu
+v
+Karapınar YEKA-I GES
+fi
+Kiwa İtalya
+Kurul
+Küresel Güneş Atlası
+kWh
+LONGi
+tvııo (182 mm)
+ı
+M12 (210 mm)
+m2
+rv12 (156,75 mm)
+ı
+1.
+ı
+Enerji ve Tabii Kaynaklar Bakanlığı
+Avrupa Birliği'nin resmi para birimi
+Elektrikli araç (Electric Vehicle)
+Faiz, amortisman ve vergi öncesi kâr
+Firma değeri
+First Solar Inc.
+Fraunhofer Enstitüsü
+Fraunhofer Enstitüsü tarafından hazırlanan "Technical Assessment Report for
+1.2 GW Solar Celi Manufacturing Facility in Turkey'l raporu
+Fotovoltaik, güneş hücreleri ya da güneş panelleri sayesinde güneşten elektrik
+elde etme yöntemidir
+Fotovoltaik
+mm'lik hücreler
+20 Maliye Bakanı ve Merkez Bankası Başkanı Grubu
+Türkiye Güneş Enerjisi Potansiyeli Atlası
+Güneş enerjisi santrali
+Güneş Fotovoltaik
+Gigawatt
+Lazer kesim yarım hücre
+Smart Holding A.Ş.
+Konsorsiyum Eş Liderleri ile Halka Arz Eden Pay Sahibi arasında 30.11.2021
+ta rihinde imzalanmış Halka Arz Aracılık Yetki Sözleşmesi
+Polisilikon'un ergitilerek büyütülmesi ile oluşan kütükler
+Verband Deutscher Maschinen- und Anlagenbau e. V. tarafından yayınalanan
+"International Technology Roadmap for Photovoltaic: 2020 Results” raporu
+Uluslararası Yeşil Enerji Sertifikası
+Uluslararası Standardizasyon Örgütü
+Uluslararası Standardizasyon Örgütü ve Uluslararası Elektroteknik
+Komisyonu'nun ortak bir teknik komitesidir. Amacı, bilgi ve iletişim teknolojisi
+alanlarında standartları geliştirmek, sürdürmek ve teşvik etmektir.
+International Technology Roadmap for Photovoltaic
+İndirgenmiş nakit akımları
+JA Solar Holdings
+JinkoSolar Holding Co., Ltd.
+Türkiye Odalar ve Boisalar Birliği tarafından 09.02.2021 tarihinde hazırlanan ve
+geçerlilik tarihi 16.02.2023'te son bulan rapor
+YEKA ihalesi sonucu kurulmuş Konya'da bulunan güneş enerji santrali
+Borçlanma Maliyeti
+Öz Sermaye Maliyeti
+Kiwa Cermet italia S.p.A
+Sermaye Piyasası Kurulu
+Dünya Bankası tarafından güneş enerjisi sektörüne dair araştırmaların
+paylaşıldığı platform
+Kilowatt saat
+LONGi Green Energy Technology Co. Ltd.
+182x182 mm'lik hücreler
+210x210 mm'lik hücreler
+Metrekare
+156,75x156,75 mm'lik hücreler
+nai K
+Türkiye Sınai Kalkınma Bankası A.Ş.
+ma Bankası A.Ş
+4
+===== PAGE 5 =====
+M2, GI, M6, MIO hücre teknolojileri
+tvi6 (166 mm)
+Mn
+Mono PERC
+Ü MWp
+NASA
+ı
+OECD
+I OSB
+PERC
+ı
+Phono Solar
+Pozitif Tolerans
+PwC Sektör Raporu
+Sermaye Piyasası Mevzuatı
+Smart İHK
+Smart Sumec JV veya Smart Sumec
+SPK
+SUMEC
+Şirket, Smart Güneş, Smart Solar,
+İhraççı veya Smart
+Smart Ar-Ge
+TEYDEB 1501
+TEYDEP
+Tierl
+TL veya Türk Lirası
+Trade Map
+Trina
+TUV SÜD
+TÜBİTAK
+Türkiye Odalar ve Borsalar Birliği
+Uluslararası Enerji Ajansı
+ı
+1.
+i
+Bu ibareler kısaltmalar kısmında verilen hücre boyutlarının tanımlanmasında
+kullanılan ibarelerdir. Kare şeklindeki hücrelerin kenar uzunlukları hücre tipini
+belirlemekte, her farklı kenar uzunluğu için M2, GI gibi farklı bir isim
+kullanılmaktadır.
+166x166 mm'lik hücreler
+Milimetre
+milyon
+Emisyon yüzeyi pasifleştirilmiş arka katman (Passivated Emitter and Rear Celi)
+MegaWatt
+Megawatt hour/Megawatt saat
+Megawatt peak
+Ulusal Havacılık ve Uzay Dairesi (National Aeronautics and Space
+Administration)
+Ekonomik Kalkınma ve işbirliği örgütü
+Orta Gerilim
+Organize Sanayi Bölgesi
+Passivated Emitter and Rear Celi, Emisyon yüzeyi pasive edilmiş arka katman
+Phono Solar Technology Co., Ltd.
+— 0/+5 Watt panel güç çıkış toleransı
+Güneş FV sistemlere yönelik çözümler sunan yazılım sistemi
+PwC Yönetim Danışmanlığı A.Ş. tarafından hazırlanan Aralık 2021 tarihli
+"Türkiye'de Güneş Enerjisi Sektörü, FV Hücre ve Panel Üretimi” raporu
+The Renewable Energy Corporation
+Risksiz Getiri Oranı
+Supervisory Control and Data Acquisition
+Sermaye Piyasası Kanunu ile Kurul ve BİST tarafından çıkarılan tüm tebliğler,
+yönetmelikler, ilkeler, kararlar ve sair ikincil mevzuat
+Smart Güneş Enerjisi Teknolojileri Araştırma Geliştirme Üretim Sanayi ve
+Ticaret Anonim Şirketi- İHK Holding Anonim Şirketi Konsorsiyumu
+Smart Sumec Enerji Ekipmanları ve Pazarlama Anonim şirketi
+Sermaye Piyasası Kurulu
+SU MEC Group Corporation
+Smart Güneş Enerjisi Teknolojileri Araştırma Geliştirme Üretim Sanayi ve
+Ticaret A.Ş.
+Smart Ar-Ge Üretim Sanayi Ticaret A.Ş
+Vergi Oranı
+Türkiye Elektrik iletim Anonim Şirketi
+TÜBİTAK Dönem 1501 Sanayi Ar-Ge Projeleri Destekleme Programı
+Teknoloji ve Yenilik Destek Programları
+Bloomberg New Finance tarafından her 3 ayda bir açıklanan liste
+Türkiye Cumhuriyeti'nin resmi para birimi
+Uluslararası ticaret verileri paylaşımı yapan bir veritabanı
+Trina Solar Co., Ltd.
+Türkiye Sınai Kalkınma Bankası Anonim Şirketi
+Türkiye Ticaret Sicil Gazetesi
+Technischer Überwachungsverein
+Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+Türkiye'deki tüm yerel ticaret, sanayi ve denizcilik odaları ile borsaların
+oluşturduğu konfederasyon
+Paris merkezli özerk bir hükümetler arası örgüt
+ınai
+Türkiye Sınai Kalkınma Bankası A.Ş.
+nma Bankası AŞ.
+5
+===== PAGE 6 =====
+USD/MWh
+Wafer
+YBBO
+YEKA
+Türkiye Sınai Kalkınma Bankası A.Ş.
+Amerika Birleşik Devletleri Doları bölü Megawatt saat
+İngot[arın dilimlenmiş hali, gofret olarak da tanımlanabilir.
+Yıllık bileşik büyüme oranı
+Yenilenebilir Enerji Kaynak Alanları
+ınaj Kal nma Bankası A.Ş.
+6
+===== PAGE 7 =====
+Rapor Bilgileri
+ı.
+Raporun Amacı
+Bu rapor, Türkiye Sınai Kalkınma Bankası A.Ş.'nin ile Smart Güneş Enerjisi Teknolojileri Araştırma Geliştirme
+Üretim Sanayi ve Ticaret Anonim Şirketi arasında 30.11.2021 tarihinde imzalanmış olan Halka Arza Aracılık
+Yetkilendirme Sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil edecek değerin
+Sermaye Piyasası Kurulu'nun 111-62.1 sayılı Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ
+hükümleri çerçevesinde Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla
+Sözleşme kapsamında halka arzda lider yatırım kuruluşlarından biri olarak yetkilendirilmiş olan ve
+05.10.2015 tarih ve BNK-005 (007) sayılı yetki belgesi ile halka arzda aracılık faaliyetinde bulunma iznine
+sahip TSKB tarafından hazırlanmıştır.
+Ayrı bir kurumsal finansman bölümüne sahip olan, halka arza aracılık ve yatırım danışmanlığı
+faaliyetlerinde bulunma izinlerinin her ikisine de sahip olan ve değerlemeyi yapacak "Sermaye Piyasası
+Faaliyetleri Düzey 3 Lisansı” veya 'Türev Araçlar Lisansı”na sahip en az 5 kişiyi tam zamanlı olarak istihdam
+eden TSKB, Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca yapılan duyuru
+çerçevesinde gayrimenkuller dışındaki varlıklara ilişkin değerleme hizmeti verebilmektedir.
+Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111-62.1
+sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ"i gereği Uluslararası Değerleme
+Standartları dikkate alınarak aşağıdaki etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket'in pay
+sahiplerine zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme hizmeti, ilgili mevzuat hükümleri çerçevesinde gerekli lisans belgelerine sahip değerleme
+uzmanı tarafından Türkiye Değerleme Uzmanları Birliği Meslek Kurulları doğrultusunda yerine
+getirilmiştir.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde
+reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve bildirilmemiştir.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir.
+Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer
+alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlendirmemizde kullanılan veriler, Şirket adına Eren Bağımsız Denetim A.Ş. tarafından Smart Gün
+Enerjisi Teknolojileri Ar-Ge Üretim Sanayi ve Ticaret A.Ş. ve Bağlı Ortaklıkları 30 Eylül 2021 ve 30 Eylül 20
+ınaı Kai
+Bankası A.Ş,
+7
+Türkiye Sınai Kalkınma Bankası A.Ş.
+===== PAGE 8 =====
+ile 31 Aralık 2020, 31 Aralık 2019 ve 31 Aralık 2018 tarihleri itibarıyla hazırlanmış konsolide finansal tablolar
+ve özel bağımsız denetçi raporu, kamuya açık olan kaynaklardan edinilen bilgiler, Şirket yönetiminin iş
+planı, talebimiz üzerine Şirket tarafından sağlanmış bilgiler, Şirket tarafından sağlanan geleceğe yönelik
+tahminler ve diğer bilgiler ve TSKB'nin analizlerine dayanmaktadır.
+TSKB değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır.
+Değerleme çalışmasına esas teşkil etmek üzere TSKB'ye sunulan bilgi ve belgelerin doğru ve eksiksiz olduğu
+konusunda makul dikkat ve özen gösterilmiş ve bunun sonunda sunulan bilgi ve belgelerin doğru olduğu,
+ticari ve hukuki olarak gizli ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış ve bu
+çerçevede bilgi ve belgelerin güvenilirliği ve doğruluğu ayrıca teyit edilmemiştir. Bu çerçevede TSKB, elde
+edilmiş olan bilgi ve belgelerin doğru olduğunu taahhüt edememektedir.
+Elde edilen bilgilerin objektif ve bağımsız bir şekilde sorgulanması sonucunda oluşturulan ve makul
+oldukları düşünülen verilere göre hazırlanan bu raporda, verilerin benimsenmesinde gösterilen özene
+rağmen, şartlar ve olayların beklenildiği gibi gelişmemesi ve gelecekte yaşanabilecek olumsuz gelişmeler
+dolayısıyla Şirket değerinin öngörülen şekilde oluşmaması halinde TSKB ve çalışanları hiçbir şekilde
+sorumlu olmayacaklardır.
+Şirket'in pay sahiplerinin basiretli hareket ettiği, Şirket yönetiminin konusunda uzman kişilerden oluştuğu
+varsayılmıştır.
+Şirket'in faaliyetlerini ciddi anlamda etkileyen (olağandışı mali kriz, doğal afetler, olağandışı siyası ve yasal
+değişiklikler, öngörülemez hukuki gelişmeler vb. gibi) alışılagelen dışında bir engel olmadan işletmenin
+sürdürülebilirliği esasına göre öngörülebilir gelecekte faaliyet göstermeye devam edeceği varsayılmıştır.
+Ülkemiz ve dünya ekonomisinde yakın gelecekte gerçekleşen olayların bu rapordaki varsayımlar
+bölümündeki ekonomik verilerden ciddi sapma göstermeyeceği varsayılmıştır.
+Rapora konu olan değerleme çalışması, bilinen değerleme yöntemleri kullanılarak uzmanlık bilgisi ile
+hazırlanmıştır. Piyasa koşullarında meydana gelebilecek önemli değişimlerin Şirket'in değerini etkileyerek
+olumlu veya olumsuz yönde değişim yapabileceği bilinmelidir.
+Tarafımızca Şirket ile ilgili herhangi bir hukuki veya vergisel durum tespit çalışması yapılmamıştır.
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve
+dipnotları) Şirket yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak
+olduğu varsayılmıştır.
+Farklı tarihlerdeki finansal veriler ile değerleme yöntemleri ve ağırlıklandırmaların kullanılması durumunda
+farklı değerlere ulaşılabilir.
+Fiyat Tespit Raporunu Hazırlayana İlişkin Bilgiler:
+Fiyat Tespit Raporu'nun hazırlanmasını çeşitli yatırım bankalarında 14 yılık kurumsal finansman tecrübesi
+olan TSKB Kurumsal Finansman Müdürü Emir Ali Yazgan yönetmiştir. Emir Ali Yazgan, Sermaye Piyasası
+Faaliyetleri Düzey 3 Lisansı'na (Belge No: 205934) sahiptir.
+Türkiye Sınai Kalkınma Bankası A.Ş.
+ınaiK ma Bankası AŞ.
+8
+===== PAGE 9 =====
+Değerlemesi Yapılacak Varlık, Değerleme Tarihi ve Para Birimi
+Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır. Değerleme
+çalışmasında para birimi olarak Şirket'in ana gelir ve gider kalemleri ağırlıklı olarak ABD doları cinsinden
+olduğu için ABD doları kullanılmıştır.
+Değerleme tarihi aynı zamanda rapor tarihi olan 07.03.2022'dir.
+İşbu rapor halka arz edilecek olan Şirket paylarının satış fiyatının (14,0 TL olarak hesaplanmıştır) nominal
+değeri olan 1 TL'nin üzerinde olmasından dolayı, söz konusu satış fiyatı ve bu fiyatın hesaplamasında
+kullanılan yöntemlere ilişkin olarak görüş bildirmek dışında hiçbir amaca hizmet etmemektedir.
+ınai Kaikın aBankasıAŞ.
+9
+Türkiye Sınai Kalkınma Bankası A.Ş.
+===== PAGE 10 =====
+2.
+Yönetici Özeti
+Şirket'in halka arz edilecek pay başına değerinin tespitinde indirgenmiş nakit akımları analizi ve çarpan
+analizi kullanılmıştır.
+2.1. İndirgenmiş Nakit Akımları Analizi
+('000 USD)
+Net Satışlar
+% Büyüme
+Satışların
+Maliyeti
+% Büyüme
+Brüt Kar
+Brüt Kar Marjı
+Faaliyet Gideri
+Satışlara Oranı
+FAVÖK
+FAVÖK Marjı
+İşletme
+Sermayesi
+Değişimi
+vergi (FVöK
+Üzerinden)
+Yatırımlar
+Nakit
+Akımı
+2022
+163.609
+(137.688)
+25.922
+(4.908)
+(%3)
+21.013
+%13
+(25.804)
+(4.146)
+(39.393)
+(48.330)
+2023
+228.247
+%40
+(192.186)
+36.061
+%16
+(6.847)
+(%3)
+29.214
+(20.161)
+(4.321)
+(10.162)
+(5.430)
+2024
+311.381
+%36
+(261.321)
+50.060
+%16
+(9.341)
+(%3)
+40.719
+%13
+(25.495)
+(6.209)
+(31.997)
+(22.983)
+2025
+337.167
+%8
+(281.091)
+%8
+56.076
+%17
+(10.115)
+(%3)
+45.961
+%14
+(7.519)
+(6.577)
+(18.148)
+13.717
+2026
+406.318
+%21
+(334.842)
+%19
+71.477
+%18
+(12.190)
+(%3)
+59.287
+%15
+(20.934)
+(8.649)
+(23.144)
+6.560
+2027
+635.885
+(518.451)
+117.434
+%18
+(19.077)
+(%3)
+98.358
+%15
+(69.884)
+(16.961)
+(22.648)
+(11.134)
+2028
+809.733
+%27
+(656.050)
+%27
+153.683
+%19
+(24.292)
+(%3)
+129.391
+%16
+(51.693)
+(22.715)
+(14.090)
+40.893
+2029
+920.303
+%14
+(742.700)
+177.603
+(27.609)
+(%3)
+149.994
+(31.537)
+(26.553)
+(14.170)
+77.734
+2030
+1.028.063
+%12
+(826.370)
+201.693
+(30.842)
+(%3)
+170.851
+%16
+(30.076)
+(30.441)
+(6.210)
+104.123
+2031
+1.134.959
+(907.526)
+227.433
+(34.049)
+(%3)
+193.385
+%17
+(41.661)
+(34.699)
+(6.250)
+110.774
+Terminal
+Yıl
+195.318
+(3.503)
+(35.086)
+(19.890)
+136.839
+Kaynak: Smart Güneş
+İNA Değerleme Özeti
+İNA Firma Değeri
+Toplam Net Finansal Borç
+İNA Öz Sermaye Değeri
+Smart İHK Defter Değeri*
+Öz Sermaye Değeri
+*Şirket'in ortaklık oranı nispetinde, 30.09.2021 itibarıyla
+2.2. Çarpan Analizi
+2.2.1 Piyasa Çarpanları Analizi
+Yurt Dışı Benzer Şirketler (bin USD)
+Çarpan Analizi Firma Değeri
+Toplam Net Borç
+Çarpan Analizi Öz Sermaye Değeri
+Smart İHK Defter Değeri*
+Öz Sermaye Değeri
+*Şirket'in ortaklık oranı nispetinde, 30.09.2021 itibarıyla
+Türkiye Sınai Kalkınma Bankası A.Ş.
+('000 USD)
+262.358
+13.476
+248.882
+340
+249.222
+FD/FAVÖK 2021
+194.779
+13.476
+181.303
+340
+181.643
+ınai Kal
+ma Bankası A.Ş,
+10
+===== PAGE 11 =====
+2.2.2 Sektör Çarpanları Analizi
+BİST Elektrik Endeksi (bin USD)
+Çarpan Analizi Firma Değeri
+Toplam Net Borç
+Çarpan Analizi Öz Sermaye Değeri
+Smart İHK Defter Değeri*
+Öz Sermaye Değeri
+*Şirket'in ortaklık oranı nispetinde, 30.09.2021 itibarıyla
+BİST Yıldız Pazar (bin Amerikan Doları)
+Çarpan Analizi Firma Değeri
+Toplam Net Borç
+Çarpan Analizi Öz Sermaye Değeri
+Smart İHK Defter Değeri*
+Öz Sermaye
+*Şirket'in ortaklık oram nispetinde, 30.09.2021 itibarıyla
+2.3. Değerleme Sonucu
+FD/FAVÖK 2021
+130.644
+13.476
+117.168
+340
+117.508
+FD/FAVÖK 2021
+78.926
+13.476
+65.450
+340
+65.790
+Değerleme çalışması kapsamında İNA yöntemine %30, yurt dışı benzer şirketlere %20, BİST Elektrik
+Endeksi'ne %25, BİST Yıldız Pazar'a ise %25 ağırlık verilmiştir.
+Bu kapsamda kullanılan ağırlıklandırmanın özeti ve söz konusu ağırlıklandırma sonucunda hesaplanan öz
+sermaye değeri aşağıdaki tabloda verilmektedir:
+Değerleme Özeti (bin ABD Doları)
+Yurt Dışı Benzer Şirketler FD/FAVÖK 2021
+BİST Elektrik Endeksi FD/FAVÖK 2021
+BİST Yıldız Pazar FD/FAVÖK 2021
+İNA
+Mrlıklandırılmış Öz Sermaye Değeri
+Öz Sermaye Değeri
+181.643
+117.508
+65.790
+249.222
+Ağırlık
+Ağırlıklandırılmış Öz
+Sermaye Değeri
+36.329
+29.377
+16.447
+74.767
+156.920
+Çalışma kapsamında hesaplanan pay başına değer, halka arz iskontosu ve halka arz fiyatı aşağıdaki tabloda
+verilmektedir:
+Değerleme Sonucu
+Ağırlıklandırılmış Öz Sermaye Değeri (USD '000)
+USD / TL kuru
+Ağırlıklandırılmış Öz Sermaye Değeri (TL '000)
+Ödenmiş Sermaye (TL)
+Birim Pay Değeri (TL)
+Halka Arz İskontosu (%)
+İskontolu Birim Pay Değeri (TL)
+156.920
+14,189
+2.226.588
+127.500.000
+17,5
+14,0
+* Rapor tarihinden bir önceki iş gününde TCMB tarafindan açıklanan USD / TL alış ve satış kuru ortalamasıdır,
+Türkiye Sınai Kalkınma Bankası A.Ş.
+ınai Kai
+ankası A.Ş.
+11
+===== PAGE 12 =====
+Smart Güneş Teknolojileri Hakkında Bilgi
+3.
+Şirket, güneş enerjisi sektöründe bir üretim ve değer mühendisliği merkezi olma hedefi ile 2014 yılında
+kurulmuş ve faaliyete geçmiştir. Şirket, işbu fiyat tespit raporu tarihi itibarıyla güneşten elektrik enerjisi
+üretimi için panel üretimi yapmakta olup doğrudan elektrik enerjisi ve/veya yenilenebilir enerji
+üretmemektedir.
+Şirket bünyesinde 30 Eylül 2021 itibarıyla toplam 533 çalışan ve 4 adet yönetim kurulu üyesi olmak üzere
+toplamda 537 kişi bulunmaktadır. Şirket'in, 114 kişilik beyaz yaka çalışanına ilaveten üretim tarafında 419
+mavi yaka çalışanı bulunmaktadır. Beyaz yaka kadrosunun 69'u lisans 23'ü ise lisansüstü öğrenim görmüş
+olup bunlardan 48'i Şirket'in mühendis kadrosunu oluşturmaktadır. Şirket'in 31 Aralık 2021 dönemi
+itibarıyla ise çalışan sayısı 540'tır. Şirket'in 9 yönetim kurulu üyesi bulunmaktadır. Şirket genelinde kadın
+çalışan oranı %49 olup, ilerleyen süreçte bu oranın %50'ye çıkarılması hedeflenmektedir.
+Şirket, İstanbul'un Beykoz ilçesinde yer alan yerleşkesinde merkezi yönetim faaliyetlerini, Kocaeli'nin
+Gebze ilçesinde yer alan 23.410 m2'Iik alan üzerine kurulu fabrikasında üretim faaliyetlerini yürütmektedir.
+Türkiye Odalar ve Borsalar Birliği tarafından 09.02.2021 tarihinde hazırlanan ve geçerlilik tarihi
+16.02.2023'te son bulan Kapasite Raporu'na göre Şirket, %90 verim ile saatte 380 güneş paneli üretim
+kabiliyetine sahiptir. Kapasite Raporu vardiyalı çalışma dikkate alınmaksızın hazırlanmış olmakla birlikte
+fabrika 8'er saatlik 3'er mesaiden 24 saat boyunca çalışmaktadır.
+Yurt dışı satış stratejisi kapsamında etki alanını geliştirmek için Şirket, Ukrayna'da 22.01.2019 tarihinde
+Smart Solar Ukr LLC ve Almanya'da 22.02.2019 tarihinde Smart Solar Technology GmbH ve 27.02.2019
+tarihinde Icarus Solar GmbH ticaret unvanlı bağlı ortaklıklarını kurmuştur. Şirket, 2021 yılı Eylül ayı itibarıyla
+11 ülkeye ürün veya hizmet ihracatı gerçekleştirmiştir. Şirket'in müşteri portföyü içerisinde özel sektör
+kuruluşları ile son kullanıcılar yer almaktadır ve ağırlıklı olarak herhangi bir bayilik, aracılık yahut
+distribütörlük ağı kurulmaksızın direkt satış kanalı tercih edilmektedir. Bu müşteri portföyüne güneş paneli
+satışı ile mühendislik ve projelendirme hizmetleri sunulmaktadır.
+Sermaye ve Ortaklık Yapısı:
+Paylarını Halka Arz Eden Pay Sahibi, Şirket'in 127.500.000 TL nominal tutarındaki mevcut sermayesini
+oluşturan payların tamamına sahiptir.
+Halka Arz Eden Pay Sahibi'nin sahip olduğu toplam (ek satış hariç) 6.340.000 TL nominal değerli paylar
+halka arz edilecek ve 121.160.000 TL nominal değerli payı kalacaktır.
+Ek satış olması halinde, Halka Arz Eden Pay Sahibi'nin sahip olduğu azami 6.368.000 TL nominal değerli
+paylar da dağıtıma tabi tutulacaktır. Bu kapsamda halka arz sonrasında Smart Holding A.Ş. asgari
+114.792.000 TL nominal değerli paya sahip olacaktır.
+Halka arz sonrasında Şirket sermaye yapısının aşağıdaki şekilde olması planlanmaktadır.
+Hissedar
+Smart Holding A.Ş.
+Halka Arz Edilen
+Grubu
+Halka Arzdan Önce
+TL
+35.000.wo
+92.500.000
+Halka Arz Sonrası
+(Ek Satış Hariç)
+Halka Arz Sonrası
+(Ek Satış Dahil)
+27,45
+72,55
+TL
+35.ow.ooo
+86.160.000
+31.840.000
+22,88
+56,31
+20,81
+TL
+35.000.000
+79.792.000
+38.208.000
+22,88
+52,15
+24,97
+ınai K
+Bankası A.Ş,
+2
+Türkiye Sınai Kalkınma Bankası A.Ş.
+===== PAGE 13 =====
+Hissedar
+Toplam
+Halka Arzdan Önce
+Grubu
+127.500.000
+100,00
+Halka Arz Sonrası
+(Ek Satış Hariç)
+TL
+100,00
+153.000.000
+Halka Arz Sonrası
+(Ek Satış Dahil)
+TL
+100,00
+153.ow.ooo
+Kaynak: Smart Güneş
+Bağlı Ortaklıklar ve İştirakler:
+Şirket'in 30.09.2021 itibarıyla hazırlanan konsolide finansal tablolara konu edilen Bağlı Ortaklık ve
+İştirakleri:
+Şirket Unvanı
+Smart Güneş Teknolojileri
+Pazarlama A.Ş.*
+Smart Güneş Enerji Ekipmanları
+Pazarlama A.Ş.
+Smart GES Enerji Üretim A.Ş.
+Smart Sumec Enerji Ekipmanları
+ve Pazarlama A.Ş.
+Smart Güneş Enerjisi Teknolojileri
+Ar-Ge Üretim Sanayi Ticaret A.Ş &
+İHK Holding A.Ş Konsorsiyumu
+icarus Solar GmbH
+Smart Solar Ukr LLC
+Smart Solar Technology GmbH
+Faaliyet Alanı
+Panel ve santral bileşenleri satışı
+Panel ve santral bileşenleri satışı
+GES kurulumu, elektrik üretimi ve
+satış
+Panel ve santral bileşenleri satış
+Panel ve santral bileşenleri satışı
+Panel ve santral bileşenleri satışı
+Panel ve santral bileşenleri satışı
+Panel ve santral bileşenleri satışı
+Sahip Olunan Pay
+%100
+%100
+%100
+%100
+Kurulduğu Ülke
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Almanya
+Ukrayna
+Almanya
+Kaynak: Şirket Bağımsız Denetim Raporu
+* Şirket ile 31.03.2021 tarihinde birleşerek tasfiyesiz infisah olmuştur.
+Tarihçe:
+2014 Yılı: Şirket, 11.08.2014 tarihinde 10.000 TL kuruluş sermayesiyle İstanbul Ticaret Sicil Müdürlüğüne
+tescil edilerek "Avrupa GES Yenilenebilir Enerji Üretim Sanayi Ticaret Limited Şirketi” unvanı ve 10.000 TL
+sermaye ile kurulmuştur.
+2016 Yılı: 28.11.2016 tarihli genel kurul kararı 01.12.2016 tarihinde İstanbul Ticaret Sicil Müdürlüğü'nde
+tescil ve 07.12.2016 tarihli ve 9214 sayılı TTSG'de ilan edilerek Şirket'in türü değiştirilerek anonim şirket
+olmasına, ticaret unvanının mevcut ticaret unvanı olan I'Smart Güneş Enerjisi Teknolojileri Araştırma
+Geliştirme Üretim Sanayi ve Ticaret Anonim Şirketi” olarak değiştirilmesine ve sermayesinin 50.000 TL'ye
+çıkarılmasına karar verilmiştir. Aynı yıl Şirket, fotovoltaik güneş paneli üretimi konusunda yatırım kararı
+alarak Gebze'deki 23.410 m2 alanda üretim tesisi için yatırım sürecini başlatmıştır.
+2017 Yılı: Şirket, 2017 yılı Ağustos ayında 420 MW kapasiteli panel üretim tesisini çok kısa bir sürede
+devreye alarak, piyasada yaygın ürün olan M2 (156.75 mm) ve GI (158.75 mm) hücreler ile 60 ve 72 hücreli
+güneş paneli üretimine (5 Busbar) başlamıştır. Şirket, bu süreçte stratejik iş birliği yaptığı Dünya Fortune
+500 şirketi SUMECten fabrika kurulum mühendisliği, teknik bilgi, yatırımın devreye alınması ve çalışanların
+işbaşı eğitimleri konularında destek almıştır. Bloomberg New Finance tarafından her 3 ayda bir açıklanan
+Tierl listesinde Phono Solar markası ile yer alan SUMEC, bu marka ile üretim haklarını Şirket'e vermiş ve
+TUV SÜD sertifikasında Türkiye fabrikasını Şirket'e ait fabrika olarak tanımlamıştır. Bu sayede Şirket yerli
+ve uluslararası fınans kuruluşları ve müşterilerden kabul görmüş Tierl listesinde olan marka ürün üretebilir
+duruma gelmiştir.
+Türkiye Sınai Kalkınma Bankası A.Ş.
+nai Kai
+ankası A.Ş
+13
+===== PAGE 14 =====
+Şirket'in sermayesi 23.11.2017 tarihli genel kurul kararı ile 27.11.2017'de tescil edilerek 01.12.2017 tarihli
+ve 9464 sayılı TTSG ile ilan edilmiş ve bu kapsamda 5.000.000 TL'ye artırılmıştır.
+Şirket, markalaşma çalışmaları kapsamında, 21.08.2017 tarihinde Smart Solar Tech markasını tescil
+etmiştir.
+2018 Yılı: 2018'de hem kapasiteyi hem de ürün çeşitliliğini artırmak üzere Şirket'in yatırımları devam
+etmiştir. Bu kapsamda 12 Busbar panel üretebilmek için yeni hat yatırımı gerçekleştirilmiş ve tesisin üretim
+kapasitesi 420 MW'den 800 MW'a yükseltilmiştir.
+Dünyada öne çıkmaya başlayan güneş takip sistemlerinin mühendisliği ve kurulumu konusunda kendini
+geliştiren Şirket, bu teknolojiye sahip Avrupa, Amerika ve Çin menşeli şirketler ile projeler geliştirmiş ve bu
+ürünleri yerlileştirmiştir. Sabit sistemlerden farklı olarak mekanik, elektrik ve aerodinamik hesapları
+içermesinden dolayı söz konusu sistemler daha yoğun mühendislik içermektedir. Şirket bu konuda kendini
+geliştirmiş ve sabit sistemlerden ortalama %20 daha fazla elektrik üreten santralleri kurmuştur. Türkiye'de
+2018, 2019 2020 ve 2021 yıllarında toplam 202 MW güneş takip sistemi mühendisliği yapmış, kurulumunu
+yapıp devreye almıştır.
+2019 Yılı: Şirket, dünyada hızla yayılan half-cut teknolojisine 2019 yılında yaptığı lazer ekipmanı yatırımı
+sonrasında, ürün yelpazesine yeni ürünler ekleyerek, bifacial ve half-cut panellerin seri üretimine
+başlamıştır. Ayrıca, hücre boyutunda 156-158 mm'den 166 mm'ye (M6) geçiş yaparak, big celi panel
+üretimini de ürün gamına eklemiştirl. Şirket, tedarik zincirini güçlendirebilmek amacıyla, 2019 yılında bağlı
+ortaklıklarından Smart Sumec JV'yi kurmuştur. İhracat kredisi limitini artırmaya imkân sağlayan bu bağlı
+ortaklık Şirket'in üretimini yaptığı panellerin satış işlemlerinde ve EPC projelerinde finansman kolaylığı
+sağlamaktadır.
+Şirket'in yurt dışı satış stratejisi doğrultusunda bağlı ortaklıkları olan icarus Solar GmbH 27.02.2019 ve
+Smart Solar Technology GmbH 22.02.2019 tarihinde Almanya'da ve Smart Solar Ukr LLC 22.01.2019
+tarihinde Ukrayna'da kurulmuş ve bu kapsamda Ukrayna'da 11 MWp Slobidka ve 9 MWp Dnipro projeleri
+gerçekleştirilmiştir.
+Güneş enerjisi sektöründe Ar-Ge'nin önemine inanan Şirket, kuruluş yılından itibaren bu konuda yatırım
+yapmaktadır. Şirket 37 mühendisi ile mühendislik, kurulum, panel üretimi gibi konularda uluslararası
+standartlarda çalışmalarını sürdürmektedir. Fen Bilimleri ve mühendislik bölümü mezunu ekibi ile
+geliştirdiği Ar-Ge projesi (Hücre Verimini Artıran Mesafe Kontrollü Plazmonik Yapıların Geliştirilmesi
+Projesi) ile 2019 yılında TÜBİTAK TEYDEB 1501 desteğine başvurmuş ve almaya hak kazanmıştır. Aynı proje
+kapsamında Şirket 21.06.2019 tarihinde "Fotovoltaik hücre verimini artıran mesafe kontrollü nano
+kompozit malzemenin” patent tescili için 2019/09316 başvuru numarasıyla Türk Patent ve Marka
+Kurumu'na başvuruda bulunmuştur. Patent başvurusuna ilişkin süreç halen devam etmektedir.
+2020 Yılı: Şirket, 2020 yılına gelindiğinde, dünyadaki güneş paneli üretim trendlerine uygun olarak, M6 ve
+MIO olarak ifade edilen 166 mm ve 182 mm kristal yapılı hücre kullanılarak yüksek verimli monofacial
+panel (%20,5) ve bifacial panel üretilebilecek ek kapasite yatırımını, COVlD-19'a rağmen tamamlayarak
+1 Dünyada 20 yıldır mevcut olan 156-158 mm kare boyutundaki hücreler (hücre başına güç 5,20 W civarı) yerine 6
+mm kare boyutunda hücreler (hücre başına güç 6,30 W civarı) kullanılmaya başlayarak bir adet güneş panelind 400
+W gücünden 450 W gücüne ulaşılmıştır.
+ili
+Türkiye Sınai Kalkınma Bankası A.Ş.
+nai Kal ma Bankası A.Ş.
+14
+===== PAGE 15 =====
+devreye almıştır. Bu yatırım sonrası üretim kapasitesini 800 MW' tan 1200 MW'a çıkarmıştır. Yapılan bu
+yatırımlarla tesis, 400 Wp'den 540 Wp gücüne kadar panel üretebilecek teknolojik yetkinliği kazanmıştır.
+Aynı yıl, COVID-19'un olumsuz etkilerine rağmen, 10 farklı müşteri için 120 MWp toplam büyüklüğünde
+EPC projesine başlanmıştır. Bu projeler arasında 55,54 MWm/45MWe kapasiteli, Türkiye'nin en büyük
+kurulu güce sahip lisanslı EPC projesi olan, Erciyes Anadolu Holding'e ait Van Arısu GES yer almaktadır2.
+Şirket, 07.05.2020 tarihinde imzaladığı sözleşme ile İHK Holding A.Ş. ile Van Arısu GES santrali için
+Mühendislik Tedarik ve Yapım İşleri Anahtar Teslim işleri kapsamında bir konsorsiyum kurmuştur.
+Şirket'in sermayesi 03.12.2020 tarihli Genel Kurul Kararı neticesinde (14.12.2020 tarihli ve 10223 sayılı
+TTSG'de ilan edilmiştir) 30.998.000 TL'ye yükselmiştir.
+Dünyada bifacial panellerin verime katkılarının söz konusu olması üzerine, Şirket de üretim hatlarında
+gerekli adaptasyonu sağlamış, numune üretimleri 400Wp lazer kesim yarım hücreli olarak yapmaya
+başlamıştır. Bu paneller, Smart Solar markası ile bifacial panel sertifikası için uluslararası test, muayene ve
+sertifikasyon şirketi olan Kiwa İtalya'ya gönderilmiş, 05.05.2020 tarihinde başvuru yapılarak COVlD-19
+sürecinde Avrupa'daki kapanmaların uzun sürmesi ile normalden daha uzun süre almış olsa da 23.06.2021
+tarihinde Kiwa İtalya'dan ürün sertifikası alınmıştır.
+2021 Yılı: Şirket 2021 yılında tedarik zincirini güçlendirmek amacıyla Şirket'in kurulumlarını yaptığı EPC
+projelerinde santral bileşenlerinin satın alınması ve satışı işlemlerini yürütmek amacıyla Smart Güneş Enerji
+Ekipmanları Pazarlama Anonim Şirketi'ni ve ileriye yönelik planlanan hücre fabrikası yatırımının enerji
+ihtiyacını karşılamak ve ka rbon ayak izini azaltmak amacıyla GES yatırımını yapmak üzere Smart G ES Enerjisi
+Ü retim Anonim Şirket'ini kurmuş ancak COVID-19 dolayısıyla bu şirketler aktif olarak faaliyete geçmemiştir.
+2021 yılında Şirket, dikey entegrasyonunu artırmak ve yeni pazar beklentilerine cevap verebilmek
+amacıyla, düşük karbonlu panel üretimi yapmak üzere hücre yatırım kararı almıştır. Yatırımla ilgili T.C.
+Sanayi ve Teknoloji Bakanlığı'na Süper Teşvik için ön başvuru yapılmış ve bakanlık onayı alınmış olup,
+başvuru süreci için gerekli detay fizibilite çalışması devam etmektedir. Bu kapsamda Aliağa OSB içerisinde
+yaklaşık 58.000 m2 arazinin Şirket adına tahsisi 2021 Kasım ayı itibarıyla gerçekleştirilmiş olup,
+projelendirme süreci devam etmektedir. Şirket'in, yatırım planının ilerleyen fazları da Proje Bazlı Teşvik
+başvurusu kapsamında yer almaktadır. Bu kapsamda, Şirket, 29.06.2021 tarihinde tescil ve 29.06.2021
+tarihli ve 10359 sayılı TTSG' de ilan edilen 21.06.2021 tarihli genel kurul kararı ile sermayesini 90.000.000
+TL'ye ve 10.12.2021 tarihinde tescil ve 10.12.2021 tarihli ve 10470 sayılı ı-rşG' de ilan edilen 07.12.2021
+ve 2021/24 sayılı yönetim kurulu kararı ile güncel sermayesini 127.500.000 TL'ye artırmıştır.
+Şirket henüz hücre üretimi yapmamakta olup, halka arz kapsamında planlanan yatırım kapsamında bu
+alanda da faaliyete geçmeyi hedeflemektedir.
+Kaynak: Şirket İzahnamesi
+Faaliyetler:
+Şirket yurt içi ve yurt dışında aşağıdaki belirtilen ürün/hizmet alanlarında faaliyet göstermektedir.
+2 https://lisans.epdk.gov.tr/epvys-web/faces/pages/lisans/elektrikUretim/elektrikUretimOzetSorguIa.xhtmI (Erişi
+Tarihi: 20.02.2022)
+Türkiye Sınai Kalkınma Bankası A.Ş.
+nai Kalkın Bankası A.Ş
+15
+===== PAGE 16 =====
+Güneş Paneli Üretimi ve Satışı
+Güneş enerjisinden elektrik üretiminde kullanılan farklı standartlarda birçok tipte ve özellikte güneş paneli
+üretimi yapan Şirket, ürettiği bu ürünlerin aynı zamanda ihracatını da yapmaktadır.
+ITRPV ve Fraunhofer tarafından düzenlenen sektör raporlar13 , günümüzde büyük yüzey alanlı ve bifacial
+hücrelerin giderek daha fazla tercih edildiğine işaret etmektedir. Bu eğilim göz önünde bulundurularak
+Şirket de yatırımlarını bu doğrultuda yapmıştır.
+Hücre boyutlarının artması ile artık tam hücre kullanılmamakta, 1/2 veya 1/3 hücreler, hücrelerin lazer
+kesim ile iki eş ve üç eş parçaya kesilmiş halleri, tercih edilmektedir. Bu teknoloji ile direnç kayıplarının
+azalması sayesinde M2 (156,75 mm) hücrelerde %3 mertebesinde olan hücreden panele geçiş kayıpları M6
+(166 mm) hücrelerde daha düşük gerçekleşmektedir (Pozitif Tolerans).
+Ayrıca, Şirket, müşterilerine ve sektöre en iyi hizmeti sunabilmek için katma değer yaratma ilkesini
+uygulamaya çalışmaktadır. Bu nedenle katma değerleri nihai müşterilerine aktarmak için çalışma
+kriterlerine uyan, ana dağıtıcılar, bayiler, uygulamacılar, EPC firmaları gibi aracılar ile iş birlikleri
+yapmaktadır.
+Belirtilen bu aracılar üzerinden, FV paneller, invertörler, solar kablolar, solar bataryalar, solar aydınlatma,
+EV şarj üniteleri ve konstrüksiyon sistemleri ürünlerini, nihai müşterilerine GES, çatı GES ya da konut
+uygulamalarında faydalanabilmeleri için sunmaktadır.
+Halihazırda Şirket'in ürün portföyü aşağıdaki gibidir:
+Hücre Boyutu (mm)
+Panelde Kullanılan Hücre Tipi
+Tam Hücre
+(Cam Cam (Dual Glass) ile)
+Tam Hücre
+Tam Hücre
+Tam Hücre
+(Cam Cam
+(Dual Glass) ile)
+Tam Hücre
+Tam Hücre
+Tam Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+Yarım Hücre
+156,75
+156,75
+156,75
+156,75
+158,75
+158,75
+158,75
+158,75
+158,75
+158,75
+158,75
+166
+166
+166
+166
+182
+182
+Hücre Teknolojisi
+(M2) Monoperc-5BB
+(M2) Monoperc-5BB
+(M2) Monoperc-5BB
+(M2) Monoperc-5BB
+(61) Monoperc-5BB
+(Gl) Monoperc -5BB
+(GI) Monoperc -5BB
+(CI) Monoperc -5BB
+(GI) Monoperc -5BB
+(GI) Monoperc Çift Tarafı (BifaciaI)-5BB
+(GI) Monoperc Çift taraflı (Bifacial) -5BB
+(MS) Monoperc-9BB
+(MS) Monoperc -9BB
+(M6) Monoperc Çift taraflı (Bifacial) -
+9BB
+(MS) Monoperc Çift taraftı (Bifacial) -
+9BB
+(MIO) Monoperc-10BB
+(MIO) Monoperc -IOBB
+Panelde Bulunan
+Hücre Sayısı
+60
+60
+72
+72
+60
+72
+72
+120
+144
+120
+144
+120
+144
+120
+144
+120
+144
+Panel Gücü
+(W)
+305-320
+295-310
+370-390
+365-385
+320- 340
+390- 410
+390-410
+325-345
+395-415
+325-345
+395-410
+360-380
+435-455
+360- 380
+435-455
+435-455
+530- 550
+3 ITRPV raporu için bkz. https://itrpv.vdma.oçgl
+Fraunhofer raporu için bkz.
+httos:Uwww.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/EN2021 Fraunhofer-
+İSE LCOE Renewable Energy Technologies.pdf
+Türkiye Sınai Kalkınma Bankası A.Ş.
+aı Kaikı
+a Bankası A.Ş.
+6
+===== PAGE 17 =====
+Kaynak: Smart Güneş
+Şirket'in 2019 ve 2020'deki satışlarını ağırlıklı olarak 400W, 2021'de ise 450W half-cut, bifacial ürün grubu
+oluşturmaktadır.
+Şirket'in güneş paneli üretimi faaliyetlerini yansıtan half-cut panel üretim süreç özeti aşağıdaki gibidir:
+Cam Yükleme
+Bitmiş ürün Kontrolü
+Kaynak: Şirket İzahnamesi
+Eneapsülarii
+Yükleme ve Soıme
+Kenar Kesim
+EL Test
+Stİlng Oluştutmı
+Görsel Kontrol
+ıv Testi
+Stringlerı Cama Dizme
+Çerçeveleme
+Hi-P0t esti
+Otta Busbu
+Lehimleme
+Kablo Baglantı Kutusu
+Kürteme
+FV panellerin kurulum sürecinde aşağıdaki adımlar takip edilmektedir:
+Hatta yüklenen cam üzerine enkapsülant serilir. Enkapsülant, panellerde izolasyonu ve bütün
+katmanların birbirine entegrasyonunu sağlayan polimerik bir malzemedir.
+String (hücre dizileri) denilen yapıların oluşması için ribonların, hücrelerin üzerindeki iletim
+baralarının üzerine lehimlenmesi ile hücreler birbirlerine seri bağlanır.
+Stringler üzerine enkapsülant serili olan camın üzerine yerleştirilir.
+Panel dizaynı kapsamında stringlerin birbirlerine seri ve paralel bağlanmaları, stringlerden çıkan
+ribonların (hücrelerin birbirlerine seri bağlanarak string denilen hücre dizilerinin oluşturulmasın
+ve bu sayede akımın hücrelerden toplanmasını sağlayan metal iletkenler) busbar (oluşturul
+nai Kalkın ankaslAŞ.
+Türkiye Sınai Kalkınma Bankası A.Ş.
+===== PAGE 18 =====
+5.
+6.
+7.
+8,
+9
+10.
+11.
+12.
+13.
+14.
+stringlerin birbirine seri ve paralel bağlanmalarını sağlayarak akımın bağlantı kutusuna iletilmesini
+sağlayan metal iletkenler) denilen baralara lehimlenmesi ile gerçekleştirilir.
+Hücrelerin ve stringlerin birbirine bağlantılarının tamamlandığı yapının üzerine tekrar enkapsülant
+serimi yapılır.
+Arka koruma tabakası, enkapsülantın üzerine yerleştirilir ve elektrolüminesans testi
+gerçekleştirilerek hem hücrelerde çatlak/kırık ve benzeri sorunların olup olmadığı, hem de
+elektriksel bağlantılarda herhangi bir sorunun olup olmadığı gözlemlenir.
+Panel, laminasyon (kaplama) işlemine tabi tutularak bütün katmanların birbirine entegre olması
+sağlanır.
+Görsel kontrollerin akabinde silikon veya bant yardımı ile çerçeveleme işlemi gerçekleştirilir.
+Bağlantı kutusu silikon yardımı ile arka tabakaya yapıştırılır ve panelin içerisinden çıkan baralara
+lehimlenerek güç çıktısının alınması adına devre tamamlanmış olur.
+Bağlantı kutusu içerisine potting malzemesi (bağlantı kutusunun içerisindeki iletkenlerin
+izolasyonunu sağlayan silikon tabanlı malzeme) konularak bağlantı kutusunun içindeki metalik
+kısımların hava izolasyonu sağlanmış olur.
+Panelin izolasyon testleri gerçekleştirilir.
+Panelin akım-voltaj ve güç değerleri belirlenir.
+Panel elektrolüminesans ve görsel kontrole bir daha tabi tutulur, kontrolleri yapılır.
+Paneller sınıflandırılarak sevkiyat için paketlenir.
+Üretim sırasında en hassas ürün hücre olup, hücrede fire oranı %3 seviyesindedir. Diğer hammaddelerde
+ise (EVA, backsheet, ribbon, cam, çerçeve, bağlantı kutusu, busbar) fire oranı %1'in altında seyretmektedir.
+Bitmiş ürünlerin ortalama %99'u satılabilir durumdadır ve %1'in altında hatalı ürün çıkmaktadır.
+Şirket'in ürettiği güneş panelleri aşağıda belirtilen kalite ve güvence sertifikasyonlarına sahiptir:
+Şirket 11.04.2022 tarihine kadar geçerli; güneş pilleri, güneş panelleri, güneş kolektörleri, fotovoltaik
+birimler, iletkenler, silikon malzemeleri kullanarak üretimi ve satışı konusunda ISO 9002:2015 sertifikasına
+sahiptir.
+Şirket'e ait olan, lisans sahibinin Çin'de mukim Taraf A olduğu fotovoltaik güneş paneli modellerine ilişkin
+olarak, Kiwa Cermet italia S.p.A tarafından verilmiş bir adet ürün sertifikası bulunmaktadır. İşbu ürün
+sertifikası uyarınca, paneller ISO/IEC 17025 standartları uyarınca denetlenmiş olup periyodik denetimler;
+imalat kalite kontrol ve üretim süreçlerinin teftişi, üretilen panellerin teftişi ve test edilen panellere
+eşdeğerde olan diğer panellerin kontrolü, imalatçı test merkezlerinin düzenli olarak kontrolünü
+içermektedir. Ürün sertifikası, 25.06.2021 tarihinde düzenlenmiş olup 22.06.2026 tarihinde sona erecektir.
+Şirket tarafından piyasa uygulamalarına paralel şekilde söz konusu ürün sertifikaları, sona erme tarihlerine
+göre yenilenecektir. Öte yandan Şirket tarafından yeni bir ürün üretiminin söz konusu olduğu hallerde yeni
+ürünler için de gerekli sertifikaların alınması yönünde işlemlerin başlatılması gerekmektedir.
+Şirket'in 30 Eylül 2021 itibarıyla Gebze fabrikasında toplam 419 mavi yakalı personel çalışmaktadır.
+Bunların 308'i üretim, İl'i bakım-onarım, 53'ü süreç kalite kontrol, 34'ü depo ve lojistik, 13'ü ise idari işler
+personelinden oluşmaktadır.
+Türkiye Sınai Kalkınma Bankası A.Ş.
+aiKa
+ankası AŞ.
+18
+===== PAGE 19 =====
+Mühendislik ve Projelendirme
+Şirket bünyesinde 30 Eylül 2021 itibarıyla sektör tecrübesine sahip 13 kişilik EPC ekibi bulunmaktadır.
+Şirket, güneş enerjisi santralleri için proje geliştirme, mühendislik, arazi seçimi, santral bileşenleri temini
+ve anahtar teslimi GES kurulum hizmetlerini sunmaktadır. Bu kapsamda mühendislik ve projelendirme
+ekibi, müşterilerin beklentilerini ve sistem gereksinimlerini karşılamak adına müşterilerle, ekipman
+tedarikçileriyle, özel sektör ve kamu görevlileriyle ve üreticilerle koordinasyon içinde çalışmaktadır.
+Şirket'in bu kapsamda müşterilerine sunduğu hizmetler şu şekildedir:
+• Mühendislik Hizmetleri: Yurt içi ve yurt dışındaki projelere mühendislik tasarım hizmetlerini
+kapsamaktadır. Şirket, müşterilerinin beklentilerini karşılamak adına tüm disiplinlerde (inşaat,
+mekanik, elektrik işleri) ilgili ülke standartlarına tam uyumlu olarak, her proje özelindeki ihtiyaçlara
+göre tasarım yapmaktadır. Mühendislik hizmetleri kapsamında Şirket, hali hazırda mevcut müşteri
+portföyüne değer mühendisliği yaklaşımı ile güneş enerjisi santrali tasarımı, uygun teknolojinin
+seçimi, modül yerleşimi, uygun invertör seçimi, santralin uzaktan izleme ve SCADA altyapısı, son
+20 yılın NASA meteoroloji verilerine göre uluslararası kabul edilmiş simülasyon programları ile
+güneş enerjisi santralinin tüm kayıplar sonrasında şebekeye vereceği net enerji miktarının
+hesaplanması gibi süreçlerde hizmet vermektedir. Şirket'in hizmet kalemleri arasında, sektörde
+faaliyet göstermekte olan mevcut GES'lerin üretim kapasitelerinin arttırılmasına yönelik olarak
+talep üzerine GES projelerini inceleyerek bunların panel yenileme ve santral bileşenleri
+güçlendirme ihtiyaçlarını belirlemek, bu yönde mühendislik, projelendirme ve uygulama hizmetleri
+sunmak da bulunmaktadır. Şirket, bu mühendislik hizmetleri kapsamında, güneş enerjisi
+santrallerinin aktif olarak işletmede kalması ve maksimum performans ile beklenen üretim
+değerlerinin elde edilmesi, santralin daha uzun ömürlü olması ve yatırımın geri dönüş süresinin
+kısaltılması için bakım onarım hizmeti de vermektedir. Bu kapsamda Şirket'in sunmakta olduğu
+bakım onarım hizmetleri aşağıdaki gibi özetlenebilir:
+GES arıza müdahale
+Hızlı yedek parça temini
+GES teknik servis hizmeti
+Koruyucu ve önleyici bakım faaliyetleri
+Uzaktan izleme ile performans takibi
+Raporlama
+Mekanik ve elektriksel periyodik kontrolleri
+Güneş paneli ve saha temizliği
+Arazi Seçimi Danışmanlığı: Şirket, güneş santrali projelerinde müşterilerine arazi seçimi
+konusunda da destek vermektedir. Arazi seçimi için güneş potansiyeli durumu, arazinin toprak
+yapısı (topografik yapısı), gölgelenme durumu, arazinin kirlenme ve tozlanma durumu, arazinin
+ENH ile olan ilişkisi, hava şartlarının uygunluğu ve ulaşım yollarının durumu incelenmektedir.
+Akabinde saha yerleşimi optimum verimlilik düzeyinde Şirket tarafından kurgulanır ve PVsyst gibi
+yazılımlar (Güneş FV sistemlere yönelik çözümler sunan ve fotovoltaik sistemlerin tasarımının
+gerçekleştirildiği yazılım sistemi) kullanılarak üretim simülasyonu oluşturulur.
+nai Kai
+a Bankası AŞ
+19
+Türkiye Sınai Kalkınma Bankası A.Ş.
+===== PAGE 20 =====
+Santral Bileşenleri Temini: Şirket'in faaliyetleri süresince edindiği tecrübe ve tedarikçi ilişkileri ile,
+çalıştığı projelerde gerekli olan bütün ürün ve hizmetlerin rekabetçi şartlarda tedarik edilmesi
+konusunda hizmet vermektedir. Ayrıca gerekli lojistik organizasyonların yapılması konusunda da
+danışmanlık hizmeti sağlamaktadır. Sektörde dünyanın önde gelen fuarlarını, teknoloji
+enstitülerini, test laboratuvarlarını bütün sistem bileşenleri için takip eden Şirket, bu sayede güneş
+paneli teknolojileri, eviriciler, transformatörler, en verimli kablolama ile az kayıplı elektrik sistem
+tasarımları konusunda yetkinlik kazanmaktadır. Şirket'in tedarikçiler ile olan uzun süreli ilişkileri,
+satın alma sürecinde müşterilerinin ihtiyaçlarına uygun, güvenilir ve kaliteli çözümleri daha
+rekabetçi fiyatlarla sunabilmesine imkân vermektedir. Şirket'in müşterilerine ürettiği güneş
+panelleri dışında temin ettiği santral bileşenlerini oluşturan ana ekipmanların başlıcaları
+aşağıdakilerdir:
+Invertör
+OG hücre ve beton köşk
+Trafo
+Taşıyıcı konstrüksiyon
+Kablo
+Elektrik panosu
+Topraklama ve yıldırımdan korunma malzemeleri
+Kablo taşıma sistemleri
+Çevre güvenlik ve koruma sistemleri
+SCADA ve izleme sistemleri
+Hava istasyonları
+Enerji nakil hattı malzemeleri
+Anahtar Teslimi Güneş Enerjisi Santrali Temini: Şi rket, müşterilerine anahtar teslimi güneş enerjisi
+santrali temini hizmeti de sunmaktadır. Şirket'in bu kapsamdaki temel uygulama alanları aşağıdaki
+gibidir:
+Büyük ölçekli ticari saha projeleri (10 MW üstü güç)
+Orta ölçekli ticari ve öztüketim temelli saha projeleri (10 MW altı güç)
+Büyük ve orta ölçekli ticari ve öztüketim temelli çatı projeleri (1 MW üstü güç)
+Orta ölçekli şebekeden bağımsız /mikro grid projeleri (1 MW altı güç)
+Fotovoltaik ile entegre hibrit projeler (Güneş dışındaki kaynaklardan enerji üretimi
+gerçekleştiren tesislerle güneş enerjisinin beraber kullanıldığı enerji üretim projeleri)
+Şirket bugüne kadar edindiği tecrübeler ışığında, dünyanın her yerinde proje geliştirme, mühendislik
+hizmetleri, EPC, BOT ve BOO alanlarında faaliyet göstermektedir.
+Teknik ve finansal fizibilite çalışması ile başlayan anahtar teslim GES kurulum hizmeti süreci; arazi seçimi,
+santral inşası, proje onay ve kabul işlemleri, ENH projelendirmesi ve kurulumu, test ve devreye alma, trafo
+merkezi ve dağıtım merkezi tasarımı ve kurulumunu kapsamaktadır.
+Şirket, EPC projesi olarak 2018'de 2 projeyi (20,4 MWp), 2019'da 1'i yurt dışında olmak üzere 8 projeyi
+(54,95 MWp), 2020'de 1'i yurt dışında olmak üzere 6 projeyi (54,77 MWp) tamamlamıştır. 2021 yılında i
+l"ına
+Türkiye Sınai Kalkınma Bankası A.Ş.
+Bankası A.Ş
+20

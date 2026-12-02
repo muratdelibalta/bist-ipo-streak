@@ -1,0 +1,85 @@
+{
+ "code": "SDTTR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1089540,
+   "publishDate": "23.12.2022 17:47:58",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "SDT Uzay ve Savunma Teknolojileri A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1089540_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d84686d1101853f41c38d096e",
+     "bytes": 186090
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1089539,
+   "publishDate": "23.12.2022 17:47:40",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "SDT Uzay ve Savunma Teknolojileri A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1089539_1.pdf",
+     "name": "SDT Fiyat Tespit Raporu.pdf",
+     "id": "4028328c84686b4101853efba3877343",
+     "bytes": 4816942
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1089527,
+   "publishDate": "23.12.2022 17:45:51",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "SDT Uzay ve Savunma Teknolojileri A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1089527_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328d84686d1101853f6d4be80ed2",
+     "bytes": 4578135
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1091533,
+   "publishDate": "30.12.2022 17:16:13",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "SDTTR Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1091533_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c853ff1c8018563624c823a97",
+     "bytes": 215352
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1091533_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c853ff1c8018563624c963a98",
+     "bytes": 302044
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

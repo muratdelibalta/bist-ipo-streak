@@ -1,0 +1,78 @@
+{
+ "code": "TERA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1086760,
+   "publishDate": "12.12.2022 22:00:07",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Tera Yatırım Menkul Değerler A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1086760_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d84686d11018507b46f416ef2",
+     "bytes": 871012
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1086755,
+   "publishDate": "12.12.2022 21:49:55",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Tera Yatırım Menkul Değerler A.Ş.'nin Alnus Yatırım Menkul Değerler Tarafından Hazırlanan Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1086755_1.pdf",
+     "name": "Ek.7_Alnus Yatırım Menkul Değerler A.Ş. tarafından hazırlanan Fiyat Tespit Raporu ve Sorumluluk Beyanı (1.Kısım)..pdf",
+     "id": "4028328d84686d11018507aa6f096e32",
+     "bytes": 1926604
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1086739,
+   "publishDate": "12.12.2022 20:29:17",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Tera Yatırım Menkul Değerler A.Ş.'nin Sermaye Piyasası Kurulu tarafından onaylanan izahnamesi (1-50)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1086739_1.pdf",
+     "name": "Tera İzahname 1-50.pdf",
+     "id": "4028328c84686b400185076112d61c7c",
+     "bytes": 4094067
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1088290,
+   "publishDate": "19.12.2022 09:47:13",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Tera Yatırım Menkul Değerler A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1088290_1.pdf",
+     "name": "Tera Yatırım_Halka Arzına İlişkin Satış Sonuçları.pdf",
+     "id": "4028328d84686d120185292208813e1d",
+     "bytes": 230002
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,78 @@
+{
+ "code": "IZENR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1180922,
+   "publishDate": "04.08.2023 18:10:27",
+   "kapTitle": "İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.Ş.",
+   "stockCodes": "IZENR",
+   "summary": "İzdemir Enerji Elektrik Üretim A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1180922_1.pdf",
+     "name": "İzdemir Enerji Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c89555baa0189c11515fc6a1a",
+     "bytes": 552943
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1181073,
+   "publishDate": "04.08.2023 19:39:40",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "İzdemir Enerji Elektrik Üretim Anonim Şirketi Paylarının Halka Arzına İlişkin Hazırlanan Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1181073_1.pdf",
+     "name": "İzdemir Enerji Fiyat Tespit Raporu.pdf",
+     "id": "4028328d89555d7f0189c121c91b4d30",
+     "bytes": 3138810
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1180917,
+   "publishDate": "04.08.2023 18:09:01",
+   "kapTitle": "İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.Ş.",
+   "stockCodes": "IZENR",
+   "summary": "İzdemir Enerji Elektrik Üretim A.Ş.?nin Paylarının Halka Arzına İlişkin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1180917_1.pdf",
+     "name": "Izahname 1.pdf",
+     "id": "4028328c89555baa0189c1000c826585",
+     "bytes": 4051486
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1184372,
+   "publishDate": "11.08.2023 11:30:39",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "İzdemir Enerji Elektrik Üretim A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1184372_1.pdf",
+     "name": "IZENR Halka Arz Sonucu.pdf",
+     "id": "4028328c89555baa0189e3b3aa4572b7",
+     "bytes": 124288
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

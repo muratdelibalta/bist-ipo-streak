@@ -1,0 +1,1840 @@
+===== PAGE 1 =====
+MEN
+Z GUR5EL
+HER ŞEY YOLUNDA
+UL DEGERLERA. .
+Gürsel Turizm Taşımacılık ve Servis
+Ticaret AŞ.
+Fiyat Tespit Raporu
+28 Aralık 2021
+2C.GRSEZ
+»2GUR5EL
+2CXRSEL
+9CC*SEZ
+2GNSEL
+I A.ş.
+MENKUL D
+• 14
+M alı.
+: ANIŞ. II-
+• 00 1-nx
+: _ .. 0473 cet'
+===== PAGE 2 =====
+ZGURSEL
+HER ŞEY YOLUNDA
+İçindekiler
+o
+o
+o
+o
+o
+Kısaltmalar
+Raporun Amacı & Etik İlkeler
+Tenıel Yatırım Unsurları
+Riskler
+Değerleme Özeti
+Şirket Profili
+Müşteri & Tedarikçiler
+Satışlar
+Maliyetler
+Yatırımlar
+Finansallar
+Kovid Etkisi
+Değerleme
+Sektör
+2
+Info Yatınm Kurumsal Finansman
+Sayfa
+3
+4
+8
+10
+12
+13
+18
+20
+22
+23
+25
+33
+34
+51
+===== PAGE 3 =====
+ZGURSEL
+HER ŞEY YOLUNDA
+KISALTMALAR
+ABD Dolan, USD
+AOSM
+AR-GE
+BİST
+CRR
+EBITDA
+EBIT
+EVA
+FVFM
+İNA
+İnfo Yabnm
+Kurul, SPK
+KKO
+KDV
+ROA
+ROIC
+ROE
+SAP
+SHM
+SMM
+TL
+YBBO
+İnfo Yatınm Kurumsal Finansman
+Anonim şirket
+Amerika Birleşik Deüetleri
+Amerika Birleşik Deüetlei'nin resmi para birimi
+Ağırlıklı ortalama semaye maliyeti
+Araştırma geliştime
+Borsa İstanbul
+Sermaye Yeterlilik Oranı (Toplam Yatırım/Satış)
+FAVÖK-Faiz Vergi Amortisman Öncesi Kar
+Esas Faaliyet Karı
+Firma Değeri
+Ekonomik Katma Değer
+Finansal Varlıkları Fiyatlama Modeli
+Anlamlı Değil
+İndirgenmiş nakim akımları
+Info Yatınm Menkul Değerler A.Ş
+Sermaye Piyasası Kurulu
+Kapasite Kullanım Oranı
+Katma Değer Vergisi
+Mewut Değil
+Aktif Kadılık
+Yatırımın Getirisi
+Özkaynak Getirisi
+Systems Analysis and Program Dewlopment
+Satılan Hizmet Maliyeti
+Satılan Malın Maliyeti
+Türk Lirası
+Yıllık Bileşik Büyüme Oranı
+3
+Y .TIRI
+===== PAGE 4 =====
+ZGURSEL
+HER ŞEY YOLUNDA
+RAPOR ÖZETİ
+Raporun Amacı
+İnfo Yatırım Kurumsal Finansman
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Gürsel Turizm Taşımacılık ve Servis Ticaret A.Ş.(Şirket) arasında 16
+Aralık 2021 tarihinde imzalanmış olan halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil
+edecek değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ"i gereği
+Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+İşbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Senaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ"i ve Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler çerçevesinde
+hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli bir şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan diğer bağımsız ve objektif
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Aday Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş. tarafindan
+2018-2019 ve 2020 yılları ve 2021/09 ara dönemi için hazırianan bağımsız denetim raporuna, kamuya açık olan kaynaklardan elde
+edilen bilgilere Bloomberg-Finnet-Rasyonet veri tabanına ve talebimiz üzerine Şirket tarafından sağlanmış bilgilere dayanmaktadır.
+Info Yatırım değerleme çalışması kapsamında Şirketin aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir
+araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır.
+Değerleme çalışmasına esas teşkil etmek üzere Info Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli
+ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullan ilan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçn-ıiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıklandırmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır.
+DEĞ:
+4
+===== PAGE 5 =====
+Z GURSEL
+HER ŞEY YOLUNDA
+Değerleme Tarihi
+Değerleme tarihi aynı zamanda rapor tarihi olan 28 Aralık 2021 'dir.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak Türk Lirası kullanılmıştsr.
+Değer Esası
+İnfo Yatırım Kurumsal Finansman
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda,
+istekli bir satıcı ve istekli bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibariyle el değiştimesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyam
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyannca Sermaye PiyasaşE Kurululnun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin sahip
+olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik bulunmaması
+için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Değerleme Uzmanına İlişkin Bilgiler
+Hüseyin GÜLER, Genel Müdür Yardımcısı
+Hüseyin Güler, 2006 yılında Marmara Üniversitesi Sermaye Piyasası ve Borsa Bölümünden mezun olup, 2010 yılında Marmara
+Üniversitesi'nde Senaye Piyasası alanında yüksek lisans derecesine sahip olmuştur. 2005 — 2013 yılları arasında Turkish Yatırtm
+Menkul Değerler A.Ş.'de Kurumsal Finansman ve Araştırma departmanlarında görevler üstlenmiştir. 2005 yılından itibaren yapılan
+gerek lider olarak gerekse de konsorsiyum üyesi olarak girilen halka arzlarda aktif rol almış, şirket değerlemesi, halka arz, sermaye
+artırımına aracılıkl pay alım teklifi projelerinde Fşitli görevler üstlenmiştir. Araştırma bölümünde günlük raporlamalara ek olarak
+dayanıklı tüketim, enerji, çimento, hava-ulaşım, gayrimenkul sektörlerine yönelik şirket değerleme ve sektör raporları da
+hazırlamıştır. Mart 2013 — Nisan 2019 dönemleri arasında AI Capital Yatırım Menkul Değerler A. Ş. 'de kurumsal finansman müdürü
+olarak görev yapmış olan Hüseyin GÜLER, 8 şirketin halka arz projesi, 2 şirketin de özel sektör bono ihracı projelerinde görev
+almıştır. Bununla birlikte halka arz konsorsiyum üyelikleri, sermaye artırımı, pay alım teklifi ve ayrılma hakkı işlemlerine aracılıkl
+marka ve şirket değerlemesi projelerini aktif olarak yürütmüştür. 2019 yıli Nisan ayından itibaren Info Yattrım'da kurumsal
+finansmandan sorumlu genel müdür yardımcısı olarak görev yapan Hüseyin Güler, Info Yatırım bünyesinde 3 şirketin halka arz
+projesi, 3 şirketin özel sektör bono ihracı, çeşitli şirketlerin sermaye artırımı, pay alım teklifi & ayrılma hakkı ve değerleme projelerini
+yürütmüş olup, Sermaye Piyasası Faaliyetleri Düzey 3, Türev Araçlar ve Kurumsal Yönetim Derecelendirme Lisansı'na sahiptir.
+YAT ' f.
+5
+Me.ısıs N:'
+DEĞ,
+A.ş.
+===== PAGE 6 =====
+INFO YATIRIM MENKUL DEGERLER Aş.
+GÜRSEL TURİZM FİYAT TESPİT RAPORU
+Pandemik Baz Etkisi ve Aftan Fiyadar Önemli Potansiyel
+1993 yılında kuruldu. Şirket, Gürsel Turizm Taşımacılık ve Servis
+Ticaret Ltd. unvanıyla 1993 yılında kurulmuştur. İstanbul merkezli
+Şirket'in ana faaliyet konusu personel servis taşımacılığı, öğrenci
+servis taşımacılığı, sürücülü araç kiralama hizmetleri, kent içi toplu
+taşımacılık hizmetleri ve şehirlerarası taşımacılık hizmetleri olarak
+sıralanmaktadır. Şirket, rapor tarihi itibarıyla 6.704 adedi aktif olarak
+kullanılmakla birlikte toplamda 7.462 araç ile her gün yaklaşık 200,000
+personel ve 40.000 öğrenciye ve tüm ülke genelinde 300'ün üzerinde
+saygın ve seçkin kuruluşa hizmet veren anlaşmalı ulaştırma servisi
+sağlayıcısıdır. Şehir içi personel ve öğrenci taşımacılığı sektöründe
+yaklaşık 35 yıllık tecrübe ve taşımacılığın Türkiye'nin farklı noktalarında
+yapılıyor olması Şirketi ön plana çıkarmaktadır.
+2021 yılında önemli boyutta taşıt yatınmı. Şirket özellikle 2021 yılının
+ikinci yarısında Eskişehir Arçelik projesi ve Tüpraş gibi Koç grubu
+şirketlerini portföyüne katarak önemli bir yatırım atağına kalkmıştır.
+2019 yılında 22 mn TL olan toplam yatırım 2020 yılında 62 mn TL'ye
+yükselirken Şirket çoğunluğu yılın ikinci yansında olmak üzere 2021
+yılını 132 mn TL gibi önemli bir yaünm ile kapatacaktır.
+Bununla birlikte şirket eski araçlannın satışlan ile yatırımlanm
+görece finanse etmektedir. Yatırımların kayda değer bir kısmı değeri
+artan taşıt yatırımlarından kaynaklanırken son çeyrekte araç fiyatlarında
+yaşanan artış Şirket için önemli bir emtia yatırımı anlamına gelmektedir.
+2021 yılının son çeyreğinde hem okulların yeniden açılması ve hem de
+pandeminin etkisinin azalması ile Şirket'in 2022 yılında oldukça güçlü
+bir finansal performans sergileyeceği beklenmektedir. Bu durumda yeni
+araç yatırımlarının da etkisi büyük olacaktır. 2021 yılının Ekim-Kasım
+döneminde artan yakıt giderleri ile tedarikçilere zam yapılırken yükselen
+giderlere rağmen müşterilere gerçekleşecek zam oranlan için 2022 yılı
+beklenmiştir. Bu durum 2022'de önemli bir kar marjı artışı anlamına
+gelmektedir. Taşıt yatırımları, pandeminin önemli oranda ortadan
+kalkacak olması, 2021 yılının ikinci yansında alınan büyük projeler
+ve enflasyonun etkisi ile gerçekleşecek fiyat anışlan 2022 yılında
+etkisini çok daha net bir şekilde gösterecektir.
+Gürsel Ürdün. Gürsel Ürdün 2019 yılında Ürdün hukukuna göre
+kurulmuş olup ana faaliyet alanı Ürdün'ün başkenti olan Amman'da
+toplu taşıma sisteminin geliştirilmesi kapsamında satın alınacak ve şehir
+içi toplu taşıma sistemine dahil edilecek otobüslerin işletilmesidir.
+Gürsel Ürdün ile Kamu otoritesi arasında imzalanan sözleşme
+kapsamında Gürsel Ürdün 2019 yılından başlamak üzere 5+5
+yıllığına belediyenin mülkiyetinde bulunacak 286 adet toplu taşım
+aracının işletilmesinden sorumlu olacaktır. Gürsel Ürdün'ün son 4
+çeyrekte konsolidasyona 7 mn TL kar bıraktığı dikkat çekmektedir.
+Kurdaki artışın etkisi ve pandeminin azalması ile yılsonunda
+konsolidasyona 8 mn TL; 2022'de ise 13 mn TL net kar bırakacağı
+varsayılmaktadır.
+Değerleme. Şirket değerlemesi için İNA ve piyasa çarpanları
+yaklaşımları kullanılmış ve halka arz iskontosu sonrası 718 mn TL halka
+arz değeri tespit edilmiştir. Belirlenen değer 2021T ve 2022T EBITDA
+beklentilerine göre sırasıyla 9,7x ve 6,5x EV/EBITDA çarpanlarına
+işaret etmektedir. 2021 yılının son çeyreğinde artan kurla girilen
+enflasyonist ortam nedeniyle 2021/09 itibariyle gerçekleşen son 4
+çeyrek EBITDA yerine yeni normali yansıtan 2022 EBITDA'sı
+değerleme için daha adil bulunmaktadır.
+Değer
+Değeri
+Net Borç (2021/09)
+Firma Değeri
+Bilanço (mTL)
+Dön. Varlıklar
+Duran Varlıklar
+Aküfler
+Vad. Borç.
+Uzun Vad.Borç.
+Özkaynak
+Finansal Borç
+Değer Çarpanları
+EV/EBlTDA21/094Ç
+FIK21/094Ç
+PDIDD21109
+EV/Saüş21/094Ç
+Net Borç/EBlTDA21/09
+mTL
+718
+51
+768
+2021/09
+161,6
+282,7
+444,3
+190.4
+105,4
+148.4
+112,9
+10,2x
+12,9x
+4.8x
+0,7x
+Piyasa Çarpanları EV/EBlTDA21/09-4Ç
+O
+Yurtiçi Çarpanlar
+Yurtdışı Çarpanlar
+Ana Pazar
+Ulaştırma Endeksi
+Beyaz Filo
+Tureks
+Piyasa Çarpanları
+Yuröçi Çarpanlar
+Yurtdışı Çarpanlar
+Ana Pazar
+Ulaşürma
+Tureks
+%10
+Gelir Tablosu (mTL)
+Net Satışlar
+EBITDA
+EBITDA Marjı
+Net Kar
+2019
+417,8
+30,5
+26,4
+2020
+4445
+68,9
+1696
+54, 4
+2021T
+550,9
+79,0
+140/0
+m.d.
+Türker Karahasan
+%40
+İsmail Bülent Bitam
+Ort. Yapısı (202
+15,2x
+9,7x
+12,5x
+11, IX
+18,0x
+12,3x
+FIK21/09-4Ç
+23!9x
+13,8x
+18,2x
+13,8x
+20,6x
+9)
+Lewnt Birant
+===== PAGE 7 =====
+"GÜRSEL
+HER ŞEY YOLUNDA
+Yatırım Tezi
+Grafik:1 2021 'de gerileyen EBITDA nurjının sonraki yıllarda tekrar 2020
+seviyesine ulaşması
+EBffDA & EBffDA Wrjl
+Info Yatınm Kurumsal Finansman
+Grafik:2 2019-2021 döneminde güçlü mali veriler...
+250
+200
+150
+100
+50
+2018
+1573
+2024T
+4,0
+3,0
+20
+H Skor & Z Skor (Finansal Güc Ölçüsü)
+80/0
+60/c
+2019
+2020
+2021T
+3,5
+2019
+2022T 2023T
+EBITDA Majı
+2021109
+EBITDA (mTL)
+--— z Skor
+1.0
+2020
+—H Skor
+Kaymak: Şirket Tahminleri
+Grafik:3 2021 yılında uzaktan eğitim ve çalşrmnın sona ve
+portföye giren yeni projelerin etkisiyle çoğunluğu yılın ikinci yansında
+olmak üzere önemli bir taşı yatırını
+YATIRIM ORANI
+Not: H skcrO seviyesini: Z skor 1 , 23 seviyesini aşına güçlû finansa' b aşarı işareö verir.
+Kaynak: Taş ve Toprağa Dayağ Sektöde Faağyet Gösteren Şirkederin Finansal Başarısızlık Riskkthin Tahmi
+edilmesi. Ünnersâesi liBFDemisi, 201 Fatma Akyüz
+Grafik:4 Şirket gelirlerinin önemli bir kısrm tedarikçikrden eMe edilirken
+pandemi döneminde özmal araçkrdan eHe edilen gelirlerde arts
+Gelir Kır'ımı (mTL)
+140
+120
+100
+80
+60
+40
+20
+5%
+2019
+132
+240/0
+2021T
+18,00
+12.3
+2018
+14 %
+2020
+2022T
+32
+2023T
+2024T
+2025T
+2025T
+Yatınm (mTL)
+Yatınm/Satış
+300/0
+25910
+200/0
+5%
+17
+2018
+Özmal Araç Geliri
+Kapak: Şhket
+2019
+I? Tedarikçi Araç Geliri
+Kaynak: Şirket Tahminled
+Grafik 5: Yurtiçi şirketlerin EV/EBITDA çarpam yurtdışı şirket çarpanlanna yakın
+işlem görrrwktedir.„
+18,00
+13,00
+8,00
+3,00
+K8jnak: Bloomberg 8 Finrpt
+Grafik: 6 Ulaşılan halka arz değeri karlılık seviyesinde referans
+değerlerin altındadır...
+Yurtçi & Yurtdşı EVEBTDA %kası
+16
+12
+10
+— Medyan: 12,4x
+Referans EV/EBITDA
+12,5
+12,3
+„x„Yurtdışı
+Y urtiçi
+Kaynak: Bloomberg & Finne!
+===== PAGE 8 =====
+ZGURSEL
+HER ŞEY VOLUNOA
+Temel Yatırım
+Unsurları
+Şirket finansal güçlülük, büyüme
+beklentisi, özkaynakların verimli
+kullanımı, borçluluk ve getiri
+açısından sektör şirketlerine göre
+oldukça güçlü bir konumda yer
+alıyor
+10 yıllık yabancı para biriminde
+garanti edilen sözleşmeye ek olarak
+Gürsel Ürdün'ün aym şehir ve
+ülkede söz konusu referans ile farklı
+projeleri de alma potansiyeli
+bulunmaktadır.
+Likit ve enflasyona karşı koruma
+sağlayan taşıt porfföyüne ek olarak
+enflasyonist ortamda Şirket'in
+yatınm amaçlı gayrimenkul ve
+plakalan değerlenmektedir
+2021 yılının son çeyreğinde anan
+yakıt fiyatlan nedeniyle tedarikçilere
+zam yapılmasına karşılık müşteri
+zamlan 2022 yılına kaydınlmıştır. Bu
+durum 2022'de kar marjında artışa
+işaret etmektedir.
+Info Yatırım Kurumsal Finansman
+Olumlu değerleme görüşü. Şirket, 7.500'e yakın araç ile her gün yaklaşık 200.000
+personel ve 40.000 öğrenciye ve tüm ülke genelinde 300'ün üzerinde saygın ve seçkin
+kuruluşa hizmet veren Türkiye'nin önde gelen ulaşım operatörlerindendir. Şehir içi
+personel ve öğrenci taşımacılığı sektöründe yaklaşık 35 yıllık tecrübe ve taşımacılığın
+Türkiye'nin farklı noktalarında yapılıyor olması Şirket'i ön plana çıkarmaktadır. Şirket,
+güçlü EBITDA büyümesi, ortalamanın altında borçluluk, özkaynakların verimli kullanımı
+(yüksek ROE) ile sektörde ön plana çıkmaktadır. 2021/09 itibariyle döviz açık
+pozisyonunda bulunmayan Şirket için pandemik baz etkisinin sürecek olması, ofislere
+dönüş ve okulların açılması, 2021 yılının ikinci yarısındaki yüksek yatırım ve kurla
+birlikte yapılan zamlar 2022 yılı için öner*ti bir büyüme hikayesi oluşturmaktadır.
+Güçlü marka ön plana çıkmakta. Şirket'in nihai tüketiciye hitap edecek marka
+görünürlüğü halka arzda yatırımcı güveni için önemli bir algı olarak ortaya çıkmaktadır.
+Otobüs ve servislerde görülen Gürsel markasına ek olarak yıllarca Fenerbahçe
+sponsorluğunun da yapılması söz konusu güçlü marka algısı ve güven için bir zemin
+oluşturmuştur. Çok uluslu ve kurumsal şirketlerle uzun yıllara dayanan iş ilişkisi,
+sözleşme vadeleri ve sözleşme yenileme oranlarının yüksekliği marka gücünü
+destekler niteliktedir.
+Gürsel Ürdün önemli bir potansiyel. Giksel Ürdün 2019 yılında Ürdün hukukuna
+göre kurulmuş olup ana faaliyet alanı Ürdün'ün başkenti olan Amman'da Avrupa
+Yatırım ve Kalkınma Bankası tarafından finanse edilen Amman'daki toplu taşıma
+sisteminin geliştirilmesi kapsamında satın alınacak ve şehir içi toplu taşıma sistemine
+dahil edilecek otobüslerin işletilmesidir. Gürse! Ürdün ile Kamu otoritesi arasında
+imzalanan sözleşme kapsamında Gürsel Ürdün 2019 yılından başlamak üzere 5+5 yıl
+boyunca belediyenin mülkiyetinde bulunacak 286 adet toplu taşım aracının
+işletilmesinden sorumlu olacaktır. Sözleşme kapsamında ilk etapta aylık en az 500 bin
+km taşıma yapma ve km başına sabit bir ücret ödeme garantisi verilmiştir. Gürsel
+Ürdün'ün son 4 çeyrekte konsolidasyona 7 mn TL kar bıraktığı dikkat çekmektedir.
+Kurdaki artışın etkisi ve pandeminin azalması ile yılsonunda konsolidasyona 8 mn TL;
+2022'de ise 13 mn TL net kar bırakacağı varsayılmaktadır. Gürsel Taşımacıhk ile ilgili
+SPK akredite kurum tarafından yapılan değerlemede Gürsel Ürdün'ün 205Ö verileri
+kullanılmış ve 23,8 mn dolar değer tespiti yapılmıştır. Gürsel Taşımacılık'ın Gürsel
+Ürdün'e olan %51'Iik iştirak payı ve cari dolar kuru dikkate alındığında Gürsel Turizm
+payına düşen değer ilgili rapora göre 127.4 mn TL olarak hesaplanmaktadır.
+DeğerIenen taşıt ve yatırım amaçlı gayrimenkul portföyü. Şirketin 2021/09
+itibariyle çoğunluğu arsalardan oluşan 42,8 mn TL yatırım amaçlı gayrimenkulü
+bulunmaktadır. 2021 yılının son çeyreğinde artan kur nedeniyle oluşan enflasyonist
+ortamda şirketlerin özkaynak ve aktifleri değerIenmiştir. Şirketlerin kuruluş ve yatırım
+maliyetleri yüksek enflasyonla ciddi bir artış gösterirkeri 9 aylık bağımsız denetim
+raporu sonrası Net Kurumsal Gayrimenkul Değerleme firmasının hazırladığı değerleme
+raporunda yatırım amaçlı gayrimenkuller için 71 mn TL değer tespit edilmiştir. Bağımsız
+denetim söz konusu değerlemeyi yılsonu mali tablolarda dikkate alacağım beyan
+ederken bu durum yılsonunda Gürsel Turizm'in önemli bir tutarda yatırım
+faaliyetlerinden kar yazacağı anlamına gelmektedir. Ek olarak Şirket yönetimine göre
+çoğunluğu taşıtlardan oluşan maddi duran varlıklarda değer artışı 200 mn TL'yi
+aşacaktır. Gayrimenkul portföyünde oldukça likit ve enflasyona karşı koruma sağlayan
+taşıtların bulunması ve söz konusu dönemde taşıtlarda görülen değer artışı önemli bir
+avantaj olarak görülmektedir. Aynı şekilde Şirket portföyünde yer alan plakaların da
+yılsonunda kayda değer bir değer artış sergileme potansiyeli bulunmaktadır.
+Pandeminin baz etkisi ve artan fiyatlar. 2021 yılının ilk yarısında süregelen hafta
+sonu ve tam kapanma, uzaktan eğitim ve çalışma eğiliminin sonlanması ile yılın son
+çeyreği itibariyle Şirket normalize gelir ve karlılığa ulaşmaya başlamıştır. Yılın son
+çeyreğindeki söz konusu baz etkisinin 2022 yılında tüm yıla yayılacak şekilde ortaya
+çıkması önemli bir büyümeye işaret etmektedir. Ayrıca yılın son çeyreğinde kurla
+birlikte gelen fiyat artışları da bu durumu destekler nitelikte 2022'de ön planda olacaktır.
+KUL
+Kır
+8
+===== PAGE 9 =====
+"GÜRSEL
+HER ŞEVVOLUNDA
+Kar marjlannın artması beklenmekte
+İzmir— İstanbul otoyolunun
+açılmasıyla birlikte daha da gelişen
+Balıkesir, Manisa, Bursa gibi illerde
+yatırımlann planlanarak Şirket'ten
+beklenen teklifleri rekabetçi
+koşullarda sunmak
+hedeflenmektedir.
+Şirket finansal borçlarının
+tamamınm TL cinsinden olmasına
+karşın Gürsel Ürdün nedeniyle
+sağlanan döviz girdisi mevcut kur
+ortamında bir avantaj olarak
+görülmektedir.
+Hizmet fiyatlarına yapılan yüksek
+zamlar gelirleri destekleyecek olup
+2022 yılında net satış ve EBITDA 'nın
+yönetim beklentilerine göre sırasıyla
+%44 ve %50'Iik büyüme
+sergileyeceği beklenmektedir
+İşletme
+aırseı; 4359
+"IHM'dtnlmrş sa.';şlan g 5
+Turex:
+Info Yatırım Kurumsal Finansman
+Pandemide boşa çıkan tedarikçi sayısının artması karlılığı artıracak. Şirket'in okul
+servis hizmet gelirleri 2021 yılsonu tahmini net satışlardan %15 pay alacaktır. Geliri
+sadece okul servis hizmeti olan birçok tekil tedarikçinin 2020 ve 2021 yıllannda okulların
+kapalı olması nedeniyle zor duruma düşmesi ya da müşteri kaybetmesi Gürsel Turizm
+için tedarikçi arzını artırmıştır. Bu durum söz konusu tedarikçilerin mü*rilerinin
+portföye dahil edilmesini beraberinde getirirken tedarikçi bolluğu nedeniyle tedarikçi
+maliyetini aşağı Fkerek kar marjlarını artırmaya başlamıştır. Tedarikçi arzının arünası
+gelecek 2 yılda Şirket için brüt kar marjını destekleyecek önemli bir unsur olacaktır.
+Penetrasyonun gelişme potansiyeli. İstanbul dışında sanayinin gelişmeye başlaması
+ile birçok şirketten servis hizmet talebi Gürsel Turizm'e iletilmektedir. Gürsel Turizm'in
+İstanbul'da porfföyünde yer alan şirketlerin Anadolu yatırımları nedeniyle mevcut
+müşterilerden talep artışı yaşanmaktadır. Söz konusu şehirlerde plaka tahdidi olması ve
+plaka ve araç yatırımı için finansman gerekmesi Şirket için önemli bir engel olarak ortaya
+çıkmaktadır. Halka arz ile sağlanacak finansman Şirket'in İstanbul dışında yayılma
+politikası oluşturmasını beraberinde getirecek ve artan penetrasyon ile Şirketin tüm
+Türkiye çapında bilinirliği güçlenecektir.
+Güçlü finansallar. Şirket'in 2018-2021 dönemi finansalları incelendiğinde pandemiye
+ve 2018 kur şokuna rağmen gelirlerinde önemli bir artış görülmektedir. Bu dönemde
+verimlilik, araç takip, rota optimizasyonu ve yakıt tasarrufu yatırımlarına ek olarak iş
+yapma biçiminin değiştirilmesi ile zararına gerçekleştirilen projelerden çıkılması, karlı
+projelerde özmal yatırımlarının artırılması ile brüt kar marjı kayda değer bir oranda
+artırılmıştır. Şirket EBlTDA'sı 2018-2021 döneminde yıllık bileşik %54 büyüme
+sergilerken şirketlerin mali tablolarının finansal güçlülük testlerini gerçekleştiren A!tman
+Z skor, Fulmer H skor ve Springate S skor modellemelerinde Şirket'in finansal tabloları
+eşik değerlerin oldukça üzerinde yer almıştır.
+2021 yılının ikinci yansında araç yatınmı ve yüksek büyüme potansiyeli.
+Şirket özellikle 2021 yılının ikincı yarısında Eskişehir Arçelik projesi ve Tüpraş gibi Koç
+grubu şirketlerini 2021 yılında portföyüne kahaya başlamasıyla önemli bir yatırım
+atağına kalkmıştır. 2019 yılında 22 mn TL olan toplam yatınm 2020 yılında 62 mn TL'ye
+yükselirken çoğunluğu yılın ikinci yarısında olmak üzere Şirket 2021 yılını 132 mn TL
+gibi önemli bir yatırım tutan ile kapatacaktır. Yatınmların kayda değer bir kısmının değeri
+artan taşıtlardan oluşması ve son çeyrekte araç fiyatlarında yaşanan artış Şirket için
+önemli bir emtia yatırımı anlamına gelmektedir. 2021 yılının son çeyreğinde hem
+okulların yeniden açılması ve hem de pandeminin etkisinin azalması ile 2022 yılında
+Şirket'in oldukça bir finansal petformans göstereceği varsayılmaktadır. Bu
+durumda yeni araç yatırımlarının da etkisi büyük olacaktır. Başka bir deyişle
+gerçekleşen yatırım, pandeminin önemli oranda ortadan kalkacak olması,
+gerçekleşecek olan yüksek hizmet zamlan ve 2021 yılının ikinci yarısında alınan büyük
+projeler 2022 yılında etkisini çok daha net bir şekilde gösterecektir.
+İşletme sermayesi ihtiyacı düşük. Şirketlerin büyümesindeki en büyük engeller
+arasında işletme sermayesi ihtiyacı yatmaktadır. Büyümek ilave stok maliyeti ve alacak
+yükü getirirken genelde hammadde peşin ödendiği için bu durumun finanse edilmesi
+gerekmektedir. Gürsel Turizm, iş modeli gereği düşük stokla çalışmakta ve
+öğrencilerden alınan ön ödemeler ile kendini finanse edebilmektedir. Ayrıca Gürsel
+markasının araç tedarikçileri nezdindeki güçlü algısı, tedarikçilerin tekil olarak girmekte
+zorlanacağı ve teminat yatırılması gereken birçok kurumsal müşteride (Koç Grubu vb.)
+Gürsel Turizm'in hem sermayesi hem de kurumsal yapısının kaldıraç etkisi tedarikçi
+nezdinde Şirketi güçlü kılmakta ve ticari borçlardan finansmanı ön plana çıkarmaktadır.
+Güçlü filo. Şirket'in sektörünün en yüksek özmal araç parklarından birine sahip olması,
+ülkedeki ekonomik dalgalanma dönemlerinde "güvenilir tedarikçi" statüsünü
+kuwetlendirmektedir. Halka arzla birlikte, yapılacak olan özmal araç yatırımları ve plaka
+alımlarıyla, operasyonel hizmet ağının genişletilmesi: mevcut büyük ölçekli müşterilerin
+Türkiye genelindeki tesislerinde daha önce teklif verilemeyen bölgelerde yatırım
+yapılarak kazanılması yönünde güçlü potansiyel bir alan görülmektedir.
+F KUL DEĞE
+A.ş.
+9
+===== PAGE 10 =====
+ZGURSEL
+HER ŞEY YOLUNDA
+Riskler
+Omicron önemli bir risk unsuru
+Yerel otoriteler tarafından alınan
+ulaşıma yönelik kararlarda, gelecek
+hedeflerinde sapmalar yaşanma
+ihtimali bulunmakta
+Politik riskler
+Ölümlü kazalar marka algısını önemli
+oranda etkileyebilmekte
+Anlaşma dönemleri sonrası meydana
+gelecek kur artışları kar marjlarım
+baskılayabilmekte
+Info Yatırım Kurumsal Finansman
+Omicron varyantı. Pandemi döneminde özel okul ve üniversitelerin uzaktan eğitime
+geçmesi ve özel sektörde uzaktan çalışma Şirket'in gelirlerinde 2020 yılında önemli
+bir etkide bulunmuştur. Tam kapanma ve hafta sonu kapanmaları Şirket'in faaliyetleri
+için bir risk unsuru olarak görülmektedir. Her ne kadar pandeminin etkisinin azalacağı
+varsayılsa da 2022 yılında yenide kapanmaların başlama riski Şirket faaliyetleri için
+kayda değer bir risk olarak görülmektedir.
+Yasal düzenlemeler. Belediyelerin plaka tahdidi uygulamaları Şirket için önem arz
+etmektedir. Eskişehir Arçelik projesinde şirketere plaka tahdidi uygulandığı için Şirket
+ilişkili taraflarından plaka kiralamak zorunda kalmıştır. Ayrıca şirketlerin filo yönetimi
+için toplam özmal araç sayısının maksimum 19 katı kadar tedarikçilerden araç filoya
+katılabilmektedir. Söz konusu plaka tahdidi ve 1:19 kuralının gelecekte değişmesi
+Şirket için bir risk unsuru olarak görülmektedir. Bu durum bir yandan da sektöre giriş
+bariyerini yükseltmekte ve rekabeti kısıtlamaktadır.
+Ürdün ile yaşanabilecek politik gerginlik. Konsolidasyonda yer alan Gürsel
+Ürdün'ün Ürdün'deki otobüs işletme projesi için 2019 yılından başlamak üzere 5+5
+yıllık sözleşme imzalanmıştır. Bununla birlikte Türkiye-Ürdün arasında
+yaşanabilecek politik risk Şirket'in Ürdün operasyonlarına negatif yansıyabilecektir.
+Marka algısının etkilenme riski. Sektörde otobüs ya da servislerin yaşayabileceği
+ölümlü kazalar şirketlerin marka algısını negatif etkilemekte ve söz konusu etkinin
+ortadan kalkması uzun sürebilmektedir. Bu minvalde şirket ya da bağlı
+ortaklıklarında yaşanabilecek ciddi kazalar Şirket faaliyetlerini olumsuz etkileyebilir.
+Tedarikçilerin kendi iş modellerini kurması. Kurumsal müşteriler için tekil
+tedarikçiler bir anlam ifade etmemektedir. Koç grubu ve diğer büyük müşteriler ile iş
+yapabilmek için belidi bir sermaye. marka gücü ve teminatın yatırılması
+gerekmektedir. Bu minvalde tedarikçiler kurumsal firmalarla çalışmak için Gürsel
+markasına ihtiyaç duymaktadır. Bununla birlikte pandemide birçok tekil tedarikçinin
+zor duruma düşmesi tedarikçi arzı yaratmış ve bu durum Gürsel Turizm'in müşteri
+portföyünü genişlettiği gibi tedarikçi bolluğu nedeniyle kar marjına da olumlu
+yansımıştır. Piyasalardaki düzelme ile söz konusu marj aşağı yönlü baskılanabilir.
+Ayrıca merdiven aiti piyasada rakiplerin artması yasal yükümlülüklerini yerine getiren
+Şirket'e göre ilave bir maliyet olarak ortaya çıkmaktadır.
+Dönem içindeki kur arüşlannın marjlan negatif etkilemesi. Genel olarak yapılan
+anlaşmaların yıllık bazda olması nedeniyle anlaşma sonrası kurlarda meydana gelen
+artışlar yakıt maliyetlerini yukan çekeceğinden kar marjiarını bir dahaki fiyat yenileme
+dönemine kadar aşağı yönlü baskılayabilmektedir. Bununla birlikte taşıma
+faaliyetlerinin önemli bölümünün tedarikçiler vasıtası ile yapılmay ve tedarikçi araç
+taşımalarında sefer başına ödeme yapılması nedeniyle enflasyonist etkilerden dolayı
+oluşabilecek kar marjı daralmalarının sınırlı olması beklenmektedir.
+.FNKUL DG
+10
+Marsıs No. J' 370 (II
+===== PAGE 11 =====
+ZGURSEL
+H ŞEY YOLUNDA
+Yatırım Tezi
+Stratejik Sektör
+İnfo Yatırım Kurumsal Finansman
+Marka — 7.462 araç ile her gün yaklaşık 200.000 personel 40.000 öğrenci ive 300'ün üzerinde saygın ive seçkin kuruluşa hizmet
+ısıı
+6 Büyüme — 2022'de net satışlar 've EBITDA'da sırasıyla %46 ve %59'Iuk büyüme beklenmekte
+Döviz Poziyonu — Finansal tamamının TL cinsinden olmasına karşın Gürsel Ürdün nedeniyle sağlanan döüz girdisi
+Gürsel
+Yatırım — Çoğunluğu 2021 yılının ikinci yarısı olmak üzere 132 mn TL'lik yatınm gelecek yıl için büyük beklenti
+Baz — 2021 yılının son çeyreğinde ofis okullann açılması 2C22'de önemli bir baz etkisi anlamına gelmekte
+Mü*eriler— Mercedes, Tüpraş, Arçeiik, Fenerbahçe, LcWaikiki, Robert Koleji, Enka Okulları, Koç ve Sabancı Üniversitesi
+O Güçlü Altman Z, Springate S t.,e Fulmer H skorları gibi ifas modellemelerinde finansallar başarılı sonuçlar üretti.
+Varlık Portföyü — Enflasyonist ortamda değeri artan yatırım amaçlı gayrimenkul, araç plakalan emtia olarak görülen taşıt portföyü
+Ürdün — 5+5 yıllık yabancı para biriminde garanti edilen sözleşmeye ek ciarak Gürse Ürdün'ün aynı şehir I.e ülkede söz konusu referans ilefarkll
+projeleri de alma potansiyeli bulunmaktadır.
+Halka Arz Hikayesi
+Güçlü Gürsel nurkası; 2021 yılında yapılan 132 nuı TL'lik yatırımın 2022 bekkntisi; 2021 yılının ikinci yarısında ahnan Tüpraş ve Arçelik ile Koç Grubun'a
+giriş yapılnusı; 2018-2021 döneminde yıllık bileşik EBITDA büyünxsi; halka arz finansımnı İstanbul dşl şehirlerde penetrasyonun artacak
+olması; Artan kur ortamında döveli kredilerin olrmmasına karşın Gürsel Ürdün'den döviz girdisi elde ediln•wsi; a•tarMa değeri artan varlık
+portföyü, 2022 yılmda yapılan yüksek henRt zamları
+Marka
+Gürsel Algısı
+Yıllardır süren
+Fenerbahçe
+sponsorluğu ile
+rmrka gücü
+r—
+: Yurtdışı
+: Gelir
+Gürsel Ürdün
+• 2019-2029
+dönemini
+döve
+bazlı sözleşnw
+garantisi
+Büyüme
+Mali Tablolar
+• 132 mn TL'lik araç
+yatırımı, yeni
+alınan projeler ve
+baz etkis-
+büyünp
+potansiyeli
+doğumukta
+Şirket arzdan elde edeceği kaynağın %70'ini planlanan yatırımların finansmanında, %20'Iik kısmını ise kısa vadeli
+banka kredilerinin kapatılmasında kullanmayı planlamaktadır. Kalan %10'Iuk kısım işletme sermayesi ihtiyacında
+değerIendirilecektir.
+11
+I n MENKUL DEĞ
+0217. pr_;
+•uğşızi?i V_l_)
+14
+===== PAGE 12 =====
+Z GURSEL
+HER ŞEY YOLUNDA
+Değerleme
+Halka arz iskontosu öncesi 919
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+sonrası 718 mn TL değere
+ulaşılmıştır
+Yılın son çeyreğinde başlayan
+enflasyonist onam nedeniyle son
+4 çeyrek EBITDA verileri yerine
+2022 yılında beklenen EB/TDA
+tahmini değerlemede daha fazla
+önem arz etmektedir
+Halka arz fiyatı ile belirlenen
+Şirket değeri, 2021 ve 2022'de
+beklenen EBITDA verilerine göre
+sırasıyla 9,7x ve 6,5x EV/EBITDA
+çarpanlanna işaret etmektedir
+Duyarlılık analizinde şirket değer
+aralığı 534 mn TL ve 1.288 mn TL
+bandında hareket etmektedir
+Grafik: 9 Duyarlılık Analizi
+Firma Değeri Kırıtımı
+Devam Eden
+Projeksiyon
+Dönemi
+İnfo Yatırım Kurumsal Finansman
+Değerleme Özeti
+%21,9 halka arz iskontosu. Gerek 2021 yılında gerekse de 2022 yılında yapılacak
+yatırım etkisini şirket değerine yansıtabilmek adına İNA yöntemine %50 ağırlık
+verilirken mevcut piyasa algısını da değerde dikkate almak adına piyasa çarpanlarına
+%50 ağırlık verilerek şirket değeri tespit edilmiştir. Geleneksel değerleme
+metodolojilerine göre halka arz fiyatı belirlenirken elde edilen değere %21 halka
+arz iskontosu uygulanmıştır. Baz değere ek olarak iyimser ve kötümser nakit akış
+modellemesi ve piyasa çarpanlarına göre duyarlılık yapılmış, baz değer için değer
+aralığı belirlenmiştir.
+özeti
+Metodolojiler
+A-ıa Pazar
+Ulaştırma Endeksi
+Yurtdışı Benzerler
+Yurtiçi Benzerler
+Hedef Değer (TL)
+Halka Arz Iskontosu
+Adil Değer (TL)
+Değer Çarpanları
+EV/EBffDA
+EV/Net Satış
+PD/DD
+İNA Duyarlılık Analizi
+Değer (mTL)
+847
+777
+806
+1.213
+919
+-21,996
+718
+Ağırlık Pay Başı Değer (TL)
+50,000/0
+10,000/0
+10,000/0
+20.000/0
+2021T
+917
+m.d.
+1,4
+m.d.
+10,9
+9,3
+13,9
+10,56
+2022T
+m.d.
+m.d.
+Piyasa çarpanları ve İNA yaklaşımı ile iyimser ve kötümser senaryolar simüle edilmeye
+çalışılmış; değerin oynaklığı ortaya konulmuştur. Baz senaryoda İNA değerinin
+yaklaşık %63,4'ü projeksiyon dönemindeki beklentilerden kaynaklanırken, İNA modeli
+iyimser ve kötümser senaryolarda 577-780 mn TL bandında hareket etmektedir. Tüm
+değer senaryoları ise 534 mn TL ve 1.288 mn TL bandında hareket etmektedir.
+(1) Yurtdşı Benzerler
+(2) üaştrma Endeksi
+(3) Yurtiçi Benzer
+(4) Ma Pazar
+(5) NA
+12
+598 mTL
+534 mTL
+687 mTL
+743 mTL
+577 mTL
+DEĞ
+14
+718 mTL
+1.288 mTL
+1.003 mTL
+1.152 m TL
+1.156 mTL
+780 mTL
+===== PAGE 13 =====
+Z GURSEL
+Şirket Profili
+Şirket, 2008 yılında Gürsel
+Turizm Taşımacılık ve Servis
+Ticaret A.Ş. olarak tür ve unvan
+değiştirmiştir
+10.000.000 adet A grubu imtiyazlı
+payların tamamı Levent Birant'a
+aittir
+Şirket'in sermayesi Haziran
+2021'de 18,6 mn TL'si nakden
+kalan kısmı iç kaynaklardan
+olmak üzere 87 mn TL'ye
+artınlmıştır
+İstanbul'da 19.000 m2'Iik arazi
+yatırımı yapılmıştır. Ayrıca
+İlgili yıla kadar Eczacıbaşı
+Holding, IBM Türk, BiM, Ford
+Otosan. Otokar, P&G ve
+Mercedes Benz gibi büyük
+şirketler müşteri portföyüne
+eklenmiştir.
+Info Yatırım Kurumsal Finansman
+1993 yılında kuruldu. Şirket, Gürsel Tur Taşımacılık ve Servıs Ticaret Ltd. unvanıyla
+1993 yılında kurulmuştur. İstanbul merkezli Şirket'in ana faaliyet konusu, ağırlıklı
+olarak personel ve öğrenci taşımacılığında ulaşım çözümleri sunmaktadır. Şirket 5
+ana kategoride taşımacılık hizmeti sunmaktadır. Bunlar; personel servis taşımacılığı,
+öğrenci servis taşımacılığı, sürücülü araç kiralama hizmetleri, kent içi toplu taşımacılık
+hizmetleri ve şehirlerarası taşımacılık hizmetleri ana faaliyet alanları olarak
+sıralanmaktadır. Personel Servis Taşımacılığı yoğunluk merkezi İstanbul ve
+Gebze/Kocaeli olmak üzere tüm ülke coğrafyasında, özel sektör müşterileri
+çoğunlukta olmak üzere, müşterilerin personellerinin evden işyerine — işyerinden
+evlerine ulaşım hizmetlerini sağlamak olarak tanımlanmıştır., Türkiye'nin en yüksek
+başarı yüzdelerinde öğrenci kabul eden, talep gören vakıf ve özel okullarına
+verilmektedir. Şirket'in sürücülü araç kiralama hizmetleri daha çok sürücülü binek,
+minibüs, otobüs kiralama hizmeti olarak tarif edilebilen, müşterilerin özel transfer
+hizmetlerini gerçekleştirildiği bir taşıma türüdür. Comfort Go markası adı altında
+vermekle birlikte İstanbul Büyükşehir Belediyesi'nden alınan "Filo Taşımacılık Belgesi"
+kapsamında Comfort hizmetleri yapılmaktadır. Şirket, bu belgeye sahip 9 şirketten
+biridir. Kent içi Toplu Taşıma, devlet yönetimi ve himayesinde kurgulanan, şartları
+belirlenen, aslen belediyeler yetkisinde tüm dünyada var olan ulusal taşıma işlerini
+ifade eder.
+Ana ortaklar. Gürsel Turizm'in 87.000.000 TL tutarındaki mevcut sermayesinin
+%40'lık kısmına karşılık gelen 34.800.000 TL nominal değerli paylar Levent Birant'a,
+%4011k kısmına karşılık gelen 34.800.000 TL nominal değerli paylar İsmail Bülent
+Birant'a, %10'Iuk kısmına karşılık gelen 8.700.000 TL nominal değerli paylar Hürer
+Fethi Gündüz'e, %10'Iuk kısmına karşılık gelen 8.700.000 TL nominal değerli paylar
+ise Türker Karahasan'a aittir.
+Pay sahipleri tarafından
+şehirler ara yolcu
+taşımacığl faaliyetleri ile
+iştigal eden İzmit
+Seyahat'in paylan
+devralınmıştır.
+2008
+Yaklaşık 11 .OOO kişilik
+taşıma hacmine
+ulaşılmış olup
+Gölcük'te 5.000 m2
+garaj ve yönetim tesisi
+kurulmuştur.
+1993'te
+İstanbul'da
+kuruldu
+Beko'ya ait beylikdüzü
+fabrikasında personel
+taşıma hizmetine
+başlandı. 1997 'de Şirket
+unvanı değiştirildi ve
+sermaye artırımı yapıldı
+Ortaklık Yapısı (TL)
+Ortaklar
+Levent Birant
+ETTEil Büent Birant
+Hürer Fethi Gündüz
+Türker Karahasan
+Toplam
+"Comfort markası
+altında özel ulaşt[rrna
+hizmetlerine başlandı,
+'ftrtune Turkey 500”
+listesine 2009 yılında atındı
+2013
+Şirketin bağlı ortaklığı UTS
+Taşımacılık Turizm AŞ. (UT S)
+Samsun merkezli olarak
+devreye alınmıştır, İlgili yıla
+kadar Şişecam, CxaCofa,
+Mercedes &nz, Ford Otosan,
+LC Waikiki, Koton, WactO,
+Marks&şpencer, Süvari,
+Kardem gibi markalara
+personel taşıma hizmeti
+verilmiştir. Yurtdışı Metrobus
+taşıma ihalelerine girme kararı
+alınmıştır.
+Amman RT (metrobüs)
+işletmesi devreye alındı.
+Arçelik AŞ Eskişehir Fabrikası
+sözleşme imzalandı. Bu proje
+kapsamında 60 adet özmai
+araç yatırımı yapıldı
+2021
+2019
+Ürdün Amman'da yapılan
+"Kent İçi Toptu Taşıma
+Operatörlüğü" ihalesi 10
+yıllığına kazanıla rak
+hizmete başlanmıştır.
+2007
+004
+Şirket, tür değiştirerek
+limited şirketten
+anonim şirket olarak
+yeniden yapılanmıştır.
+Ayrıca Şirket, 'ftrtune
+Turkey 500” listesinde
+yer almıştır.
+ile
+Yolcu
+Ta şıma cıvığı”
+hizmeti verilmeye
+başlandı.
+17.12.2021
+Ortaklık Yapısı (17.12.2021)
+Mm inal
+34.800.000
+34.800.060
+8.700.000
+8.700.000
+87.000.000
+Oran
+40,00/0
+40,
+10,096
+10,00/0
+100%
+Türker
+Karahasan
+Hürer Fethi
+Gündüz
+0/40
+Levent Birant
+0/40
+İsmail Bülent
+Birant
+13
+===== PAGE 14 =====
+"GÜRSEL
+Şirket Profili
+Toplam filosundaki araçların
+%92'sine tekabül eden 6.866
+adetlik kısmı sözleşmeli, 596
+adetlik kısma tekabül eden %8'Iik
+kısmı ise özmal araçlardır
+Şirket, teknoloji üretimini
+artırmak adına " İş Geliştirme”
+birimi kurmuştur
+SAP yatırımı gerçekleştirildi
+Plakaların thğılımı (10.12.21)
+İnfo Yatırım Kurumsal Finansman
+7.462 araçlık güçlü filo. Şirket'in merkez bina dışında muhtelif tarihlerde açılmış
+Gebze, Ankara, Bafra, Eskişehir, İzmir, Kırıkkale, Samsun ve Yenibosna Şubesi
+ğThitk üzere 8 şubesi bulunmaktadır. Rapor tarihi itibarıyla 7.462 araçlık toplam
+fifö5u (sözleşmeli + özmal) ile personel ve öğrenci taşımacılığı hizmeti, "İzmit
+Seyahat" markasıyla şehirlerarası taşımacılık hizmeti ve dolaylı bağlı ortaklığı olan
+Jordanian-Turkish Company for Managing and Operating Public Transport Buses
+aracılığıyla da Ürdün Amman'da 135 araçlık filosuyla şehir içi toplu taşıma
+hizmetini yürütmektedir. Anılan hizmetlerin yantgra Şirket, UComfort GD" markası
+altında yurt içinde havaalanı transferi, özel transfer, grup transfer hizmetleri, araç
+kiralama ve kişiye özel gezi hizmetleri sunmaktadır. Şirket, toplam filosundaki
+araçların 6.748 adedini aktif, düzenli olarak kullanmaktadır. Şirket, toplam
+filosundaki araçların 6.704 adedini aktif, düzenli olarak kullanmaktadır. Şirket
+ağırlıklı olarak Marmara Bölgesi'nde faaliyetlerini sürdürmektedir.
+Yurtdışı operasyonlar. Ürdün'ün başkenti Amman'da yapılan "Kent içi Toplu
+Taşıma Operatörlüğü" ihalesi 5+5 yıllığına kazanılarak hizmete başlanmıştır.
+"Gürsel Autobus" markası kullanılarak 2019 yılında başlayan operasyonun 1.
+Fazında mülkiyeti Amman Belediyesi'ne ait, 135 araç ve 400 personel ile 57
+güzergâhta hizmet verilmektedir. Projenin 2. fazının 2022'de başlaması
+planlanmakta olup 2. fazın da tamamlanması sonucunda toplamda 287 araçla
+hizmet verecektir. Şirket, 03.02.2021 tarihi itibarıyla 119'u 2021 'de olmak üzere
+toplamda 472 adet plaka yatırımı yapmıştır. Bunların 333 adedi İstanbul, 60 adedi
+Eskişehir'i, 45 adedi Kocaeli, geri kalanı Samsun, İzmir, Kırıkkale ve Ankara plakalı
+araçlardan oluşmaktadır. Teknolojiye önem veren ve bu yönde yatırımlarını sürekli
+kılma yönünde gayretini sürdüren Şirket'in tüm faaliyetleri tek ekran üzerinden
+izlenebilmektedir. SAP modüllerinin tamamını kullanarak, üstün bir raporlama,
+bütçe yönetimi, operasyonel faaliyeöerin yönetildiği "portal" ekranları, mobil
+sistemleri çalıştıran bir tümleşik ERP kullanılmaktadır. Şirket, Türkiye'de SAPnin
+karayolu yolcu taşımacılığı sektöründe tek referansı konumundadır. Şirket'in
+hizmet çeşitliliği ve müşteri memnuniyeti adına başlıca mobil aplikasyonları
+Personel Servisi", "Öğrenci Servisi": "Tedarikçi YönetimiT.-"VComfort-Go Filo
+Taşımacılık" olarak sıralanmaktadır. Ek olarak Üniversite Biletli Yolcu Taşımacılık
+Sistemi, Biletleme. Online Para Yükleme, Araç İçi Kart Okuma Sistemleri,
+Rezervasyonlu Ulaşım Altyapısı ve Rota Optimizasyon Programı özel geliştirilen
+uygulamalar arasındadır.
+2018-2021
+YBBO
+Plaka Seri No
+34 Raka
+26 Raka
+41 Raka
+55 Raka
+35 Raka
+71 Raka
+06 Baka
+Toplam
+Şehir
+İstanbul
+Ekişehir
+Kocaeli
+Sansun
+Erir
+Kırıkkale
+Ankara
+ı
+ı
+Adet
+333
+60
+45
+25
+6
+2
+1
+472
+: 472
+219
+31.12.2018
+14
+514 1
+226
+Ortalama Çalışan Saysı
+901
+; 652
+425
+227
+31.12.20m 30.09.2021
+31.12.2019
+949
+679
+270
+17.122021
+• Beyaz Yakalı
+Kuş ı.
+Mavi Yakalı
+DEĞ!
+Nö. OO'JG 18 t)
+===== PAGE 15 =====
+ZGURSEL
+H
+Şirket Profili
+Gürsel Turizm, Gürsel
+Taşımacılık'ın %100'ünü 2021
+yılında satm aldı
+Gürsel Taşımacılık, Gürsel
+Ürdün'ün %51 'ine sahip olmakla
+birlikte tam konsolidasyon
+gerçekleştirilmemiştir.
+Bağlı Ortaklıklar
+Ticaret ihvanı
+Info Yatırım Kurumsal Finansman
+Bağlı ortaklık ve iştirakler. Gürsel Taşımacılık, Gürsel Tunzm'in %100 oranında
+bağlı ortaklığıdır. Şirket, 25.06.2021 tarihinde şirketin mevcut ortakiarının pay
+sahibi olduğu Gürsel Taşımacılık hisselerinin %100'ünü 75.000.000 TL bedel
+üzerinden devir alırken, hisse alımı öncesinde Aday Bağımsız Denetim ve SMMM
+A.Ş. tarafından hazırlanan raporda şirketin değeri 75.627.954 TL olarak tespit
+edilmiştir. şirket daha çok Gürsel Turizm'in doğrudan gerçekleştiremediği servis
+taşımacılığı faaliyetlerini üstlenmekte ve bu işlerde Gürsel Turizm'i taşeron olarak
+kullanmaktadır. Şirketin en önemli gelir kaynağı olan ve sermayesinin %51 'ine
+sahip olduğu yurtdışındaki iştiraki Jordanian-Turkish Company for Managing and
+Operating Public Transport Buses'dir. Söz konusu iştirakin esas faaliyeti, Ürdün'ün
+başkenti Amman'daki Avrupa Yatırım ve Kalkınma Bankası tarafından finanse
+edilen toplu taşıma sisteminin geliştirilmesi kapsamında satın alınacak ve şehir içi
+toplu taşıma sistemin dahil edileceği otobüslerin işletilmesidir. GT Anadolu Toplu
+Taşımacılık ve Turizm A.Ş., 2021 yılı Mayıs ayında Eskişehir merkezli kurulan yeni
+bir şirket olup, şirket sermayesinin %100'ü Gürsel Turizm'e aittir. Şenol Turizm
+Taşımacılık ve Ticaret A.Ş., finansal tabloları önemli ölçüde etkilememesi
+nedeniyle, konsolide finansal tablolarda konsolidasyon dışı bırakılmış ve söz
+konusu şirketin finansal yatırım tutarı, konsolide finansal tablolarda karşılık
+ayrılarak kapatılmıştır.
+İlişkili taraflar. Gürsel Turizm, herhangi bir gruba dahil olmamakla birlikte ana
+ortaklarının ortak olduğu Mobisis İletişim Mühendislik Elektronik Bilgisayar Sanayi
+ve Ticaret A.Ş., Birant Toplu Taşıma ve Araç Bakım Hizmetleri Ltd. Şti., Efe Tur
+Özemniyet Taşımacılık Petrol Otomotiv Yedek Parça Turizm Sanayi ve Ticaret Ltd.
+Şti. ve Mobisis Telekomünikasyon Hizmetleri A.Ş. ile ilişkili taraf konumundadır.
+İzm it Seyahat Taşımacılık İnşaat ve Turizm Hzmetleri
+LTD
+UTS Taşımacılık Turizm AŞ
+Gürsel Taşımacılık Servis ve Turizm Ticaret AŞ *
+GT Anadolu Toplu Taş ımacılık ve Turizm AŞ **
+Şenol Turizm Taşım acılık ve Ticaret AŞ ***
+Jordanian-Turkish Com pany for Managing and
+Operating Public Transport
+ilişkili Taraflar
+Şirket Unvanı
+rvbbisis iletişim Whendislik Bektronik Bilgisayar Sanayi ve
+Ticaret A.Ş.
+Birant Toplu TaşRTE ve Araç Bakm HizaEtleri Ltd. Şti.
+ge Tur Özermiyet Taşmzcdk &trol Otomtiv Yedek
+%rça Turtm Sanayi ve Ticaret Ltd. Şti.
+NMbisis Telekonünikasyon hn•etleri A.Ş.
+Sermayesi
+2.000.000
+500.000
+100.000
+100.000
+350.000
+JOD 500.000
+Gürsel
+Taş ım acılık'ın
+Payı (Oh)
+99,00
+99,60
+100,00
+100,00
+96,00
+51,00
+Faaliyet Alanı
+Şehirlerarası Kara Yolu
+Yolcu Taşrrzcılğı
+Ersonel ve öğrenci
+Servis Taşn•zcdğı
+Ersonel ve öğrenci
+Servis Taşmacdğı
+Ersonei ve öğrenci
+Servis Taşrrzcdğl
+Seyahat Acenteliği
+Şehir içi Otobüs
+Taşınzcılğı
+Faaliyet
+Ülke
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+15
+Faaliyetleri
+Telekomnikasyon Şebeke ve
+Ağlarıncn Bakm ve Onarm
+Şehir İçi Yolcu Taş npcdğı
+Şehirler Arası Yolcu
+Telekonünikasyon Şebeke ve
+Ağlarının Bakmve Onarm
+YAT
+2021109
+Kurulduğu
+üke
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Ürdün
+30.092021
+Sermayesi (TL)
+350.000
+50.000
+34.470.000
+100.000
+===== PAGE 16 =====
+"GÜRSEL
+HER ŞEY YOLUNDA
+YK Başkanı,
+Genel Müdür
+İsmail Bülent
+Birant
+YK Başkan Vekili
+Hürer Fethi
+Gündüz
+YK üyesi
+Türker Karahasan
+YK Üyesi
+Recep Türker
+Birant
+YK Üyesi
+Öğrenci
+Taşımacılığı
+Info Yatırım Kurumsal Finansman
+Yönetici Kadrosu
+1960 Ankara doğumlu, Wrmara Wi Bilimler Akliye mezunudur. İstanbul Ticaret Odası 22 ndlu şehir içi plcu
+taşmaclllğl sektör meclis üyesi, TOBB (Türkiye Odalar Borsalar Bidiği) yolcu taşmacdlk sektör ü—, ISTAB (IstanbLd Taşmacılar
+Birliği Demeği) kurucu (ipliği w aynı amanda Fenerbahçe Spor Kulübü kongre üyesidir.
+1953, Ankara, Haymana d*urnlu, Sanat okulu meunudur. İSTAB (Istanbli Taşma*r Birfği kumcu üyeliği
+deizm etmektedir. Kendisi 1968 yılından beri seMöriçerisindedir.
+1974 Stanbul doğumlu, Koç Ekonomi meaınıdur. Hiz•netleri Kültür Vakfi Yönetim Kurulu BşkZ1! olan Hürer
+Fethi Gündüz aynı zmanda öd Irmak Okulları Yönetim Kurulu Üpsi'dir. ve ötekçe bilmektedir.
+1961 dğumludur. Yıldız Üniwrsit—i Elektronik Haber—me Mühendsliği memnudur. Yurt dışı ve içinde
+Telekmı sektöründe mühendis olarak çalıştıktan sonra 2W0 yılından iöbaren insa•ı taşmacılığı sektöründe ve yurt dışı toplu taşıma
+alanlannda meüci ortak olarak çalışmaktadır. İspanyolca kapça bilmektedir.
+1991 thğumlut olan Recep Türker Biraıt, 15 yıldır Gürsel Turim'* görev almakta olup, 2M1 yılı Aralık ayı iübarMa Mıetjm kurulu
+(ipsi olarakgöreüne dekam etmektedir.
+Faaliyet Alanları
+Sürücülü
+Araç Kiralama
+REFERANSLAR
+Bıka Ok,ııarı (20%)
+ı-fsar Okunan (2Th)
+Robert Kog (2C%)
+Özel Sev Anvkan Lkesi (2017)
+Özei (klüdar Sev Iköğretim (2018)
+Özel (klüdar Sev OrtaokLj (2019)
+Özei Sev Anaokulu (2018)
+Alev onıııarı (2018)
+Sajev Özel Küçük F%ns Ohllhrı (2018)
+Özel Sainte PuEherb Fransz Lisesi (2018)
+l-Rus Hısevi Lisesi (2Th)
+Avusturya Lisesi (2X7)
+Enir Takev Ahun (2012)
+Emir Takev Alman Lisesi (2012)
+Okulları Enir hternational (2018)
+16
+Şehirler Arası
+Ulaşım
+Personel
+Taşımacılığı
+Referans Müşteriler
+TUTAŞ
+V%an AydnIat.R
+VNense
+Yapı
+Arçelk
+BP
+CocaCola
+'Madan
+Ford Otosan
+Fox TV
+LC Waikki
+Wks&Spencer
+Nbrcedes Benz
+Koç I-bBing
+Sabancı Fbldine
+Starbucks
+Şehir İçi Toplu
+Taşımacılık
+Mferans Şitim Kurumlan
+Açı th*lları Tüm $Grnpüsler (2020)
+Özel Emî Arrerilan Lisesi (2021)
+Özel Emir Sev Anaokulu (2021)
+Özel Emir Sev Ikohak.ı (2021)
+Özel Erür Ortaokulu (2021 )
+Sabancı thiverstesi (1999)
+Koç Universtesi (2020)
+Şk Lhiverstesi (Şile) (2016)
+Özyeğin Üniversitesi (2014)
+Sponsorluk Anlaşm
+Fenerbahçe Spr Kuübü
+._NKUL DEĞ
+Aş.
+14
+===== PAGE 17 =====
+Ortaklar & Kuruluş
+Ortaklar
+Levent Birant
+Isra* arant
+Fethi Gündü
+Türker Karahasan
+1993 yılında kuruldu
+Merkez: İstanbul
+7.462 araşlk (şubat 2022)
+250/0 YBBO
+2018- 2022T
+326
+2018
+Hizmetler 8 YÂtırun a Mali Veri
+*rsonel Taşrmcdğı
+Şrenci Taşn•aclğl
+Süfücütü Araç KYaia.rtE
+Şehit Toğu Taşcmck
+Şehirler Arası Ikşm
+Yatırım
+- şirket,
+2018'de 73 adet ve rnT-,
+201Yda adet ve 22.0 mTL,
+2C2üde 147 alet ve 50,1 m7L,
+2021'de 243 adet ve 104,5 mTL
+araç yatırımı yaynş, tarmn•nı fhansd
+yoluyla finanse etrrişE7.
+- Ayrıca 2021'de 119 adet plaka yatırımı,
+Kocaeîde 4.634 büyüklüğünde arsa satn
+alnrş ve özkaynakla fhanse edihiştir.
+- Şirket, haka elde edeceği fontm %707
+FAALİYET ÖZETİ
+Referans 8 Sponsorluklar
+Bazı Referans Müşteriler
+- BP
+- Ford Otosan
+-Fox1V
+- BM Türk
+- P*rcedes Benz
+- LŞros
+- b-bMing
+- Avusturya Lisesi
+- Açı
+- Bıka thunarı
+- Esar Ok.iları
+- Koç Güversiesi
+- Robert KDiej
+- Sabancı Lhiverstesi
+- thel Wsavi Lisesi
+- &yeğin Güversitesi
+Sponsorluk Anlaşmaları
+Fer"ahçe Spor Kutûbü
+ile yatmı yapfrmsı öngörürpktedt-
+Mali veriler & Büyüklü 2021-4Ç
+Sat*
+&kaynak
+Aktifler
+Ökt Kar
+366 mn
+76 mTL
+149
+444 m TL
+37 mTL
+60/0
+418
+2019
+Net satış M
+520/0 YBBO
+2018-
+126%
+41 %
+22
+2018
+31
+2019
+2021T
+551 mTL
+79 mTL
+m.d.
+m.d.
+m.d.
+240/0
+445
+2020
+150/0
+69
+2020
+17
+551
+2021T
+79
+6
+2021T
+440/0
+Yatırım
+ülUiYo
+Kil .
+İnfo Yatırım Kurumsal Finansman
+RİO & Sektör
+Şirket'h toplamda 7.42 araçlık filosu bulunrrektadr.
+Bu fik)dak araçlarn 5.843 adedi personel
+1.357 adedi öğrenci
+taşımacılığında mnandn-z!da obp anif olarak
+toplanta 6.7ü adet aracı faal olarak kulandrr*adr.
+*rsonel taşnBcöğında kulandan 5.843 adet aracn
+%7's,; özrml, %93ü tedarikçi araçlardan
+oluş Rktedr .SürucüE araç kfalara htretne
+I Vdort-Go) tahsis ediniş 262 adet aracn 138 i
+öznzl araç ile fih taşnzcdık hizmeti veryidedir.
+Sektör
+Şirketm yolu ile yolcu sehöründe
+iştigal etmektedir. TOR verüerine göre 2019 yirıda
+36,3 filyar TL ciro dde eden sektör, Covid-19 salgn
+ile birlikte gerileyerek 32,5 mityar TL'ye
+gerilenişür. salgnnda büyük darbe alan
+seldör, 8şiaTE şûrecşnded pozttf plişrmler ve vaka
+saylarmdak düşüşle birüğde toparlanrrz eğilirme
+girniş ve salgn öncesi seviyelere yahnsarnştr. 2010-
+2019 yıları arası (2020 norn*e bir yi darrwmı
+sebebYb hesaplanrreya dahi edilreniştir.)
+karayollarnda taşnan yoku sayısı artçı ortalarm yük
+%5, ortalan•z nüfus arts her %113 seviyesindedir.
+792
+2022T
+118
+2022T
+===== PAGE 18 =====
+ZGURSEL
+Müşteri & Tedarikçiler
+Toplamda 300'den fazla özel ve
+kamu kuruluşuna hizmet
+verilirken ilk 10 müşterinin ciro
+içindeki payı %30'un altında
+Fenerbahçe Spor kulübünün
+resmi ulaşım tedarikçisi
+Öğrenci taşımacılığında 15 yılı
+aşkın tecrübe
+Koç ve Sabancı Üniversiteleri ile
+Robert Koleji ve Enka Okulları
+müşteriler arasında
+2013 yılından beri uluslararası
+ihalelere katılım sağlanmakta
+İlk 10 tedarikçinin toplam
+içerisindeki yoğunluğu %30'un
+altında olmakla birlikte
+çeşitlendirilmesi oldukça kolay
+olan benzin tedarikçilerini
+kapsam dışı bıraktığımızda
+tedarikçi yoğunluğu daha da
+düşmektedir.
+Info Yatırım Kurumsal Finansman
+Ulusal ve çok uluslu firmalardan oluşan müşteri portföyü. Şirket gelirlerinin
+yaklaşık %70'den fazlası personel taşımacılığından elde edilirken gelirde bir diğer
+önemli hizmet ise öğrenci taşımacılığı hizmetleridir. Personel taşımacılığı anlamında
+Şirket'in müşteri portföyü çoğunluklu olarak organize sanayi bölgelerinde yer alan
+fabrikalar, ulusal ve çok uluslu şirketlerden meydana gelmektedir. şirket faaliyete
+baş!adlği 1993 yılından bu yana hizmet verdiği şirketler arasında Beko, Arçelik,
+Eczacıbaşı, IBM Türk, BIM, Fenerbahçe Spor Kulübü, Ford Otosan, Şişecam, Camiş
+Ambalaj, Paşabahçe Fabrikaları, Eskişehir Büyükşehir Belediyesi: Koç Topluluğu'nun
+önemli üretim methezleri arasında yer alan Otokar ve Otoyol Fabrikaları, Mercedes
+Benz, Ericsson, Coca-Cota, BAT, Migros, Esbaş Organize Sanayi Bölgesi, BP
+Petrolleri şirketleri, Türk Hava Yolları: Sahil Güvenlik Komutanlığı, Devlet Su İşleri,
+Yurtkur, Orman işletme Bölge Müdürlüğü. LC Waikiki, Koton, Defacto,
+Marks&Spencer, Süvaril Kardem, Yapı Kredi Bankası-AnadoIu Yakası ve Starbucks
+gibi Türkiye'nin tanınır çok sayıda firması bulunmaktadır. 2021 yılının ikinci yarısında
+şirket için iki büyük sözleşme imzalanmıştır. Yapılan bu sözleşmeler, Eskişehir Arçelik
+fabrikasının ve Kırıkkale Tüpraş fabrikasının personel servis taşıma işinin Şirket
+tarafindan yapılmasını içermektedir. İşbu rapor tarihi itibarıyla Şirket, aralarında Koç
+Grubu Şirketleri, Fenerbahçe Futbol A.Ş., Sabancı Grubu şirketleri, Euacıbaşı Grubu
+şirketleri, Benz Türk A.Ş., LC Waikiki, IBM, P&G, Toyota, Coca-Cola,
+Allianz, Evyap gibi önemli markalar ile ilköğretimden üniversiteye kadar muhtelif
+eğitim kurumlarının da bulunduğu toplamda 300'den fazla özel ve kamu kuruluşuna
+hizmet vermektedir.
+Öğrenci taşımacılığında 15 yılı aşkın tecrübe. 15 yılı aşkın süredir öğrenci
+taşımacılığı alanında hizmet veren Gürsel Turizm, 1999 yılında sadece 2 üniversite
+ile girdiği öğrenci taşımacıkğına, 2006 yılında bünyesine kattığı 5 kolej ile
+zenginleştirmiş: üniversiteler dahil 30'a yakın eğitim kurumunun yaklaşık 40'a yakın
+kampüsünde öğrencilerin ulaşım ihtiyaçlarını karşılamıştır. Şirket'in hizmet verdiği
+üniversiteler arasında Sabancı ve Koç gibi Türkiye'nin tanınır üniversiteleri yer alırken
+hizmet verilen ilkokul ve Liseler arasında ise Türkiye'nin bilinirliği yüksek okullarçndan
+Robert Koleji ve Enka Okulları yer almaktadır.
+Müşteri yoğunlaşması riski düşük. lik on müşterinin satış içindeki payı 2021/09
+itibari ile %30'un altında olmakla birlikte pandeminin etkisinin azalması ve okulların
+açılmaya başlaması ile söz konusu oranının daha da düşmesi beklenmektedir. Bu
+anlamda müşteri yoğunlaşma riskinin olmadığı ifade edilebilir.
+Habitat organizasyonunda resmi ulaşım tedarikçisi. 1996 yılında, İstanbul'da
+gerçekleşen, ülkemizin tanıtımında çok önemli bir organizasyon olan Habitat II
+İstanbul Konferansı'nın resmi ulaşım tedarikçisi olarak Şirket, tüm organizasyonun
+ulaşımını sorunsuz olarak sağlamıştır.
+2013 yılından bu yana uluslararası ihalelere katılım artü. 2013 yılından itibaren
+Şirket'in uluslararası sektör oyuncuları arasında tanınmışlık seviyesi artmış ve Orta
+Doğu ve Avrupa'da toplu taşıma özelleştirme ihalelerine katılım göstermeye
+başlamıştır. 2013 yılında, Suudi Arabistan'ın başkenti Riyad'da yapılan Kent İçi Toplu
+Taşıma İhalesi'ne Arabistan'ın en büyük gruplarından El-Seif ile ortak girişim olarak
+katılan Şirket, bu yönüyle kendisine hedef koyduğu Uluslararası Ulaşım
+Operatörlüğü'nde ilk adımını uluslararası bir ihaleye teklif vermek suretiyle atmıştır.
+Bu kapsamda Riyad, Bahreyn, Dubai, Islamabad, Mekke, Bultan, Volgagrad, Kherson
+ve Amman gibi şehirlerde ihalelere katılım sağlayan Şirket sonrasında Orta Doğu ve
+Avrupa'da gerçekleşen toplu taşıma özelleştirme ihalelerine katılım göstermiştir.
+Tedarikçi yoğunluğu riski düşük. Sektörde yapısı gereği irili ufaklı çok sayıda firma
+bulunmaktadır. Ek olarak sektörde herhangi bir firmaya bağlı olmaksızın kendi araçları
+ile personel taşımacılığı yapmaya çalışan çok sayıda araç sahibi de bulunmaktadır.
+Bu nedenle tedarikçi temini anlamında herhangi bir yoğunlaşma riski
+görülmemektedir. Nitekim tedarikçilerin toplam SHM içerisindeki payları
+incelendiğinde 2019 yılı ve sonrasında ilk 10 tedarikçinin toplam SHM içindeki payının
+%30'un altında olduğu dikkat çekmektedir.
+18
+===== PAGE 19 =====
+ZGURSEL
+HER ŞEY VOLUNDA
+Gelir Bazlı Müşteri Sıralanusı
+İnfo Yatınm Kurumsal Finansman
+Maliyet Bazlı Tedarikçi Sıralaması
+1. Müşteri
+2. Müşteri
+3. Müşteri
+4. M(şteri
+5. Müşteri
+6. Müşteri
+7. Müşteri
+8. Müşteri
+9. Müşteri
+UNIgşteri
+Toplam
+Toplam Ciro
+İlk 10 Müşteri Payı
+İlk 5 MüşteriPayı
+2018
+28.663.775
+17.066.235
+7.833.606
+7.566.823
+6.639.732
+6.394.483
+5.749.365
+5.018.170
+4.954.047
+3.944.206
+93.830.441
+325.952.198
+28,896
+2018
+37.871.792
+23.417.634
+9.759.222
+13.047.516
+7.343.402
+6.639.798
+6.418.848
+7.456.225
+6.416.460
+9.736.372
+128.107.269
+417.818.716
+30,
+21,90/0
+2019
+61.468.289
+24.414, 125
+11.123.448
+9.534.785
+16.069.341
+9.231.566
+13.023.549
+9.528.553
+8.912.256
+7.857.498
+171.163.410
+44 4.525.005
+38,50/0
+2021/09
+61.463.506
+18.510.541
+14.997.106
+9.420.526
+7.658.566
+9.559.807
+10.184.476
+7.348.016
+7.662.950
+8.172.638
+154.978.132
+365.853.808
+42,49/0
+Bitiş
+Dewm Ediyor
+Dewm Ediyor
+Dewrn Ediyor
+Dewm Ediyor
+Dewm Ediyor
+Devam Ediyor
+Dewm Ediyor
+Dewm Ediyor
+Dewm Ediyor
+Dewn Ediyor
+Dewm Ediyor
+Dewm Ediyor
+1. Tedarikçi
+2. Tedarikçi
+3. Tedarikçi
+4.
+5. Tedarikçi
+6. Tedarikçi
+7.
+8. Tedarikçi
+9.
+10. Tedarikçi
+Toplam
+Toplam Alışlar
+İlk 10 Payı
+ilk 5 Tedarikçi Payı
+2018
+7.286.532
+3.054.005
+4.324.165
+2.386.721
+2.136.955
+2.067.373
+1.249.783
+1.112.496
+716.218
+570.792
+24.905.040
+289.093.200
+6,634
+2019
+8.674.984
+6.465.093
+5.212.621
+4.025.713
+3.155.745
+2.694.915
+2.651.410
+2565.905
+1.455.354
+1.374.972
+38.276.714
+375.431.843
+10.2%
+7,30/0
+2020
+20.379.491
+9.337.973
+9.217.932
+7.642.233
+6.571.186
+3.326.601
+2.427.479
+2.329.095
+2.309.936
+1.519.049
+65.060.974
+379.796.570
+17,10/0
+14,00/0
+Hali Hazırda Taşmucılığı Yapılan Okullar
+Hali Hazırda Taştrmcdlğl Yapılan Okullar
+ilk Öğretim Okullan &
+MEV Büyükçekmece Okullan
+MEV İzmir Okulları
+MEV İzmir Bomow Okullan
+MEV Ankara Okulları
+Darüşşafaka Şitim kurumlan
+özel Enka Teknik Okulları (Gebze)
+Okan Eğitim Kurumlan
+Okan Eğitim Kurumlan (Ataşehir)
+İzmir TakevAlman hköğretim Okulu (Narlıde
+İzmir TakevAIman Lisesi (Sahil eüeri)
+MEF Okullan İzmir htemational
+Açı Okullan (Bahçeköy-AkatIar-Le».ent-Kem«
+Başangıç
+2010
+2010
+2020
+2011
+2010
+2009
+2011
+2018
+2012
+2012
+2018
+2020
+İlk Öğreüm Okullan &
+Enka Okulları
+Hisar Okulları
+Rokrt Kolej
+özel Sev Amerikan Lisesi
+Özel Sev Amenkan İlköğretim
+Sev Amerikan Ortaokul
+özel Sev Anaokulu
+Alev Okulları
+Sajev özel Küçük Prens Okulları
+özel Sainte Pulcherie Fransız Lisesi
+Ulus Özel Museü Lisesi
+Awsturya Lisesi
+MEV Basınköy Okulları
+Başlang!9
+2006
+2006
+2006
+2017
+2018
+2019
+2018
+2018
+2018
+2018
+2006
+2007
+2010
+2021/09
+16.250.943
+13.772.035
+11.581.493
+10.845.767
+6.550.646
+5.186.930
+5.078.559
+4.904.745
+4.785.335
+4.144.122
+83.100.574
+349.297.614
+Bitiş
+Dewm Ediyor
+Dexem Ediyor
+Dewrn Ediyor
+Det,em Ediyor
+Ediyor
+Ediyor
+Devam Ediyor
+Dewm Ediyor
+Ediyor
+Dewm Ediyor
+Devem Ediyor
+Dewm Ediyor
+Dewm Ediyor
+Hali Hazırda Taşımacılığı Yapılan Üniversiteler
+Sabancı Üniversitesi
+Koç Üniwsitesi
+Bahçeşehir Üniwsitesi
+Okan Üniwsitesi
+Işık Üniwsitesi (Şile)
+Işık Üniw•sitesi (Masiak)
+Özyeğin Üniwrsitesi
+Yaşar Üniwsitesi
+Başlangıç
+1999
+2019
+2021
+2007
+2016
+2016
+2014
+2020
+Biöş
+Ediyor
+Dewn Ediyor
+Dewn Ediyor
+Dewm Ediyor
+Devam Ediyor
+Devam Ediyor
+Dewm Ediyor
+Devam Ediyor
+özel okul & üniversite
+taşımacılığı
+segmentinin bazı
+önemli müşterilerinin
+kırılımı yandadır.
+.-P4KLJ1_ DG • F RI_FR A.ş.
+Kuş
+19
+===== PAGE 20 =====
+Z GURSEL
+Satışlar
+Olağanüstü durumlarda dahi
+verilen hizmet kalitesinde
+aksama yaşanmaması için
+filodaki araçlann bir kısmı yedek
+tutulmakta
+20.02.2022
+Sözleşmeli
+Özmal Araç
+Ulaşım sektörü pandemiden en
+çok etkilenen sektörlerden olsa
+da Şirket 2020'de cirosunu
+amrabi/di
+Şirket'in hasılatının önemli bir
+kısmı personel ve öğrenci
+taşımacılığı faaliyetinden
+kaynaklanırken Gürsel Ürdün
+aracılığı verilen şehir içi toplu
+taşımacılık hizmetleri ile İzmit
+Seyahat markasıyla yapılan
+şehirlerarası toplu taşıma
+faaliyetleri ana faaliyeti
+çeşitlendirmektedir.
+İnfo Yatırım Kurumsal Finansman
+Ana faaliyet konusu şehir içi ve şehirlerarası yolcu taşımacılığı. Şirket'in faaliyet
+konusu personel ve öğrenci ulaşım çözümü hizmetleri, seyahat ve turizm amaçlı şehir
+içi ve şehirlerarası taşımacılık, karayolu ile uluslararası yolcu taşımacılığı dahil her
+türlü toplu taşımacılık ve servis hizmetleri olarak ifade edilmiş olmakla birlikte Şirket'in
+odaklandığı faaliyet alanı şehir içi ve şehirlerarası yolcu taşımacılığıdır. Bu doğrultuda
+Şirket, her türlü toplu taşımacılık, okul, işyeri, personel taşımacılığı ile şehirlerarası
+yolcu taşımacılığı faaliyetlerini yürütmektedir. Karayolu yolcu taşımacılığı sektörünün
+tüm altematif modellerinin hizmet kapsam ına almış olan Gürsel Turizm tüm karayolu
+yolcu taşımacılığı modellerini bünyesinde barındıran bir ulaşım operatörüdür
+Filo Taşımacılık Belgesi'ne sahip 9 biri. Şirket sahip olduğu araçlar ve
+taşere ettiği tedarikçiler ile personel ve öğrenci taşımacılığı hizmeti, bağlı ortaklığı
+"İzmit Seyahat" markasıyla şehirlerarası taşımacılık hizmeti ve dolaylı bağlı ortaklığı
+olan Jordanian-Turkish Company for Managing and Operating Public Transport
+Buses aracılığıyla da Ürdün Amman'da mülkiyeti Amman Belediye'sinde olan 135
+araçlık filo ile şehir içi toplu taşıma hizmetini yürütmektedir. Anılan hizmetlerin yanı
+sıra Şirket, "Comfort Gon markası altında hem yurt içinde hem de yurt dışında
+havaalanı transferi, özel transfer, grup transfer hizmetleri, araç kiralama ve kişiye özel
+gezi hizmetleri sunmaktadır. Türkiye'de personel sepisi ve öğrenci servisi taşımacılığı
+yerel yönetimler (belediyeler) tarafından yönetilmektedir. Belediyeler, her şehirde
+gerek şehrin dinamiklerine ve ihtiyaçlarına gerekse de esnaf odaları ve sektör
+dernekleriyle yaptıkları değerlendirmeler neticesinde ilgili ilde çalışması öngörülen
+araç sayısını belirlemekte, bu araçlara sabit ve tahditti plaka vermektedir. Gürsel
+Turizm, İstanbul Büyükşehir Belediyesi'nden alınan "Filo Taşımacılık Belgesi" ne
+sahip 9 şirketten biridir.
+Araçların %8'i özmal araçlar. 30.09.2021 tarihi itibariyle, Şirket faaliyetlerini yaklaşık
+317 adet lokasyon bazlı personel servis taşıma sözleşmesi, 32 ayrı kampüste bulunan
+25 okul öğrenci taşıma sözleşmesi, 8 ayrı kampüste 7 vakıf üniversite öğrenci taşıma
+sözleşmesi ve konusu sunulan hizmete göre değişkenlik gösteren sözleşmeler ile
+sürdümnektedir. Şirket ana faaliyet alanlarında, özmal araçlarının kullanımı yanında
+çoğunluğunu taşeronların oluşturduğu araç parkı ile müşterilerine hizmet vermektedir.
+Rapor tarihi itibariyle Şirketin 7.462 adet araçlık filosunun %8'i özmal araçlardan
+oluşurken geri kalan araçlar ise Şirket'in tedarikçiler ile yaptığı sözleşmeler
+kapsamında taşere ettiği tedarikçilere ait araçlardan oluşmaktadır. Bu hizmetlerde
+kullanılan tedarikçiler, tüm giderleri kendilerine ait olmak üzere anlaşılan bedel
+üzerinden sefer başına ücret alarak çalışmaktadır. Özmal araçların tüm giderleri
+Gürsel Turizm tarafından karşılanmaktadır. Bu nedenle özmal/tedarikçi oranı
+rekabetçi maliyetleri engellemeyecek biçimde finans ekibi tarafından dikkatle
+izlenmektedir.
+Filodaki araçların bir kısmı anlık ihtiyaçlar için yedek olarak tutulmakta.
+Tedarikçilerden taşere edilen araçlar sözleşmeli araç statüsünde olup sözleşmeli
+araçların önemli bir bölümü aktif olarak yolcu taşıma hizmetinde kullanılan düzenli
+çalışan araçlardan oluşurken bir kısmı ise yedek araç ihtiyacı, anlık kapasite artışı
+olan anlarda, herhangi bir arıza durumunda veya mevcut tedarikçinin çalışmasında
+sorun olduğu zaman hızlıca devreye girebilecek olan düzenli çalışmayan araçlardan
+oluşmaktadır. Genelde, düzenli çalışmayan araçlar, başka şirketlerin düzenli çalışan
+tedarikçileri olup, ayrıca Gürsel ile de sözleşmesi bulunan araçlardır.
+Covid sonrası araç sayısında güçlü toparlanma. Şirket'in 2019 yılında aktif
+kullanılan araç sayısı anlamında filo büyüklüğü %4 artarak 5.432 adede yükselmiştir.
+2020'de ise filodaki araç sayısı Mart'ta Covid-19'un Türkiye'de etkisini göstermeye
+başlaması ile insan hareketliliğinin azalmasının bir sonucu olarak %22 azalmış ve
+4.221 adede gerilemiştir. Bununla birlikte %50 kapasite ile çalışma zorunluluğunun
+getirilmesi ve esnek çalışma saatlerine geçilmesi nedeniyle aynı araç sayısı ile daha
+fazla sefer yapılabilmeye başlanmasının bir sonucu olarak servis fiyatlarında cüzi
+artışlar olmasına rağmen 20201de gelir artışı elde edilebilmiştir. Covid-19 etkisinin
+zamanla azalması ve okulların açılması uzaktan çalışan personellerin fiziki çalışmaya
+dönmeye başlaması ve mesai saatlerinin tekrar eski düzene gelmeye başlamasının
+etkisi ile 2020Ye göre aktif kullanılan araç sayısı 2021 'in ilk dokuz ayında %57 artarak
+6.609 adede, rapor tarihinde ise 6.704 adede yükselmiştir.
+20

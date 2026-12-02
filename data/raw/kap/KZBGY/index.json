@@ -1,0 +1,78 @@
+{
+ "code": "KZBGY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 951890,
+   "publishDate": "26.07.2021 19:59:30",
+   "kapTitle": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "KZBGY",
+   "summary": "Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_951890_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7a4e446c017ae3c00e6f458e",
+     "bytes": 135960
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 951891,
+   "publishDate": "26.07.2021 20:04:09",
+   "kapTitle": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "KZBGY",
+   "summary": "Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_951891_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7a4e446c017ae3c5830945d0",
+     "bytes": 2204358
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 951848,
+   "publishDate": "26.07.2021 18:12:14",
+   "kapTitle": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "KZBGY",
+   "summary": "İzahname 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_951848_1.pdf",
+     "name": "01 İzahname Onaylı 1 - 50.pdf",
+     "id": "4028328c7a4e423c017ae35574870bed",
+     "bytes": 3577012
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 955803,
+   "publishDate": "09.08.2021 09:46:26",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Kızılbük Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_955803_1.pdf",
+     "name": "Kızılbük GYO Halka Arz Sonuçları.pdf",
+     "id": "4028328c7afb2946017b299a0d260312",
+     "bytes": 213964
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

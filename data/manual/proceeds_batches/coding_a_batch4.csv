@@ -1,0 +1,51 @@
+code,invest_pct,debt_pct,wc_pct,other_pct,page,note
+NTGAZ,70,20,10,,21-22,table p22: wc 10; Ekbank debt repayment 20 -> debt; CNG/LNG capacity+inorganic growth 50 and investment abroad 20 -> invest
+MTRKS,,,,,5,no new shares (only shareholder sale)
+TUREX,75,25,,,40-43,item 28.2 runs to p43 (image): 70-80% planned vehicle investments -> invest 75; 20-30% short-term bank loans -> debt 25 (both files identical)
+GWIND,,,,,15,no new shares (only shareholder sale)
+PENTA,,100,,,12,tamami to syndication loan debt reduction -> debt 100
+BOBET,20,50,30,,28-30,p29 image: 20% investment/vehicle-machine purchases -> invest; 30% wc; 50% financial debt -> debt
+ATATP,52,,9,39,18,table p18 (p14 only refers to 28.2): R&D 23 + tech/cloud infra 21 + TS China 51% acquisition payable 4 + physical premises 4 -> invest; global opening structure 28 + global marketing 11 -> other (opening-structure line unsure); wc 9
+OYYAT,15,21.25,42.5,21.25,46-47,IT investment 15 -> invest; financing of customer credit 42.5 -> wc (receivables); 'other debts and portfolio securities investments' 42.5 -> split debt/other
+BASGZ,,,,,18,no new shares (only shareholder sale)
+SELVA,100,,,,24,"price report (ftr): company net proceeds to be used for funding the listed investments (single use, read as all -> invest 100); selling holding's proceeds ignored; no % printed, unsure"
+MEDTR,47.5,17.5,32.5,7.5,33-35,ranges at midpoints: R&D 7.5 + capacity 12.5 + domestic/foreign investment opportunities 27.5 -> invest; wc 32.5; debt 17.5; marketing/sales 7.5 -> other
+KTSKR,,,,,18,no new shares (only shareholder sale)
+VBTYZ,85,,15,,9-10,"price report (ftr, no prospectus): acquisitions 25 + R&D centre 20 + new/expanded offices 40 -> invest; wc 15; p10 read on image"
+EGEPO,62.5,,15,7.5,29-30,ranges midpoints: hospital equipment 25 + modernisation 20 + home/online health projects 10 + new units 7.5 -> invest; wc 15; health tourism start-up 7.5 -> other; remainder (unquantified) not coded; p30 image
+YEOTK,63.75,,30,6.25,25-27,"midpoints: wc 30; foreign offices/affiliates and foreign marketing 12.5 split invest/other; capacity+new investments 25, R&D 12.5, renewable licences/investments 20 -> invest; summary E.3 (959859 p35) agrees"
+TEZOL,,,,,23,no new shares (only shareholder sale)
+KIMMR,51.25,,41.25,,63-64,p64 image: organic/inorganic growth 35-50 -> invest 42.5; wc 25-40 -> 32.5; alt. sales channels/logistics/general operations 10-25 (OCR misread 15) = 17.5 split invest/wc; unsure on that split
+MAREN,40,22.5,,,15,price report (ftr): debt 20-25 -> 22.5; renewable investments/plant acquisition 30-50 -> invest 40 ('may rise to 75-80' ignored); remainder to wc without a share -> wc left empty
+ANGEN,50,,,50,13,"price report (ftr): international market growth 50 (sales/marketing offices, staff, fairs) -> other; acquisitions 30 + R&D 20 -> invest; p13 image (acquisition share cut in OCR); line I unsure invest vs other"
+HEDEF,,,,,38-39,"no shares stated: only TL amounts (90.0m TL of 94.48m to capitalise a planned investment bank, rest in securities); no % printed"
+MIATK,55,10,25,10,10,price report (ftr): R&D/software 30 + offices 10 + acquisitions 15 -> invest; loans 10 -> debt; wc 25; reorganisation/sales processes 10 -> other; p10 image
+PNLSN,52.5,7.5,47.5,,45-46,ranges midpoints: capacity/machinery/factory 52.5 -> invest; wc 47.5; debt 7.5 (sum 107.5)
+INVES,100,,,,9,price report (ftr): 60 new company investments + 40 capital increases in existing investees -> invest
+KLSYN,7.5,57.5,35,,97-98,bank loans 55-60 -> debt 57.5; machinery/tech 5-10 -> invest 7.5; wc 30-40 -> 35; shifting line ignored
+GZNMI,27.5,,,,"33,58","partial: passages are sections 9/11, not item 28.2; only IT investment 25-30 stated -> invest 27.5; other uses not in passage"
+ENSRI,,40,60,,9,price report (ftr): debt repayment 40 -> debt; leather purchase 30 + wheat purchase 15 (raw materials) + wc 15 -> wc
+SMRTG,65.5,,32.5,,4-5,midpoints: cell plant 32.5 + R&D 4 + new investments 22.5 + vertical integration 2.5 + start-up investments 4 -> invest; wc 32.5
+IMASM,20,,,,14,"partial: passage is section on fund sources, not item 28.2; only new investment 20 stated -> invest; other uses not in passage"
+HKTM,40,,,,10,partial: passage not item 28.2; new plant 20-25 (22.5) + acquisitions 15-20 (17.5) -> invest 40; other uses not in passage
+OZSUB,22.5,52.5,22.5,,45-47,"midpoints: capital increase in subsidiary Unifeed 22.5 -> invest (stake; unsure, its purpose is feed plant wc); wc 22.5; debt 52.5"
+MACKO,,,,,50-51,no new shares (only shareholder sale)
+KOPOL,,77.5,22.5,,54,loan repayment 75-80 -> debt 77.5; net wc 20-25 -> wc 22.5
+GRTRK,42.5,,,,"35,13","partial: passages are section 9 (both files), not item 28.2; only green energy investments 40-45 stated -> invest 42.5"
+A1CAP,,,100,,93-94,all net proceeds (remaining after costs) to wc for investment services -> wc 100
+DMRGD,65,,35,,78-79,new investments 20 + store openings/acquisitions 45 (rule 9) -> invest; wc 35 (p79 image confirms 35)
+VRGYO,100,,2.5,,43,REIT: contractor payments 25-35 (30) + commercial project 30-40 (35) + land/projects 30-40 (35) -> invest; wc 0-5 -> 2.5
+BINHO,82.5,8.5,9,,53-54,ongoing/new investments and goods-services purchases 80-85 -> invest; wc 8-10 -> 9; financing/debt payments 7-10 -> debt 8.5
+KBORU,55,25,15,,74-75,item 28.2 p74 (p10 only refers): CTP plant 50-60 -> invest; short-term bank loans 20-30 -> debt; wc 10-20
+LMKDC,,,,,7-8,"no shares stated: passage only refers to item 28.2 (Ergani plant purchase); following pages given are section 23, not 28.2"
+ALVES,37.5,32.5,32.5,,80-81,machinery/tech investment 35-40 -> invest; bank loan payments 30-35 -> debt; wc 30-35; 10% shift line ignored
+ALTNY,75,5,15,5,83,new plant/production tech 50 + test/R&D 15 + acquisitions/JVs 10 -> invest; global sales & marketing network 5 -> other; wc 15; debt 5
+KOCMT,80,,20,,49-51,rolling mill 35 + modernisation 10 + renewable energy 35 -> invest; raw materials/wc 20 -> wc
+BAHKM,25,,80,,58-59,new plant/investments 20-30 -> invest 25; raw material supply 60-70 (65) + wc 10-20 (15) -> wc 80; summary 1320645 p26 agrees
+GUNDG,,,100,,50-51,raw milk 25 + feed 50 + packaging/consumables 25 (all raw material purchases) -> wc
+VSNMD,77.5,22.5,,,65,"plant lines 40-45, 3-7, 8-10, 19-23 (midpoints 42.5+5+9+21) -> invest; loans for ongoing investments 20-25 -> debt 22.5"
+ZERGY,95,5,2.5,,178-180,REIT: land/projects 20-30 (25) + contractor progress payments 65-75 (70) -> invest; debt 0-10 -> 5; wc 0-5 -> 2.5
+ARFYE,25,30,55,,75-77,raw materials/wc 55 -> wc; micro-algae plant 15 + solar 10 -> invest; financial debt 30 -> debt (p77 image)
+MEYSU,45,,55,,32-33,fund-use table in section 10 (not 28.2): capacity lines/hangars 40-50 -> invest 45; wc 50-60 -> 55
+ATATR,97.5,,7.5,,3,fund-use board report (file _3): purchase of leased hotel/restaurant properties 80-90 (85) + renovation 0-10 (5) + quarry capacity 5-10 (7.5) -> invest; wc 5-10 -> 7.5; table read on image
+QUICK,,,,100,71-72,insurer: tamami to strengthen equity for premium capacity (capital adequacy) -> other 100; unsure (not capex/wc/debt)

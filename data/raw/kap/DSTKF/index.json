@@ -1,0 +1,60 @@
+{
+ "code": "DSTKF",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1383357,
+   "publishDate": "22.01.2025 12:35:48",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Destek Finans Faktoring A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1383357_1.pdf",
+     "name": "Destek Finans Faktoring A.Ş. Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c944ba53e01948d5dce760b6b",
+     "bytes": 177486
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1383304,
+   "publishDate": "22.01.2025 10:54:23",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Destek Finans Faktoring A.Ş. Paylarının Halka Arzına İlişkin İzahname 1. Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1383304_1.pdf",
+     "name": "Destek Finans Faktoring A.Ş. İzahname_1.Kısım.pdf",
+     "id": "4028328c944ba53e01948d003fb202df",
+     "bytes": 4184061
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1388567,
+   "publishDate": "03.02.2025 10:55:49",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Destek Finans Faktoring A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1388567_1.pdf",
+     "name": "DSTKF Halka Arz Satıs Sonuclari.pdf",
+     "id": "4028328d949955a80194cace41c53435",
+     "bytes": 119187
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

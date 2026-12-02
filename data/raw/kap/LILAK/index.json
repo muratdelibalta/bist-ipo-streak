@@ -1,0 +1,85 @@
+{
+ "code": "LILAK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1277997,
+   "publishDate": "26.04.2024 19:45:15",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Lila Kağıt Sanayi ve Ticaret AŞ Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1277997_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8e21cef7018f1b1a78683aa5",
+     "bytes": 543549
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1278006,
+   "publishDate": "26.04.2024 19:49:26",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Lila Kağıt Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1278006_1.pdf",
+     "name": "Lila Kagit Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8e21cef7018f1a33955d013a",
+     "bytes": 2992907
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1277989,
+   "publishDate": "26.04.2024 19:43:08",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Lila Kağıt Sanayi ve Ticaret AŞ İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1277989_1.pdf",
+     "name": "İzahname_1. Kısım.pdf",
+     "id": "4028328c8e21cef7018f1b2f71b73f38",
+     "bytes": 4252347
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1281662,
+   "publishDate": "06.05.2024 13:57:30",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Lila Kağıt Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1281662_1.pdf",
+     "name": "Lila Kağıt Halka Arz Sonuçları.pdf",
+     "id": "4028328d8f3f7792018f4d87895f329e",
+     "bytes": 225455
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1281662_2.pdf",
+     "name": "Lila Kağıt İdari Sorumluluğu Bulunanların Pay Alımları.pdf",
+     "id": "4028328d8f3f7792018f4d878965329f",
+     "bytes": 176703
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

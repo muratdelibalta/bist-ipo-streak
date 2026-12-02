@@ -1,0 +1,78 @@
+{
+ "code": "CANTE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 928989,
+   "publishDate": "16.04.2021 21:36:59",
+   "kapTitle": "ÇAN2 TERMİK A.Ş.",
+   "stockCodes": "CANTE",
+   "summary": "Çan2 Termik A.Ş. Sermaye Piyasası Kurulu Tarafından Onaylanan Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_928989_1.pdf",
+     "name": "Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7850aacc0178dbd2a59c13a9",
+     "bytes": 1081944
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 928991,
+   "publishDate": "16.04.2021 22:03:42",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Çan2 Termik A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_928991_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7850aacc0178dbfc3c2329c9",
+     "bytes": 3365179
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 928972,
+   "publishDate": "16.04.2021 21:19:50",
+   "kapTitle": "ÇAN2 TERMİK A.Ş.",
+   "stockCodes": "CANTE",
+   "summary": "Çan2 Termik A.Ş. Sermaye Piyasası Kurulu Tarafından Onaylanan İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_928972_1.pdf",
+     "name": "Onaylı İzahname (Sayfa 1-14) .pdf",
+     "id": "4028328d7850aacc0178dbabe4bb1067",
+     "bytes": 1301865
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 930796,
+   "publishDate": "26.04.2021 09:53:40",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Çan2 Termik A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_930796_1.pdf",
+     "name": "1.KAP_Duyurusu.pdf",
+     "id": "4028328c7902c29d01790ce641250d60",
+     "bytes": 209983
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

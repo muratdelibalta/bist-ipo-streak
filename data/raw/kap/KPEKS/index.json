@@ -1,0 +1,78 @@
+{
+ "code": "KPEKS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1645067,
+   "publishDate": "07.08.2026 12:14:23",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kapeks Kimya Sanayi A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1645067_1.pdf",
+     "name": "KAPEKS TSSD_onaylı.pdf",
+     "id": "4028328c9f52dc3f019fdb5a6a12166b",
+     "bytes": 2603492
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1645057,
+   "publishDate": "07.08.2026 12:08:34",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kapeks Kimya Sanayi A.Ş.'nin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1645057_1.pdf",
+     "name": "EK-10 Kapeks Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9f52dddc019fdb5d024c2995",
+     "bytes": 5265027
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1645053,
+   "publishDate": "07.08.2026 12:06:14",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kapeks Kimya Sanayi A.Ş.'nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1645053_1.pdf",
+     "name": "KAPEKS - İZAHNAME_Part1.pdf",
+     "id": "4028328d9f52dddc019fdb55869a285c",
+     "bytes": 8375997
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1650970,
+   "publishDate": "17.08.2026 08:54:19",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kapeks Kimya Sanayi A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1650970_1.pdf",
+     "name": "KPEKS Halka Arz Sonucu.pdf",
+     "id": "4028328d9f52dddd01a00e404ab80c4b",
+     "bytes": 160993
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

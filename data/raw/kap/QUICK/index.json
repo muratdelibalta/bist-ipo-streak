@@ -1,0 +1,78 @@
+{
+ "code": "QUICK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1636711,
+   "publishDate": "24.07.2026 20:37:48",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Quick Sigorta A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1636711_1.pdf",
+     "name": "SPK Onaylı TSSD.pdf",
+     "id": "4028328c9f52dc40019f94ccb8a06e0c",
+     "bytes": 221660
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1636712,
+   "publishDate": "24.07.2026 20:38:28",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Quick Sigorta A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1636712_1.pdf",
+     "name": "EK5-Quick Sigorta Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9f52dddd019f93e909d64de3",
+     "bytes": 9647549
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1636670,
+   "publishDate": "24.07.2026 20:02:21",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Quick Sigorta A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1636670_1.pdf",
+     "name": "SPK Onaylı İzahname Part1.pdf",
+     "id": "4028328c9f52dc40019f94d0c4326e45",
+     "bytes": 9108185
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1641885,
+   "publishDate": "03.08.2026 09:55:21",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Quick Sigorta A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1641885_1.pdf",
+     "name": "QUICK Halka Arz Sonucu.pdf",
+     "id": "4028328c9f52dc40019fc28e4b53792a",
+     "bytes": 122633
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

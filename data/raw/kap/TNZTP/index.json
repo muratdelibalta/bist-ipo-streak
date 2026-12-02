@@ -1,0 +1,120 @@
+{
+ "code": "TNZTP",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1092415,
+   "publishDate": "02.01.2023 21:25:40",
+   "kapTitle": "PİRAMİT MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "PIT",
+   "summary": "Tapdi Oksijen Özel Sağlık Ve Eğitim Hizmetleri Sanayi Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1092415_1.pdf",
+     "name": "TASARRUF SAHİPLERİNE SATIŞ DUYURUSU.pdf",
+     "id": "4028328d8563fea0018572fe9c5c3221",
+     "bytes": 491949
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1092416,
+   "publishDate": "02.01.2023 21:25:49",
+   "kapTitle": "PİRAMİT MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "PIT",
+   "summary": "Tapdi Oksijen Özel Sağlık Ve Eğitim Hizmetleri Sanayi Ticaret A.Ş.Fiyat Tespit Raporu 1. Bölüm",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1092416_1.pdf",
+     "name": "TAPDİ FTR -1-.pdf",
+     "id": "4028328d8563fea00185730575813300",
+     "bytes": 2728071
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1092274,
+   "publishDate": "02.01.2023 17:51:58",
+   "kapTitle": "PİRAMİT MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "PIT",
+   "summary": "Tapdi Oksijen Özel Sağlık Ve Eğitim Hizmetleri Sanayi Ticaret A.Ş. 1.Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1092274_1.pdf",
+     "name": "İzahname-1.pdf",
+     "id": "4028328c8563fcce018572e6c669233f",
+     "bytes": 2780655
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1092754,
+   "publishDate": "03.01.2023 18:10:44",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1097110,
+   "publishDate": "09.01.2023 14:13:40",
+   "kapTitle": "PİRAMİT MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "PIT",
+   "summary": "Tapdi Oksijen Özel Sağlık Ve Eğitim Hizmetleri Sanayi Ticaret A.Ş.Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1097110_1.pdf",
+     "name": "TAPDİ-PAYLARININ-HALKA-ARZINA-İLİŞKİNSONUÇLAR.pdf",
+     "id": "4028328c8588f3010185962e3b9a2eba",
+     "bytes": 305126
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1097110_2.pdf",
+     "name": "TAPDİ OKSİJEN-PAYLARININ-HALKA_ARZINDA-İÇSELBİLGİYE ULAŞABİLECEK VE İDARSORUMLULUĞU BULUNANLARIN LİSTESİ.pdf",
+     "id": "4028328c8588f3010185962e3ba02ebb",
+     "bytes": 287901
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1097241,
+   "publishDate": "09.01.2023 14:53:06",
+   "kapTitle": "PİRAMİT MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "PIT",
+   "summary": "Tapdi Oksijen Özel Sağlık Ve Eğitim Hizmetleri Sanayi Ticaret A.Ş.Halka Arz Sonuçları hk düzeltme",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1097241_1.pdf",
+     "name": "TAPDİ OKSİJEN-PAYLARININ-HALKA_ARZINDA-İÇSELBİLGİYE ULAŞABİLECEK VE İDARSORUMLULUĞU BULUNANLARIN LİSTESİ.pdf",
+     "id": "4028328c8588f3010185965e9a7b4956",
+     "bytes": 287901
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1097241_2.pdf",
+     "name": "TAPDİ-PAYLARININ-HALKA-ARZINA-İLİŞKİNSONUÇLAR.pdf",
+     "id": "4028328c8588f3010185965e9a824957",
+     "bytes": 305126
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

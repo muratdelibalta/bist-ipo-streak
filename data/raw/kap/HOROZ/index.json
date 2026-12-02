@@ -1,0 +1,78 @@
+{
+ "code": "HOROZ",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1290922,
+   "publishDate": "24.05.2024 21:35:09",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "HOROZ LOJ. KARGO HİZM. VE TİC. A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1290922_1.pdf",
+     "name": "Horoz Lojistik TSSD.pdf",
+     "id": "4028328d8f3f7793018fabc9e3186360",
+     "bytes": 578556
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1290923,
+   "publishDate": "24.05.2024 21:35:20",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "HOROZ LOJ. KARGO HİZM. VE TİC. A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1290923_1.pdf",
+     "name": "EK-3 Fiyat Tespit Raporu.pdf",
+     "id": "4028328d8f3f7793018fabcb3fc36399",
+     "bytes": 5027734
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1290920,
+   "publishDate": "24.05.2024 21:34:40",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "HOROZ LOJ. KARGO HİZM. VE TİC. A.Ş.'nin SPK Tarafından Onaylanan İzahnamesi - (01-152)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1290920_1.pdf",
+     "name": "SPK Onaylı İzahname1.pdf",
+     "id": "4028328d8f3f7793018fabc65ebc62d3",
+     "bytes": 4487000
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1293553,
+   "publishDate": "03.06.2024 11:42:20",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Horoz Lojistik Kargo Hizmetleri ve Tic. A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1293553_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c8f3f759b018fdd375bb33520",
+     "bytes": 143380
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

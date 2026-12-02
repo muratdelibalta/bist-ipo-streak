@@ -1,0 +1,60 @@
+{
+ "code": "PNLSN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 997169,
+   "publishDate": "28.01.2022 23:40:15",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Panelsan Çatı Cephe Sistemleri Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_997169_1.pdf",
+     "name": "Panelsan- Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7da7e73d017ea20ec0a66fce",
+     "bytes": 370736
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 997145,
+   "publishDate": "28.01.2022 23:16:17",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Panelsan Çatı Cephe Sistemleri Sanayi ve Ticaret A.Ş. İzahname 1-50",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_997145_1.pdf",
+     "name": "Panelsan SPK Onaylı Izahname 1-50.pdf",
+     "id": "4028328c7da7e73b017ea179e1425f82",
+     "bytes": 2170900
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1001418,
+   "publishDate": "14.02.2022 09:26:01",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Panelsan Çatı Cephe Sistemleri Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1001418_1.pdf",
+     "name": "PANELSAN PAYLARININ HALKA ARZINA ILISKIN SONUCLARI.pdf",
+     "id": "4028328c7da7e73b017ef688bc7c76ed",
+     "bytes": 365965
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

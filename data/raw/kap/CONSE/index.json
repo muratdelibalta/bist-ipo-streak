@@ -1,0 +1,106 @@
+{
+ "code": "CONSE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1018701,
+   "publishDate": "08.04.2022 19:20:28",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Consus Enerji İşletmeciliği ve Hizmetleri Anonim Şirketi Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1018701_1.pdf",
+     "name": "Consus_TSSD_07.04.2022.pdf",
+     "id": "4028328c7fd42dd6018009df4b2458af",
+     "bytes": 2288469
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1018702,
+   "publishDate": "08.04.2022 19:20:46",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Consus Enerji İşletmeciliği ve Hizmetleri Anonim Şirketi Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu - 1",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1018702_1.pdf",
+     "name": "Consus Enerji - Fiyat Tespit Raporu_1.pdf",
+     "id": "4028328c7fd42dd6018009e2253758fc",
+     "bytes": 3252267
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1018571,
+   "publishDate": "08.04.2022 18:13:54",
+   "kapTitle": "CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş.",
+   "stockCodes": "CONSE",
+   "summary": "SPK onaylı izahname 1-150.sayfaları",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1018571_1.pdf",
+     "name": "Consus_SPK onaylı izahname_07.04.2022_sf 1-150.pdf",
+     "id": "4028328c7fd42dd6018009b2932750ac",
+     "bytes": 4798847
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1019245,
+   "publishDate": "11.04.2022 18:10:04",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1021457,
+   "publishDate": "18.04.2022 14:25:59",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Consus Enerji İşletmeciliği ve Hizmetleri A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1021457_1.pdf",
+     "name": "Consus Dağıtım Sonuçları.pdf",
+     "id": "4028328d8029261b01803c42291b49d6",
+     "bytes": 597261
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1021475,
+   "publishDate": "18.04.2022 16:09:35",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Consus Enerji İşletmeciliği ve Hizmetleri A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1021475_1.pdf",
+     "name": "Consus Dağıtım Sonuçları_Güncelleme.pdf",
+     "id": "4028328d8029261b01803ca5f8f15391",
+     "bytes": 601103
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

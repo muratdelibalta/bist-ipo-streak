@@ -1,0 +1,498 @@
+﻿
+### t0 >= t1: 0
+
+### t1 >= first_day 09:55: 0
+
+ t1 - t0 (days) describe:
+ count    232.000000
+mean       8.411617
+std        3.233103
+min        3.724016
+25%        6.484766
+50%        7.898825
+75%        9.577187
+max       26.862523
+dtype: float64
+
+### t1 - t0 < 1 day: 0
+
+### t1 - t0 > 30 days: 0
+
+### t0 - t_offer_first > 7 days (offer docs re-issued): 1
+                       t0        t_offer_first                  t1
+code                                                              
+MERCN 2021-05-17 18:09:09  2021-05-07 18:25:20 2021-05-24 17:52:44
+
+### price_range flag = 1 (final price only known at t1): 4
+       o_price                  t0                  t1
+code                                                  
+BIOEN    18.00 2021-04-16 19:44:38 2021-04-22 09:58:16
+AYDEM     9.90 2021-04-09 23:13:07 2021-04-26 08:30:10
+MERCN     8.81 2021-05-17 18:09:09 2021-05-24 17:52:44
+HTTBT    12.25 2022-02-18 21:19:17 2022-02-27 19:42:46
+
+### offered_base only from the result announcement: 51
+       o_offer_size_tl  x_shares_offered_nominal  x_sold_nominal
+code                                                            
+BIOEN     6.600000e+08                36666666.0      41666666.0
+CANTE     2.636010e+08                67590000.0      74349000.0
+BOBET     3.990000e+08               114000000.0     114000000.0
+OYYAT     5.259300e+08                28200000.0      28200000.0
+SELVA     7.956000e+07                26000000.0      26000000.0
+KZBGY     9.480000e+08                60000000.0      60000000.0
+SUNTK     6.084000e+08                23400000.0      28080000.0
+YYLGD     8.875000e+08                71000000.0      71000000.0
+MAKIM     1.584000e+08                18000000.0      18000000.0
+RUBNS     3.062500e+08                24500000.0      24500000.0
+HKTM      1.320000e+08                12000000.0      12000000.0
+SNICA     8.016000e+08                40000000.0      40000000.0
+BVSAN     3.565000e+08                11500000.0      11500000.0
+CWENE     2.715000e+09                25000000.0      30000000.0
+BIGCH     7.650000e+08                34000000.0      37000000.0
+ATAKP     1.114848e+09                28224000.0      28224000.0
+KLSER     2.734762e+09               109390465.0     109390465.0
+FZLGY     8.175540e+08                91860000.0      91860000.0
+ASGYO     2.079000e+09               165000000.0     165000000.0
+BORLS     1.308010e+09                51700000.0      51700000.0
+SURGY     2.213100e+09                45000000.0      45000000.0
+AVPGY     5.510000e+09               100000000.0     100000000.0
+BORSK     1.857800e+09                70000000.0      70000000.0
+LMKDC     2.526066e+09               155930000.0     155930000.0
+OBAMS     3.780238e+09                96336345.0      96336345.0
+LILAK     4.488000e+09               120000000.0     120000000.0
+KOTON     4.166300e+09               136600000.0     136600000.0
+ALTNY     1.882353e+09                58823530.0      58823530.0
+YIGIT     2.601000e+09                75000000.0      75000000.0
+HOROZ     1.127500e+09                20500000.0      24600000.0
+SEGMN     1.050000e+09                35000000.0      35000000.0
+EFORC     1.305000e+09                90000000.0      90000000.0
+TCKRC     1.080000e+09                45000000.0      45000000.0
+OZATD     1.401750e+09                13350000.0      13350000.0
+CEMZY     1.530000e+09               100000000.0     100000000.0
+ARMGD     2.199840e+09                54996000.0      54996000.0
+EGEGY     9.180000e+08                61200000.0      61200000.0
+GLRMK     4.037500e+09                32300000.0      38760000.0
+AKFIS     2.586759e+09                66841328.0      66841328.0
+BIGEN     1.402170e+09               115500000.0     115500000.0
+DSTKF     3.915000e+09                83333333.0      83333333.0
+KLYPV     3.257325e+09                46334639.0      46334639.0
+BALSU     4.884460e+09               278000000.0     278000000.0
+VAKFA     3.195000e+09               225000000.0     225000000.0
+UCAYM     1.080000e+09                60000000.0      60000000.0
+AKHAN     1.176050e+09                54700000.0      54700000.0
+MCARD     1.512000e+09                18900000.0      18900000.0
+EKDMR     2.340000e+09                52000000.0      52000000.0
+EKIM      4.902120e+09               162000000.0     162000000.0
+SSAAT     3.748917e+09                66944955.0      66944955.0
+VEYAS     8.840000e+09                65000000.0      44375000.0
+       offered_base offered_base__st offered_base__src  sold_nominal  offered_with_additional  has_additional_sale                                                                                                             notes
+code                                                                                                                                                                                                                                
+BIOEN    36666666.0                B             sonuc    41666666.0                      NaN                  1.0                                                                                                               NaN
+CANTE    67590000.0                B             sonuc    74349000.0               74349000.0                  1.0                                                                                                               NaN
+BOBET   114000000.0                B             sonuc   114000000.0                      NaN                  NaN        capital increase not readable in the offer documents: the split between new and existing shares is unknown
+OYYAT    28200000.0                B             sonuc    28200000.0                      NaN                  1.0                                            offered_base: tssd=2.253e+07 | sonuc=2.82e+07; the sonuc value is kept
+SELVA    26000000.0                B             sonuc    26000000.0                      NaN                  0.0                                                                                                               NaN
+KZBGY    60000000.0                B             sonuc    60000000.0                      NaN                  1.0  the sale announcement names selling shareholders and no capital increase: all offered shares are existing shares
+SUNTK    23400000.0                B             sonuc    28080000.0                      NaN                  1.0                                                                                                               NaN
+YYLGD    71000000.0                B             sonuc    71000000.0                      NaN                  0.0                                                                                                               NaN
+MAKIM    18000000.0                B             sonuc    18000000.0                      NaN                  0.0  the sale announcement names selling shareholders and no capital increase: all offered shares are existing shares
+RUBNS    24500000.0                B             sonuc    24500000.0                      NaN                  0.0                                                                                                               NaN
+HKTM     12000000.0                B             sonuc    12000000.0                      NaN                  0.0                                                offered_base: tssd=500000 | sonuc=1.2e+07; the sonuc value is kept
+SNICA    40000000.0                B             sonuc    40000000.0                      NaN                  0.0                                                                                                               NaN
+BVSAN    11500000.0                B             sonuc    11500000.0                      NaN                  0.0                                                                                                               NaN
+CWENE    25000000.0                B             sonuc    30000000.0                      NaN                  1.0                                                                                                               NaN
+BIGCH    34000000.0                B             sonuc    37000000.0                      NaN                  1.0                                                                                                               NaN
+ATAKP    28224000.0                B             sonuc    28224000.0                      NaN                  0.0                                                                                                               NaN
+KLSER   109390465.0                B             sonuc   109390465.0                      NaN                  0.0                                                                                                               NaN
+FZLGY    91860000.0                B             sonuc    91860000.0                      NaN                  0.0                                                                                                               NaN
+ASGYO   165000000.0                B             sonuc   165000000.0                      NaN                  0.0                                                                                                               NaN
+BORLS    51700000.0                B             sonuc    51700000.0                      NaN                  1.0                                              offered_base: tssd=4.7e+07 | sonuc=5.17e+07; the sonuc value is kept
+SURGY    45000000.0                B             sonuc    45000000.0                      NaN                  0.0                                                                                                               NaN
+AVPGY   100000000.0                B             sonuc   100000000.0                      NaN                  0.0                                                 offered_base: tssd=3.5e+07 | sonuc=1e+08; the sonuc value is kept
+BORSK    70000000.0                B             sonuc    70000000.0                      NaN                  0.0                                                                                                               NaN
+LMKDC   155930000.0                B             sonuc   155930000.0                      NaN                  0.0                                            offered_base: tssd=1.3e+08 | sonuc=1.5593e+08; the sonuc value is kept
+OBAMS    96336345.0                B             sonuc    96336345.0                      NaN                  0.0                                                                                                               NaN
+LILAK   120000000.0                B             sonuc   120000000.0                      NaN                  0.0                                                                                                               NaN
+KOTON   136600000.0                B             sonuc   136600000.0                      NaN                  0.0                                            offered_base: tssd=4.05e+06 | sonuc=1.366e+08; the sonuc value is kept
+ALTNY    58823530.0                B             sonuc    58823530.0                      NaN                  0.0        capital increase not readable in the offer documents: the split between new and existing shares is unknown
+YIGIT    75000000.0                B             sonuc    75000000.0                      NaN                  0.0                                                                                                               NaN
+HOROZ    20500000.0                B             sonuc    24600000.0                      NaN                  1.0                                                                                                               NaN
+SEGMN    35000000.0                B             sonuc    35000000.0                      NaN                  0.0                                               offered_base: tssd=5.9e+07 | sonuc=3.5e+07; the sonuc value is kept
+EFORC    90000000.0                B             sonuc    90000000.0                      NaN                  0.0                                                                                                               NaN
+TCKRC    45000000.0                B             sonuc    45000000.0                      NaN                  0.0                                                                                                               NaN
+OZATD    13350000.0                B             sonuc    13350000.0                      NaN                  0.0                                                                                                               NaN
+CEMZY   100000000.0                B             sonuc   100000000.0                      NaN                  NaN                                                                                                               NaN
+ARMGD    54996000.0                B             sonuc    54996000.0                      NaN                  1.0                                                                                                               NaN
+EGEGY    61200000.0                B             sonuc    61200000.0                      NaN                  NaN        capital increase not readable in the offer documents: the split between new and existing shares is unknown
+GLRMK    32300000.0                B             sonuc    38760000.0               38760000.0                  1.0                                             offered_base: tssd=6.46e+06 | sonuc=3.23e+07; the sonuc value is kept
+AKFIS    66841328.0                B             sonuc    66841328.0                      NaN                  0.0                                       offered_base: tssd=9.54876e+07 | sonuc=6.68413e+07; the sonuc value is kept
+BIGEN   115500000.0                B             sonuc   115500000.0                      NaN                  0.0                                                                                                               NaN
+DSTKF    83333333.0                B             sonuc    83333333.0                      NaN                  0.0                                                                                                               NaN
+KLYPV    46334639.0                B             sonuc    46334639.0                      NaN                  0.0                                                                                                               NaN
+BALSU   278000000.0                B             sonuc   278000000.0                      NaN                  0.0                                                                                                               NaN
+VAKFA   225000000.0                B             sonuc   225000000.0                      NaN                  0.0                                                                                                               NaN
+UCAYM    60000000.0                B             sonuc    60000000.0                      NaN                  0.0                                                                                                               NaN
+AKHAN    54700000.0                B             sonuc    54700000.0                      NaN                  0.0                                                                                                               NaN
+MCARD    18900000.0                B             sonuc    18900000.0                      NaN                  0.0                                              offered_base: tssd=6.3e+06 | sonuc=1.89e+07; the sonuc value is kept
+EKDMR    52000000.0                B             sonuc    52000000.0                      NaN                  0.0                                                                                                               NaN
+EKIM    162000000.0                B             sonuc   162000000.0                      NaN                  NaN        capital increase not readable in the offer documents: the split between new and existing shares is unknown
+SSAAT    66944955.0                B             sonuc    66944955.0               80333946.0                  1.0                                                                                                               NaN
+VEYAS    65000000.0                B             sonuc    44375000.0                      NaN                  1.0                                                                                                               NaN
+
+### capital after - before != new shares: 0
+
+### new shares > offered: 0
+
+### free float recompute differs: 0
+
+### free float < 5% or > 60%: 0
+
+### free float vs exchange page differ > 0.6pp: 0
+Empty DataFrame
+Columns: [free_float_pct, o_free_float_pct]
+Index: []
+
+### offer size != price x base: 0
+
+### c_mcap != price x capital_before: 0
+
+### o_share_existing_pct present but new shares missing: 12
+       o_share_existing_pct  x_shares_offered_nominal
+code                                                 
+MTRKS                 100.0                 7419980.0
+GWIND                 100.0               133697870.0
+BASGZ                 100.0               175000000.0
+KZBGY                 100.0                60000000.0
+TEZOL                 100.0                20000000.0
+ARASE                 100.0                13400000.0
+KONKA                 100.0                26000000.0
+DAPGM                 100.0                30020000.0
+MAKIM                 100.0                18000000.0
+KLRHO                 100.0                97500000.0
+MACKO                 100.0                 8500000.0
+AKFYE                 100.0               340370703.0
+
+### sold nominal > 1.25 x offered base: 0
+
+### sold nominal > offered base but no additional sale flag: 0
+
+### sold nominal < 0.99 x offered base (undersold): 5
+       x_sold_nominal  x_shares_offered_nominal  d_demand_multiple
+code                                                              
+MERCN      18456982.0                20000000.0           1.172908
+KTSKR       9368780.0                11500000.0           0.826644
+SERNT     113000000.0               150050000.0           0.753082
+ENDAE      91719684.0               100000000.0           0.917197
+VEYAS      44375000.0                65000000.0           0.682692
+
+### retail > total participants: 0
+
+### participants > applicants: 0
+
+### retail share of participants < 50%: 0
+
+### alloc retail pct vs dist retail/dist total differ > 0.1pp: 2
+       d_alloc_retail_pct
+code                     
+BRLSM                19.0
+IZENR                67.0
+       d_alloc_retail_pct  recomputed  nom_dist_retail  nom_dist_total st
+code                                                                     
+BRLSM                19.0   18.857944        7354598.0      39000000.0  B
+IZENR                67.0   66.666667       92080000.0     138120000.0  B
+
+### demand multiple vs demand/planned differ > 0.5%: 0
+Empty DataFrame
+Columns: [d_demand_multiple, dem/planned, demand_multiple_total_stated, demand_multiple_total_final, dem/base]
+Index: []
+
+### demand multiple < 1: 4
+       d_demand_multiple  x_sold_nominal  x_shares_offered_nominal
+code                                                              
+KTSKR           0.826644       9368780.0                11500000.0
+SERNT           0.753082     113000000.0               150050000.0
+ENDAE           0.917197      91719684.0               100000000.0
+VEYAS           0.682692      44375000.0                65000000.0
+
+### demand multiple > 200: 0
+
+### planned total != offered base (sonuc vs O): 0
+Empty DataFrame
+Columns: [nom_planned_total, x_shares_offered_nominal, offered_base__src]
+Index: []
+
+### retail and inst multiples both below total (impossible as weighted mean): 22
+       d_demand_multiple  d_demand_multiple_retail  d_demand_multiple_inst
+code                                                                      
+BASGZ           1.000000                  0.744864                0.744592
+TEZOL          35.835531                  3.883603               28.267743
+KLSYN           4.232470                  1.874887                2.694184
+SMRTG           9.539618                  4.135816                4.041286
+SUNTK           2.485771                  0.490958                2.348456
+KRPLS           6.836008                  6.433270                3.496245
+AZTEK          29.065479                 10.132304               14.949861
+ALFAS          53.127591                 18.673303               42.728062
+EGEGY           1.754124                  1.227405                1.151266
+GLRMK           3.202674                  1.369725                2.913223
+KLYPV           1.422072                  0.880683                1.240889
+DOFRB           3.132283                  1.841033                2.205185
+ECOGR           8.937707                  4.844622                8.712221
+PAHOL           2.622689                  1.339528                1.503046
+MEYSU           8.521041                  2.574582                4.929582
+FRMPL           7.719589                  2.117276                5.459096
+ATATR           5.748073                  1.227107                4.712229
+EKDMR           8.294752                  2.361343                8.040629
+BETAE          14.084477                  2.460180               10.200648
+MASFN           4.975855                  1.475006                2.914398
+VEYAS           0.682692                  0.531048                0.465247
+BKRGY           1.769487                  0.948121                0.521225
+
+### retail and inst multiples both above total: 4
+       d_demand_multiple  d_demand_multiple_retail  d_demand_multiple_inst
+code                                                                      
+GENIL           6.696463                  7.876613                9.714342
+ELITE           5.437083                  5.718118                6.596362
+RUBNS           1.625311                  1.818528                2.929671
+FZLGY           2.915948                  3.049970                4.285912
+
+### d_pe_post / c_pe != capital_after / capital_before: 0
+
+### d_pe_post present but c_pe missing: 1
+       c_pe  d_pe_post  x_capital_before  x_net_profit
+code                                                  
+KTSKR   NaN  30.887175               NaN    31275117.0
+
+### c_pe recompute differs: 0
+
+### c_pe < 2: 1
+           c_pe     c_mcap_tl  x_net_profit    x_revenue x_fiscal_year
+code                                                                  
+BULGS  1.435791  2.436000e+09  1.696625e+09  602677756.0       2023-12
+
+### c_pe > 100: 9
+             c_pe     c_mcap_tl  x_net_profit     x_revenue x_fiscal_year
+code                                                                     
+GZNMI  230.397809  2.100000e+08      911467.0  7.222270e+07       2020-12
+EKSUN  317.886559  2.442922e+09     7684885.0  1.549398e+09       2021-12
+DMRGD  466.332787  1.129472e+09     2422030.0  2.902620e+08       2022-12
+DCTTR  175.258879  1.400000e+09     7988183.0  1.767115e+09       2023-12
+BINBN  309.446188  9.185000e+09    29682059.0  6.742696e+08       2023-12
+ENDAE  143.848019  6.025127e+09    41885369.0  1.090973e+09       2023-12
+ARFYE  360.566590  2.873079e+09     7968235.0  1.436464e+08       2024-12
+AKHAN  132.432228  4.700975e+09    35497213.0  5.592586e+09       2024-12
+ALBTN  470.098663  7.758600e+09    16504195.0  2.159687e+09       2025-12
+
+### c_pb < 0.3: 0
+
+### c_pb > 30: 0
+
+### profit margin > 60% or < -60%: 13
+       c_profit_margin_pct     x_revenue  x_net_profit x_fiscal_year
+code                                                                
+ZRGYO           261.180001  1.446373e+08  3.777637e+08       2020-12
+ANGEN            74.907752  4.215609e+08  3.157818e+08       2020-12
+HEDEF            80.073129  2.832813e+08  2.268322e+08       2020-12
+INVES           537.188294  3.125418e+08  1.678938e+09       2021-12
+GRTRK            63.150446  6.678535e+08  4.217525e+08       2022-12
+ASGYO            62.575595  1.197069e+08  7.490733e+07       2022-12
+ADGYO           128.415847  6.414636e+08  8.237409e+08       2022-12
+BEGYO           283.885498  8.584688e+07  2.437068e+08       2022-12
+HRKET            66.889606  1.593643e+09  1.065981e+09       2023-12
+BIGEN           127.787010  6.076558e+08  7.765052e+08       2023-12
+BULGS           281.514535  6.026778e+08  1.696625e+09       2023-12
+SVGYO          -117.339941  7.806789e+07 -9.160482e+07       2024-12
+BKRGY           -67.552452  2.310348e+08 -1.560697e+08       2025-12
+
+### revenue growth > 300% or < -60%: 9
+       c_revenue_growth_pct     x_revenue  x_revenue_prev x_fiscal_year
+code                                                                   
+ANGEN           1922.294808  4.215609e+08    2.084567e+07       2020-12
+DAPGM            799.720015  5.829832e+08    6.479607e+07       2020-12
+INVES            468.547897  3.125418e+08    5.497195e+07       2021-12
+IZENR            393.975457  6.759743e+09    1.368437e+09       2022-12
+GIPTA            343.001217  6.783514e+08    1.531263e+08       2022-12
+DMRGD            375.819337  2.902620e+08    6.100257e+07       2022-12
+CATES            431.701947  3.352361e+09    6.304963e+08       2022-12
+SVGYO            328.391161  7.806789e+07    1.822351e+07       2024-12
+BKRGY           1177.942345  2.310348e+08    1.807866e+07       2025-12
+
+### ROE > 100% or < -50%: 1
+        c_roe_pct  x_net_profit     x_equity
+code                                        
+ANGEN  105.769002   315781794.0  298557979.0
+
+### equity/assets > 95% or < 5%: 3
+       c_equity_to_assets_pct      x_equity  x_total_assets
+code                                                       
+ASGYO               97.470882  6.550252e+09    6.720214e+09
+ADGYO               99.035925  1.719609e+09    1.736349e+09
+BULGS               99.361766  3.250437e+09    3.271316e+09
+
+### revenue < 5 mn TL: 0
+
+### total assets < 20 mn TL: 0
+
+### mcap / revenue > 50 or < 0.05: 2
+          c_mcap_tl    x_revenue x_fiscal_year
+code                                          
+ASGYO  7.056000e+09  119706934.0       2022-12
+AHSGY  3.654000e+09   29816713.0       2023-12
+
+### mcap / total assets > 50 or < 0.05: 0
+
+### net profit > revenue: 6
+       x_net_profit    x_revenue
+code                            
+ZRGYO  3.777637e+08  144637286.0
+INVES  1.678938e+09  312541843.0
+ADGYO  8.237409e+08  641463559.0
+BEGYO  2.437068e+08   85846878.0
+BIGEN  7.765052e+08  607655840.0
+BULGS  1.696625e+09  602677756.0
+
+### |net profit prev| > revenue prev: 7
+       x_net_profit_prev  x_revenue_prev
+code                                    
+ZRGYO       1.270131e+08    4.402068e+07
+INVES       2.138870e+08    5.497195e+07
+ADGYO       5.317092e+07    1.061777e+07
+BEGYO      -1.121672e+08    3.556898e+07
+ENTRA       3.293616e+09    3.157017e+09
+AHSGY       2.945349e+08    4.087020e+07
+SVGYO       2.232052e+08    1.822351e+07
+
+### c_peg < 0.02: 17
+          c_peg       c_pe  x_net_profit  x_net_profit_prev
+code                                                       
+ANGEN  0.001483   7.125173  3.157818e+08          6439818.0
+HEDEF  0.007681   2.160187  2.268322e+08         59496735.0
+INVES  0.003130   2.144212  1.678938e+09        213886991.0
+SUWEN  0.007704  21.549806  4.292382e+07          1481529.0
+BMSTL  0.006294  10.292100  5.101000e+07          2939704.0
+YYLGD  0.008183  12.845580  4.184319e+08         25059941.0
+HKTM   0.016586   6.610890  4.159803e+07          8343145.0
+CVKMD  0.016018  11.077931  3.317406e+08         41908451.0
+A1CAP  0.010179   4.375262  5.713944e+08        107847238.0
+KLSER  0.019775   7.317172  1.385058e+09        294679248.0
+ASGYO  0.008375  94.196394  7.490733e+07           660145.0
+TARKM  0.004116   4.907119  3.505111e+08         27123687.0
+ADGYO  0.004176   6.051903  8.237409e+08         53170924.0
+BORLS  0.004293  10.695750  3.323423e+08         12825705.0
+KLYPV  0.010018   9.654411  2.732802e+09        256922012.0
+BALSU  0.012141  18.332879  9.583874e+08         59528864.0
+BETAE  0.006139  13.880582  1.008603e+09         42720348.0
+
+ fiscal-year age (months) describe:
+ count    118.000000
+mean       9.186441
+std        4.949228
+min        3.000000
+25%        6.000000
+50%        8.000000
+75%       11.750000
+max       34.000000
+dtype: float64
+
+ balance-sheet age (months) describe:
+ count    118.000000
+mean       5.550847
+std        3.067886
+min        3.000000
+25%        4.000000
+50%        5.000000
+75%        6.000000
+max       24.000000
+dtype: float64
+
+### fiscal year not December: 0
+
+### fiscal-year age > 14 months: 12
+      x_fiscal_year x_balance_sheet_date   first_day
+code                                                
+ISKPL       2018-12              2019-12  2021-01-28
+TRILC       2019-12                  NaN  2021-03-05
+KLSYN       2020-12              2021-09  2022-03-04
+GZNMI       2020-12              2021-09  2022-03-08
+GRSEL       2020-12              2021-09  2022-03-09
+EKSUN       2021-12              2022-09  2023-03-24
+DOFER       2020-12              2022-12  2023-10-16
+ARTMS       2022-12              2023-09  2024-03-04
+YIGIT       2021-12                  NaN  2024-06-06
+HOROZ       2022-12              2022-12  2024-06-07
+SVGYO       2024-12              2025-09  2026-03-06
+MCARD       2024-12              2025-09  2026-03-11
+
+### balance-sheet age > 9 months: 7
+      x_fiscal_year x_balance_sheet_date   first_day
+code                                                
+ISKPL       2018-12              2019-12  2021-01-28
+TUREX       2020-12              2019-12  2021-04-08
+AHGAZ           NaN              2020-12  2022-12-22
+DOFER       2020-12              2022-12  2023-10-16
+BEGYO       2022-12              2022-12  2023-12-08
+HOROZ       2022-12              2022-12  2024-06-07
+GUNDG       2023-12              2022-12  2024-08-22
+
+### balance-sheet age <= 0 (balance sheet in the listing month): 0
+
+ duplicates in x_capital_before: {'VBTYZ': 20000000.0, 'YEOTK': 20000000.0, 'RNPOL': 20000000.0, 'ATATP': 30000000.0, 'BMSTL': 30000000.0, 'ENSRI': 30000000.0, 'MIATK': 30000000.0, 'IMASM': 30000000.0, 'BVSAN': 30000000.0, 'GUNDG': 30000000.0, 'CVKMD': 35000000.0, 'OBASE': 35000000.0, 'BINHO': 40000000.0, 'OZSUB': 40000000.0, 'ALFAS': 40000000.0, 'KARYE': 45000000.0, 'BARMA': 45000000.0, 'FORTE': 45000000.0, 'BAHKM': 45000000.0, 'MERCN': 45000000.0, 'ELITE': 50000000.0, 'SDTTR': 50000000.0, 'SUWEN': 50000000.0, 'RUBNS': 50000000.0, 'ARTMS': 50000000.0, 'ONRYT': 50000000.0, 'MEKAG': 50000000.0, 'BRKVY': 50000000.0, 'AZTEK': 80000000.0, 'BRLSM': 80000000.0, 'MCARD': 80000000.0, 'KBORU': 80000000.0, 'A1CAP': 100000000.0, 'GIPTA': 100000000.0, 'GRTRK': 100000000.0, 'EGEPO': 100000000.0, 'BIGCH': 100000000.0, 'SNICA': 100000000.0, 'TNZTP': 100000000.0, 'SMRVA': 100000000.0, 'DCTTR': 100000000.0, 'DURKN': 100000000.0, 'ULUFA': 100000000.0, 'ANGEN': 100000000.0, 'HTTBT': 100000000.0, 'GESAN': 100000000.0, 'TUREX': 100000000.0, 'KLKIM': 100000000.0, 'BINBN': 100000000.0, 'TKNKA': 100000000.0, 'VSNMD': 100000000.0, 'KPEKS': 100000000.0, 'QUAGR': 105000000.0, 'CWENE': 105000000.0, 'SKYMD': 120000000.0, 'PATEK': 120000000.0, 'ALVES': 120000000.0, 'SUNTK': 120000000.0, 'ENERY': 120000000.0, 'NETCD': 125000000.0, 'TCKRC': 125000000.0, 'DOFRB': 125000000.0, 'INTET': 130000000.0, 'OFSYM': 130000000.0, 'FRMPL': 130000000.0, 'EMPAE': 141000000.0, 'PRDGS': 141000000.0, 'SURGY': 145000000.0, 'AHSGY': 145000000.0, 'KRPLS': 150000000.0, 'KTLEV': 150000000.0, 'INVES': 150000000.0, 'BESTE': 150000000.0, 'CITAS': 150000000.0, 'PASEU': 150000000.0, 'VRGYO': 150000000.0, 'KZGYO': 175000000.0, 'EUPWR': 175000000.0, 'UCAYM': 175000000.0, 'KIMMR': 175000000.0, 'GOLDA': 200000000.0, 'BORSK': 200000000.0, 'PSGYO': 200000000.0, 'BULGS': 200000000.0, 'PLTUR': 220000000.0, 'EKOS': 220000000.0, 'ISVEA': 220000000.0, 'ADGYO': 220000000.0, 'DSTKF': 250000000.0, 'NETGL': 250000000.0, 'HEDEF': 250000000.0, 'YIGIT': 250000000.0, 'GENIL': 250000000.0, 'SERNT': 300000000.0, 'EFORC': 300000000.0, 'GLRMK': 300000000.0, 'KOCMT': 350000000.0, 'BETAE': 350000000.0, 'YYLGD': 430000000.0, 'ECOGR': 430000000.0, 'LILAK': 500000000.0, 'MASFN': 500000000.0, 'IZENR': 500000000.0, 'HUNER': 500000000.0, 'BIGEN': 500000000.0, 'BEGYO': 525000000.0, 'GENKM': 525000000.0, 'ASTOR': 850000000.0, 'VAKFA': 850000000.0, 'AGROT': 1000000000.0, 'BALSU': 1000000000.0}
+
+ duplicates in x_capital_after: {'EDATA': 45000000.0, 'PCILT': 45000000.0, 'KTSKR': 46000000.0, 'ALFAS': 46000000.0, 'TERA': 52500000.0, 'BARMA': 52500000.0, 'KARYE': 55000000.0, 'BAHKM': 55000000.0, 'BRKVY': 56000000.0, 'SUWEN': 56000000.0, 'ARTMS': 70000000.0, 'EKSUN': 70000000.0, 'KBORU': 100000000.0, 'AZTEK': 100000000.0, 'BRLSM': 102000000.0, 'GRSEL': 102000000.0, 'BINBN': 112000000.0, 'ALKLC': 112000000.0, 'NTGAZ': 115000000.0, 'GESAN': 115000000.0, 'KLKIM': 115000000.0, 'EGEPO': 125000000.0, 'GRTRK': 125000000.0, 'TKNKA': 125000000.0, 'A1CAP': 135000000.0, 'SNICA': 135000000.0, 'DOFRB': 155000000.0, 'SKYMD': 155000000.0, 'FRMPL': 160000000.0, 'INTET': 160000000.0, 'ALVES': 160000000.0, 'EBEBK': 160000000.0, 'CGCAM': 168000000.0, 'PASEU': 168000000.0, 'EMPAE': 170000000.0, 'TCKRC': 170000000.0, 'KTLEV': 180000000.0, 'CITAS': 180000000.0, 'KIMMR': 240000000.0, 'BORSK': 240000000.0, 'GOLDA': 250000000.0, 'ALBTN': 250000000.0, 'ISVEA': 280000000.0, 'EKOS': 280000000.0, 'GENIL': 300000000.0, 'HEDEF': 300000000.0, 'CANTE': 320000000.0, 'EKDMR': 320000000.0}
+
+### revenue == revenue_prev: 0
+
+### net profit == net profit prev: 0
+
+### equity == total assets: 0
+
+ unit of revenue: {nan: 118, 1.0: 77, 0.0: 31, 1000.0: 3, 1000000.0: 3}
+
+ unit of net_profit: {nan: 123, 1.0: 73, 0.0: 31, 1000.0: 3, 1000000.0: 2}
+
+ unit of equity: {nan: 115, 1.0: 88, 0.0: 25, 1000000.0: 2, 1000.0: 2}
+
+ unit of total_assets: {nan: 115, 1.0: 88, 0.0: 25, 1000000.0: 2, 1000.0: 2}
+
+ IPOs where IS and BS units differ:        revenue__unit  net_profit__unit  equity__unit  total_assets__unit
+code                                                                    
+ISKPL            0.0               0.0           1.0                 1.0
+GWIND            0.0               0.0           1.0                 1.0
+CANTE            1.0               1.0           0.0                 0.0
+BRLSM            0.0               0.0           1.0                 1.0
+HEDEF            0.0               0.0           1.0                 1.0
+GRSEL            1.0               1.0           0.0                 0.0
+BMSTL            0.0               0.0           1.0                 1.0
+GOKNR      1000000.0              -1.0           0.0                 0.0
+KLSER            0.0               0.0           1.0                 1.0
+ASGYO            1.0               1.0           0.0                 0.0
+BYDNR            0.0               0.0           1.0                 1.0
+ADGYO            0.0               0.0           1.0                 1.0
+DOFER            1.0              -1.0           0.0                 0.0
+CATES            1.0               1.0           0.0                 0.0
+ARTMS            0.0               0.0           1.0                 1.0
+DCTTR            0.0               0.0           1.0                 1.0
+ARMGD            0.0               0.0           1.0                 1.0
+BALSU            1.0               1.0           0.0                 0.0
+ARFYE            1.0               1.0           0.0                 0.0
+SVGYO            0.0               0.0           1.0                 1.0
+BETAE            1.0               1.0           0.0                 0.0
+GOLDA            0.0               0.0           1.0                 1.0
+
+ ev/ebitda rows:
+        c_ev_ebitda  c_netdebt_ebitda  d_ev_ebitda_post     x_ebitda   x_net_debt     c_mcap_tl     x_revenue
+code                                                                                                        
+YEOTK     8.228958          0.220282          8.228958   49945833.0   11002187.0  4.000000e+08  2.534658e+08
+ELITE    12.044350          1.021207         12.044350   73935358.0   75503325.0  8.150000e+08  2.056917e+08
+SUWEN     8.539784          0.450366          8.539784  114346916.0   51498007.0  9.250000e+08  3.598584e+08
+EUPWR    14.307972          0.312237         14.307972  507654640.0  158508367.0  7.105000e+09  2.116376e+09
+BIGCH     9.265717         -0.133392          9.265717  239384380.0  -31932075.0  2.250000e+09  8.947180e+08
+DCTTR    25.634927          1.468256         25.634927   57931024.0   85057599.0  1.400000e+09  1.767115e+09
+
+ several_entities flagged: ['HEDEF', 'ISSEN', 'IMASM', 'EKSUN', 'BIGCH', 'BORLS', 'AGROT', 'BAHKM', 'AHSGY', 'ECOGR', 'GOLDA']
+
+ status letters per C column:
+     c_mcap_tl  c_profit_margin_pct  c_revenue_growth_pct  c_roe_pct  c_equity_to_assets_pct  c_pe  c_ev_ebitda  c_pb  c_netdebt_ebitda  c_peg
+A       174.0                 13.0                    34        6.0                     4.0    16          NaN   9.0               NaN    7.0
+B        42.0                 81.0                    64       78.0                    97.0    77          6.0  91.0               6.0   56.0
+B+        NaN                 10.0                     7        9.0                     9.0     3          NaN   3.0               NaN    1.0
+X         NaN                  NaN                     1        NaN                     NaN     1          NaN   NaN               NaN    NaN

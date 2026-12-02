@@ -1,0 +1,78 @@
+{
+ "code": "SELVA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 942201,
+   "publishDate": "14.06.2021 15:50:02",
+   "kapTitle": "SELVA GIDA SANAYİ A.Ş.",
+   "stockCodes": "SELVA",
+   "summary": "Sermaye Piyasası Kurulu tarafından onaylanan Tasarruf Sahiplerine Satış Duyurusu Hk",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_942201_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c794d2f8a017a0a8eb50563be",
+     "bytes": 443037
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 942211,
+   "publishDate": "14.06.2021 16:16:48",
+   "kapTitle": "SELVA GIDA SANAYİ A.Ş.",
+   "stockCodes": "SELVA",
+   "summary": "Selva Gıda San.A.Ş.Fiyat Tespit Raporu Hk.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_942211_1.pdf",
+     "name": "Selva Gıda Fiyat Tespit Raporu.pdf",
+     "id": "4028328c794d2f8a017a0aa7b12464ae",
+     "bytes": 2398629
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 942158,
+   "publishDate": "14.06.2021 14:06:45",
+   "kapTitle": "SELVA GIDA SANAYİ A.Ş.",
+   "stockCodes": "SELVA",
+   "summary": "Selva Gıda San.A.Ş. Halka arzına ilişkin SPK tarafından onaylanan İzahnamenin 1.bölümü hk.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_942158_1.pdf",
+     "name": "İzahname 1.pdf",
+     "id": "4028328c794d2f89017a0a2e7bd3430a",
+     "bytes": 3066585
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 943300,
+   "publishDate": "21.06.2021 10:30:37",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Selva Gıda Sanayi A.Ş.  Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_943300_1.pdf",
+     "name": "Selva Gıda Sanayi A.Ş. Halka Arz Sonuçları.pdf",
+     "id": "4028328c794d2f89017a2d79e5893e0e",
+     "bytes": 200883
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

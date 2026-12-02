@@ -1,0 +1,4281 @@
+===== PAGE 1 =====
+Saat ve Saat
+Saat pazarı 
+değerlendirmesi
+Eylül 2024
+===== PAGE 2 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+2Document Classification: KPMG Public
+Önemli Not
+Bu rapor («Rapor»), KPMG Yönetim Danışmanlığı A.Ş. («KPMG») tarafından Saat ve Saat Sanayi ve Ticaret 
+A.Ş. («Saat ve Saat») için aşağıda belirtilen kapsam ve kapsam sınırlamaları doğrultusunda hazırlanmıştır. 
+Rapor, Saat ve Saat’in faaliyet gösterdiği saat pazarının analiz edilmesi amacıyla Ağustos 2024 – Eylül 2024 
+tarih aralığında yapılan çalışmalar neticesinde hazırlanmıştır. Rapor, farklı bir amaç ya da farklı bir içerikte 
+kullanılamaz ve raporun içeriği ya da bu rapora dayalı olarak karar alma, üçüncü taraflara raporlama gibi 
+işlemler de dahil olmak üzere yapılabilecek herhangi bir işlem hakkında KPMG’nin hiçbir sorumluluğu 
+bulunmamaktadır.
+Rapor, Saat ve Saat ve KPMG arasında imzalanan sözleşmenin esaslarına dayanarak, yalnızca Saat ve 
+Saat’in kullanımı için hazırlanmıştır. Rapor ve / veya Rapor’un herhangi bir içeriği hakkında, Saat ve Saat 
+dışında herhangi bir üçüncü taraf ya da taraflara karşı KPMG sorumluluk, yükümlülük ve görev kabul 
+etmemektedir.
+Rapor’da yer alan bilgilerin dayandığı verilerin büyük bölümü kamuya açık kaynaklardan elde edilmiş olan 
+masaüstü araştırmalara, Saat ve Saat’in ve KPMG’nin geçmiş deneyimine dayanmaktadır. Rapor’un uygun 
+bölümlerinde ilgili referanslar verilmiştir. KPMG’nin çalışmaları araştırmalara dayanmaktadır ve bu nedenle 
+Rapor’da yer alan analizler, tahminler ve ileriye dönük beyanlar içerebilir. Bu beyanlar gerçeği kesin olarak 
+yansıtmayabilir. KPMG yatırımcıların her halükarda kendi piyasa analiz ve değerlendirmelerini yapmalarını 
+tavsiye etmektedir. 
+KPMG söz konusu bilgilerin doğruluğu ve bütünlüğüne ilişkin hiçbir sorumluluk kabul etmemekte olup, 
+doğrulama imkanı olmaksızın söz konusu bilgilerin doğruluğuna ve bütünlüğüne güvenmiştir. Ayrıca, 
+Rapor’da yer alan analizlerden elde edilen sonuçlar Rapor’un yazım tarihinde mevcut olan bilgilere dayalı 
+olup, sonraki dönemlerde yapılacak değerlendirmeler için dayanak teşkil etmemektedir.
+KPMG veya Saat ve Saat tarafından ya da onlar adına bunların ortakları, çalışanları, acenteleri ya da 
+herhangi bir başka kişi tarafından Rapor’da veya erişime açılan sözlü açıklamalarda yer alan bilgilerin tamlığı, 
+kesinliği veya doğruluğu hakkında açık ya da zımni hiçbir beyan ya da garanti verilmemektedir ve Rapor’a 
+ilişkin hiçbir sorumluluk ya da yükümlülük kabul edilmeyecektir.
+Rapor’a ait fikri mülkiyet ve diğer mülkiyet hakları KPMG ve/veya Saat ve Saat’e aittir ve bu Rapor’a ilişkin 
+tüm haklar, açıkça temin edilmediği sürece saklıdır.
+Rapor sadece bilgi amaçlı olup, finansal veya diğer profesyonel tavsiyede bulunmaya yönelik değildir. 
+Bilhassa, Rapor herhangi bir yatırım, iştirak, çıkış kararına veya Rapor’da değinilen piyasa ve şirketlerin 
+kullanımına dayanak teşkil etmemektedir. Hem KPMG hem de Saat ve Saat, Rapor’un ve içeriğinin 
+kullanılmasından (veya kullanılmamasından) ve Rapor’un ve içeriğinin kullanılmasına (veya 
+kullanılmamasına) bağlı alınan eylem ve kararlardan kaynaklanan hiçbir yükümlülüğü kabul etmeyecektir.
+===== PAGE 3 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+3Document Classification: KPMG Public
+Kısaltmalar
+& ‘‘Ve’’ İşareti
+~ Yaklaşık İşareti
+% Yüzde İşareti
+ABD Amerika Birleşik Devletleri
+AVM Alışveriş Merkezi
+AYD Alışveriş Merkezleri ve Yatırımcıları Derneği
+BAE Birleşik Arap Emirlikleri
+BBC Britanya Yayın Kuruluşu
+CHF İsviçre Frangı
+COVID-19 Yeni Koronavirüs Hastalığı
+DHMI Devlet Hava Meydanları İşletmesi Genel Müdürlüğü
+EIU Economist Intelligence Unit
+E-pazaryeri Elektronik Pazaryeri
+ETBIS Elektronik Ticaret Bilgi Sistemi
+E-ticaret Elektronik Ticaret
+EUR Euro
+GPS Küresel Konumlandırma Sistemi
+GSYİH Gayri Safi Yurt İçi Hasıla
+GTİP Gümrük Tarife İstatistik Pozisyonu
+GYODER Gayrimenkul Yatırımcıları Derneği
+m2 Metrekare
+NASA ABD Ulusal Havacılık ve Uzay Dairesi
+===== PAGE 4 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+4Document Classification: KPMG Public
+Kısaltmalar
+OVP Orta Vadeli Program
+TCMB Türkiye Cumhuriyeti Merkez Bankası
+TL Türk Lirası
+TÜFE Tüketici Fiyat Endeksi
+TÜİK Türkiye İstatistik Kurumu
+TÜRSAB Türkiye Seyahat Acentaları Birliği
+UN Birleşmiş Milletler
+UNESCO Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü
+USD Amerikan Doları
+vb. Ve Benzeri
+YBBO Yıllık Bileşik Büyüme Oranı
+===== PAGE 5 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+5Document Classification: KPMG Public
+İçindekiler
+Sayfa
+1 Global saat pazarı 6
+1.1 Pazar büyüklüğü 11
+1.2 İsviçre 16
+1.3 Global saat pazarında öne çıkan diğer ülkeler 23
+1.4 Pazarı etkileyen faktörler 38
+o Makroekonomik ve sosyo-demografik göstergeler 40
+o E-ticaret 43
+o Turizm 45
+2 Türkiye saat pazarı 47
+2.1 Pazar büyüklüğü 48
+o Saat ve Saat’in Türkiye saat ithalatındaki yeri 54
+2.2 Kanallar 56
+o Alışveriş merkezleri 61
+o Cadde mağazaları 64
+o Havalimanı 66
+o Markaların çevrimiçi mağazaları 68
+o E-ticaret pazaryerleri 70
+2.3 Pazarı etkileyen faktörler 72
+o Makroekonomik ve sosyo-demografik göstergeler 74
+o AVM yatırımları 77
+o E-ticaret 79
+o Turizm 81
+3 Trendler 83
+===== PAGE 6 =====
+01
+Global saat 
+pazarı
+===== PAGE 7 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+7Document Classification: KPMG Public
+Kol saatleri, Birinci Dünya Savaşı’nda askerlerin cep 
+saatlerini kullanmakta zorlanması sebebiyle 
+yaygınlaşmıştır
+Saatlerin tarihsel gelişimi
+İnsanlığın zamanı ölçme ihtiyacıyla Mısırlılar tarafından 
+kullanılan güneş saatleri ile ilk saatler icat edilmiş ve 
+ardından gelen kum saatleri gibi ilkel araçlarla saatler 
+gelişimini sürdürmüştür. 16. yüzyılda Avrupa’da 
+mekanik saatlerin icadıyla zamanın daha kesin bir 
+şekilde izlenmesi mümkün hale gelmiş, 17. yüzyılda 
+sarkaçlı saatlerin geliştirilmesiyle bu alanda bir sıçrama 
+yaşanmıştır. Bu dönemde cep saatleri yaygın olarak 
+kullanılmış, insanlar zamanı cebinde taşımanın 
+rahatlığını keşfetmiştir.
+20. yüzyılın başlarında, Birinci Dünya Savaşı sırasında 
+askerlerin cep saatlerini kullanmanın zorluklarını fark 
+etmesiyle birlikte kol saatleri icat edilmiş ve hızla 
+yaygınlaşmıştır. Kol saatleri, savaş koşullarında 
+zamana hızlıca bakma ihtiyacını karşılamış, hem 
+pratiklik hem de dayanıklılık sunmuştur. Savaş sonrası 
+dönemde kol saatleri, günlük yaşamda erkekler ve 
+kadınlar arasında vazgeçilmez bir aksesuar haline 
+gelmiş, İsviçreli saat üreticileri yüksek kaliteli ve prestijli 
+modelleriyle bu alanda öncü olmuştur. 1960’larda 
+elektronik saatlerin, 1970’lerde ise dijital saatlerin 
+icadıyla saat teknolojisinde yeni bir dönem başlamış, 
+kol saatleri sadece zamanı gösteren bir araç olmaktan 
+çıkıp kişisel stilin ve statünün bir ifadesi haline gelmiştir.
+Günümüzde kol saatleri, zarafetin ve işlevselliğin bir 
+arada sunulduğu farklı tasarım ve özelliklerle geniş bir 
+yelpazede sunulmakta, özellikle koleksiyon değeri 
+taşıyan modellerle saat severler arasında özel bir yer 
+edinmektedir. Ayrıca, yüksek hassasiyetli 
+mekanizmalar ve ince işçilikle üretilen saatler, hala 
+teknik mükemmeliyetin bir simgesi olarak görülmekte 
+ve saat tutkunları tarafından ilgi görmektedir. Son 
+yıllarda, teknolojinin gelişmesiyle birlikte akıllı saatler de 
+piyasaya çıkmış, zaman ölçme işlevinin yanı sıra çeşitli 
+teknolojik özellikler sunan bir alternatif olarak dikkat 
+çekmiştir. Akıllı saatler, özellikle teknolojiyi yakından 
+takip eden kullanıcılar arasında tercih edilirken 
+geleneksel kol saatleri, zamansız tasarımları ve 
+ustalıkla üretilmiş mekanizmalarıyla hala geniş bir kitle 
+tarafından takdir edilmektedir.
+Kaynak: Masaüstü araştırmaları
+Global saat pazarı
+===== PAGE 8 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+8Document Classification: KPMG Public
+Farklı coğrafyalarda üretilen saatler kendilerine özgü 
+özellikleri ile farklı tüketici segmentlerine hitap etmektedir
+Global saat pazarı
+Saatler, uzun yıllardan bu yana zamanı ölçmek için bir aksesuar olarak kullanılan zarif ve işlevsel 
+cihazlardır. Global pazarda özgün saatleri ile öne çıkan ülke ve bölgeler, İsviçre, Asya, Avrupa ve 
+Amerika’dır. Bu ülke ve bölgelerde üretilen saatler tasarım ve teknolojik özellikler açısından belirgin 
+farklar gösterirken, global pazarda farklı tüketici kitlelerine hitap etmektedir.
+Kaynak: Masaüstü araştırmaları
+İsviçre saatleri
+Asya saatleri
+İsviçre saatleri, dünya genelinde ince işçilik, dayanıklılık ve hassasiyetleriyle tanınmaktadır. 
+İsviçre, saat yapımcılığında uzun süredir lider konumdadır ve ülkenin saatleri, yüksek kaliteli 
+malzemeler, özenli tasarım ve karmaşık mekanizmalar ile üretilmektedir. İsviçre saatleri, 
+genellikle lüks saatler kategorisinde yer almaktadır ve prestijli bir statü sembolü olarak kabul 
+edilmektedir. Bu saatler, titizlikle geliştirilen mekanizmaları ve zarif tasarımlarıyla hem işlevsel 
+hem de estetik açıdan ön plana çıkmaktadır.
+Diğer Avrupa ülkeleri saatleri
+Amerika saatleri
+Asya ülkeleri, teknolojik gelişmeleri hızlı bir şekilde saat sektörüne entegre ederken geniş bir 
+fiyat aralığı sunmaktadır. Asya saatleri, özellikle Japonya ve Çin gibi ülkelerde üretilen ve 
+farklı pazarlara hitap eden saatleri kapsamaktadır. Japonya, saat endüstrisinde önemli bir 
+yere sahiptir ve bu ülkenin saatleri, kalite ve yenilikçilikle öne çıkmaktadır. Birçok sektörde 
+olduğu gibi saat sektöründe de dünya çapında bilinen markaların üretim üssü konumunda 
+olan Çin'de geniş tüketici kitlesine hitap eden saatlerin üretimi yapılmaktadır.
+Avrupa saatleri, geniş fiyat aralığı ve farklı stiller ile tüketicilere hitap etmektedir. Avrupa 
+saatleri, İtalya, Fransa, Almanya ve Birleşik Krallık gibi ülkelerde üretilen ve estetikle öne 
+çıkan saatleri kapsamaktadır. İtalya, moda saatleri konusunda bilinmekte ve estetik anlayışını 
+saat tasarımlarına yansıtmaktadır. Fransa, saat yapımında sanatsal dokunuşlarıyla 
+tanınmakta ve bu ülkenin saatleri, zarif detaylarıyla dikkat çekmektedir. Almanya, 
+mühendislikteki başarısıyla bilinirken Alman saatleri de dayanıklılık ve hassasiyetle öne 
+çıkmaktadır. Birleşik Krallık ise klasik ve zamansız saat tasarımlarıyla bilinmektedir. 
+Amerika saatleri, inovasyon ve teknolojinin buluştuğu ürünlerle tanınmaktadır. Amerika 
+Birleşik Devletleri, hem lüks saatler hem de akıllı saatlerde önde gelen bir pazar 
+konumundadır. Lüks saatler, el işçiliği ve kalitesiyle dikkat çekerken, akıllı saatler 
+fonksiyonellik ve bağlantı özellikleriyle popülerlik kazanmaktadır. Ünlülerle yapılan iş birlikleri, 
+markaların tanınırlığını artırmakta ve pazarı canlandırmaktadır. Ayrıca, e-ticaretin hızla 
+gelişmesi, tüketicilere geniş bir ürün yelpazesi sunmakta, Amerikan saat pazarını küresel 
+trendleri belirleyen bir merkez haline getirmektedir.
+===== PAGE 9 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+9Document Classification: KPMG Public
+Özelliklerine ve kullanılan malzemelere göre değişkenlik 
+gösteren saatler,  sektörde fiyat bazlı saatler ve moda 
+saatleri olarak ayrılmaktadır
+Global saat pazarı 
+Kaynak: Masaüstü araştırmaları
+▪ Tasarım odaklıdır ve sezonluk trendlere göre üretilmektedir.
+▪ Modayı takip eden tüketicilere yöneliktir.
+▪ Genellikle quartz mekanizma kullanılmaktadır.
+▪ Malzeme olarak paslanmaz çelik, deri, silikon ve kaplama kullanılmaktadır.
+Lüks segment
+• İnce işçilik ve kaliteli 
+malzemeler ile 
+bilinmektedir.
+• Genellikle otomatik veya 
+manuel mekanizma ile 
+üretilmektedir.
+• Safir kristal cam, altın, 
+titanyum ve yüksek kaliteli 
+deri gibi malzemeler 
+kullanılmaktadır.
+• El yapımı detaylar öne 
+çıkmaktadır.
+Uygun segment
+• Uygun fiyatlıdır.
+• Genellikle quartz 
+mekanizma 
+kullanılmaktadır.
+• Büyük ölçüde seri üretimle 
+yapılmaktadır.
+• Malzeme olarak plastik, 
+düşük kaliteli metal veya 
+deri kullanılmaktadır.
+Orta segment
+• Kalite ve fiyat açısından 
+orta seviyededir.
+• Genellikle quartz 
+mekanizma ile 
+gelmektedir; bazen 
+otomatik mekanizmalar da 
+bulunabilmektedir.
+• Malzeme olarak 
+paslanmaz çelik, mineral 
+cam ve dayanıklı kayışlar 
+kullanılmaktadır.
+Fiyat bazlı segmentler
+Moda  segmenti
+
+===== PAGE 10 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+10Document Classification: KPMG Public
+Saat sektörü, kullanıcıların çeşitli ihtiyaç ve tercihlerine 
+hitap eden geniş bir yelpazede saat mekanizmaları 
+sunmaktadır
+Global saat pazarı
+Saatlerin çalışma prensipleri, kullanılan mekanizmalara bağlı olarak farklılık göstermektedir. Saat 
+mekanizmaları, enerji kaynağına ve zaman ölçme yöntemine göre çeşitlenmektedir. Quartz, mekanik, 
+otomatik, manuel, solar ve dijital mekanizmalar, saatlerin performansını belirleyen temel teknolojilerdir ve her 
+biri kendi avantajları ve uygulama alanlarıyla sektördeki çeşitliliği yansıtmaktadır.
+Mekanik saatler
+• Mekanik saatlerde enerji kaynağı olarak bir ana yay kullanılmaktadır.
+• Mekanik saatler, el ile kurulan (manuel) ve kullanıcı hareketiyle otomatik olarak kurulan (otomatik) 
+modeller olarak ikiye ayrılmaktadır.
+• Saat yapımcılığındaki ustalığın ve zanaatkârlığın bir göstergesi olarak kabul edilmektedir.
+• Genellikle prestijli markalar tarafından üretilmektedir.
+Quartz saatler
+• Enerji kaynağı olarak pil kullanılmaktadır.
+• Bu saatler, düşük bakım gereksinimleri nedeniyle tercih edilmektedir.
+• Üretim maliyetlerinin düşük olması, quartz saatlerin geniş bir kullanıcı kitlesi tarafından tercih 
+edilmesinde etkili olmuştur.
+Solar saatler
+• Solar saatler, enerji kaynağı olarak güneş ışığını veya yapay ışık kaynaklarını kullanmaktadır.
+• Saatin kadranında yer alan küçük güneş panelleri, ışığı farklı bir enerji türüne dönüştürmekte ve 
+bu enerji saatin çalışması için gerekli olan gücü sağlamaktadır.
+• Çevre dostu olmaları, uzun pil ömrü sunmaları ve sık pil değiştirme ihtiyacını ortadan kaldırmaları 
+nedeniyle sürdürülebilir bir alternatif olarak öne çıkmaktadır.
+Saat mekanizmaları
+Otomatik saatler
+• Otomatik saatler, mekanik saatlerin bir alt 
+kategorisidir ve kullanıcının bilek hareketleriyle 
+enerjisini yenileyen bir mekanizmaya sahiptir.
+• Yüksek prestij değeri taşıyan ürünler olarak 
+kabul edilmektedir.
+Manuel saatler
+• Manuel saatler mekanik saatlerin bir alt 
+kategorisidir ve kullanıcı tarafından elle 
+kurularak çalışmaktadır.
+Elektronik saatler
+• Enerji kaynağı olarak pil veya şarj edilebilir bataryalar kullanılmaktadır.
+• Çeşitli fonksiyonları (adım sayar, kalp atış hızı ölçer, GPS, vb.) ve akıllı saat özellikleri (telefon 
+bağlantısı, mesaj ve çağrı yönetimi, uygulama entegrasyonu vb.) ile günlük yaşamda çok yönlü 
+kullanım sunmaktadır.
+Kaynak: Masaüstü araştırmaları
+===== PAGE 11 =====
+1.1
+Pazar büyüklüğü
+===== PAGE 12 =====
+12
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+Document Classification: KPMG Public
+Global saat pazarında öne çıkan noktalar
++115 Milyar 
+USD 
+Global saat pazarı büyüklüğü, 
+2023
+%5,1
+Öne çıkan ülkelerGlobal saat pazarının 
+büyüme beklentisi,
+USD bazında
+2024 – 2028 yılları arasında
++147 Milyar 
+USD
+Global saat pazarı büyüklüğü, 
+2028
+Kaynak: Trademap, Statista, Masaüstü araştırmaları
+%16
+%11
+%9
+%7
+%7%6 %5
+%5
+%4
+%4
+%27
+ABD
+Çin
+Hong Kong
+Japonya
+Birleşik Krallık
+Singapur
+BAE
+Almanya
+Fransa
+İtalya
+Diğer
+Global saat pazarı – Pazar büyüklüğü
+%57
+%43 İsviçre
+Diğer
+İsviçre’nin Dünya saat ihracatındaki payı, 2023 İsviçre’nin en çok saat ihracatı yaptığı 10 ülke, 
+2023
+İsviçre saat ihracatı,  2023 
+~28,5 Milyar USD
+===== PAGE 13 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+13Document Classification: KPMG Public
+2018 – 2023 yılları arasında dalgalı bir seyir izleyen global 
+saat pazarının önümüzdeki beş yıl istikrarlı biçimde 
+büyüyeceği öngörülmektedir (1/2)
+Global saat pazarı – Pazar büyüklüğü
+%18,1
+2020
+%81,7
+%18,3
+2021
+%78,2
+%21,8
+2022
+%78,7
+%21,3
+2023
+%76,3
+%23,7
+2024B
+%74,8
+%25,2
+2025T
+%73,9
+%26,1
+2026T
+%73,5
+%26,5
+2027T
+%73,5
+%26,5
+2028T2018 2019
+102,7
+%81,9
+81,9
+97,9 98,1
+115,5
+105,9
+127,2 133,6 140,7 147,9 121,3 %2,4
+%5,1
+Global saat pazarı büyüklüğü(1)(2)
+Milyar USD 
+2023 – 2028 yılları arasında düzenli olarak büyüyeceği öngörülen global saat pazarını, değişen 
+tüketici davranışları, artan alışveriş turizmi ve harcanabilir gelir gibi faktörler olumlu etkilemektedir.
+Global saat pazarı büyüklüğü, 2018’de 102,7 milyar USD iken 2018 – 2023 yılları arasında %2,4’lük YBBO 
+ile büyüyerek 2023 yılında 115,5 milyar USD’ye ulaşmıştır. Saat pazarının büyümesinin sebepleri arasında 
+tüketicilerin saatleri bir yatırım aracı olarak görmesi, özellikle lüks saat segmentinin tüketiciler gözünde bir 
+statü sembolü olması, harcanabilir gelirin artması ile birlikte tüketicilerin zorunlu harcamaları haricinde lüks 
+tüketime yönelmesi, reklam çalışmaları ile saatlere olan talebin arttırılması, alışveriş turizmine yönelen 
+tüketici sayısının artması gibi faktörler yer almaktadır. Ek olarak tüketiciler, modaya ve dönemin trendlerine 
+uygun olarak birden fazla geleneksel saat satın alarak farklı saatler kullanabilmektedir.
+2018 – 2023 yılları arasında pandemi sebebiyle dalgalı bir seyir izleyen saat pazarı, 2022 yılından itibaren 
+büyümeye başlamıştır ve önümüzdeki beş yıl içerisinde büyümenin düzenli olarak devam edeceği 
+öngörülmektedir. Forbes’a göre global saat pazarını etkileyen önemli faktörlerden biri de pazarda yer alan 
+markaların ikinci el satış değeridir. Pandemi sırasında arz talep dengesinin bozulması ile beraber ikinci el 
+saat pazarında bir düşüş yaşanmıştır. Tüketicilerin saatleri yatırım aracı olarak görmesi sebebiyle ikinci el 
+pazarındaki değer bazında düşüş, yeni saatlerin satışını da olumsuz olarak etkilemiştir. İkinci el saat 
+pazarının değer kaybının zaman içerisinde azalması ile 2022 yılından itibaren yeni saat satışları artmaya 
+başlamıştır. Tüketicilerin saatlere olan talebinin artması ile saat pazarı büyüklüğünün 2024 – 2028 yılları 
+arasında %5,1’lik YBBO ile büyüyerek 2028 yılında yaklaşık 148 milyar USD’ye ulaşması beklenmektedir. 
+Akıllı saat pazarının geçmiş yıllardaki hızlı büyümesinin yavaşlamasıyla global saat pazarındaki 
+payının orta – uzun vadede doygunluk seviyesine ulaşarak %26 – 27 bandında sabit kalması 
+beklenmektedir.
+Akıllı saatler 2020 yılında saat pazarının %18,1’ini oluştururken bu oran 2023 yılında %21,3’e yükselmiştir.  
+2028 yılına kadar pazardaki akıllı saat oranının artacağı ve yaklaşık %26,5 seviyesine ulaşacağı 
+öngörülmektedir; fakat 2020 – 2023 yılları arasındaki artış ivmesinin azalacağı ve akıllı saatlerin toplam saat 
+pazarındaki oranının 2026 – 2028 yılları arasında %26 – 27 bandında sabit kalacağı öngörülmektedir. 
+Kaynak: İsviçre Saati Federasyonu, Masaüstü araştırmaları
+Geleneksel saat Akıllı saat
+Tahmini veriler
+Not: (1) 2020 yılı öncesi için akıllı saat ve geleneksel saat kırılımı bulunmamaktadır. (2) Pazar büyüklüğü analizine, saatle r, cep saatleri, analog, dijital ve akıllı saatler dahil 
+edilmiştir. 
+Kaynak: Statista
+===== PAGE 14 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+14Document Classification: KPMG Public
+2018 – 2023 yılları arasında dalgalı bir seyir izleyen global 
+saat pazarının önümüzdeki beş yıl istikrarlı biçimde 
+büyüyeceği öngörülmektedir (2/2)
+Global saat pazarı – Pazar büyüklüğü
+Akıllı saatler, tüketiciler tarafından sadece saat fonksiyonu ile değil, mobil uygulamalara erişim, sağlık ve 
+spor göstergelerini takip etme özellikleri sebebiyle tercih edilmektedir. Tüketicilerin, bir kez akıllı saat 
+aldıktan sonra bu fonksiyonları kullanabildiği sürece akıllı saat değiştirmeme ve akıllı saatleri moda 
+aksesuarından çok fonksiyonel bir araç olarak görerek her gün aynı saati kullanma eğilimleri bulunmaktadır. 
+Pek çok firma akıllı saat üretimi yapmaktadır; ancak bu firmaların çoğunluğu, saat üretiminden ziyade 
+teknoloji sektöründe faaliyet göstermektedir. Zaman zaman teknoloji firmaları ve geleneksel saat üreticileri 
+bir araya gelerek kısa dönem işbirlikleri yapmaktadır. Bazı geleneksel lüks saat üreticileri ise kendi akıllı 
+saatlerini üretmeye başlamışlardır. Akıllı saatlerin fiyat aralığı, model çeşitliliği ve özelliklerine göre 
+değişkenlik göstermektedir. Akıllı saatlerin global saat pazarındaki payının orta – uzun vadede doygunluk 
+seviyesine erişeceği öngörülmektedir.
+Kaynak: İsviçre Saati Federasyonu, Masaüstü araştırmaları
+Lüks saat kırılımı(1)(2)
+Milyar USD
+Tahmini veriler
+%41
+%59
+2019
+%42
+%58
+2020
+%40
+%60
+2021
+%44
+%56
+2022
+%40
+%60
+2023
+%39
+%61
+2024B
+%38
+%62
+2025T
+%61
+2018
+102,7 105,9
+81,9
+97,9 98,1
+115,5
+121,3
+127,2
+%39
+%2,4
+%4,9
+Lüks Lüks olmayan
+Not: (1) Pazar büyüklüğü analizine, saatler, cep saatleri, analog, dijital ve akıllı saatler dahil edilmiştir. (2) Lüks ve lü ks olmayan saat analizine Rolex, Cartier, Omega, Casio, 
+Citizen, Audemars Piguet, Grand Seiko, Longines, Patek Philippe, Richard Mille, Seiko, Tissot, Tudor, Breitling, Vacheron Con stantin ve diğer markalar dahil edilmiştir. 
+Kaynak: Statista
+Lüks saatlerin tüketiciler gözünde bir statü sembolü olması ve yatırım aracı olarak görülmesi, global 
+lüks saat sektörünü destekleyen faktörler arasında yer almaktadır.
+Global saat pazarı içerisinde yer alan lüks saat segmenti genellikle İsviçre yapımı saatleri kapsamaktadır. 
+Global pazardaki lüks saat segmentinde yıllık üretim kapasitesi 50.000 – 1 milyon saat arasında değişen ve 
+marka bilinirliği yüksek saat markaları bulunmaktadır. Bunlara ek olarak bu segmentte yıllık 1.000 adetten 
+az üretim yapan mikro-markalar da yer almaktadır. Mikro-markaların saatlerine tüketicilerin erişimi oldukça 
+sınırlıdır ve mikro-markalar, en pahalı alt segmentlerden biridir. Lüks saatler, diğer saat kategorilerine göre 
+adetsel bazda daha az satışa sahip olsalar da tutarsal olarak yüksek paya sahiplerdir. Global saat 
+pazarında lüks saatlerin payı 2018 – 2023 yılları arasında %39 – 44 bandında seyretmiştir. 2025 yılında 
+lüks saatlerin payının yaklaşık %38 olması beklenmektedir.
+===== PAGE 15 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+15Document Classification: KPMG Public
+Yatırım aracı olarak görülen İsviçre saatlerinin ihracatı 
+büyüyen pazarda payını artırırken ithalatta farklı 
+coğrafyalardan parçalı bir yapı gözlemlenmektedir
+Global saat pazarı – Pazar büyüklüğü
+Global saat ihracatı(1)
+Milyar USD 
+%7
+%7
+%7
+%5
+%4
+%4%3
+%5
+%33
+2019
+%11
+%15
+%11
+%6
+%6
+%6
+%4%4%3 %4
+%32
+2020
+%12
+%15
+%11
+%5
+%5
+%5
+%4
+%4
+%3
+%4
+%32
+2021
+%13
+%13
+%8
+%6
+%5
+%5
+%4
+%5
+%3
+%5
+%34
+2022
+%13
+%14
+%8
+%11
+%5
+%5
+%4
+%4
+%3
+%5
+%33
+%6
+%15
+41,2
+34,6
+46,8 47,6
+50,9
+2023
+%5,4
+ABD
+Hong Kong
+Çin
+Fransa
+Japonya
+Almanya
+Birleşik Krallık
+BAE
+İtalya
+Singapur
+Diğer
+Global saat ithalatı(1)
+Milyar USD 
+%4%3
+%1
+%49
+%2%2
+%12
+2019
+%50
+%13
+%5
+%4%4
+%3%4 %1%1
+%13
+2020
+%51
+%13
+%4
+%4
+%4
+%3
+%4
+%1 %1%2
+%14
+2021
+%53
+%11
+%4
+%4
+%4
+%3
+%4
+%1 %1
+%13
+%2
+%13
+2022
+%57
+%10
+%4
+%5
+%6
+%3
+%4
+%1 %1
+%6
+%1
+%10
+%3
+%4
+42,6
+34,7
+45,7 47,1
+50,1
+2023
+%4,2
+İsviçre
+Hong Kong
+Çin
+Fransa
+Almanya
+ABD
+Singapur
+Hollanda
+Tayland
+İtalya
+Diğer
+Saat ihracatında uzun zamandır lider olan İsviçre, son beş yıl içerisinde payını artırmaya devam 
+etmiştir. İsviçre saatleri, Avrupa, Asya ve Amerika gibi farklı kıtalara ihraç edilerek tüketicilerle 
+buluşmaktadır. 
+Global saat ihracatı 2019 – 2023 yılları arasında %4,2’lik YBBO ile büyüyerek 50,1 milyar USD’ye 
+ulaşmıştır. Global saat ihracatı, saat üretimi ile öne çıkan İsviçre, Fransa, Almanya ve Çin gibi ülkelerde 
+yoğunlaşmıştır. 2023 yılında tutarsal olarak tüm ihracatın %57’si İsviçre’den gerçekleşmiştir. İsviçre’yi 
+izleyen Hong Kong ve Fransa ise ihracatta sırasıyla %10 ve %5’lik paya sahiptir. 
+Global saat ithalatı %5,4’lük YBBO ile büyüyerek 50,9 milyar USD’ye yükselmiştir. Saat ithalatında öne 
+çıkan 10 ülkeye bakıldığında ithalattaki paylarının %15 üzerine çıkmadığı ve ithalatın parçalı bir yapıya 
+sahip olduğu gözlemlenmektedir. Hong Kong, Çin, Singapur, Fransa, Almanya, İtalya ve ABD global saat 
+ihracatı ve ithalatındaki en büyük 10 oyuncu arasındadır.
+Kaynak:  Masaüstü araştırmaları
+Not: (1) 9101 ve 9102 GTIP kodları kullanılmıştır.
+Kaynak: Trademap
+===== PAGE 16 =====
+1.2
+İsviçre
+===== PAGE 17 =====
+17
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+Document Classification: KPMG Public
+İsviçre saat endüstrisi yüzyıllardır süren gelenekleri, 
+tecrübeli ustaları ve ileri teknolojileri sayesinde global 
+pazarda öne çıkmaktadır
+İsviçre saatleri yaklaşık 500 senelik tarihi ile İsviçre’nin en önemli sektörlerinden biri 
+olarak öne çıkmaktadır.
+İsviçre saat endüstrisi 16. yüzyılın ortalarında Cenevre'de ortaya çıkmıştır. Süs eşya tasarımı 
+Cenevre şehrinin ekonomik refahının arkasındaki ana itici güçlerden biriydi ve şehrin ana 
+akım esnaflık faaliyeti kuyumculuktu. 1541 yılında, her türlü zenginlik gösterisini reddeden din 
+devrimcisi Jean Calvin’in katı yönetimi altında mücevher takmayı yasaklamış ve şehrin 
+esnaflarını yaşamlarını sürdürebilmek için yeteneklerini kullanarak yeni zanaatlar bulmaya 
+zorlamıştır, bunun sonucunda İsviçre saat endüstrisi oluşmaya başlamıştır. Saat yapımcılığını 
+keşfeden İsviçreli ustalar, tasarladıkları saatlerini daha ilk dönemlerden itibaren Doğu’ya ve 
+Amerikan kolonilerine ihraç etmeye başlamıştır.
+Yüzyılları aşan saatçilik tecrübeleri ve horolojiye(1) olan tutkuları sayesinde İsviçre 
+saatleri  büyük bir özen ve dikkat ile Cenevreli ustalar tarafından tasarlanmaktadır.
+İsviçre saatlerini önemli ve özel kılan Cenevreli saat ustalarının dört yüzyılı aşkın tecrübeleri, 
+uzmanlıkları ve saatçilik mesleğine getirdikleri ileri teknoloji ve vizyonlarıdır. İlk suya dayanıklı 
+kol saatleri, dünyanın en ince ve küçük saatleri, yerçekiminden kaynaklanan sapmaları 
+dengeleyen tourbillon mekanizmaları gibi saatçilik mesleğindeki birçok önemli buluş ve 
+tasarım İsviçre’den çıkmıştır. 
+Günümüzde saat endüstrisinde global kalite standartlarını belirleyen İsviçre saat 
+endüstrisi, tedarik zinciri optimizasyonu, inovasyon ve sürdürülebilirlik alanlarında 
+öncü olmayı amaçlamaktadır.
+İsviçre saat endüstrisi, dünya genelinde kalite ve prestij standartlarını belirlemektedir. İsviçreli 
+saat üreticilerinin zanaatkarlığı ve mühendislik becerileri, İsviçre’nin küresel saat pazarının 
+önde gelen oyuncusu konumunda olmasını sağlamaktadır. İsviçre saat endüstrisi, global saat 
+pazarındaki üstün konumunu koruma ve güçlendirme hedefiyle inovasyon ve 
+sürdürülebilirliğe odaklanmaktadır. İsviçreli saat şirketleri, dikey entegrasyonu artırarak 
+tedarik zincirini kontrol etmeye ve tüketicilere saatlerde kullanılan hammaddelerle ilgili daha 
+şeffaf bilgi sunmaya odaklanmaktadır. 
+İsviçrelilik kavramı saat tüketicilerinin aldıkları ürünlerin gerçekten İsviçre’de 
+tasarlanmış olduğunun garantisini sağlamaktadır.
+İsviçrelilik, İsviçre'nin ticari markalar ve menşe işaretlerinin korunmasına ilişkin Federal yasa 
+revizyonunu ifade etmektedir. Yapılan değişiklikler, bir ürünün İsviçre menşeli olarak 
+tanımlanabilmesi için gereken şartları ve süreçleri netleştirmiştir. Bu şartlar arasında ürünün 
+İsviçre'de montajlanmış olması, İsviçreli bir üretici tarafından test edilmesi, üretim 
+maliyetlerinin en az %60'ının İsviçre'de sağlanması ve bileşenlerin değerinin en az %50'sinin 
+İsviçre menşeli olması yer almaktadır. Bu düzenlemeler, İsviçre yapımı ürünlerin değerini 
+koruyarak tüketicilerin beklentilerini karşılamayı amaçlamaktadır.
+Not: (1) Horoloji, saatçilik sanatı ve saat bilimini ifade etmektedir.
+Kaynak: İsviçre Resmi Kronometre Test Enstitüsü, Masaüstü araştırmaları
+Global saat pazarı – İsviçre 
+===== PAGE 18 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+18Document Classification: KPMG Public
+İsviçre saat endüstrisi, pek çok farklı kesime hitap eden 
+ve pazarda farklı konumlanan markalara sahiptir (1/2)
+Global saat pazarı – İsviçre 
+Audemars Piguet kullandığı malzemeler ve avangart karmaşık tasarımları ile İsviçre 
+saat markaları arasında öne çıkmaktadır.
+Jules Louis Audemars ve Edward Auguste Piguet, 1875'te Vallée de Joux’da kurulmuş, 
+1881'de Audemars Piguet adını almıştır. Tasarımında 18K altın, platin, paslanmaz çelik, 
+titanyum, seramik, kauçuk ve karbon gibi çeşitli malzemeler kullanması ile öne çıkmaktadır. 
+Karmaşıklık ve teknik gelişmişlik konusundaki uzmanlıkları, markanın horolojik sanatını ve 
+yaratıcılığını yansıtmaktadır. Markanın popüler modelleri arasında Royal Oak bulunmaktadır.
+İkonik pilot saatleri ile ünlenen IWC bir İsviçre markası olmasına rağmen Amerikalı 
+Florentine Ariosto Jones tarafından 1868 yılında kurulmuştur.
+1880 senesinde IWC markası, İsviçre’nin Schaffhausen şehrinde yerleşik motor üreticisi 
+Johannes Rauschenbach – Vogel tarafından satın alınmıştır. Doppelchrono Reference 711 
+modeli ile bölünmüş saniye kronografı üzerinde geliştirmiş olduğu teknoloji sayesinde aynı 
+özelliği sunan rakip markalarına kıyasla daha uygun fiyatlı bir alternatif sunabilmektedir. Ek 
+olarak ikonikleşmiş Pilot Watch Chronograph modeli ile bilinmektedir. IWC, 1980’lerden 
+itibaren İsviçre saatleri endüstrisinin en iyi ustalarını çatısı altında toplamaktadır.
+Bütün saatlerini atölyesinde el işçiliği ile yaratan Jaeger-LeCoultre, her modelinin 
+geçtiği 1.000 saatlik dayanıklılık testi ile ürettiği her saatin kalitesini garanti etmektedir.
+1833 yılına dayanan tarihçesi ile saatçilerin saati olarak nitelendirilen Jaeger-LeCoultre; Patek 
+Philippe, Audermars Piguet ve Vacheron Constantin markalarının birçok modellerinin 
+mekanizmalarını hazırlamıştır. Çift yüz özellikli Reverso modeli saat endüstrisinin en çok 
+tanınan modellerinden biridir. Marka, üretilen tüm saatleri pozisyon, güç rezervi, hava, hareket 
+ve su geçirmezliği alanlarında altı haftaya kadar 1.000 saatin üzerinde test ederek kaliteye 
+verdiği önemi vurgulamaktadır. 
+1975 yılında Saignelégier, İsviçre’de kurulan Maurice Lacroix, saat yapımcılığı ile 
+hayranlık uyandıran, özgün yaklaşımlara sahip görece yeni bir markadır.
+1990'lı yıllar boyunca mekanik saatçiliğe önemli katkı sağlayan Maurice Lacroix, sürekli 
+değişen ve daha rekabetçi hale gelen İsviçre saat endüstrisi içerisinde saat mühendisliği ile ön 
+plana çıkmaktadır. Yenilikçi tasarımları ve patentli teknolojileri ile yüksek hassasiyet sağlayan 
+Maurice Lacroix, saatlerin arka bölümünde cam kullanarak saatlerin içinin görülebildiği ilk 
+modelleri üretmiştir.
+1998’de Swatch Grubu’na katılan Omega lüks saat severlerin talep ettiği bir markadır.
+Bir başka popüler İsviçre markası, Omega 1848 yılında Louis Brandt tarafından La Chaux-de-
+Fonds'da kurulmuştur, 1903 yılında Omega adını alana kadar La Generale Watch Co. olarak 
+faaliyet göstermiştir. 1984 yılında adını Omega SA olarak değiştirmiş ve 1998 senesinde 
+Swatch Group bünyesine katılmıştır. Yüksek düzeydeki hassasiyeti ve güvenilirliği ile Omega 
+Speedmaster modeli NASA astronotları tarafından tercih edilmektedir. 
+Not: (1) Markalar alfabetik sıraya göre dizilmiştir.
+Kaynak: Marka web siteleri, Masaüstü araştırmaları
+Global saat sektörünün önde gelen ülkesi İsviçre, kaliteli ve lüks markaları ile tüketicilerin her türlü zevki ve 
+tercihine göre seçenekler sunmaktadır. İsviçre saat markaları farklı spor dallarına, mücevher tercihlerine, 
+mekanizma ve teknoloji taleplerine göre saatler üreterek geniş bir tüketici kitlesine hitap etmektedir. 
+Öne çıkan İsviçre saat markaları (1)
+
+===== PAGE 19 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+19Document Classification: KPMG Public
+Patek Philippe lüks saat segmentinin en pahalı markalarından biri olarak bilinmektedir.
+Patek Philippe, 1839 yılında kurulmuştur, adını kurucularından ikisi olan Antoni Patek ve 
+Adrien Philippe’ten almıştır. İsviçre saat markalarının içerisindeki en pahalı markalardan biri 
+Patek Philippe’tir. Müzayedelerde, tarihteki en pahalı satışı gerçekleşen on saatten dokuzu 
+markaya aittir. Kuruluşundan beri saat sektöründe geliştirmiş olduğu teknolojiler için 100'den 
+fazla patent almıştır. 
+Süper ince modelleri ve yoğun mücevher kullanımı ile öne çıkan Piaget saatleri sıkça 
+tercih edilen lüks modeller sunmaktadır.
+Piaget, 1874 yılında Georges-Édouard Piaget tarafından La Côte-aux-Fées, İsviçre’de 
+kurulmuştur. Gösterişli tarzları benimseyen modelleri ve komplike saat mekanizmaları ile 
+İsviçre saat endüstrisinin öne çıkan markalarından Piaget, özellikle lüks mücevher kullanımı, 
+sanatsal modelleri ve kendine özgün tasarımları ile ön plana çıkmaktadır.
+Sınırlı sayıda üretim yaparak ayrıcalık faktörünü öne çıkaran Richard Mille, İsviçre saat 
+markaları arasında farklı bir yerde konumlanmaktadır. 
+2001 yılında Les Breuleux’da Dominique Guenat ve Richard Mille tarafından kurulmuştur. 
+Modelleri ile ilişkilendirilen ayrıcalık faktörü, saatlerin çekiciliğini artırmaktadır. Richard Mille 
+saatleri seri üretilmemektedir ve sınırlı sayıda kişinin sahip olabileceği sınırlı sürümler 
+yaratmaktadır. Fütüristik ve sıra dışı saat tasarımları ile ünlenen Richard Mille her yıl 5.000 
+adetin altında üretim gerçekleştirmektedir, Richard Mille modellerinin ortalama satış fiyatı bir 
+milyon Amerikan doları üzerindedir.
+İsviçre’nin popüler saatlerini üreten Rolex, spor saatleri alanında öne çıkmaktadır.
+1905 yılında Alman iş adamları Hans Wilsdorf ve Alfred Davis tarafından kurulmuştur. 
+Wimbledon(2), PGA(3) golf turnuvası, Formula 1(4) gibi dünyanın en çok izlenen spor 
+müsabakalarının ana sponsorudur. Dalış için tasarlanan Submariner, motor sporları için 
+Daytona, dağcılık için Explorer, ve denizcilik için Yacht – Master modelleri mevcuttur. Bu 
+modeller, Rolex'in teknik mükemmeliyetini ve tasarım ustalığını yansıtmakta ve her bir modeli 
+farklı bir yaşam tarzını yansıtmaktadır.
+Lüks saat sektörünün en eski saat üreticilerinden Vacheron Constantin, 269 yıllık 
+tarihiyle saat yapımcılığı ve horoloji sanatına eşsiz bir tecrübe getirmektedir.
+1755 yılında Cenevre’de Jean – Marc Vacheron tarafından kurulmuştur. Minimalist yaklaşımı 
+benimseyen Vacheron Constantin, kozmopolit tarzı ile saat severlere modern ve zarif saatler 
+sunmaktadır. Klasik kadran ile modern kasaları arasındaki kontrast ile ön plana çıkan 
+modeller, konforlu kullanılışı sayesinde tercih edilmektedir. Resmi ortamlar için ürettiği saatleri 
+ile özdeşleşen marka, saat severlerin değer verdiği markaların başında gelmektedir. İsviçre 
+saat pazarı içerisinde elit ve prestij sahibi bir marka olarak bilinmektedir. 
+İsviçre saat endüstrisi, pek çok farklı kesime hitap eden 
+ve pazarda farklı konumlanan markalara sahiptir (2/2)
+Global saat pazarı – İsviçre 
+Not: (1) Markalar alfabetik sıraya göre dizilmiştir. (2) Wimbledon, her yıl İngiltere'de düzenlenen çim kort turnuvasıdır. (3 ) PGA Golf Turnuvası, profesyonel golfçülerin yarıştığı 
+dünyanın en prestijli golf etkinliklerinden biridir. (4) Formula 1, uluslararası bir motor sporları yarış serisidir.
+Kaynak: Marka web siteleri, Masaüstü araştırmaları
+Öne çıkan İsviçre saat markaları (1)
+===== PAGE 20 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+20Document Classification: KPMG Public
+İsviçre saat ihracatında yüksek harcanabilir geliri ile ABD, 
+genç neslin artan lüks tüketimi ile Çin, vergisiz alışveriş 
+imkanı ile Hong Kong öne çıkmaktadır
+Global saat pazarı – İsviçre 
+İsviçre saat ihracatı(1)(2)
+Milyar USD
+%12
+%7
+%6
+%6
+%4
+%5
+%5
+%5
+%1
+%28
+2019
+%12
+%14
+%10
+%7
+%6
+%6
+%5 %5
+%4 %4 %1
+%28
+2020
+%14
+%14
+%9
+%6
+%6
+%6
+%5
+%4
+%4%4 %1
+%27
+2021
+%16
+%11
+%7
+%7
+%7
+%7
+%5
+%5
+%4
+%4%1
+%27
+2022
+%16
+%11
+%11
+%7
+%7
+%6
+%5
+%5
+%4
+%4 %1
+%9
+2023
+%9
+20,6
+17,2
+23,3
+24,9
+28,5
+%26
+%8,4
+ABD
+Çin
+Hong Kong
+Japonya
+Birleşik Krallık
+Singapur
+BAE
+Almanya
+Fransa
+İtalya
+Türkiye
+Diğer
+İsviçre saatleri ihracatında ABD, 2021 yılı itibari ile ilk sırada yer alırken Çin ve Hong Kong da 
+ihracatta öne çıkan bölgelerdir. 
+İsviçre saat ihracatında ilk 10 ülke 2023 yılında pazarın yaklaşık %74’ünü oluşturmaktadır. ABD, Çin ve 
+Hong Kong 2019 – 2023 yılları arasında en büyük paya sahip üç ülkeyi oluşturmaktadır. 2021 itibari ile 
+yaklaşık %14’lük ihracat hacmine ulaşan ABD, 2022 ve 2023 yıllarında yaklaşık %16’lık payı ile İsviçre’nin 
+saat ihracatında birinci sıraya gelmiştir. ABD’nin İsviçre saat ihracatındaki önemli konumu güçlü ekonomisi 
+ve saat tüketimini teşvik eden tüketici alışkanlıklarından kaynaklanmaktadır.
+2020 yılında yaklaşık %14 ihracat hacmi ile lider konumunda olan Çin, 2021’den itibaren ikinci sıraya 
+gerilemiştir. 2019 – 2023 içerisinde, her yıl ilk üçe giren Çin’de genç nesillerin tüketici alışkanlıkları ve satın 
+alma güçlerinde yaşanan değişim sonucunda Z ve Y kuşakları, lüks ürünler açısından değerli tüketici 
+grupları arasında yer almaya başlamışlardır. 
+2023 yılında en çok ziyaret edilen altıncı şehir olan Hong Kong, 2019 – 2023 yılları arasında her yıl 
+İsviçre’nin en büyük üç saat ithalatçısı içerisinde konumlanmıştır. Hong Kong’da tax-free (vergisiz) alışveriş 
+yapılması, özellikle Çinli turistleri Hong Kong’da alışveriş yapmaya teşvik etmiş ve ülkede İsviçre saatlerine 
+olan talebi artırmıştır. Pandemi öncesinde İsviçre ihracatında en büyük paya sahip olan Hong Kong, 
+pandemi boyunca uygulanan kısıtlamalar sebebiyle üçüncü sıraya gerilemiştir. 
+Kaynak: Statista, Masaüstü araştırmaları
+Not: (1) 9101 ve 9102 GTIP kodları kullanılmıştır. (2) İsviçre saat ihracatında öne çıkan ülkelere Türkiye gösterim amaçlı eklenmiştir.
+Kaynak: Trademap, Masaüstü araştırmaları
+===== PAGE 21 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+21Document Classification: KPMG Public
+Uygun fiyatlı saatlerin üretiminin Asya’ya taşınması ile 
+İsviçre 3.000 CHF(1) üzeri pahalı saat kategorisine 
+yoğunlaşarak lüks saat pazarını domine etmektedir
+Global saat pazarı – İsviçre 
+Fiyat kategorilerine göre İsviçre saat ihracatı
+Milyon adet
+Fiyat kategorilerine göre İsviçre saat ihracatı
+Milyar CHF
+Not: (1) 2 Eylül 2024 USD / CHF TCMB kuru 0,85 ile hesaplanan tutarlar; 3.000 CHF: 3.529 USD, 500 CHF: 588 USD, 200 CHF: 235 USD’dir. 
+Kaynak: Masaüstü araştırmaları
+Kaynak: İsviçre Saat Federasyonu
+Satış fiyatı 200 Frank altındaki saatler 2020 yılına kadar ihracatta düşüş sergilerken 2020 yılından itibaren yaklaşık %3 
+oranında sabit kalmıştır. Bu durum, segmentin 2020 – 2023 yılları arasında pazardaki yerini koruduğunu 
+göstermektedir. Bu segment, genellikle düşük kar marjları ile karakterize edildiği için İsviçreli üreticilerin stratejik olarak 
+bu alanda daha az yatırım yapmalarına ve kaynaklarını daha yüksek marj getiren lüks segmentlere yönlendirmelerine 
+neden olmuştur. Ek olarak 200 ile 500 Frank arası ve 500 ile 3.000 Frank arasındaki saat kategorilerinin 2000’den 
+2023’e ihracattaki paylarının gerilediği gözlemlenmektedir. Bu durum, orta fiyat segmentlerinde küresel rekabetin 
+yoğunlaşması ile ilişkilendirilmektedir. İsviçre saat ihracat pazarında, 3.000 Frank üzerinde fiyata sahip olan saatlerin 
+pazar paylarının artan ivmeye sahip olduğu gözlemlenmektedir. 2000 yılında 3000 Frank üzeri saatler toplam ihracatın 
+yaklaşık %34’ünü oluştururken bu oran 2023 yılında yaklaşık %77 oranına ulaşmıştır. Lüks saatlerin bir yatırım aracı 
+olarak görülmesi, bu segmentteki talebi artıran önemli bir faktör olmuştur.
+2000 yılında adet bazında toplamın yaklaşık %77’sini oluşturan 200 Frank altındaki saatlerin payı 2023 yılında yaklaşık 
+%55’e düşmüştür. Bu düşüş, düşük maliyetli saat üretiminin Uzak Doğu’ya taşınması ve bu segmentteki rekabetin 
+artmasıyla ilişkilendirilmektedir. Çin ve diğer Asya ülkeleri, daha ucuz iş gücü ve üretim maliyetleri sayesinde bu 
+segmentteki saatlerin büyük bir kısmını üretmeye başlamıştır. Ek olarak 200 ile 500 Frank kategorisindeki saatler 2020 
+senesinde pazarın yaklaşık %19’unu oluştururken 2023 senesinde yaklaşık %13’e gerilemiştir. 3.000 Frank üzeri saat 
+kategorisi 2000 yılında toplam saat ihracatının yaklaşık %2’si oluştururken, yüksek tek haneli bir büyüme oranıyla 
+büyümüş ve 2023 yılında pazarın yaklaşık %12’sini oluşturmuştur.
+YBBO 2000 - 2023
+%6,8 
+%0,1
+%(1,6) 
+%(4,0)
+%12
+%16
+%66
+2015
+%10
+%19 %19
+%52
+2020
+%11
+%20
+%18
+%51
+2021
+%11
+%20 %14
+%2
+%53
+2022
+%12
+%20 %13
+%11
+%55
+2023
+%11
+29,7
+24,4 26,1 28,1
+%77
+15,7 15,8 16,9
+2000
+%3
+%14
+%73
+%13
+2005
+%4%11
+%12
+%72
+2010
+%6
+13,8
+(%2,4)
+3.000 CHF(1) üstü
+500 ile 3.000 CHF(1) arası
+200 ile 500 CHF(1) arası
+200 CHF(1) altı
+%21
+%7%6
+2015
+%70
+%21
+%5%3
+2020
+%73
+%19
+%4%3
+%7
+%76
+%18
+%3
+%34
+%3
+2022
+%77
+%17
+%3
+%42
+%3
+2023
+%11
+9,3
+11,4
+15,2
+20,2
+%13
+21,2
+23,7 25,5
+2000
+%46
+%38
+%9
+20212005
+%60
+%25
+%7%8
+2010
+%66
+16,1
+%5,8
+3.000 CHF(1) üzeri
+500 ile 3.000 CHF(1) arası
+200 ile 500 CHF(1) arası
+200 CHF(1) altı 
+Kaynak: İsviçre Saat Federasyonu
+YBBO 2000 - 2023
+%8,7 
+%0,6
+%(2,0) 
+%(2,1)
+===== PAGE 22 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+22Document Classification: KPMG Public
+İsviçre tarafından gerçekleştirilen saat ithalatında, 
+kaliteli modelleri ile Alman, lüks moda modelleri ile Fransız 
+ve dayanıklılığı ile Amerikan markaları öne çıkmaktadır
+Global saat pazarı – İsviçre 
+%11
+%13
+%6
+%10
+%4
+%5
+%5
+%4
+%16
+2019
+%12
+%12
+%11
+%12
+%5
+%10
+%4
+%6
+%7
+%4
+%18
+2020
+%11
+%13
+%9
+%9
+%5
+%8
+%3
+%9
+%8
+%5
+%19
+2021
+%10
+%13
+%12
+%12
+%6
+%6
+%6
+%5
+%6
+%5
+%18
+2022
+%13
+%12
+%9
+%13
+%7
+%7
+%6
+%6
+%6
+%5
+%20
+%9
+%12
+2,1
+1,6
+2,1 2,1 2,1
+2023
+%0,6
+Almanya, Fransa ve Amerika, İsviçre’ye en çok saat ithal eden ülkelerdir. Bu üç ülke, 2022 yılında 
+toplam ithalatın yaklaşık %37’sini, 2023 yılında ise yaklaşık %34’ünü gerçekleştirmiştir.
+İsviçre tarafından gerçekleştirilen saat ithalatında ilk 10 ülke 2023 yılında ithalatın %80’ini oluşturmaktadır. 
+2023 yılında yaklaşık %13 ile Almanya bu pazarda en büyük paya sahiptir. A. Lange & Söhne, Glashütte 
+Original ve Nomos gibi Alman markaları, İsviçre’nin saat markaları ile rekabet edebilmektedir. Alman 
+saatleri işlevsel, basit tasarımlarıyla tanınan, uygun fiyatlı ve ayrıntılara önem veren modelleri ile pazarda 
+önemli bir rol oynamaktadır. 
+2023 yılı ithalat pazarında yaklaşık %12’lik payıyla ikinci sırada yer alan Fransa’da Cartier, Hermes ve 
+Breguet markaları lüks ve prestij sunmalarıyla ön plana çıkmaktadır. Bu markalar özellikle kadınların ve Y 
+kuşağının en çok tercih ettiği markaların başında gelmektedir. 
+2023 yılında saat ithalatı gerçekleştirilen en büyük üçüncü ülke ABD’dir. Amerikan markaları Timex, 
+Hamilton ve Fossil uygun fiyatlı, dayanıklı ve çeşitli saat seçenekleri sunmaktadır. Birçok tüketici, Amerikan 
+saatlerini, ömür boyu dayanıklılığı, sade sunumu, işlevsel uygulamaları, hesaplı fiyatları ve erişilebilirlikleri 
+sebebiyle tercih etmektedir.
+Almanya
+Fransa
+ABD
+Hong Kong
+İtalya
+Birleşik Krallık
+Singapur
+Çin
+BAE
+Japonya
+Diğer
+Kaynak: Masaüstü araştırmaları
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+İsviçre saat ithalatı(1)
+Milyar USD
+===== PAGE 23 =====
+1.3
+Global saat pazarında 
+öne çıkan diğer 
+ülkeler
+===== PAGE 24 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+24Document Classification: KPMG Public
+İtalya, saat pazarında moda markalarının önemli rol 
+oynadığı ve lüks tüketim kültürünün öne çıktığı bir pazardır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – İtalya
+Kaynak: Masaüstü araştırmaları
+Öne çıkan yerel markalar
+İtalya
+İtalya saat pazarı, lüks tüketim kültürü ve yüksek turist sayısı nedeniyle Avrupa'nın güçlü ve 
+dinamik pazarlarından biridir. Roma, Milano, Floransa, Verona ve Venedik, bu pazarın önemli 
+merkezleridir. Bu şehirler, hem yerli tüketiciler hem de yüksek harcama gücüne sahip uluslararası 
+turistler tarafından tercih edilmektedir ve lüks saat markalarının stratejik satış noktaları olarak öne 
+çıkmaktadır. Satışlar genellikle Aralık ayında zirveye ulaşmaktadır ve Nisan’la Temmuz aylarında 
+da yoğunlaşmaktadır. Moda markalarının etkili olduğu İtalya saat sektörü, tasarım odaklı ve trend 
+belirleyici ürünlerle dikkat çekmektedir. Erkek saatlerinin pazar üzerindeki hakimiyeti, uniseks 
+modellerin artan popülaritesiyle birlikte ürün portföylerinin yeniden yapılandırılmasına yol açmıştır. 
+Küresel ölçekte dijital kanalların hızla büyümesi, İtalya'nın saat sektörünü de etkileyerek 
+markaların çevrimiçi satış stratejilerini güçlendirmelerini gerektirmiştir. Bu bağlamda, dijital 
+dönüşüm, lüks tüketim ve turizm talebi, İtalya'daki saat sektörünün büyümesini destekleyen ana 
+unsurlar arasında yer almaktadır.
+
+===== PAGE 25 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+25Document Classification: KPMG Public
+İtalya'nın saat ithalatında 2023 yılındaki %50’lik payı ile 
+İsviçre öne çıkarken, ihracatta negatif bir eğilim 
+bulunmaktadır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – İtalya
+%10
+%7
+%14
+2021
+%51
+%23
+%10
+%6
+%10
+2022
+%50
+%20
+%8
+%5
+%9
+2023
+%58
+1,5
+1,1 1,1
+1,4 1,5
+1,7
+%20
+%6
+%7
+%9
+2018
+%47
+%8
+%9
+%17
+2019
+%47
+%28
+%16
+%12
+%7
+%18
+2020
+%51
+%18
+%2,7
+İsviçre Fransa Almanya Çin Diğer
+İtalya saat ithalatı(1)
+Milyar USD
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+İtalya saat ihracatı(1)
+Milyar USD
+%10
+%6%5
+%30
+2018
+%34
+%12
+%11
+%6 %6
+%31
+2019
+%35
+%13
+%7 %5 %7
+%33
+2020
+%31
+%12
+%9%7 %7
+%34
+2021
+%26
+%17
+%9 %8%7
+%34
+2022
+%25
+%18
+%9
+%37
+%6
+%34
+2023
+%12
+%7
+0,9
+0,7
+0,8
+0,7 0,7
+1,1 (%8,1)
+Hong Kong İsviçre Fransa ABD Almanya Diğer
+İtalya saat ithalatında 2018 – 2023 yılları arasında istikrarlı biçimde en yüksek paya sahip ülke İsviçre 
+olmuştur.
+2018 – 2023 arası dönemde İtalya saat ithalatı %2,7’lik bir YBBO ile 1,7 milyar USD’ye ulaşmıştır. 
+İsviçre'nin ardından İtalya'nın en fazla saat ithal ettiği ülkeler sırasıyla Fransa, Almanya ve Çin’dir.
+İtalya saat ihracatında Hong Kong 2018 – 2023 yılları arasında ilk sırada yer alırken İsviçre ve Fransa 
+da ihracatta öne çıkan bölgeler arasındadır.
+2018 yılında 1,1 milyar USD olan saat ihracatının 2023 yılında 0,7 milyar USD’ye düştüğü gözlemlenmiştir. 
+İtalya saat ihracatında ilk beş ülke 2023 yılında pazarın yaklaşık %66’sını oluşturmaktadır.
+===== PAGE 26 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+26Document Classification: KPMG Public
+Birleşik Krallık saat pazarı, yüksek gelir gruplarının 
+talepleriyle şekillenen ve üst segment markaların ağırlıkta 
+olduğu rekabetçi bir yapıya sahiptir
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Birleşik Krallık
+Öne çıkan yerel markalar
+Kaynak: Masaüstü araştırmaları
+Birleşik Krallık
+Birleşik Krallık saat sektörü, yerel ve uluslararası markaların çeşitliliği ile öne çıkmaktadır. Ülkede 
+köklü İngiliz saat markalarının yanı sıra; İsviçreli, Fransız, Alman ve Japon markaların da yüksek 
+pazar payına sahip olduğu görülmektedir. Saat perakendecileri ve distribütörleri, geniş marka 
+yelpazesini tüketici taleplerine uygun şekilde düzenlemektedir ve pazar trendlerini yakından takip 
+etmektedir. Birleşik Krallık saat pazarında lüks saatlere yönelik talep, varlıklı nüfusun ve 
+zanaatkarlığa verilen yüksek değerin bir sonucu olarak artış göstermektedir. Londra, uluslararası 
+bir finans merkezi olması ve yüksek gelirli nüfusu nedeniyle özellikle ön plana çıkmaktadır. Bu 
+durum, sektördeki markalar arasında yoğun bir rekabeti tetikleyerek pazardaki dinamizmi 
+beslemektedir. E-ticaretin yükselişi, sektördeki yeniliklerin ve küresel trendlerin hızlı 
+adaptasyonunu sağlamaktadır ve Birleşik Krallık'ın saat pazarının dinamik ve sürekli gelişen bir 
+yapıda kalmasına katkıda bulunmaktadır.
+
+===== PAGE 27 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+27Document Classification: KPMG Public
+Birleşik Krallık'ın ihracatında çeşitli pazarlar ön planda 
+iken, ithalatında İsviçre belirgin bir hakimiyet 
+sergilemektedir
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Birleşik Krallık
+Birleşik Krallık saat ithalatı(1)
+Milyar USD
+Birleşik Krallık saat ihracatı(1)
+Milyar USD
+%5 %5%3
+%41
+2018
+%17
+%23
+%7
+%4 %6
+%42
+2019
+%20
+%20
+%7%5 %9
+%39
+2020
+%29
+%21
+%9
+%4 %7
+%30
+2021
+%30
+%20
+%13
+%5 %5
+%27
+2022
+%34
+%20
+%13
+%18
+%5
+%23
+2023
+%27
+%7
+1,0
+0,9
+1,0
+0,9 0,9
+1,0
+(%1,9)
+Hong Kong İsviçre ABD İrlanda BAE Diğer
+2023 yılında Birleşik Krallık'ın toplam saat ithalatının %87'si İsviçre'den gerçekleştirilmiştir.
+2019 yılında 1,8 milyar USD olan toplam ithalat değeri, 2023 yılında 2,1 milyar USD'ye yükselmiştir. Birleşik 
+Krallık'ın saat ithalatında özellikle 2021’den itibaren açık ara öne çıkan ülke İsviçre olmuştur. 
+Birleşik Krallık'ın son altı yıllık dönemdeki ihracat rakamları istikrarlı bir seyir izlemiş ve yaklaşık 1 
+milyar USD seviyelerinde kalmıştır.
+2018 – 2020 döneminde en yüksek ihracat hacmine sahip ülke İsviçre iken 2021 – 2023 yılları arasında 
+liderliği Hong Kong devralmıştır. 2023 yılında Hong Kong, toplam ihracatın %34'ünü oluşturarak Birleşik 
+Krallık’ın en büyük saat ithalatçısı haline gelmiştir.
+%10
+%87
+%6
+%7
+2023
+%44
+1,7 1,8
+1,4
+1,8
+1,9
+2,1
+%51
+%6
+%43
+2018
+%51
+%5
+2019
+%56
+%5
+%39
+2020 2022
+%76
+%4
+%20
+2021
+%82
+%7
+%4,2
+İsviçre Çin Diğer
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+===== PAGE 28 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+28Document Classification: KPMG Public
+Fransa saat pazarı, lüks tüketim pazarındaki prestiji ve 
+İsviçre ile olan güçlü işbirlikleri ile öne çıkmaktadır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Fransa 
+Kaynak: UNESCO, Masaüstü araştırmaları
+Öne çıkan yerel markalar
+Fransa
+Fransa saat endüstrisi, lüks tüketim pazarı ile öne çıkmaktadır. Özellikle İsviçre sınırına yakın 
+Besançon ve Morteau gibi saat üretim merkezleri, coğrafi yakınlıkları sayesinde İsviçre saat 
+endüstrisiyle işbirliği içerisindedir. Birçok Fransız saat markasının, yüksek üretim standartlarından 
+faydalanmak amacıyla üretim süreçlerini İsviçre'ye yönlendirmeyi tercih ettiği de 
+gözlemlenmektedir. Bu durum, hem Fransa'nın geleneksel zanaatlarını hem de İsviçre'nin teknik 
+uzmanlığını bir araya getiren bir işbirliği modelini yansıtmaktadır. Fransa'nın mekanik saatçilikte 
+UNESCO'nun Somut Olmayan Kültürel Miras listesine İsviçre ile birlikte dahil edilmesi, ülkenin 
+becerilerini uluslararası alanda daha görünür kılarken Fransız saat endüstrisinin kültürel değerini 
+vurgulamaktadır. Bu tanınma, Fransız üreticilere prestij kazandırmakta ve mekanik saatçiliğin 
+korunması ve geliştirilmesine yönelik ulusal ve uluslararası destek sağlamaktadır. Fransa'nın saat 
+endüstrisi, yerel tüketicilerin yanı sıra uluslararası turistler tarafından da ilgi görmektedir. Paris ve 
+diğer büyük şehirlerdeki butikler, hem yerel hem de uluslararası alıcılar için önemli satış noktaları 
+olarak öne çıkmaktadır.
+
+===== PAGE 29 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+29Document Classification: KPMG Public
+Fransa, coğrafi olarak yakın olduğu İtalya ve Almanya’ya 
+en fazla saat ihracatını gerçekleştirirken ithalatta İsviçre 
+öne çıkmaktadır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Fransa
+Fransa saat ithalatı(1)
+Milyar USD
+Fransa saat ihracatı(1)
+Milyar USD
+%10
+%20
+%2
+%44
+2018
+%11
+%11
+%9
+%16
+%2
+%50
+2019
+%12
+%11
+%10
+%12
+%3
+%52
+2020
+%16
+%15
+%14
+%11 %5
+%39
+2021
+%17
+%16
+%16
+%12
+%5
+%34
+2022
+%19
+%18
+%15
+%13
+%5
+%33
+2023
+%10
+%10
+2,4
+1,6
+1,8
+2,0
+2,32,2
+%1,0
+İtalya Almanya İspanya İsviçre Hollanda Diğer
+Fransa saat ithalatı 2018 – 2023 döneminde %3,9 YBBO ile artarak 3,1 milyar USD’ye ulaşmıştır.
+Fransa'nın en fazla saat ithalatı gerçekleştirdiği iki pazar sırasıyla İsviçre ve Çin’dir. 2023 yılında İsviçre, 
+toplam ithalatın %84'ünü oluşturmuştur.
+Fransa'nın 2023 saat ihracatında en büyük paya sahip ülkeler arasında dengeli bir dağılım 
+gözlemlenmektedir.
+Pandemi sonrası toplam ihracat hacmi 2018 seviyelerini yakalarken ihracat yapılan ülkeler arasında İtalya, 
+Almanya ve İspanya paylarını artırmış, İsviçre’nin payı ise gerilemiştir. 
+%11
+%84
+%8
+%8
+2023
+%14
+2,6 2,7
+1,9
+2,4
+2,8
+3,1
+%80
+%8
+%13
+2018
+%79
+%7
+2019
+%77
+%9
+%14
+2020 2022
+%75
+%11
+%15
+2021
+%80
+%9
+%3,9
+İsviçre Çin Diğer
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+===== PAGE 30 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+30Document Classification: KPMG Public
+Almanya saat pazarı, Endüstri 4.0 uygulamalarıyla kalite 
+kontrol ve verimlilikte yeni standartlar belirleyen optimize 
+üretim süreçleriyle öne çıkmaktadır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Almanya 
+Kaynak: Masaüstü araştırmaları
+Öne çıkan yerel markalar
+Almanya
+Almanya saat endüstrisi, mühendislik uzmanlığı ile küresel çapta saygın bir konuma sahiptir. 
+Glashütte gibi geleneksel üretim merkezleri, Alman saatçiliğinin tarihi mirasını modern teknolojiyle 
+entegre ederek sektörde önemli bir rol oynamaktadır. Alman markaları, titiz işçilik ve 
+fonksiyonelliğiyle tanınmaktadır. Alman tüketiciler kalite, dayanıklılık ve fiyat – performans 
+dengesine odaklanmaktadır. Özellikle nadir ve sınırlı üretim modellerine duyulan ilgi, Alman saat 
+endüstrisinde koleksiyonculuğun da önemli bir yere sahip olduğunu göstermektedir. Son yıllarda, 
+enerji verimliliği ve malzeme sürdürülebilirliği konularında atılan adımlar, sektördeki yenilikçilik 
+düzeyini artırmıştır. Dijitalleşme ve Endüstri 4.0 uygulamaları, Alman saat endüstrisinde üretim 
+süreçlerini optimize ederek kalite kontrol ve verimlilikte yeni standartlar belirlemiştir. Bu 
+gelişmeler, Almanya'nın saat endüstrisindeki rekabet gücünü artırmıştır. Almanya'nın dinamik ve 
+yenilikleri takip eden yaklaşımı, ülkenin saatçilik alanındaki uzun vadeli başarısını 
+desteklemektedir.
+===== PAGE 31 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+31Document Classification: KPMG Public
+Almanya saat ihracatı pandemi öncesi döneme göre 
+sabit bir seyir gösterirken, ithalat pandemi sonrası 
+dönemde düzenli olarak 2 milyar dolar seviyesini aşmıştır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Almanya
+Almanya saat ithalatı(1)
+Milyar USD
+Almanya saat ihracatı(1)
+Milyar USD
+2020
+%16
+%13
+%9
+%6
+%9
+%47
+2021
+%18
+%13
+%10
+%6
+%8
+%44
+%16
+%18
+%16
+%9
+%7
+%6
+%43
+2023
+%20
+1,7
+1,5
+1,4
+1,7 1,7 1,7
+%15
+%6
+%4 %5
+%52
+2018
+%16
+%6
+%5 %6
+2022
+%50
+2019
+%15
+%12
+%10
+%5
+%10
+%48
+%0,1
+Fransa İsviçre İtalya İspanya Polonya Diğer
+Almanya saat ithalatında ilk iki ülke 2023 yılında pazarın %87’sini oluşturmaktadır.
+2018 yılında 1,8 milyar USD olan saat ithalatı, %4,8’lik bir YBBO ile 2023 yılında 2,3 milyar USD’ye 
+ulaşmıştır. Bu dönemde ön plana çıkan iki ülke İsviçre ve Çin olmuştur.
+Almanya’nın son altı yılda ihracat rakamları istikrarlı bir seyir izlemiş ve yaklaşık 1,4 – 1,7 milyar 
+USD seviyelerinde kalmıştır.
+Almanya’nın en çok saat ihracatı yaptığı beş ülke Fransa, İsviçre, İtalya, İspanya ve Polonya’dır. 
+%20
+%74
+%13
+%13
+2023
+%21
+1,8 1,9 1,9
+2,3 2,4 2,3
+%64
+%15
+%20
+2018
+%60
+%19
+2019
+%54
+%18
+%28
+2020 2022
+%55
+%16
+%29
+2021
+%64
+%16
+%4,8
+İsviçre Çin Diğer
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+===== PAGE 32 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+32Document Classification: KPMG Public
+Çin saat sektörü, üretim verimliliği ve lüks ürünlere olan 
+güçlü yerel talep ile küresel pazarda önemli bir ülke haline 
+gelmiştir
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Çin 
+Çin
+Çin, saat sektöründe üretim ve tüketim açısından küresel pazarın en dinamik ülkelerindendir. 
+Gelişmiş otomasyon süreçleri ile üretim verimliliğini artırarak büyük bir tedarikçi rolü 
+üstlenmektedir. E-ticaret platformları, geniş ürün yelpazesi ve hızlı teslimat seçenekleri sunarak 
+dijital alışveriş deneyimini geliştirmiştir. Ancak, fiziksel mağazalar hala önemli bir rol 
+oynamaktadır. Orta segment saat markaları, genç ve orta gelir grubundaki tüketiciler arasında 
+popülerlik kazanmakta, lüks ürün talebi ise artmaktadır. Business of Fashion, 2024 yılında Çinli 
+tüketicilerin lüks ürünlere yönelik harcamalarının %60 ila %70'inin yerli işlemlerden 
+kaynaklanmasını, iç lüks moda piyasasının %4 ila %6 oranında büyümesini beklemektedir. 
+İlerleyen yıllarda yurt dışına seyahat edecek uçak sayısının artırılması ve Çinlilerin vize almasının 
+kolaylaşmasıyla yurt dışı seyahatlerinin artacağı ve Avrupa gibi uzak destinasyonların Çinli 
+tüketiciler için daha erişilebilir hale geleceği tahmin edilmektedir. Çin saat pazarı, bu gelişmelerle 
+küresel sektörde önemli bir etki yaratmakta ve stratejik fırsatlar sunmaktadır.
+Öne çıkan yerel markalar
+Kaynak: Business of Fashion, Masaüstü araştırmaları
+
+===== PAGE 33 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+33Document Classification: KPMG Public
+Çin’in saat ihracatında Hong Kong, Çin’de üretilen 
+saatlerin küresel pazarlara dağıtım merkezi olarak öne 
+çıkarken ithalatta en önemli oyuncu İsviçre'dir
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Çin
+Çin saat ithalatı(1)
+Milyar USD
+Çin saat ihracatı(1)
+Milyar USD
+%5
+%33
+2018
+%33
+%8 %1
+%58
+2019
+%45
+%13 %4
+%38
+2020
+%45
+%8 %4
+%42
+%51
+%37
+%8 %5
+%50
+2022
+%31
+%7 %6
+%55
+2023
+%12
+2,3
+1,4
+1,7
+2,0 2,0 2,1
+2021
+(%1,7)
+Hong Kong ABD Japonya Diğer
+Çin, saat ithalatının büyük bir bölümünü İsviçre’den gerçekleştirmektedir.
+2018’de 2,7 milyar USD olan toplam saat ithalat değeri, 2018 – 2021 yılları arasında %24’lük bir YBBO ile 
+büyüyerek 5,1 milyar USD’ye çıkmış, 2023’te ise 4,1 milyar USD seviyesine inmiştir. Çin’in 2023 yılında 
+yaptığı saat ithalatının %88’i İsviçre’ye aittir. 
+Çin saat ihracatında en büyük paya Hong Kong sahipken ABD ve Japonya da öne çıkan ülkelerdir.
+Çin'in saat ihracatı 2018 yılında 2,3 milyar USD olarak gerçekleşmiştir ve altı yıllık dönem içinde 
+dalgalanmalara uğrayarak 2023 yılında 2,1 milyar USD seviyesine gerilemiştir. Hong Kong, Çin'in saat 
+ihracatında lojistik avantajları ve serbest ticaret limanı statüsü nedeniyle yeniden ihracat (re-export) merkezi 
+olarak öne çıkmaktadır. 
+%76
+%24
+2018
+%73
+%27
+2019
+%80
+%20
+2020
+%83
+%17
+2021
+%87
+%13
+2022
+%88
+%12
+2023
+2,7
+3,1
+3,8
+5,1
+3,8 4,1
+%9,1
+İsviçre Diğer
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+===== PAGE 34 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+34Document Classification: KPMG Public
+Japonya, üretim kabiliyeti ve kalitesiyle sektördeki 
+rekabet gücünü artırarak küresel pazarda yer edinmiştir
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Japonya 
+Japonya
+Japonya saat pazarı, teknolojik yenilikler ve işçilik özellikleriyle öne çıkan bir sektördür. Japon 
+üreticiler, üretim süreçlerine gelişmiş teknolojiyi ve otomasyonu hızla entegre ederek yüksek 
+verimlilikle büyük ölçekli üretim gerçekleştirmektedir. Bu yaklaşım, sektördeki rekabetçi ortamı 
+şekillendirirken Japon saatlerinin piyasadaki konumunu güçlendirmektedir. Japon saatleri, 
+genellikle sade ve işlevsel tasarımlarıyla tanınmaktadır. Japonya’nın köklü saatçilik geçmişi ve 
+yüksek ekonomik gelişmişlik seviyesi, ülkeyi stratejik bir pazar haline getirmektedir. Japon 
+tüketiciler, ürünlerin kalitesini ön planda tutarak alışveriş deneyimlerini titizlikle değerlendirmekte 
+ve bu durum, pazarın kaliteye odaklı yapısını yansıtmaktadır. Pazar, teknolojik yenilikler ve üretim 
+tekniklerine yönelik artan taleplerle şekillenmektedir. Quartz mekanizmaları ve yüksek 
+performanslı malzeme kullanımı gibi alanlarda yapılan yenilikler, Japon saatlerinin global 
+pazardaki rekabet avantajını desteklemektedir. Japonya’nın stratejik coğrafi konumu, Asya – 
+Pasifik bölgesindeki diğer pazarlara erişim ve lojistik avantajlar sağlayarak uluslararası ticarette 
+önemli bir merkez olmasına katkıda bulunmaktadır. Japonya saat pazarının olgun yapısı, ülkenin 
+uluslararası saatçilik arenasındaki rolünü ve sürekli gelişimini vurgulamaktadır.
+Kaynak: Masaüstü araştırmaları
+Öne çıkan yerel markalar
+
+===== PAGE 35 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+35Document Classification: KPMG Public
+Japonya'nın saat ihracatında, Hong Kong ve Çin’in payı 
+azalırken ABD’nin payı artmıştır, ithalatta ise İsviçre pazarı 
+domine eden bir konumdadır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – Japonya
+Japonya saat ithalatı(1)
+Milyar USD
+Japonya saat ihracatı(1)
+Milyar USD
+%3
+%38
+2019
+%15
+%18
+%23
+%6%4
+%34
+2020
+%18
+%17
+%22
+%7 %5
+%31
+2021
+%24
+%13
+%13
+%7
+%6
+%35
+2022
+%23
+%15
+%12
+%9
+%7
+%33
+2023
+%10
+0,2
+%28
+0,2
+0,3 0,3 0,3
+%20
+%2
+%15
+%3
+%37
+2018
+%22
+%22
+%2
+0,2
+%7,1
+ABD Hong Kong Çin Hollanda Singapur Diğer
+Japonya'nın saat ithalatında payı artan İsviçre, 2023 yılında ulaşılan 2,8 milyar USD'nin %91'ini 
+oluşturmaktadır.
+İsviçre, Japonya saat ithalatında payını %80’den %91’e çıkarmışken, İsviçre’yi takip eden Çin’in altı yıllık 
+dönemde payının %14’ten %4 seviyesine gerilediği gözlemlenmiştir. 
+Japonya saat ihracatında ABD 2022 yılı itibari ile ilk sırada yer alırken Çin ve Hong Kong da ihracatta 
+öne çıkan ülkelerdir. 
+2018 – 2023 yılları arasında toplam Japonya saat ihracat değeri %7,1’lik bir YBBO ile büyüyerek 2023 
+yılında yaklaşık 0,3 milyar USD’ye ulaşmıştır.
+%6
+2018
+%82
+%12
+%6
+2019
+%83
+%11 %7
+2020
+%87
+%8 %5
+2021
+%80
+%7 %5
+2022
+%91
+%4 %5
+2023
+%14
+2,5
+2,7
+2,0
+2,3 2,4
+2,8
+%89
+%2,4
+İsviçre Çin Diğer
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+===== PAGE 36 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+36Document Classification: KPMG Public
+ABD saat pazarında, kullanıcıların hem geleneksel hem de 
+akıllı saatlere yönelik artan ilgisi yükselen bir trend olarak 
+öne çıkmaktadır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – ABD 
+Amerika Birleşik Devletleri
+Amerika Birleşik Devletleri, dünya genelinde saat ticaretinde önde gelen pazarlar arasında yer 
+almaktadır. Bu pazar, tüketici tercihlerindeki çeşitlilik ve dinamik yapısıyla dikkat çekmektedir. 
+Sektörde, lüks saatlere olan güçlü talep ile akıllı saatlerdeki belirgin büyüme eğilimi ön plana 
+çıkmaktadır. Lüks saatler; el işçiliği, özel üretim ve prestij arayışı gibi faktörler nedeniyle yüksek 
+talep görmektedir. Akıllı saatler ise fonksiyonellik, bağlantı ve sağlık izleme gibi gelişmiş özellikleri 
+sayesinde tüketicilerin ilgisini çekmektedir. E-ticaretin hızlı gelişimi, Amerikan tüketicilerin çeşitli 
+saat markalarına ve modellere erişimini kolaylaştırmış ve alışveriş süreçlerini önemli ölçüde 
+değiştirmiştir. Çevrimiçi perakendecilik; geniş ürün yelpazesi, rekabetçi fiyatlandırma ve kullanıcı 
+dostu alışveriş deneyimleri sunarak kullanıcıların bilinçli satın alma kararları almasını 
+desteklemektedir. Ünlülerin markalarla iş birlikleri, bu markaların görünürlüğünü artırarak pazarın 
+cazibesini güçlendirmekte ve ABD’de bu stratejik iş birliklerinin rolü yüksek önem taşımaktadır. 
+ABD saat pazarı, küresel saat pazarında öncü bir rol oynamakta ve pazarlama stratejileri 
+açısından küresel trendleri etkileyen önemli bir merkez olarak öne çıkmaktadır.
+Kaynak: Masaüstü araştırmaları
+Öne çıkan yerel markalar
+
+===== PAGE 37 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+37Document Classification: KPMG Public
+ABD'nin saat dış ticareti 2018 – 2023 yıllar arasında artış 
+göstermiştir ve ihracatta Hong Kong öne çıkarken ithalatta 
+İsviçre önemli rol oynamaktadır
+Global saat pazarı – Global saat pazarında öne çıkan diğer ülkeler – ABD
+ABD saat ithalatı(1)
+Milyar USD
+ABD saat ihracatı(1)
+Milyar USD
+2020
+%41
+%20
+%9
+%4%4
+%21
+2021
+%32
+%20
+%10
+%7 %4
+%27
+%24
+%28
+%21
+%9
+%6 %5
+%31
+2023
+%36
+1,4
+1,5
+1,1
+1,4
+1,5
+1,6
+%22
+%8
+%2 %6
+%26
+2018
+%39
+%8
+%2 %5
+2022
+%21
+2019
+%41
+%20
+%9 %4%4
+%22
+%3,3
+Hong Kong İsviçre Kanada BAE Meksika Diğer
+ABD saat ithalatı 2018 – 2023 arası yıllık %9,6’lık bir artışla 4,1 milyar USD’den 6,5 milyar USD’ye 
+çıkmıştır. 
+2023 yılında gerçekleştirilen saat ithalatının %86'sı İsviçre'den yapılmıştır. Son altı yıllık dönemde, ikinci 
+sırada yer almasına rağmen payı giderek azalan bir diğer önemli ülke ise Japonya olmuştur.
+ABD saat ihracatında ilk iki bölge olan Hong Kong ve İsviçre 2023 yılında pazarın yaklaşık %50’sini 
+oluşturmaktadır.
+2018 yılında 1,4 milyar USD olan saat ihracatının altı yıllık dönemde %3,3’lük bir YBBO ile büyüyerek 2023 
+yılında 1,6 milyar USD’ye yükseldiği gözlemlenmiştir. 
+%8
+%86
+%8
+%6
+2023
+%114,1
+4,5
+3,7
+5,6
+6,1
+6,5
+%68
+%18
+%14
+2018
+%74
+%16
+2019
+%81
+%11
+%8
+2020 2022
+%82
+%11
+%7
+2021
+%81
+%11
+%9,6
+İsviçre Japonya Diğer
+Not: (1) 9101 ve 9102 GTİP kodları kullanılmıştır.
+Kaynak: Trademap
+===== PAGE 38 =====
+1.4
+Pazarı etkileyen
+faktörler
+===== PAGE 39 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+39Document Classification: KPMG Public
+Saat pazarını etkileyen faktörler
+Global saat pazarı – Pazarı etkileyen faktörler
+Pozitif etki:         Negatif etki:
+Reel GSYİH ve reel GSYİH büyümesi
+Harcanabilir gelir ve harcanabilir gelir büyümesi
+Nüfus artışı ve işsizlik
+Kentleşme
+Üretim işgücü saatlik maliyeti ve üretim işgücü saatlik 
+maliyeti büyümesi
+Enflasyon 
+Çevrimiçi perakende satış  ve çevrimiçi perakende satış 
+büyümesi
+Turist sayısı
+Turizm harcamaları
+Makroekonomik ve sosyo- demografik göstergelerSaat pazarı göstergeleri
+Etki
+===== PAGE 40 =====
+Makroekonomik 
+ve 
+sosyo-demografik 
+göstergeler
+===== PAGE 41 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+41Document Classification: KPMG Public
+Küresel ekonomik göstergeler, ekonomik performansı ve 
+gelecekteki potansiyeli anlamak için önemli bir temel 
+sunmaktadır (1/2)
+Global saat pazarı – Pazarı etkileyen faktörler – Makroekonomik ve sosyo-demografik göstergeler
+Global reel GSYİH ve reel GSYİH büyümesi
+Trilyon USD, % Trilyon USD, % 
+3,0 2,3 3,1 2,6 2,5 2,7 2,8 2,8 2,7
+-5
+0
+5
+10
+50
+100
+150
+0
+2018
+2019
+(3,3)
+2020
+6,2
+2021
+2026T
+2027T
+2025T
+2028T
+2024B
+2023
+82,8
+2022
+81,9
+87,0
+89,7 92,084,7 96,9 99,5 102,3
+105,1
+94,3
+%2,1 %2,7
+GSYİH büyüme GSYİH
+1,8 3,7 3,4 3,0 2,6 2,8 2,9 3,0
+0
+50
+100
+2021
+(0,4)
+2022
+2024B
+2025T
+2023
+2026T
+2,9
+2027T
+2018
+2028T
+2,7
+2019
+51,4
+2020
+53,7 58,7 58,9 62,652,5 69,9 74,4 78,4 82,6 65,5
+%4,0
+%5,7
+Harcanabilir gelir büyüme Harcanabilir gelir
+GSYİH, ekonomik aktivitenin temel 
+göstergelerinden biri olarak büyüme ve daralma 
+dönemlerini etkili bir şekilde yansıtmaktadır. 
+Ekonomik faaliyetlerdeki artış, tüketicilerin satın 
+alma gücünün yükselmesini sağlamaktadır. 2024 
+– 2028 döneminde GSYİH’nin %2,7’lik YBBO ile 
+büyümeyi sürdüreceği ve bu durumun birçok 
+sektöre olumlu etki sağlayacağı öngörülmektedir.
+Harcanabilir gelir, tüketici harcamalarını ölçmek 
+amacıyla kullanılan bir göstergedir. 2024 – 2028 
+döneminde harcanabilir gelirin %5,9’luk YBBO ile 
+büyümeye devam etmesi beklenmektedir. Bu 
+durumun, zorunlu tüketim ürünlerine ek olarak 
+lüks ürünlere yönelik harcamaların artmasını 
+destekleyeceği öngörülmektedir.
+Global harcanabilir gelir
+Global nüfus artışı ve işsizlik
+Milyar,%
+2018
+%50
+%50
+2019
+%51
+%49
+2020
+%51
+%49
+2021
+%51
+%49
+2022
+%51
+%49
+2023
+%50
+%48
+2024B
+%52
+%48
+2025T
+%52
+%48
+2026T
+%52
+%48
+2027T
+%53
+%47
+2028T
+100%
+%50
+%52
+Global kentleşme
+%
+Global işsizlik oranının 2023 yılından 2028’e 
+%7,7den %6,7’ye düşeceği öngörülmektedir. 
+İşsizlik oranının azalması ile tüketicilerin 
+gelirlerinin ve zorunlu ihtiyaçlar haricindeki 
+tüketimlerinin artacağı öngörülmektedir. Ek olarak 
+global nüfusun artarak 2028 yılında 7,8 milyar 
+kişiye ulaşacağı ve nüfus artışının talebi olumlu 
+etkileyeceği öngörülmektedir.
+2024 yılında dünya üzerinde kentlerde yaşayan 
+nüfus toplam nüfusun %51’ine gelirken, 2028 
+yılında bu oranın %53 oranına çıkacağı tahmin 
+edilmektedir. Kentlerde yaşayan nüfusun kırsal 
+bölgelere kıyasla daha yüksek gelir elde etme 
+potansiyeli mevcuttur bu sebeple kentsel nüfusun 
+harcamalarının daha fazla olması 
+beklenmektedir.
+Kaynak: EIU
+Kentsel Nüfus Kırsal Nüfus
+7,9 8,0 9,9 9,3 8,1 7,7 7,8 7,5 7,2 6,9 6,7
+8
+0
+4
+2018
+2019
+2020
+2021
+2022
+2023
+2024B
+2025T
+2028T
+2026T
+7,2 7,2 7,3 7,4 7,4 7,5 7,5 7,6 7,7 7,7 7,8
+2027T
+%0,8
+İşsizlik oranı Toplam nüfus
+Tahmini veriler
+===== PAGE 42 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+42Document Classification: KPMG Public
+Küresel ekonomik göstergeler, ekonomik performansı ve 
+gelecekteki potansiyeli anlamak için önemli bir temel 
+sunmaktadır (2/2)
+Global saat pazarı – Pazarı etkileyen faktörler – Makroekonomik ve sosyo-demografik göstergeler
+Kaynak: EIU
+7,1 6,5 
+5,1 
+6,8 
+9,7 
+8,1 
+6,3 
+4,5 3,8 3,5 3,4 
+2018 2019 2020 2021 2022 2023 2024B 2025T 2026T 2027T 2028T
+Global enflasyon, ekonomik belirsizlikleri artırmakta ve tüketicilerin zorunlu tüketim ürünleri haricinde 
+yaptıkları alışverişlerini azaltmalarına neden olmaktadır. Fiyatların artmasına ek olarak yüksek enflasyonlu 
+ekonomilerde faiz oranlarının artması kredi maliyetlerini artırmakta ve borçlanma maliyetlerinin 
+yükselmesine neden olmaktadır. Bunun sonucunda, tüketicilerin borçlanarak yaptığı harcamalar 
+azalabilmektedir. Global enflasyonun tahmin dönemi boyunca giderek azalacağı ve 2028 yılında %3,4 
+seviyelerine düşeceği öngörülmektedir.
+USD,%
+İşgücü maliyeti, işçilerin maaşları, sosyal güvenlik primleri, sigorta giderleri ve diğer çalışan giderlerini 
+içermekte ve işletmelerin operasyonlarıyla stratejilerini önemli ölçüde etkilemektedir. İşgücü maliyetleri 
+yükseldiğinde üretim maliyetleri de artmaktadır, bunun neticesinde işletmeler ürünlerinin fiyatlarını 
+artırabilmektedir. Ek olarak yüksek işgücü maliyetleri, bir bölgeyi veya ülkeyi yatırım yapma açısından 
+cazip olmaktan çıkarabilmektedir. Bu durum, iş yaratma ve ekonomik büyüme potansiyelini olumsuz 
+etkileyebilmektedir. 
+Global üretim işgücü saatlik maliyeti
+20,3 20,1 20,8 21,8 21,4 22,1 22,7 23,6 24,6 25,4 26,2
+0
+10
+20
+30
+2018 2019 2020 2021 2022 2023 2024B 2025T 2026T 2027T 2028T
+%1,8
+%3,4
+Üretim işgücü maliyeti
+Global enflasyon
+%
+Tahmini veriler
+===== PAGE 43 =====
+E-ticaret
+===== PAGE 44 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+44Document Classification: KPMG Public
+Global e-ticaret sektörünün, tüketicilerin artan çevrimiçi 
+alışveriş talebi ile aynı doğrultuda büyümesini devam 
+ettirmesi beklenmektedir
+Global saat pazarı – Pazarı etkileyen faktörler – E-ticaret
+Global çevrimiçi perakende satış
+Milyar USD, %
+20,5 17,2
+35,2
+19,7
+2,6 7,1 7,0 8,2 8,3 8,8 8,6
+2018 2019 2020 2021 2022 2023 2024B 2026T 2027T 2028T
+2,9
+4,7
+7,7
+11,9
+14,2 15,5 16,9
+19,3
+22,2
+25,9
+30,4
+2025T
+%40,1
+%14,5
+Çevrimiçi perakende satışları büyümesi Çevrimçi perakende satışları
+Kaynak: Masaüstü araştırmaları
+Kaynak: EIU
+2018 – 2023 yıllar arasında istikrarlı bir büyüme gerçekleştiren e-ticaret pazarının 2028 yılında 2023 
+yılı pazar hacminin yaklaşık iki katı bir tutara ulaşarak 30 milyar USD üzerinde olacağı 
+öngörülmektedir.
+Çevrimiçi perakende satış hacmi, 2018 – 2023 yılları arasında %40,1’lik YBBO ile büyümüştür ve 2023 
+senesinde yaklaşık 15,5 milyar USD seviyesindedir. Çevrimiçi satışların, 2023 – 2028 yılları arasında 
+%14,5’lik YBBO ile büyüyerek 2028 yılında 30 milyar USD seviyesini aşması beklenmektedir. Çevrimiçi 
+satışlardaki büyüme eğiliminin önümüzdeki beş sene içerisinde devam edeceği öngörülmektedir. 
+Çevrimiçi satışlarda sıkça kullanılan e-ticaret platformları, tüketicilerin mağazalara gitmek için harcadığı 
+seyahat süresinden tasarruf etmesini sağlamaktadır. E-ticaret platformlarına bilgisayar, cep telefonları ve 
+tabletlerle kolaylıkla ve her yerden ulaşım sağlanabilmektedir. Ek olarak e-ticaret platformları farklı 
+markaları tek çatı altında toplamakta ve bu durum tüketicilere alışveriş kolaylığı sağlarken ürün 
+seçeneklerini artırmaktadır. 
+Çevrimiçi alışverişin sağladığı kolaylıkların etkisi ile çevrimiçi perakende satışları işletmelerin gelirlerindeki 
+artışta önemli bir rol oynamaktadır. E-ticaret sayesinde işletmeler fiziksel mağazaların gerektirdiği çeşitli 
+operasyon giderlerinden arınabilmektedir. Giderlerin azalmasıyla işletmeler, teknolojiye ve pazarlama 
+aktivitelerine daha fazla bütçe ayırabilmekte, daha geniş bir müşteri tabanına ulaşmakta ve tüketicilere 
+konforlu alışveriş yapma imkanı sunabilmektedir. Örneğin; perakendeciler çevrimiçi alışverişlere özel 
+olarak avantajlı fiyatlar ve kampanyalar sunmaktadır. 
+Tahmini veriler
+===== PAGE 45 =====
+Turizm
+===== PAGE 46 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+46Document Classification: KPMG Public
+Global turizm sektörünün büyümeye devam etmesiyle 
+alışveriş turizminin artması ve perakendecilik sektörüne 
+olumlu bir yansımasının olması beklenmektedir
+Global saat pazarı – Pazarı etkileyen faktörler – Turizm
+Milyar kişi
+Global turist sayısı
+Milyar USD
+Global turizm harcamaları
+2018
+2019
+2020
+2021
+2022
+2023
+2024B
+2025T
+2026T
+2027T
+2028T
+0,9 0,9
+0,2 0,2
+0,5
+0,7
+1,0
+1,1
+1,2
+1,2 1,3
+(%3,7)
+%11,1
+2018
+2019
+2020
+2021
+2022
+2023
+2024B
+2025T
+2026T
+2027T
+2028T
+473,3 476,7
+267,1 248,4
+406,3
+464,7
+526,1
+559,9 580,2
+615,1
+645,8
+(%0,4)
+%6,8
+Global turizm sektörü, 2023 yılında 465 
+milyar Amerikan doları gelir ederken bu 
+rakamın 2028 yılında 645 milyar Amerikan 
+dolarının üzerine çıkması beklenmektedir. 
+Pandemiden olumsuz etkilenen turizm 
+harcamalarının, 2023 yılında yaklaşık 
+olarak pandemi öncesi seviyelere ulaştığı 
+görülmektedir. Turistler, konaklama, yeme 
+– içme, ulaşım, alışveriş gibi çeşitli 
+hizmetler için harcama yapmaktadır. Bu 
+harcamalar, yerel işletmelere gelir 
+sağlamakta ve ekonomik büyümeyi teşvik 
+etmektedir. 
+2023 yılında toplam 742 milyon turist 
+seyahat etmiştir. Toplam turist sayısının 
+2024 yılında yaklaşık 1 milyar kişiye, 2028 
+yılında ise yaklaşık 1,3 milyar kişiye 
+ulaşması beklenmektedir. Büyümekte olan 
+orta ve üst sınıfların yanında, kişisel 
+harcanabilir gelirin yükselişi turist 
+sayısındaki artışın önemli 
+sebeplerindendir. Turistler genellikle yerel 
+ekonomilere katkıda bulunmaktadır ve 
+alışveriş harcamalarını seyahat sırasında 
+önemli ölçüde artırabilmektedir. Bu durum, 
+perakendecilerin gelirlerini artırabilmekte 
+ve müşteri tabanlarını genişletebilmektedir.
+ 
+Kaynak: EIU, Masaüstü araştırmaları
+Kaynak: EIU
+Tahmini veriler
+===== PAGE 47 =====
+02
+Türkiye saat
+pazarı
+===== PAGE 48 =====
+2.1
+Pazar büyüklüğü
+===== PAGE 49 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+49Document Classification: KPMG Public
+ 49
+Türkiye saat pazarında öne çıkan noktalar
+%10,3
+Türkiye’nin en çok saat ithalatı yaptığı beş ülke, 2023Türkiye saat ithalatı 
+büyüme oranı
+2018 – 2023 yılları arasında, 
+USD bazında
++670 Milyon 
+USD
+Tahmini Türkiye saat ithalatı 
+projeksiyonu, 2028
+%10,2
+~1,4 Milyar 
+USD 
+Türkiye saat pazarı 
+büyüklüğü, 2023
+Türkiye saat ithalatı 
+büyüme beklentisi  
+2024 – 2028 arasında , USD 
+bazında
+%77
+%18
+%2
+%2
+%1
+%1
+İsviçre
+Çin
+Japonya
+Filipinler
+Fransa
+Diğer
+Türkiye saat pazarı – Pazar büyüklüğü
+~392 
+Milyon USD 
+Türkiye saat ithalatı, 2023
+Kaynak: TÜİK, EIU, KPMG analizi, Masaüstü araştırmaları
+Türkiye saat pazarı tahmini 
+çarpanları
+Türü Çarpan
+Lüks segment 2 – 2,5 
+Orta segment 3 – 4 
+Uygun segment (markasız) 5 – 7 
+Moda segmenti 3,5 – 4,5
+Toplam pazar 3,5
+===== PAGE 50 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+50Document Classification: KPMG Public
+Türkiye, global saat pazarında ithalatçı bir ülke olarak 
+konumlanmaktadır ve ithalat 2023 yılında 392 milyon 
+USD’ye ulaşmıştır
+Türkiye saat pazarı – Pazar büyüklüğü
+Türkiye’de satılan saatler büyük ölçüde İsviçre ve Asya’dan ithal edilmektedir ve Türkiye’deki saat 
+pazarı ithalata bağlı olarak şekillenmektedir. 
+Yerel pazarda öne çıkan birkaç büyük ithalatçı firma bulunmakta ve bu firmalar pazarın önemli bir kısmını 
+oluşturmaktadır. Ek olarak büyük firmalar haricinde birçok küçük ölçekli şirket de pazar içerisinde yer 
+almaktadır. İthalatçı firmalar, geniş bir ürün yelpazesi sunarak farklı tüketici segmentlerinin ihtiyaçlarını 
+karşılamaya çalışmakta ve bu sayede pazar üzerindeki etkilerini artırmaktadır. 
+%2
+2018
+%61
+%2%1 %1 %2
+2019
+%73
+%22
+%1%1 %1
+2020
+%76
+%19
+%2
+%33
+%2
+2021
+%77
+%19
+%1
+%1
+%1 %1
+2022
+%77
+%18
+%2
+%60
+%2
+%35
+%1 %1
+2023
+%3
+%2
+207,8
+174,3
+240,9
+316,9
+392,2
+239,9
+%10,3
+İsviçre
+Çin
+Japonya
+Filipinler
+Fransa
+Diğer
+Milyon USD
+Türkiye saat ithalatı(1)
+Not: (1) 9101 ve 9102 GTIP kodları kullanılmıştır.
+Kaynak:  TÜİK
+YBBO 2018 - 2023
+%15,9 
+%(3,8)
+%2,1 
+%108,2 
+%87,9 
+%0,4 
+Dünya genelinde saat ihracatında önemli bir paya sahip olan İsviçre, Türkiye saat ithalatında 2023 
+yılında %77,2’lik payıyla öne çıkmaktadır. Türkiye ithalatında, İsviçre’nin yanı sıra global ithalata 
+benzer olarak Asya ülkeleri yüksek paya sahiptir.
+Türkiye saat ithalatı, Amerikan doları bazında 2018'den 2023’e dalgalı bir seyir izlemiştir. 2018’de yaklaşık 
+240 milyon USD olan ithalat değeri, %10,3’lük YBBO ile 2023’te 392,2 milyon USD'ye yükselmiştir. 2020 
+yılında pandemi sebebiyle saat ithalatında 174,3 milyon USD ile en düşük değer gözlemlenmiştir; fakat 2020 
+– 2023 arasında %31,0’lık YBBO ile saat sektörü hızlı bir toparlanma göstermiştir. Pandemi sonrasında 
+normalleşme yaşanmasına rağmen büyüme göstermeye devam eden Türkiye saat ithalatında, genç 
+tüketicilerin geleneksel saatlere ilgisinin artması ve saat fiyatlarının artmasının etkisi bulunmaktadır. Genç 
+tüketiciler saatleri bir yatırım aracı olarak görmekte ve bu sebeple geleneksel lüks saatlere yönelmektedir. 
+İkinci el piyasasını yakından takip eden genç tüketiciler, fiyatların artmasıyla saatleri satmayı ve kar elde 
+etmeyi hedeflemektedir. Ek olarak çeşitli jeopolitik olaylar sebebiyle saat üretiminde sıkça kullanılan 
+alüminyum, paslanmaz çelik, titanyum ve altın gibi hammaddelerin fiyatları artmıştır. Buna bağlı olarak saat 
+üretim maliyeti ve saat satış fiyatları yükselmiştir. 
+Türkiye’nin saat ithalatında 2018 – 2023 yılları arasında %60 – 80 bandında değişen payıyla İsviçre öne 
+çıkmaktadır. İsviçre saatlerinin Türkiye saat ithalatındaki payı 2018’den 2023’e yaklaşık 17 puan artmıştır ve 
+İsviçre’den ithal edilen saatlerin payı 2023 yılında %77,2’ye yükselerek yaklaşık 302 milyon USD’ye 
+ulaşmıştır. Türkiye’nin saat ithalatında ikinci en büyük paya sahip ülke %17,6’lık payıyla Çin’dir. Çin’i 
+Japonya, Filipinler ve Fransa izlemektedir. Türkiye’nin ithalatında önemli rol oynayan ilk beş oyuncu 2023 
+yılında pazarın yaklaşık %99’unu oluşturmaktadır. 
+Kaynak: Masaüstü araştırmaları
+===== PAGE 51 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+51Document Classification: KPMG Public
+Türkiye saat ithalatının 2028 yılına kadar %10,2’lik YBBO 
+ile büyüyerek 670,4 milyon USD seviyelerine ulaşması 
+beklenmektedir
+Türkiye saat pazarı – Pazar büyüklüğü
+2024B 2025T 2026T 2027T 2028T
+454,8
+509,6
+558,0
+621,1
+670,4%10,2
+Not: (1) 9101 ve 9102 GTIP kodları kullanılmıştır.
+Kaynak:  TÜİK, EIU, KPMG analizi
+Tahmini veriler
+Türkiye saat ithalatı beş yıllık projeksiyonları, geçmiş ithalat verileri ile nominal GSYİH için 
+regresyon analizi yapılarak hesaplanmıştır. İthalat hacminin düşük çift haneli YBBO ile büyüyeceği 
+tahmin edilmektedir.
+Türkiye saat ithalatı projeksiyonların hesaplanması kapsamında TÜİK saat ithalatı verileri kullanılmıştır. 
+TÜİK verileri içerisinde 9101 ve 9102 kodları ve bu kodların 12 basamaklı alt kırılımları baz alınmıştır. Daha 
+sonra yapılan analizler sonucunda geçmiş 20 yıla ait TÜİK ithalat verilerinin EIU’dan TL cinsinden alınan 
+nominal GSYİH verileri ile yüksek bir korelasyona sahip olduğu tespit edilmiştir ve beş yıllık ithalat 
+projeksiyonu bu doğrultuda yapılmıştır. Türkiye’nin nominal GSYİH’i ekonomik büyümesini temsil etmektedir 
+ve 2028 yılına kadar ekonomik büyümenin devam edeceği öngörülmektedir.  
+Türkiye saat ithalatının 2024 yılının sonunda 454,8 milyon USD’ye ulaşması beklenmektedir. Geçmiş 
+yıllarda gözlemlenen dolar bazında büyümenin gelecekte de devam edeceği ve 2028 yılına kadar %10,2’lik 
+YBBO ile büyüyerek ithalat değerinin 670,4 milyon USD’ye ulaşacağı öngörülmektedir. Türkiye'nin saat 
+ithalatında istikrarlı bir büyüme trendi içinde olması beklenmektedir.
+Kaynak: Masaüstü araştırmaları
+Milyon USD
+Türkiye saat ithalatı projeksiyonu
+===== PAGE 52 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+52Document Classification: KPMG Public
+Türkiye'deki  saat üretim değerlerinin düşük kaldığı ve 
+gerçekleştirilen ihracatın büyük bir bölümünün yeniden 
+ihracat (re-export) olduğu gözlemlenmektedir
+Türkiye saat pazarı – Pazar büyüklüğü
+Milyon TL
+Türkiye saat üretimi(1)
+Türkiye’nin saat ihracatı ve üretiminin saat ithalatıyla karşılaştırıldığında görece düşük seviyelerde 
+olması sebebiyle Türkiye saat pazarı bir ithalat pazarı olarak görülmektedir ve pazar büyüklüğü 
+ithalat büyüklüğüne doğrudan bağlıdır.  
+Türkiye pazarındaki saat üretimi verilerinin, saat ithalat değeriyle karşılaştırıldığında düşük seviyelerde 
+kaldığı görülmektedir. TÜİK tarafından yayımlanan verilere göre, 2023 yılı içerisinde 132,2 milyon TL’lik bir 
+saat üretimi gerçekleşmiştir. Bu üretim miktarı, piyasadaki ithal saatlerin toplam değerinin yaklaşık 
+%1,4’ünü oluşturarak yerli üretimin pazardaki etkisinin son derece sınırlı kaldığını ortaya koymaktadır. 
+Gerekli üretim teknolojileri ve özel uzmanlık gerektiren iş gücü yetersizliği, saat üretiminde kullanılan birçok 
+hammadde ve bileşenin ithal edilmesi, küresel saat pazarında yer alan köklü markaların güçlü marka değeri 
+ve geniş ürün yelpazesine sahip olması yerli üreticilerin uluslararası standartlarda üretim yapmalarını 
+zorlaştıran ana faktörler arasında yer almaktadır. 
+Piyasada önde gelen oyuncularla yapılan görüşmeler neticesinde, Türkiye'nin ihracatı olarak kaydedilen 
+satışların büyük bir kısmının üretimin de çok sınırlı olması sebebiyle yeniden ihracat (re-export) olduğu 
+tespit edilmiştir. Bu durum, Türkiye’ye çeşitli ülkelerden ithal edilen saatlerin başka ülkelere yeniden 
+satışının gerçekleştiğini göstermektedir. 
+Saat ihracatı son altı yılda %30,3’lük YBBO ile artarak 2023 yılında 736 milyon TL’ye ulaşmıştır. Bu durum, 
+Türkiye'nin uluslararası pazarlarda satış gücüne sahip olduğunu göstermektedir. Türkiye’nin saat ihraç ettiği 
+ülkeler arasında Birleşik Arap Emirlikleri, Endonezya, ABD, Rusya, Almanya ve Azerbaycan gibi ülkeler 
+bulunmaktadır. 
+Kaynak: Masaüstü araştırmaları
+Milyon TL
+Türkiye saat ihracatı(2)
+2018 2019 2020 2021 2022 2023
+195,7 167,3 157,5
+273,3
+384,0
+736,1
+%30,3
+2021 2022 2023
+63,1
+85,9
+132,2
+%44,7
+Not: (1) 26.52.11 ve 26.52.12 ürün kodları kullanılmıştır. (2) 9101 ve 9102 GTIP kodları kullanılmıştır. 
+Kaynak: TÜİK
+===== PAGE 53 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+53Document Classification: KPMG Public
+Sektör genelinde kabul görmüş çarpanlar ile ithalat 
+değerleri büyütülerek elde edilen pazar büyüklüğünün 
+2023 yılında 1,37 milyar USD’ye ulaştığı tahmin edilmektedir
+Türkiye saat pazarı – Pazar büyüklüğü
+Kaynak: Masaüstü araştırmaları
+Türü Çarpan
+Lüks segment 2 – 2,5 
+Orta segment 3 – 4 
+Uygun segment (markasız) 5 – 7 
+Moda segmenti 3,5 – 4,5
+Toplam pazar 3,5
+Türkiye saat pazarının doğrudan ithalat odaklı 
+olması sebebiyle pazar büyüklüğü hesaplanırken 
+sektör genelinde üzerinde mutabakat sağlanmış 
+belirli çarpanlar kullanılmaktadır. 
+Pazar büyüklüğüne ulaşılması kapsamında çarpan 
+yönteminin kullanılmasının temel nedeni, ithalat 
+rakamlarının doğrudan tedarik fiyatlarını yansıtması 
+ve pazar büyüklüğü hesaplanırken ilgili değerlerin 
+satış fiyatı cinsinden yansıtılmasının daha doğru bir 
+yaklaşım olarak değerlendirilmesidir. Bu nedenle, 
+çarpan yöntemi tercih edilmekte ve çarpanlar, 
+pazarın gerçek büyüklüğünü doğru biçimde tahmin 
+etmek amacıyla ithalat değeri ile çarpılmaktadır.
+Türkiye'deki saat pazarında bu çarpanlar, sektördeki çeşitli dinamikleri hesaba katarak 2 ila 7 arasında 
+değişiklik göstermektedir. Lüks segment saatler için çarpan 2 – 2,5 arasında, orta segment için 3 – 4 
+arasında, markasız ve uygun segment saatler için 5 – 7 arasında, moda segmenti için ise 3,5 – 4,5 arasında 
+kabul görmektedir. 
+Türkiye saat pazar büyüklüğünün belirlenmesinde, sektördeki uzmanlar ve önde gelen şirketlerle yapılan 
+görüşmeler sonucunda piyasa çarpanı olarak 3,5 kullanılması konusunda fikir birliği sağlanmıştır.
+Türkiye saat pazarı büyüklüğünün 2023 yılında 1,37 milyar USD’ye ulaştığı tahmin edilmektedir ve 
+2028 yılına kadar pazarın, ithalat değerleri doğrultusunda büyümesini sürdürmesi beklenmektedir. 
+Bu büyümenin büyük ölçüde moda segmenti ve orta segmentten kaynaklanacağı öngörülmektedir.
+Türkiye saat ithalatının 3,5 ile çarpılması sonucunda 2023 yılı pazar büyüklüğü yaklaşık 1,37 milyar USD 
+olarak kabul edilmiştir. Geleceğe yönelik her yıl için çarpan metodolojisi ile saat pazarı büyüklüğüne 
+ulaşılması doğru kabul edilmese de 2023 yılı pazar büyüklüğünün bulunması kapsamında bu metodolojinin 
+kullanılması konusunda sektör uzmanları görüş birliği içerisindedir. 
+Pazarın büyümesinde moda ve orta segmentin belirleyici rol oynadığı gözlemlenmektedir. Lüks segment, 
+doygunluk seviyesine ulaşmıştır ve bu segmentte sınırlı sayıda saat Türkiye’ye getirildiği için büyüme 
+potansiyeli sınırlıdır. Moda ve orta segmentin ise pazar ortalamasının üzerinde bir büyüme sergilemesi 
+beklenmektedir ve bu segmentlerdeki gelişmelerin Türkiye saat pazarının genel büyümesine önemli ölçüde 
+katkı sağlaması öngörülmektedir. Türkiye saat pazarı büyüklüğünün, 2028 yılına kadar artış göstermesi 
+beklenen saat ithalatı ile benzer doğrultuda büyümesi beklenmektedir. 
+3,5392,2 milyon USD
+Türkiye saat ithalatı 
+(2023)
+1,37 milyar USD
+Türkiye saat pazarı 
+büyüklüğü (2023)
+Türkiye saat pazarında üretimin kısıtlı olması sebebiyle üretim değerleri ihmal edilmektedir. İhracatı 
+yapılan saatlerin çoğunluğunun Türkiye’de üretilmiş saatler haricinde ithal edilmiş saatler olması 
+sebebiyle ihracat değerleri de pazar büyüklüğü hesaplamasında yer almamaktadır (re-export). Bu 
+sebeple pazar büyüklüğüne ithalat değeri ve sektör genelinde kabul görmüş çarpanlar yoluyla 
+ulaşılmaktadır.
+Türkiye saat pazarı tahmini çarpanları
+===== PAGE 54 =====
+Saat ve Saat’in 
+Türkiye saat 
+ithalatındaki yeri
+===== PAGE 55 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+55Document Classification: KPMG Public
+Saat ve Saat’in, Türkiye'nin toplam saat ithalatında 
+giderek payını artırdığı ve İsviçre dışı saat ithalatında da 
+belirgin bir konum elde ettiği gözlemlenmektedir
+Türkiye saat pazarı – Kanallar
+Milyon USD
+Saat ve Saat’in Türkiye toplam saat ithalatındaki payı(1)
+Not: (1) Saat ve Saat’in ithalattaki payı, şirketten alınan ithalat verilerinin 51. sayfada sunulan TÜİK Türkiye saat ithalat ı verilerine bölünmesiyle eklenmiştir. Farklı bir analiz 
+yapılmamıştır. (2) 2020 öncesinde Saat ve Saat’in İsviçre saati ve İsviçre dışı saat ithalatı kırılımı bulunmamaktadır.
+Kaynak: Saat ve Saat yönetimi, TÜİK, Masaüstü araştırmaları
+Milyon USD
+Saat ve Saat’in İsviçre dışı saat ithalatındaki payı(1)(2)
+%9,3
+%90,7
+2018
+%11,2
+%88,8
+2019
+%12,4
+%87,6
+2020
+%10,6
+%89,4
+2021
+%12,3
+%87,7
+2022
+%13,5
+%86,5
+2023
+239,9
+207,8
+174,3
+240,9
+316,9
+392,2
+%10,3
+Saat ve Saat
+Diğer ithalatçılar
+2018 2019
+%35,4
+%64,6
+2020
+%33,2
+%66,8
+2021
+%36,3
+%63,7
+2022
+%36,1
+%63,9
+2023
+94,8
+80,1
+47,8
+58,7
+73,5
+89,5
+(%1,2)
+Saat ve Saat
+Diğer ithalatçılar
+Pandemi döneminde 240 milyon dolardan 174 milyon dolara gerileyen pazarda, Saat ve Saat toplam 
+ithalattaki payını artırmış ve pandemi sonrası dönemde hızlı bir büyüme eğilimi gösteren pazarda 
+Saat ve Saat ithalattaki payını korumuştur. 
+Pandemi öncesinde Türkiye saat ithalatında %9,3’lük paya sahip Saat ve Saat, pandemi ve pandemi 
+sonrasındaki normalleşme döneminde payını artırmaya devam ederek 2023 yılında 52,7 milyon USD ile 
+%13,5’lik paya ulaşmıştır.
+Saat ve Saat, 2023 yılında İsviçre dışı saat ithalatında 32,3 milyon USD ile %36,1’lik paya sahiptir. 
+2020 – 2023 döneminde Türkiye'nin İsviçre dışı saat ithalatında istikrarlı bir artış gözlemlenmiş ve 2018’deki 
+ithalat seviyesine yaklaşılmıştır. Saat ve Saat 2020 – 2023 döneminde İsviçre dışı saat ithalatında %24,1'lik 
+bir YBBO ile ithalatını 16,9 milyon USD’den 32,3 milyon USD’ye çıkarmıştır.
+YBBO 2018 - 2023
+%18,9 
+%9,3
+YBBO 2020 - 2023
+%24,1 
+%22,8
+===== PAGE 56 =====
+2.2
+Kanallar
+===== PAGE 57 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+57Document Classification: KPMG Public
+Saat sektöründeki iş akışı, ürünün ithalatından satışa 
+kadar her aşamada dikkat ve özen gerektiren detaylı bir 
+süreçtir
+Türkiye saat pazarı – Değer zinciri
+Saat sektörü değer zinciri
+İthalat
+İsviçre markaları Asya markaları Avrupa markaları ABD markaları
+1
+Fiyat bazlı segmentasyon
+Düşük segment Orta segment Lüks segment Moda segmenti
+2
+Fiziksel mağazalar
+AVM mağazası Cadde mağazası Havalimanı mağazası
+E-ticaret kanalları
+Markaların çevrimiçi 
+mağazaları E-ticaret pazaryerleri
+3
+Sıfırdan alım İkinci el alım4
+Aksesuar Yedek parça Bakım onarım Müşteri hizmetleri ve satış sonrası destek5
+Saat sektörü değer zinciri, çeşitli saatlerin İsviçre, Asya, Avrupa ve Amerika’dan ithalatıyla başlamaktadır(1).
+Saatler özelliklerine ve fiyatlarına göre iki ana segmentte değerlendirilmektedir. Özellik olarak moda segmenti 
+diğer saatlerden ayrışırken fiyat bazlı segmentte düşük, orta ve lüks alt segmentleri bulunmaktadır.
+Saatlerin satış kanalları fiziksel mağazalar ve e-ticaret kanalları olmak üzere ikiye ayrılmaktadır. Fiziksel 
+mağazalar AVM, cadde ve havalimanı mağazalarını içermektedir. E-ticaret kanalları ise markaların kendi 
+çevrimiçi mağazalarını ve bulundukları e-ticaret platformlarını temsil etmektedir.
+Saat satışları, sıfır ürün ve ikinci el satış olmak üzere iki ana kategoriye ayrılmaktadır. Sıfır ürün satışlarında 
+saatler doğrudan markalar veya yetkili satıcılar aracılığıyla tüketicilere ulaştırılmaktadır. İkinci el saat satışlarında 
+ise daha önce kullanılmış veya koleksiyon değeri taşıyan saatler çeşitli platformlarda el değiştirmektedir.
+Saat sektöründe, saat satışının yanı sıra aksesuar satışı (kayış, kordon vb.), yedek parça temini, bakım ve 
+onarım hizmetleri ile müşteri hizmetleri ve satış sonrası destek sunulmaktadır.
+Not: (1) Türkiye pazarında üretimin sınırlı olması sebebiyle saat üretimi ihmal edilmiştir.
+Kaynak: Masaüstü araştırmaları
+1
+2
+3
+4
+5
+
+===== PAGE 58 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+58Document Classification: KPMG Public
+Saat satışlarında mağazacılık kanalı temel rolünü 
+sürdürürken e-ticaretin stratejik satışlardaki payını 
+koruması beklenmektedir
+Türkiye saat pazarı – Kanallar
+%90,7 %87,6 %84,4 %67,2 %66,6 %76,6 %77,3 %77,0 %76,6 %77,0
+%12,4 %15,6 %32,8 %33,4 %23,4 %22,7 %23,0 %23,4 %23,0%9,3
+2017 2018 2019 2020 2021 2022 2023 2024B 2025T 2026T
+100%
+Türkiye saat satışları çevrimiçi ve mağaza gelir payı(1)
+%
+Çevrimiçi Mağaza
+Türkiye'de saat satışları, 20. yüzyılın başlarında lüks tüketim ürünleri olarak mağazacılıkla başlamıştır.
+İlk dönemlerde saatler, genellikle büyük şehirlerdeki seçkin mağazalar ve kuyumcular aracılığıyla sınırlı bir 
+kesime sunulmuştur. 1950'lerden itibaren ithalatın artmasıyla saat sektörü genişlemiş, mağazacılık odaklı 
+satış modeli tüketicilerin saatleri doğrudan deneyimleyebildiği bir yapıya kavuşmuştur. Bu süreçte, havalimanı 
+mağazaları, cadde mağazaları ve alışveriş merkezleri gibi farklı perakende kanalları etkin hale gelmiştir. 
+Mağazacılık kanalı, sektördeki firmaların genişleme stratejileriyle paralel olarak büyüme göstermiş, özellikle 
+alışveriş merkezleri, iş hacminin önemli bir bölümünü oluşturarak pazarı etkileyen faktörlerden biri haline 
+gelmiştir. Saat ve Saat gibi markalar, alışveriş merkezlerinde odaklanarak mağazacılık kanalının büyümesine 
+katkıda bulunmuştur. Bu yaklaşım, mağazacılığın perakende kanalları arasında etkisini artırarak Türkiye'deki 
+saat satışlarının genişlemesine zemin hazırlamıştır.
+2000'li yıllarda dijitalleşmenin hız kazanmasıyla birlikte saat 
+firmaları e-ticaret kanallarına yönelmeye başlamıştır. 
+Başlangıçta fiziki mağazacılığı destekleyici bir rol üstlenen e-ticaret, 
+zamanla sektördeki satış modellerini yeniden yapılandırmıştır.           
+E-ticaret, tüketicilere geniş ürün yelpazesi sunarak fiyat 
+karşılaştırmalarını kolaylaştırmış ve satın alma süreçlerinde esneklik 
+sağlamıştır. Bu geçiş, saat markalarının operasyonel süreçlerini 
+optimize etmelerini, maliyet yapılarında iyileştirmeler yapmalarını ve 
+müşteri tabanlarını genişletmelerini mümkün kılmıştır. Günümüzde,   
+e-ticaret pazaryerleri ve markaların kendi çevrimiçi mağazaları saat 
+sektörü için stratejik bir kanal haline gelmiştir ve satış süreçlerinde 
+dijital entegrasyonun artması sektör genelinde rekabet dinamiklerini 
+yeniden tanımlamıştır. Bu dönüşüm, markaların çok kanallı perakende 
+stratejilerini geliştirmelerini, dijital pazarlama faaliyetlerini artırmalarını 
+ve müşteri ilişkileri yönetiminde yeni yaklaşımlar benimsemelerini 
+sağlamıştır.
+2017 yılında gelir bazında %9,3 paya sahip olan çevrimiçi saat satışları, 2020'de %32,8’e yükselmiş ve 
+pandemi döneminde büyük bir artış göstermiştir. 2023'te %22,7’lik paya sahip olan çevrimiçi satışların, 
+uzun vadede önemini koruyarak yaklaşık %23 seviyelerinde kalması beklenmektedir.
+Not: (1) Satışlar içerisinde saatler, cep saatleri, analog ve dijital saatler ve akıllı saatler yer almaktadır.
+Kaynak: Statista, Masaüstü araştırmaları
+Tahmini veriler
+===== PAGE 59 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+59Document Classification: KPMG Public
+Türkiye genelindeki saat mağazalarının büyük bir kısmı, 
+müşteri erişimini artırmak amacıyla yüksek nüfuslu 
+bölgelerde konumlanmıştır
+Türkiye saat pazarı – Kanallar
+Alışveriş merkezleri
+Adet
+Saat şirketleri mağaza sayıları(1)
+Saat satışları, perakendecilerin mağaza sayılarını artırarak daha geniş bir coğrafi alana yayılmasıyla 
+desteklenmektedir.
+Türkiye genelinde saat satış kanalları, perakende sektöründe artan faaliyetlerle birlikte genişlemektedir. 
+Perakendeciler, mağaza sayılarını artırarak daha geniş bir coğrafi alanda faaliyet göstermeyi 
+amaçlamaktadır. Mağaza geliştirme stratejileri, müşteri erişimini kolaylaştıracak lokasyonların seçimiyle 
+şekillenmektedir. Yüksek nüfuslu bölgelerde, müşterilerin kolay erişim sağlayabileceği AVM’ler ve / veya 
+yüksek yaya ve araç trafiği olan caddelerde mağaza açılması önceliklidir. Türkiye genelinde yer alan 
+mağazaların büyük bir kısmı AVM’lerde konumlanmıştır. Tüketici davranışları, mağaza lokasyonlarının 
+seçilmesinde belirleyici unsurlar arasında yer almaktadır. Örneğin, tüketiciler alışveriş yaparken genellikle 
+yoğun sosyal aktivitelerin gerçekleştiği alanlardaki mağazaları tercih etmektedir ve bu tür lokasyonlarda 
+bulunan mağazalar daha yüksek ziyaretçi trafiğine sahiptir. Erişim kolaylığı ve mağazaya yakınlık gibi 
+faktörler, tüketicilerin mağaza tercihlerini etkileyen önemli unsurlar arasında yer almaktadır.
+Şirket A mağaza
+Saat ve Saat mağaza
+21
+55
+16
+2
+2
+3
+1
+1
+1
+3
+1
+1
+2
+1
+1
+1
+1
+1
+1
+1
+11 3
+3
+1
+1
+1 1 6
+2
+10
+1
+2
+8
+1 1
+1 2
+4 3
+1
+1
+1
+1
+2
+1
+1
+1
+2
+Şirket AVM mağazası 
+sayısı
+Cadde mağazası 
+sayısı
+Havalimanı 
+mağazası sayısı
+Toplam mağaza 
+sayısı
+Saat ve Saat 131 5 4 140
+Şirket A 34 4 2 40
+Not: (1) Saat ve Saat’in verileri 30 Haziran 2024 tarihini, Şirket A’nın verileri ise 20 Ağustos 2024 tarihini yansıtmaktadır .
+Kaynak: Saat ve Saat yönetimi, Şirket web siteleri, Masaüstü araştırmaları
+Türkiye pazarında öne çıkan iki çok markalı saat şirketinin mağaza sayıları farklılık göstermektedir. En 
+geniş mağaza ağına sahip olan Saat ve Saat, Türkiye’de orta – üst segmentteki markaların satışını yapan 
+bir perakende zinciridir. Farklı fiyat aralıklarında moda segmenti de dahil geniş bir ürün yelpazesi sunarak 
+140 mağaza ile çeşitli müşteri kitlelerine hitap etmektedir. Şirket A, hem orta hem de üst segmentte 
+konumlanmış bir saat perakendecisidir. Türkiye genelinde toplam 40 mağaza ile faaliyet göstermektedir. 
+===== PAGE 60 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+60Document Classification: KPMG Public
+Saat ve Saat, perakende operasyonlarını genişletme 
+amacıyla mağaza sayısını yıllar içinde artırarak stratejik 
+lokasyonlarda yer almıştır
+Türkiye saat pazarı – Kanallar
+Saat ve Saat, 2006 yılından itibaren Türkiye genelindeki mağaza sayısını artırarak faaliyet 
+göstermiştir. 
+2006 yılında dört mağazası olan şirket, 2011 yılında 73 mağazaya, 2016 yılında ise 123 mağazaya 
+ulaşmıştır. 2018 ve 2019 yıllarında mağaza sayısında azalma yaşanmış, 2020 sonrasında büyüme eğilimi 
+yeniden başlamıştır. 30 Haziran 2024 itibarıyla Saat ve Saat, 140 mağazası ile toplamda 9.400 metrekarelik 
+satış alanına sahiptir.
+Adet
+Saat ve Saat’in yıllar içerisindeki mağaza sayısı(1)
+4
+73
+123 127 120 119 124 130 131 137 140
+2006 2011 2016 2017 2018 2019 2020 2021 2022 2023 2024 
+ilk 6 ay
+%78,8
+%11,0
+%1,6
+Kaynak: Saat ve Saat yönetimi, Masaüstü araştırmaları
+Not: (1) Saat ve Saat’in verileri 30 Haziran 2024 tarihini yansıtmaktadır.
+Kaynak: Saat ve Saat yönetimi
+===== PAGE 61 =====
+Alışveriş merkezleri
+===== PAGE 62 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+62Document Classification: KPMG Public
+Türkiye'de alışveriş merkezleri, tüketimin yüksek olduğu 
+şehirlerdeki stratejik konumlarıyla saat satışları için en 
+önemli kanal konumundadır
+Türkiye saat pazarı – Kanallar – Alışveriş merkezleri
+Alışveriş merkezleri, yüksek müşteri trafiği, merkezi lokasyonları ve sundukları çeşitli hizmetler ile perakende 
+sektöründe merkezi bir rol oynamaktadır.
+AVM’ler, eğlence, yemek ve sosyal etkileşim alanlarıyla hem ekonomik hem de toplumsal katkılar sağlamaktadır. 
+Türkiye'de alışveriş merkezlerinin yönetim ve operasyon stratejileri, perakende sektöründeki tüketici eğilimlerini 
+etkilemektedir. AVM'lerde yer alan saat mağazaları, geniş bir müşteri kitlesine erişim, marka bilinirliğini artırma ve özel 
+etkinlikler veya kampanyalar aracılığıyla tüketici ilgisini çekme açılarından perakende sektöründe önemli bir satış 
+kanalı olarak değerlendirilmektedir.
+Alışveriş merkezleri
+Adet
+Türkiye AVM sayısı
+334 329 357 377 402 421 426 436 446 452 446
+2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
+%2,9
+2013 yılında 334 olan toplam alışveriş merkezi 
+sayısı, 2023 yılında 446'ya çıkmıştır. 
+Türkiye'deki alışveriş merkezi sayısındaki bu artış, 
+ekonomik büyüme, şehirleşme ve tüketici 
+harcamalarındaki yükseliş gibi faktörlerin bir 
+yansımasıdır. Bu durum, saat perakendecileri için 
+genişleyen bir pazar sunmaktadır. 
+Saat ve Saat
+131
+AVM mağazası
+Şirket A
+34
+AVM mağazası
+Kaynak: AYD
+Ziyaret endeksi (2010 = 100)
+AVM ziyaret endeksi
+104 105 110 108 107 107 106
+56 61
+87
+98
+2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
+Alışveriş merkezlerinde artan ziyaretçi trafiği, saat 
+perakendecilerinin daha geniş müşteri tabanlarına 
+ulaşmasına olanak tanırken saat pazarının 
+büyümesine katkı sağlamaktadır.
+Alışveriş merkezlerinin ziyaret endeksi, tüketici güveninin 
+ve ekonomik aktivitenin önemli bir göstergesidir. 2010 yılı 
+baz alınarak (100) hazırlanan endeks, 2015 yılında 110 
+seviyesine ulaşmış, COVID-19 pandemisi nedeniyle 
+2020 yılında 56'ya gerilemiştir. 2021 ve 2022 yıllarında 
+yaşanan kademeli toparlanma, 2023 yılında endeksi 98 
+seviyesine getirmiştir. Bu toparlanma, ekonomik 
+faaliyetlerin normale dönmesi ve tüketici güvenindeki 
+artışı yansıtmaktadır. Ziyaret endeksindeki iyileşme, 
+alışveriş merkezlerinin tüketici çekme kapasitesini 
+artırarak saat perakendecileri için önemli bir satış kanalı 
+olarak öne çıkmasını sağlamaktadır. 
+Kaynak: Saat ve Saat yönetimi, AYD, Şirket web siteleri, Masaüstü araştırmaları
+
+===== PAGE 63 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+63Document Classification: KPMG Public
+Büyükşehirler ve gelişmiş bölgelerdeki yüksek 
+AVM sayısı bu bölgelerdeki yüksek tüketim potansiyelini 
+göstermektedir
+Alışveriş merkezleri
+Türkiye'deki AVM dağılımı, şehirlerin ekonomik gelişmişlik seviyeleri ile bölgesel nüfus yapılarının etkilerini 
+yansıtmaktadır.
+Türkiye'deki alışveriş merkezlerinin şehirler bazındaki dağılımı, ticari yatırımların yoğunlaştığı bölgelerle paralellik 
+göstermektedir. Büyük şehirler ve ekonomik olarak gelişmiş bölgelerde AVM sayıları daha fazladır. Bölgesel dağılıma 
+bakıldığında, Marmara Bölgesi 200 AVM ile lider konumdadır ve toplam AVM sayısının %44,7’sini oluşturmaktadır. 
+Özellikle İstanbul, 131 AVM ile ülke genelindeki AVM'lerin %29,3'ünü barındırarak AVM satış kanalı için merkez haline 
+gelmiştir. Marmara Bölgesi'ni, 74 AVM ile İç Anadolu Bölgesi ve 67 AVM ile Ege Bölgesi takip etmektedir. Bu 
+bölgelerdeki yüksek AVM sayıları, yoğun nüfus, ekonomik faaliyetler ve tüketici harcamalarının yüksekliğiyle 
+ilişkilendirilmektedir ve saat satışları için fırsatlar yaratmaktadır.
+Türkiye saat pazarı – Kanallar – Alışveriş merkezleri
+Bölge AVM Sayısı İlgili bölgedeki en çok AVM’nin bulunduğu il Bölgede en çok AVM’nin bulunduğu ildeki AVM sayısı
+Marmara 200 İstanbul 131
+İç Anadolu 74 Ankara 43
+Ege 67 İzmir 27
+Akdeniz 35 Antalya 18
+Karadeniz 34 Samsun 7
+Güneydoğu Anadolu 21 Diyarbakır 6
+Doğu Anadolu 16 Van / Elazığ / Erzurum 3
+Toplam 447
+AVM’lerin bölgelere dağılımı, 2024(1)
+Not: (1) 20 Ağustos 2024 tarihindeki AYD verileri baz alınmıştır.
+Kaynak: AYD, Masaüstü araştırmaları
+Alışveriş merkezleri
+Adet
+AVM’lerin şehirlere göre dağılımı(1) 1 – 6
+7 – 12
+13 – 18
+19 – 24
+25+
+AVM bulunmamaktadır
+===== PAGE 64 =====
+Cadde mağazaları
+===== PAGE 65 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+65Document Classification: KPMG Public
+Saat sektöründe öne çıkan şirketlerin cadde mağazaları 
+işlek bölgelerde konumlanmışken AVM mağaza sayılarına 
+göre oldukça limitli adettedir
+Türkiye saat pazarı – Kanallar – Cadde mağazaları
+Not: (1) İstiklal Caddesi, Bağdat Caddesi ve Nişantaşı Bölgesi (Rumeli, Teşvikiye, Vali Konağı ve Abdi İpekçi Caddeleri) baz alınmıştır.
+Kaynak: Saat ve Saat yönetimi, Cushman & Wakefield İstanbul High Streets 2023, Şirket web siteleri, Masaüstü araştırmaları
+Cadde mağazaları
+Cadde mağazaları, yüksek yaya trafiğine sahip caddelerde veya alışveriş bölgelerinde yer alan satış 
+noktalarıdır.
+Cadde mağazaları, yerel tüketicilerin günlük yaşamında ve turistlerin ziyaretlerinde saat ürünlerine erişim kolaylığı 
+sağlamaktadır. İstanbul, Ankara ve İzmir gibi büyük şehirlerdeki konumları, saat markalarının geniş bir müşteri kitlesine 
+ulaşmasını ve marka bilinirliğini artırmasını desteklemektedir.
+Saat ve Saat
+5
+Cadde mağazası
+Şirket A
+4
+Cadde mağazası
+Cushman & Wakefield'ın High Streets 2023 raporuna göre, 2023 yılında tüm caddelerde ortalama 
+müşteri trafiği, 2022 yılına kıyasla artış göstermiştir.
+2023 yılında İstiklal Caddesi, Bağdat Caddesi ve Nişantaşı Bölgesi'nde müşteri trafiğinde yaşanan artışın, 
+Türkiye perakende sektöründeki ekonomik canlılığın yeniden sağlanmasında rol oynayacağı 
+öngörülmektedir.
+Teknoloji entegrasyonu perakende sektöründe daha belirgin hale gelmiş ve deneyimsel 
+perakendecilik ön planda olmuştur.
+Perakendeciler, müşteri deneyimini artırmak amacıyla dijital çözümler ve etkileşimli teknolojilere daha fazla 
+yatırım yapma eğilimindedir.
+Saatin de içinde bulunduğu giyim ve ayakkabı sektörü, sokak mağazalarında en yüksek kiralama 
+talebini oluşturarak bu kanalın perakende alanındaki önemini vurgulamaktadır.
+2022 yılında yeni mağaza kiralamalarının %35'i, 2023 yılında ise %30'u giyim ve ayakkabı sektöründe 
+gerçekleştirilmiştir. Her iki yılda da en yüksek işlem hacmi bu sektörde kaydedilmiştir. Bu kategoriyi %26,7 ile 
+gıda ve içecek sektörü takip etmiştir.
+Gelecek yıllarda Türkiye'deki cadde mağazalarına 
+yönelik talebin, teknolojinin fiziksel perakendeye 
+entegrasyonu ve deneyimsel perakendeciliğin 
+genişlemesiyle artacağı öngörülmektedir. 
+2023 itibarıyla, İstanbul'daki İstiklal Caddesi, en çok ziyaret 
+edilen cadde konumunu sürdürürken Nişantaşı'ndaki Abdi 
+İpekçi Caddesi, en yüksek kira bedelleri ile öne çıkmıştır. 6 
+Şubat Depremi sonrası Bağdat Caddesi'nde hızlanan 
+kentsel dönüşüm süreçlerinin gelecekte perakende 
+sektörüne olumlu katkılar sağlayacağı öngörülmektedir. Saat 
+sektörü bağlamında, bu gelişmeler, yenilikçi ve teknoloji 
+odaklı mağaza konseptlerinin yaygınlaşmasını teşvik edecek 
+ve daha dinamik bir pazar ortamı oluşturacaktır.
+İstatistikler(1)
+===== PAGE 66 =====
+Havalimanı
+===== PAGE 67 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+67Document Classification: KPMG Public
+Öne çıkan saat perakendecilerinin havalimanı mağazaları, 
+Türkiye’nin en çok yolcu trafiği olan İstanbul 
+Havalimanı’nda konumlanmıştır
+Türkiye saat pazarı – Kanallar – Havalimanı
+Not: (1) Vergiden muaf anlamına gelmektedir. (2) Şirketlerin duty-free mağazaları içindeki stantları hesaplamaya katılmamıştır.
+Kaynak: Saat ve Saat yönetimi, DHMI 2023 Havayolu Sektör Raporu, Şirket web siteleri, Masaüstü araştırmaları
+Havalimanı
+Havalimanları, saat satışları için uluslararası müşteri kitlesine doğrudan erişim sağlayan bir kanal olarak 
+konumlanmaktadır.
+Havalimanlarında dış hatlarda gerçekleştirilen satışlar, genellikle duty-free(1) statüsünden faydalanarak tüketicilere 
+vergisiz alışveriş yapma imkanı sunar. Bu durum, saat satışlarını artırabilecek bir teşvik unsuru olarak 
+değerlendirilmektedir.
+Saat ve Saat (2)
+4
+Havalimanı 
+mağazası
+Şirket A(2)
+2
+Havalimanı 
+mağazası
+Havalimanlarında yer alan mağazalar, yüksek gelir grubuna 
+mensup, iş veya tatil amaçlı seyahat eden ve lüks ürünlere 
+yönelik talebi yüksek olan bir müşteri kitlesine hitap etmektedir. 
+Bu müşteri segmenti, kaliteye ve marka prestijine önem veren, 
+hızlı karar verme eğiliminde olan bir profili yansıtmaktadır.
+Türkiye'deki havalimanları arasında İstanbul Havalimanı, dünya ve Avrupa sıralamalarındaki yüksek yolcu 
+trafiği konumu ile geniş bir tüketici potansiyeline sahiptir.
+2023 yılında İstanbul Havalimanı, yolcu trafiği bazında Avrupa genelinde ikinci, dünya genelinde ise yedinci sıradadır. 
+Aynı yıl Türkiye dış hat yolcu trafiğinin %47,2’si buradan gerçekleşmiştir. Saat ve Saat ile Şirket A markalarının tüm 
+havalimanı mağazaları yalnızca İstanbul Havalimanı'nda bulunmaktadır. İstanbul Havalimanı'nda saat satan 29 
+markanın 12’si lüks segmentte, 5’i moda, 5’i mücevher, 4’ü yerel çok markalı saat perakende ve 3’ü spor ve günlük 
+saat kategorisinde yer almaktadır. Bu durum, İstanbul Havalimanı'nın sahip olduğu geniş müşteri kitlesi ve ticari 
+fırsatlarının bir sonucu olarak değerlendirilmektedir.
+Milyon kişi
+Türkiye yıllık yolcu trafiği
+2016 2017 2018 2019 2020 2021 2022 2023
+174,2
+193,6
+210,9 208,9
+81,7
+128,4
+182,2
+214,1
+%3,0 Türkiye'deki havalimanlarının artan yolcu trafiği, saat markalarına büyük 
+bir müşteri kitlesine ulaşma fırsatı 
+sunmaktadır.
+2016 yılında 174,2 milyon olan toplam 
+yolcu trafiği, 2019 yılında 208,9 milyon 
+kişiye ulaşmıştır. Pandemi dönemi 
+etkisiyle 2020'de 81 milyon kişiye düşen 
+trafik, 2023 itibarıyla 214 milyon kişiye 
+yükselmiştir.
+===== PAGE 68 =====
+Markaların çevrimiçi 
+mağazaları
+===== PAGE 69 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+69Document Classification: KPMG Public
+Çevrimiçi mağazalar, saat markalarının tüketicilerin 
+alışveriş deneyimini artırıcı marka stratejileri 
+geliştirmelerine destek olmaktadır
+Türkiye saat pazarı – Kanallar – Markaların çevrimiçi mağazaları
+Kaynak: Şirket web siteleri, Masaüstü araştırmaları
+Markaların kendi çevrimiçi web siteleri ve uygulamaları, tam kontrol ve daha yüksek kar marjları sunarak 
+marka kimliği ve müşteri verileri üzerinde daha fazla sahiplik sağlar.
+Bu kanallar, markanın müşteri verilerini toplamasına ve kişiselleştirilmiş alışveriş deneyimi sunmasına imkan 
+tanımaktadır. Markalar, kendi web siteleri ve uygulamalarında müşterilerine özel fırsatlar ve kişiselleştirilmiş 
+hizmetler sunarak daha derin bir müşteri ilişkisi geliştirebilmektedir. Markaların ürünlerini ve değerlerini daha özgün 
+bir şekilde tanıtmalarına olanak tanımaktadır. Ayrıca, müşteri geri bildirimlerini doğrudan alarak, hizmetlerini ve 
+ürünlerini sürekli iyileştirebilmekte ve müşteri memnuniyetini artırabilmektedirler.
+Markaların çevrimiçi web siteleri ve mobil uygulamaları, tam kontrol sağlarken daha yüksek kar marjları 
+elde etmelerine ve marka yönetimi ile müşteri verileri üzerinde daha fazla sahip olmalarına olanak 
+tanımaktadır.
+Çevrimiçi kanallar, markanın müşteri verilerini toplamasına ve kişiselleştirilmiş alışveriş deneyimi sunmasına imkan 
+tanımaktadır. Markalar, web siteleri ve uygulamalarında müşterilerine özel fırsatlar ve kişiselleştirilmiş hizmetler 
+sunarak daha derin müşteri ilişkileri geliştirmektedir. Markaların ürünlerini ve değerlerini daha özgün bir şekilde 
+tanıtmalarına olanak tanımaktadır. Ayrıca, müşteri geri bildirimlerini doğrudan alarak hizmetlerini ve ürünlerini 
+sürekli iyileştirmekte ve müşteri memnuniyetini artırmaktadır.
+Markaların web siteleri üzerinden saat satışlarına odaklanmaları, rakiplerinden farklılaşma ve marka 
+hikayelerini daha etkili bir şekilde sunma imkanı sağlamaktadır.
+Saat sektöründe markalar çevrimiçi kanalları kullanarak tüketiciye yalnızca bir ürün satmak yerine saatlerinin 
+ardındaki zanaatkarlık, kalite ve estetiği vurgulayarak daha kapsamlı bir marka deneyimi yaşatmaktadır. Bu yaklaşım 
+uzun vadede marka sadakatini artırarak müşteri bağlılığını güçlendirmektedir. Web siteleri, markaların yeni saat 
+trendlerini ve müşteri beklentilerini daha hızlı bir şekilde analiz etmesine ve pazardaki değişimlere daha hızlı yanıt 
+vermesine yardımcı olmaktadır. Çevrimiçi olarak sunulan özel içeriklerin, sanal mağaza turlarının, kişiselleştirilmiş 
+ürün önerilerinin ve yalnızca çevrimiçi olarak sunulan promosyonların, müşteri ilişkilerini güçlendirdiği ve alışveriş 
+deneyimini geliştirdiği gözlemlenmektedir.
+Fiziksel mağazalarda veya e-ticaret pazaryerlerinde sunulması daha zor olan bu özellikler, markaların kendi web 
+sitelerini kullanarak müşteri deneyimini zenginleştirmesine ve rekabet avantajı elde etmesine olanak tanımaktadır. 
+Markalar, ürün sigorta kapsamlarının detaylı anlatımını, özel indirim duyurularını ve sıkça sorulan sorular bölümlerini 
+web siteleri aracılığıyla sunarak müşteri güvenini ve memnuniyetini artırmaktadır. Bu unsurlar, web sitelerinin fiziksel 
+mağazalar ve e-ticaret pazaryerlerinden ayıran özellikler arasında yer almaktadır.
+Markaların çevrimiçi mağazaları
+Markaların çevrimiçi web siteleri ve mobil uygulamaları, elde ettikleri tüketici verileriyle şirketlerin marka 
+stratejilerini daha odaklı oluşturmalarına olanak tanımaktadır.
+Çevrimiçi kanallar, markaların müşteri verilerini toplamasını ve müşterilere kişiselleştirilmiş deneyimler sunulmasını 
+sağlamaktadır. Markaların bu şekilde daha derin müşteri ilişkileri geliştirerek ürünlerini tanıttığı ve müşteri geri 
+bildirimleriyle hizmetlerini sürekli iyileştirmeyi hedefledikleri gözlemlenmektedir.
+Saat ve Saat
+çevrimiçi 
+mağazası
+var
+Şirket A
+çevrimiçi 
+mağazası
+var
+
+===== PAGE 70 =====
+E-ticaret pazaryerleri
+===== PAGE 71 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+71Document Classification: KPMG Public
+E-ticaret kanalları, saat şirketlerinin geniş kitlelere 
+erişmesine destek olurken markaların bilinirliğini 
+artırmakta ve operasyonel kolaylıklar sağlamaktadır
+Türkiye saat pazarı – Kanallar – E-ticaret pazaryerleri
+Not: (1) Saat ve Saat öne çıkan dört e-pazaryerine ek olarak yedi e-pazaryerinde daha bulunmaktadır.
+Kaynak: Saat ve Saat yönetimi, Ticaret Bakanlığı, ETBIS, Şirket web siteleri, Masaüstü araştırmaları
+Markaların kendi çevrimiçi web siteleri ve uygulamaları, tam kontrol ve daha yüksek kar marjları sunarak 
+marka kimliği ve müşteri verileri üzerinde daha fazla sahiplik sağlar.
+Bu kanallar, markanın müşteri verilerini toplamasına ve kişiselleştirilmiş alışveriş deneyimi sunmasına imkan 
+tanımaktadır. Markalar, kendi web siteleri ve uygulamalarında müşterilerine özel fırsatlar ve kişiselleştirilmiş 
+hizmetler sunarak daha derin bir müşteri ilişkisi geliştirebilmektedir. Markaların ürünlerini ve değerlerini daha özgün 
+bir şekilde tanıtmalarına olanak tanımaktadır. Ayrıca, müşteri geri bildirimlerini doğrudan alarak, hizmetlerini ve 
+ürünlerini sürekli iyileştirebilmekte ve müşteri memnuniyetini artırabilmektedirler.
+Markaların çevrimiçi mağazaları
+Markaların kendi çevrimiçi web siteleri ve uygulamaları, tam kontrol ve daha yüksek kar marjları sunarak 
+marka kimliği ve müşteri verileri üzerinde daha fazla sahiplik sağlamaktadır. 
+Bu kanallar, markanın müşteri verilerini toplamasına ve kişiselleştirilmiş alışveriş deneyimi sunmasına imkan 
+tanımaktadır. Markalar, kendi web siteleri ve uygulamalarında müşterilerine özel fırsatlar ve kişiselleştirilmiş 
+hizmetler sunarak daha derin bir müşteri ilişkisi geliştirmektedir. Markaların ürünlerini ve değerlerini daha özgün bir 
+şekilde tanıtmalarına olanak tanımaktadır. Ayrıca, müşteri geri bildirimlerini doğrudan alarak, hizmetlerini ve 
+ürünlerini sürekli iyileştirmekte ve müşteri memnuniyetini artırmaktadır.
+E-ticaret pazaryerleri
+E-ticaret pazaryerleri, saat satıcılarının geniş bir müşteri tabanına hitap etmesini sağlayan önemli çevrimiçi 
+platformlardır.
+Bu platformlar, satıcıları bir araya getirerek geniş bir saat yelpazesi sunmakta ve müşteri tabanına erişimi ile birçok 
+operasyonel sürecin yönetimini kolaylaştırmaktadır. Markalar ise bu platformlar üzerinden ürünlerini hızlıca 
+satabilmekte ve müşteri erişimini artırabilmektedir.
+Çevrimiçi satış kanallarındaki büyüme, saat 
+sektöründe geleneksel perakende modelinin 
+dönüşümüne ve dijital adaptasyonun hız 
+kazanmasına yol açmıştır.
+Türkiye’de 2019 yılında 68,5 bin olan e-ticaret yapan 
+işletme sayısı, 2023 yılına kadar %69,1'lik bir YBBO 
+ile artarak 559,4 bine ulaşmıştır. Bu artış, özellikle 
+2020 ve 2021 yıllarında pandeminin etkisiyle 
+dijitalleşme süreçlerinin gelişmesi sonucu hız 
+kazanmış ve işletme sayısında bir büyüme 
+gözlemlenmiştir. Bu gelişme, saat sektöründe rekabet 
+avantajına sahip olmak için dijital stratejilere ve 
+çevrimiçi varlıkların güçlendirilmesine olan ihtiyacı 
+artırmıştır.
+2019 2020 2021 2022 2023
+68,5
+256,9
+484,3
+548,7 559,4
+%69,1
+Bin adet
+Türkiye’de e-ticaret yapan işletmeler
+E-ticaret pazaryerleri satıcılara maliyet düşürme, 
+operasyonel kolaylık, güvenilirlik artışı ve 
+uluslararası pazarlara açılma gibi avantajlar 
+sunmaktadır.
+E-ticaret pazaryerleri var olan müşteri tabanı sayesinde 
+düşük pazarlama maliyetleri sunmaktadır. Anlaşmalı 
+kargo şirketleriyle veya kendi kuryeleriyle çalışarak 
+optimize edilmiş lojistik, depolama ve paketleme 
+sağlamakla birlikte, kredi kartı, banka transferi, dijital 
+cüzdanlar gibi çeşitli ödeme seçenekleri ve güvenli 
+ödeme altyapılarıyla otomatik faturalandırma hizmetleri 
+sunarak müşterilere ve satıcılara esneklik 
+sağlamaktadır. Platformların sunduğu marka 
+güvenilirliği, ürünlerin pazarlanmasını ve satıcıların 
+rekabet avantajı elde etmesini desteklemektedir.          
+E-ticaret platformlarının satıcılara uluslararası pazarlara 
+açılma fırsatı sunduğu gözlemlenmiştir.
+Saat ve Saat
+4(1)
+Öne çıkan 
+e-pazaryerinde
+Şirket A
+1
+Öne çıkan
+E-pazaryerinde
+E-ticaret pazaryerleri
+E-ticaret pazaryerleri, saat satıcılarının geniş bir müşteri tabanına ulaşmasını ve satış yapmasını sağlayan 
+önemli çevrimiçi platformlardır.
+E-ticaret platformları, çeşitli satıcıları bir araya getirerek geniş bir ürün yelpazesi sunmakta ve birçok operasyonel 
+sürecin yönetimini kolaylaştırmaktadır. Türkiye'de öne çıkan e-ticaret pazaryerleri arasında dört ana platform 
+bulunmaktadır. Bu platformlar, saat satıcılarına geniş bir pazar sunarak müşteri erişimini ve satış potansiyelini 
+artırmaktadır.
+===== PAGE 72 =====
+2.3
+Pazarı etkileyen
+faktörler
+===== PAGE 73 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+73Document Classification: KPMG Public
+Saat pazarını etkileyen faktörler
+Türkiye saat pazarı – Pazarı etkileyen faktörler 
+Reel GSYİH ve reel GSYİH büyümesi
+Harcanabilir gelir
+Nüfus artışı ve işsizlik
+Kentleşme
+Yıllık ortalama döviz kuru
+Yıl sonu tüketici fiyat endeksi
+AVM toplam kiralanabilir alan
+E-ticaret satış hacmi, perakende e -ticaret satış hacmi
+E-ticaret işlem sayısı
+Toplam ziyaretçi sayısı
+Harcama türlerine göre turizm geliri
+Makroekonomik ve sosyo- demografik göstergelerSaat pazarı göstergeleri
+Etki
+Pozitif etki:         Negatif etki:
+===== PAGE 74 =====
+Makroekonomik 
+ve 
+sosyo-demografik 
+göstergeler
+===== PAGE 75 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+75Document Classification: KPMG Public
+Türkiye'nin ekonomisi dinamik yapısıyla öne çıkarken 
+ekonomik performans piyasa koşulları  ile şekillenmektedir 
+(1/2)
+Türkiye saat pazarı – Pazarı etkileyen faktörler – Makroekonomik ve sosyo-demografik göstergeler
+Türkiye reel GSYİH ve reel GSYİH büyümesi
+Trilyon TL, % 
+Türkiye harcanabilir gelir
+Milyar USD, % 
+Türkiye nüfus artışı ve işsizlik
+Milyon kişi, %
+2023 yılında 2,2 trilyon TL olan GSYİH’nin 2024 – 
+2028 yılları arasında %3,4’luk YBBO ile 
+büyüyerek 2028 yılında yaklaşık 2,6 trilyon TL’ye 
+ulaşacağı öngörülmektedir. Bu durumun 
+tüketicilerin harcamalarının yükselmesine yol 
+açarak çeşitli sektörlerde olumlu etkiler yaratması 
+beklenmektedir.
+Türkiye harcanabilir gelirinin 2023 – 2028 yılları 
+boyunca %9,6 YBBO ile büyüyeceği ve 2023 
+yılında 692 milyar USD olan hacmin 2028 yılı 
+itibarıyla yaklaşık 1 trilyon USD’ye ulaşacağı 
+öngörülmektedir. Harcanabilir gelirdeki artışın, 
+tüketici talebini artırarak perakende gibi 
+sektörlerde büyümeyi hızlandırması, ve ekonomik 
+canlanmaya katkı sağlaması öngörülmektedir.
+Türkiye kentleşme
+%
+2028 yılında toplam nüfus içerisindeki kentsel 
+nüfus oranının %80’e ulaşacağı 
+öngörülmektedir. Kentleşmenin hız kazanması 
+ile birlikte pek çok sektörde talep ve yatırımların 
+artması beklenmektedir.
+0
+5
+10
+15
+20
+25
+0,0
+0,5
+1,0
+1,5
+2,0
+2,5
+3,0
+2018
+2020
+11,52
+2021
+5,71
+2022
+4,49
+2023
+3,14
+2025T
+3,52
+2026T
+3,53
+0,61
+2027T
+3,76
+2019
+2028T
+3,21
+2024B
+1,8 1,8 1,8 2,0 2,1
+1,68
+2,3 2,4 2,4 2,5 2,6 2,2 %4,7
+%3,4
+GYSİH büyüme GSYİH
+2018
+%76
+%24
+2019
+%76
+%24
+2020
+%77
+%23
+2021
+%77
+%23
+2022
+%78
+%22
+2023
+%75
+%22
+2024B
+%78
+%22
+2025T
+%79
+%21
+2026T
+%79
+%21
+2027T
+%80
+%20
+2028T
+100%
+%25
+%78
+Kentsel nüfus Kırsal nüfus
+9,2 2,0 8,8
+0
+200
+400
+600
+800
+1.000
+1.200
+(1,1)
+2019
+(5,4)
+2020
+10,5
+2021
+15,0 27,3
+2023
+2025T
+2026T
+12,2
+2024B
+2027T
+(13,0)
+2028T
+2018
+16,2457 452 428 473 544
+2022
+804 879 896 1.005
+1.093
+692
+%8,6
+%9,6
+Harcanabilir gelir büyüme Harcanabilir gelir
+2018 yılında 84,4 milyon olan Türkiye nüfusu, 
+2018 – 2023 dönemi içerisinde %0,7’lik bir YBBO 
+ile artarak 2023 yılında 87,3 milyona ulaşmıştır. 
+Aynı yıl %9,4 olarak kaydedilen işsizlik oranının, 
+OVP 2025 – 2027 öngörüsüne göre 2024’te 
+%9,3’e, 2027’de ise %8,8’e düşmesi 
+beklenmektedir. 
+9,4 9,3 9,6 9,2 8,8 20
+60
+80
+0
+50
+100
+150
+250
+0
+10,9
+2018
+13,8
+2019
+13,2
+2020
+12,0
+2021
+10,5
+2023
+2024B
+2025T
+2026T
+2027T
+84,4 85,4 86,1 86,7 87,1 87,3 87,5 87,7 87,9 88,2
+2022
+%0,5
+İşsizlik oranı Toplam nüfus
+Tahmini veriler
+Kaynak: EIUKaynak: Orta Vadeli Program 2025 – 2027, EIU
+Kaynak: EIU Kaynak: EIU
+===== PAGE 76 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+76Document Classification: KPMG Public
+Türkiye'nin ekonomisi dinamik yapısıyla öne çıkarken 
+ekonomik performans piyasa koşulları  ile şekillenmektedir 
+(2/2)
+Türkiye saat pazarı – Pazarı etkileyen faktörler – Makroekonomik ve sosyo-demografik göstergeler
+Türkiye’de döviz kurunun artış göstereceği öngörülmektedir. 2018 yılında 4,83 seviyesinde olan USD / TL 
+kuru, 2019'da 5,67, 2020'de 7,01, 2021'de ise 8,85 seviyesine yükselmiştir. 2024 yılı için öngörülen döviz 
+kuru 33,72 seviyesindedir. Döviz kurunun 2025'te 40,38 ve 2028'de 49,75 seviyelerine ulaşacağı tahmin 
+edilmektedir.
+4,8 5,7 7,0 8,9
+16,5
+23,7
+33,7
+40,4 44,8 46,8 49,8
+2018 2019 2020 2021 2022 2023 2024B 2025T 2026T 2027T 2028T
+USD / TL
+Türkiye yıllık ortalama döviz kuru
+%
+Türkiye yıl sonu tüketici fiyat endeksi
+Tüketici Fiyat Endeksi’nin 2024 itibarıyla yavaşlayarak düşüşe geçmesi beklenmektedir. Bu durumun, ülke 
+ekonomisi üzerinde olumlu etkiler yaratacağı ve ekonomik aktiviteyi artıracağı öngörülmektedir. Düşen 
+TÜFE, fiyatların daha düşük seviyelerde artması anlamına gelmekte ve bu da tüketicilerin alım gücünü 
+korumasına yardımcı olmaktadır. Yüksek TÜFE, ekonomik belirsizlikler yaratmakta ve işletmelerin maliyet 
+tahminlerini zorlaştırmaktadır. TÜFE’nin düşüşü, fiyat istikrarını artırarak yatırım ve tüketim kararlarını 
+olumlu yönde etkilemektedir ve sürdürülebilir büyümeyi desteklemektedir. OVP 2025 – 2027 öngörüsüne 
+göre, bu oranın 2027’de %7’ye düşmesi beklenmektedir.
+16,4 15,2 12,3
+72,4
+64,8
+41,5
+17,5
+9,7 7,0
+2018 2019 2020
+19,6
+2021 2022 2023 2024B 2025T 2026T 2027T
+Kaynak: Orta Vadeli Program 2025 – 2027, EIU, Masaüstü araştırmaları
+Tahmini veriler
+Kaynak: EIU
+===== PAGE 77 =====
+AVM yatırımları
+===== PAGE 78 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+78Document Classification: KPMG Public
+Alışveriş merkezleri Türkiye’de hem sosyoekonomik hem de ticari faaliyetlerin merkezi haline 
+gelmiştir. Bu alana yapılan yatırımlar, tüketici taleplerini karşılamayı hedefleyerek perakende 
+sektörünün gelişimini hızlandırmaktadır, markaların erişim alanını genişletmektedir ve büyümeyi 
+teşvik etmektedir. Yatırımların artması, yerli ve yabancı markaların pazara girişini 
+kolaylaştırmaktadır. Bu durum, sektördeki rekabeti artırarak ürün çeşitliliğinin genişlemesine ve 
+tüketici tercihlerinin daha da çeşitlenmesine olanak sağlamaktadır.
+Türkiye’de AVM yatırımları perakende sektörünün 
+büyümesini desteklemektedir
+Kaynak: GYODER Gösterge Türkiye Gayrimenkul Sektörü Raporu 2024 / 1 , AYD, Masaüstü araştırmaları
+GYODER’in 2024 Gösterge Türkiye Gayrimenkul Sektörü 
+Raporu’na göre 2023 yılında Türkiye genelinde toplam 137 bin 
+m² kiralanabilir alana sahip 5 yeni alışveriş merkezi açılmıştır. 
+Halihazırda 361 bin m² kiralanabilir alana sahip 10 alışveriş 
+merkezi ise inşaat halindedir ve bu projelerin 2025 yılı sonuna 
+kadar tamamlanması beklenmektedir. Bu projelerin 
+tamamlanmasıyla birlikte Türkiye genelinde toplam arzın 14,4 
+milyon m² seviyesine ulaşacağı öngörülmektedir.
+5 yeni AVM
+2023 yılında
+10 yeni AVM
+2025 yılı sonuna kadar
+2024 AVM 
+yatırım değeri
+50 milyar USD
+Milyon m2
+AVM toplam kiralanabilir alan
+Enflasyon oranlarının önümüzdeki beş yıllık dönemde azalması ile birlikte Türkiye'deki alışveriş 
+merkezi yatırımlarında artış beklenmektedir. Gayrimenkul yatırım ortaklıkları ve fonları ile alternatif 
+finansman yöntemlerinin sektördeki büyümeyi destekleyeceği öngörülmektedir.
+AYD Başkanı'nın değerlendirmelerine göre, lüks tüketim harcamaları ve alışveriş merkezi yatırımları, 
+enflasyon oranlarıyla yakından ilişkilidir. Türkiye enflasyon oranlarının 2024 yılı sonrasında azalması ile 
+AVM yatırımlarının artması beklenmektedir. Sektörün büyüme potansiyelini artırmak amacıyla, 
+gayrimenkul yatırım ortaklıkları (GYO) ve gayrimenkul yatırım fonları (GYF) gibi alternatif finansman 
+yöntemlerinin daha fazla kullanılacağı öngörülmektedir. Bu ortaklık ve fonların, kiralanabilir alanların 
+artışıyla uyumlu bir yatırım ortamının oluşmasına katkıda bulunacağı tahmin edilmektedir. Alışveriş 
+merkezi yatırımlarındaki artışın, perakende sektöründe kiralanabilir alanların genişlemesiyle markaların 
+yeni satış noktalarına erişimini artırarak büyüme potansiyellerini desteklemesi beklenmektedir.
+Türkiye saat pazarı – Pazarı etkileyen faktörler – AVM yatırımları
+2011 2016 2021 2022 2023 2024B 2025T
+7,0
+11,2
+13,8 13,9 14,0 14,0 14,4
+%5,3
+Tahmini veriler
+===== PAGE 79 =====
+E-ticaret
+===== PAGE 80 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+80Document Classification: KPMG Public
+Türkiye'de e-ticaretin dijital altyapıdaki ve tüketici 
+alışkanlıklarındaki değişimlerle büyüme kaydettiği 
+gözlemlenmiştir
+Türkiye saat pazarı – Pazarı etkileyen faktörler – E-ticaret
+E-ticaret, işletmelerin fiziksel sınırlardan bağımsız olarak global ölçekte faaliyet göstermesine ve 
+geniş müşteri kitlelerine ulaşmasına olanak tanıyan bir ticaret modelidir. Türkiye'de e-ticaret 
+sektörü, yıllar içerisinde istikrarlı bir büyüme sergilemiş ve perakende sektöründe önemli bir paya 
+sahip olmuştur.
+E-ticaret satış hacmi
+Milyar TL
+%36
+%64
+2020
+%39
+%61
+2021
+%43
+%57
+2022
+%47
+%53
+2023
+226
+381
+800
+1.855
+%101,7
+2020 – 2023 yılları arasında Türkiye e-
+ticaret satış hacmi %101,7‘lik YBBO ile 
+büyümüştür ve 2023 yılında perakende e-
+ticaret satışları toplam e-ticaret hacminin 
+yaklaşık %53'ünü oluşturmuştur. Bu 
+büyüme, dijital altyapının gelişimi, mobil 
+cihaz kullanımındaki artış ve dijital ödeme 
+sistemlerindeki ilerlemelerle 
+desteklenmiştir. Pandemi sonrası 
+çevrimiçi alışveriş alışkanlıklarının kalıcı 
+hale gelmesi, tüketicilerin geniş ürün 
+yelpazesi, hızlı teslimat ve fiyat 
+karşılaştırma imkanlarıyla e-ticarete 
+yönelmesini sağlamıştır. 
+Kaynak: Ticaret Bakanlığı, Masaüstü araştırmaları
+Türkiye perakende e-ticaret satış hacmi Diğer
+Kaynak: Ticaret Bakanlığı
+2020 yılında e-ticaret platformlarında 
+2,3 milyar adet işlem yapılmıştır ve son 
+dört yılda işlem sayısı 2,5 kat artarak 
+5,9 milyara ulaşmıştır.
+ 
+2020 – 2023 yılları arasında %36,9’luk 
+YBBO ile büyüyen e-ticaret işlem sayısı, 
+tüketicilerin son dört yılda çevrimiçi 
+platformlara yöneldiğini göstermektedir. 
+2,3
+3,3
+4,8
+5,9
+2020 2021 2022 2023
+%36,9
+E-ticaret işlem sayısı
+Milyar adet
+===== PAGE 81 =====
+Turizm
+===== PAGE 82 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+82Document Classification: KPMG Public
+Turizm sektöründeki olumlu gelişmeler, saat 
+sektöründeki satışların artmasını desteklemektedir
+Türkiye saat pazarı – Pazarı etkileyen faktörler – Turizm
+2023 yılında, dünyanın en çok ziyaretçi çeken beşinci ülkesi olan Türkiye’de turizm, ülke ekonomisi 
+için önemli gelir kaynakları arasında yer almaktadır. Alışveriş yapan turistlerin harcamalarının, 
+özellikle lüks tüketim ürünleri ve perakende sektörünü desteklediği gözlemlenmektedir.
+2018 2019 2020 2021 2022 2023
+46,1
+51,7
+16,0
+30,0
+51,4
+56,7
+%4,2
+Toplam ziyaretçi sayısı
+Milyon kişi
+2018 – 2023 yılları arasında Türkiye'ye 
+gelen ziyaretçi sayısında büyüme 
+trendi gözlemlenmiştir.
+2019 – 2020 yılları arasında COVID-19 
+pandemisinin etkisiyle ziyaretçi sayısında 
+%69,1 oranında keskin bir düşüş yaşayan 
+Türkiye, 2021 – 2023 yılları arasında 
+%37,4 oranında bir artış yaşayarak 2023 
+yılında 56,7 milyon ziyaretçiyi 
+ağırlamıştır. Türkiye'ye gelen ziyaretçi 
+sayısındaki artış, perakende sektörü için 
+fırsat yaratmaktadır. 
+2018 – 2023 yılları arasında, turizm 
+geliri 35,9 milyar USD’den 55,9 milyar 
+USD’ye çıkarken giyim ve ayakkabı 
+harcamaları 3,7 milyar USD’den 5,8 
+milyar USD’ye yükselmiştir.
+Saatleri de içeren giyim ve ayakkabı 
+harcamaları, turizm harcamalarının %10 
+– 13’lük dilimini oluşturarak bu 
+kategorinin istikrarlı biçimde payını 
+koruduğunu göstermektedir. Turizm 
+gelirlerindeki toparlanmanın, genel olarak 
+lüks tüketim mallarına ve saat sektörüne 
+olumlu yansıyacağı öngörülmektedir. 
+Harcama türlerine göre turizm geliri
+Milyar USD
+%19
+%11
+%40
+2019
+%24
+%10
+%19
+%12
+%35
+2020
+%22
+%11
+%19
+%13
+%36
+2021
+%18
+%19 %19
+%11
+%41
+2022
+%20
+%11
+%19
+%10
+%40
+2023
+%19
+%11
+42,9
+15,2
+30,3
+49,9
+55,9
+%10
+%20
+%11
+%40
+2018
+%11
+35,9
+%9,2
+Yeme içme Konaklama Ulaştırma Giyim ve ayakkabı Diğer
+Kaynak: UN Tourism, TÜİK, Masaüstü araştırmaları
+Kaynak: TÜRSAB
+===== PAGE 83 =====
+03
+Trendler
+===== PAGE 84 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+84Document Classification: KPMG Public
+ 84
+Saat pazarını etkileyen trendler arasında  dijital dönüşüm, 
+tüketici tercihleri ve kanal trendleri öne çıkmaktadır
+Dijital dönüşüm
+• E-ticarette güvenli çevrimiçi 
+ödeme
+• Yapay zeka ve veri analitiği 
+• Artırılmış gerçeklik (AR) 
+• Mobil uygulamalar ve mobil ticaret 
+(M-Ticaret)
+Tüketici tercihleri
+• Kişiselleştirme
+• Hediye
+• Mağaza deneyimi
+• Bireysel ithalat 
+regülasyonları
+• Sürdürülebilirlik
+• Döngüsel ekonomi
+Kanal trendleri
+• Dijital pazarlama
+• Ünlülerle iş birlikleri 
+• Çok kanallı perakendecilik
+Kaynak: Masaüstü araştırmaları
+Trendler
+===== PAGE 85 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+85Document Classification: KPMG Public
+ 85
+Markaların dijital dönüşümü, değişmekte olan tüketici 
+tercihleri ve şirketlerin çok kanallı yaklaşımının perakende 
+sektörüne olumlu bir etkisinin olması beklenmektedir
+Dijital dönüşüm
+Dijital dönüşüm hem markalar hem de tüketiciler için çeşitli avantajlar sunmaktadır ve modern perakende deneyimini 
+yeniden şekillendirmektedir. Bu dönüşüm, iş süreçlerine dijital teknolojilerin entegrasyonun yapılması ile işletmelerin 
+operasyonlarını, müşteri deneyimlerini ve iş modellerini iyileştirmektedir. Markalar, bu teknolojileri kullanarak rekabet 
+avantajı elde ederken, müşteriler daha hızlı, kolay ve kişiselleştirilmiş alışveriş deneyimleri yaşamaktadırlar. Dijital 
+dönüşüm trendleri müşteri memnuniyetini iyileştirerek ve operasyonel verimliliği artırarak pazarda büyümeyi 
+desteklemektedir.
+Tüketici tercihleri
+Tüketici tercihlerini anlamak ve bu doğrultuda aksiyon almak, perakende sektöründe önem arz etmektedir. Dijital çağın 
+getirdiği yenilikler ve değişen tüketici beklentileri, markaların daha esnek ve duyarlı stratejiler geliştirmesini 
+gerektirmektedir. Tüketiciler artık sadece ürünün kendisine değil, aynı zamanda alışveriş deneyimine, markanın 
+çevresel ve sosyal sorumluluklarına da önem vermektedirler. Markalar, bu trendlere uyum sağlayarak hem kısa vadeli 
+satışlarını artırabilmekte hem de uzun vadeli müşteri sadakatini güçlendirebilmektedirler. Tüketici odaklı stratejiler 
+geliştirmek, rekabet avantajı sağlamanın ve pazarda sürdürülebilir bir başarı elde etmede ana faktörlerdendir.
+Kanal trendleri
+Farklı satış kanalları kullanmak müşterilere daha iyi hizmet sunmak, marka bilinirliğini artırmak ve sadık bir müşteri 
+kitlesi oluşturmak için şirketlerin tercih ettiği bir stratejidir. Çok kanallı perakendecilik, ünlü işbirlikleri ve sponsorluklar, 
+dijital pazarlama gibi yöntemler, markaların müşteri ihtiyaçlarını karşılamalarında ve pazarda rekabet avantajı elde 
+etmelerinde katkı sağlamaktadır. Müşterilerin ilgisini çeken unsurlar arasında kişiselleştirilmiş deneyimler, güvenilirlik 
+ve yenilikçilik öne çıkmaktadır. Bu nedenle, markaların farklı kanallara yatırım yaparak pazar pozisyonlarını 
+güçlendirmeleri önem arz etmektedir.
+Kaynak: Masaüstü araştırmaları
+Trendler
+===== PAGE 86 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+86Document Classification: KPMG Public
+ 86
+Güvenli çevrimiçi ödeme, artırılmış gerçeklik, yapay zeka 
+ve veri analitiği kullanımı ve mobil uygulamalar 
+perakendecilik sektörünü yeniden şekillendirmektedir
+Mobil uygulamalar ve mobil ticaret 
+(M-Ticaret)
+Mobil uyumlu web siteleri ve uygulamalar, 
+kullanıcıların akıllı telefonlarından kolayca 
+alışveriş yapmalarını, fiziksel mağazaların 
+coğrafi ve mesai saatleri sınırlamalarını 
+aşarak işletmelere büyük avantajlar 
+sunmaktadır. Bu satış modeli, 7/24 erişim 
+sağladığı için müşterilerin istedikleri 
+zaman alışveriş yapabilmesine olanak 
+tanımaktadır. Mobil uygulamaların her 
+zaman erişilebilir olması, kullanıcı 
+deneyimini kolaylaştırarak ve 
+kişiselleştirmeye olanak tanıyarak müşteri 
+etkileşimini artırmaktadır. Mobil 
+uygulamalar, özel indirimler ve kişisel 
+öneriler sunarak kullanıcılarla etkileşimi 
+canlı tutabilmektedirler. Ayrıca, 
+bildirimlerle güncellemelerden haberdar 
+ederek etkileşimi artırmaktadır. Kullanıcı 
+dostu arayüzler ve hızlı ödeme 
+seçenekleri, alışveriş sürecini akıcı hale 
+getirebilmekte, bu da tekrar alışverişlere 
+teşvik edebilmektedir.
+Artırılmış gerçeklik (AR) 
+AR teknolojisi, müşterilere ürünleri sanal 
+olarak deneme imkanı sunarak alışveriş 
+deneyimini zenginleştirmektedir. Bu 
+yenilikçi alışveriş deneyimleri, müşterilerin 
+katılımını artırmakta ve etkileşimi 
+güçlendirmektedir. AR teknolojisi, 
+müşterilere daha kişisel ve interaktif bir 
+deneyim sunarak markayla daha güçlü bir 
+bağ kurmalarını sağlamaktadır. Bu 
+alışveriş trendi satışları desteklemekte ve 
+marka sadakatini pekiştirmektedir.
+Yapay zeka ve veri analitiği 
+Yapay zeka ve veri analitiği, müşteri 
+davranışlarını ve tercihlerini analiz ederek 
+kişiselleştirilmiş pazarlama stratejileri 
+oluşturmakta ve bu sayede daha verimli, 
+hedeflenmiş kampanyalar sunarak 
+müşteri memnuniyeti ile sadakatini 
+artırmaktadır. Bu stratejiler, müşterilerin 
+beklentilerini daha iyi karşılayarak onların 
+alışveriş deneyimini iyileştirmekte ve 
+işletmelerin satış süreçlerini optimize 
+etmektedir. Ayrıca, yapay zeka ve veri 
+analitiği, işletmelerin karlılığını 
+yükseltmekte ve satışları artırarak 
+pazarda rekabet avantajı sağlamalarına 
+katkıda bulunmaktadır.
+E-ticarette güvenli çevrimiçi 
+ödeme
+E-ticarette güvenli ödeme trendleri, 
+müşteri güvenini artırarak pazarı hızla 
+büyütmektedir. Tüketicilerin güvenli 
+ödeme yöntemlerine yönelmesi, daha 
+geniş bir kitleye ulaşmayı sağlamakta ve 
+ticaret hacmini artırmaktadır. Özellikle 
+şifreleme ve kimlik doğrulama 
+teknolojilerinin yaygınlaşması, 
+müşterilerin kişisel ve finansal bilgilerini 
+koruma ihtiyacını karşılamaktadır. Ayrıca, 
+yenilikçi ödeme çözümleri, işlemleri 
+hızlandırarak kullanıcı deneyimini 
+iyileştirmekte ve alışveriş süreçlerini daha 
+akıcı hale getirmektedir. Tek tıkla ödeme, 
+dijital cüzdanlar ve hızlı ödeme 
+entegrasyonları, müşteri memnuniyetini 
+artırarak, e-ticaret sektörünün 
+büyümesine ve gelişmesine önemli katkı 
+sağlamaktadır.
+Kaynak: Masaüstü araştırmaları
+Trendler – Dijital dönüşüm
+===== PAGE 87 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+87Document Classification: KPMG Public
+ 87
+Kişiselleştirme, hediyelik ürünlere olan talep, mağaza 
+deneyiminin ve regülasyonlardaki değişiklikler tüketici 
+tercihlerini doğrudan etkileyen unsurlar arasındadır
+Hediye
+Saatler, tüketiciler için yaygın bir hediyedir 
+ve perakende mağazaları için büyük bir 
+satış fırsatı sunmaktadır. Doğum günleri, 
+yıldönümleri, Kara Cuma(1) ve yılbaşı gibi 
+dönemlerde saat satışlarında belirgin bir 
+artış gözlemlenmektedir. Bu yoğun 
+dönemlerde mağazalar, özel indirim 
+kampanyaları ve kişiselleştirilmiş 
+hizmetler sunarak müşteri çekmektedir. 
+Saatlerin hediye olarak tercih edilmesi, 
+mağazaların hediye odaklı 
+kampanyalarına ağırlık vermelerine 
+olanak sağlamaktadır. Bu sayede 
+mağazalar, müşteri memnuniyetini 
+artırarak satışlarını ve karlılıklarını 
+yükseltebilmektedirler. 
+Kişiselleştirme
+Saat perakendeciliğinde kişiselleştirme 
+trendi, tüketicilere ürünlerini kendi 
+zevklerine göre özelleştirme imkanı 
+sunarak sektörde fark yaratmaktadır. Bu 
+trendin önemli unsurları arasında saat 
+kayışlarının kişiselleştirilebilir olması, isim 
+baş harfleri veya özel tarihler eklenmesi 
+gibi kişisel dokunuşlar yer almaktadır. Bu 
+tür özelleştirmeler, tüketicilerin ürüne 
+duygusal bir bağ kurmasını 
+sağlamaktadır. Ayrıca, mağazalarda 
+sunulan kişisel asistan hizmetleri, 
+müşterilere özel önerilerde bulunarak 
+alışveriş deneyimini daha tatmin edici 
+hale getirmektedir. Kişiselleştirme 
+seçenekleri, müşteri memnuniyeti ve 
+sadakatini artırarak markalara rekabet 
+avantajı kazandırmaktadır.
+Mağaza deneyimi
+Mağaza deneyimi, müşterilerin satın alma 
+kararlarını ve memnuniyetini önemli 
+ölçüde etkilemekte ve marka sadakatini 
+artırmada önemli rol oynamaktadır. 
+Müşterileri mağaza içi karşılama, servis 
+hızı, ortam ışıklandırması ve doğru stok 
+kontrolü, müşterilerin olumlu bir deneyime 
+sahip olması için kritik faktörlerdir. 
+Alanlarında uzman ve bilgili çalışanlar, 
+müşterilere ürünler hakkında detaylı bilgi 
+sağlayarak bilinçli alışveriş yapmalarına 
+yardımcı olmakta ve satışları 
+artırabilmektedirler. Bu unsurlar, müşteri 
+bağlılığını artırmada önemli rol oynamakta 
+ve uzun vadede mağaza performansını ve 
+karlılığını artırmaktadır. Mağazaların, 
+müşterilerine benzersiz ve tatmin edici 
+deneyimler sunması, rekabet avantajı 
+kazanmalarında önemli bir faktördür.
+Bireysel ithalat regülasyonları
+6 Ağustos 2024’te Resmi Gazete’de 
+yayımlanan yeni düzenlemeye göre, 
+kargo ile yurt dışından gümrüksüz 
+alışveriş sınırı 30 EUR’ya düşürülmüş ve 
+gümrük vergisi de artırılmıştır. Avrupa 
+Birliği’nden gelen siparişlerde vergi 
+%30’a, diğer ülkelerden gelen siparişlerde 
+ise %60’a çıkarılmıştır. Bu düzenlemeyle 
+bireysel ithalatın azalması beklenirken, 
+yerli firmalara olan talebin artacağı 
+öngörülmektedir. Tüketici gözünden 
+bakıldığında ise, yerli markalara yönelimin 
+artması ve yurt içi ürünlerin daha cazip 
+hale gelmesi beklenmektedir. Bu 
+değişikliklerin yerli satışları olumlu 
+etkileyeceği ve rekabeti yerel pazarda 
+güçlendireceği tahmin edilmektedir.
+Not: (1) Kara Cuma Kasım sonunda başlayan büyük indirimlerdir. 
+Kaynak: Masaüstü araştırmaları
+Trendler – Tüketici tercihleri
+===== PAGE 88 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+88Document Classification: KPMG Public
+ 88
+Sürdürülebilirlik ve döngüsel ekonomi, çevreye duyarlı 
+üretim ve atık yönetimi stratejileriyle tüketicilerin ilgisini 
+çekmekte ve rekabet üstünlüğü sağlamaktadır
+Döngüsel ekonomi
+Döngüsel ekonomi, kaynakların verimli 
+kullanılması ve atık yönetimi konularında 
+yenilikçi bir yaklaşım sunmaktadır. Bu 
+modelde, ürünler tasarım aşamasından 
+itibaren uzun ömürlü, tamir edilebilir ve 
+geri dönüştürülebilir olarak 
+planlanmaktadır. Modüler tasarımlar, 
+özellikle saat gibi ürünlerin parçalarının 
+kolayca değiştirilebilmesine olanak 
+tanıyarak hem ürün ömrünü uzatmakta 
+hem de malzeme israfını önlemektedir. 
+Geri dönüşüm programlarının 
+yaygınlaşması ve geri dönüştürülmüş 
+malzeme kullanımı, döngüsel ekonomi 
+anlayışını destekleyen kritik unsurlar 
+olarak öne çıkmaktadır. Örneğin 
+kullanılmış ürünü getirip yeni ürünü 
+indirimle alma uygulaması yaygın görülen 
+bir uygulamadır. Bu yaklaşım, yalnızca 
+çevresel etkileri azaltmakla kalmamakta, 
+aynı zamanda ekonomik anlamda da 
+verimliliği artırmakta ve uzun vadede 
+maliyet tasarrufu sağladığı için 
+tüketicilerin ilgisini çekmektedir.
+Sürdürebilirlik
+Sürdürülebilirlik, günümüz tüketicilerinin 
+öncelikli taleplerinden biridir ve satın alma 
+kararlarında büyük rol oynamaktadır. 
+Özellikle milenyum ve Z kuşağı, 
+sürdürülebilir ve etik değerlere sahip 
+ürünleri tercih etmektedir. Saat endüstrisi 
+de bu trendi sürdürülebilir üretim 
+uygulamaları, şeffaf bilgi aktarımı, adil 
+ticaret uygulamaları ve doğaya saygılı 
+malzemelerle üretim yapma 
+yaklaşımlarıyla benimsemektedir. Yerel 
+tedarik, sürdürülebilir teslimat seçenekleri 
+ve ambalaj atıklarını azaltma gibi 
+uygulamalar, hem markanın çevresine 
+daha yararlı olarak uzun vadede daha 
+sürdürülebilir bir sistem kurmasına 
+yardımcı olmakta hem de markanın 
+sürdürebilirliğe verdiği önem tüketicilerin 
+ilgisini çektiği için bir pazarlama aracı 
+olarak da kullanabilmektedir. Uzun 
+vadede lojistik sistemlerinden 
+depolamaya, çalışanlarından mağaza içi 
+düzenlemeye, kullanılan enerjiden 
+ambalaj materyallerine kadar 
+sürdürülebilirlik tüm markaların 
+stratejilerini etkilemeye devam etmekte ve 
+rekabet avantajı sağlamaktadır.
+Kaynak: Masaüstü araştırmaları
+Trendler – Tüketici tercihleri
+===== PAGE 89 =====
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili bağımsız 
+şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. Tüm hakları 
+saklıdır.
+89Document Classification: KPMG Public
+ 89
+Farklı kanallar ile müşterilere kişiselleştirilmiş deneyimler 
+sunularak geniş kitlelere ulaşılması satıcılar arasında 
+yükselmekte olan bir trenddir
+Dijital pazarlama
+Dijital pazarlama, perakende sektöründe 
+önemli değişimlere ve yeniliklere öncülük 
+etmektedir. Yapay zeka ve otomasyon 
+teknolojileri, müşteri davranışlarını analiz 
+etmek, kişiselleştirilmiş öneriler sunmak 
+ve pazarlama kampanyalarını optimize 
+etmek için kullanılmaktadır. Çeşitli sosyal 
+medya platformlarında paylaşılan içerikler 
+markaların geniş kitlelere ulaşmasını 
+kolaylaştırmaktadır. Kişiselleştirilmiş 
+pazarlama stratejileri, müşteri verileri ve 
+yapay zeka kullanılarak oluşturulmakta ve 
+müşteri sadakatini artırmaktadır. Sosyal 
+ticaret(1), sosyal medya platformları 
+üzerinden doğrudan alışveriş imkanı 
+sunarak perakende sektöründe önemli bir 
+trend haline gelmekte ve markaların yeni 
+müşterilere ulaşmasını sağlamaktadır. 
+Dijitalleşmeyi pazarlamaya entegre 
+ederek markalar daha güçlü bir veri setine 
+sahip olmakta ve daha anlamlı karar 
+vermektedirler.
+Çok kanallı perakendecilik
+Dijitalleşen dünyada, fiziksel ve çevrimiçi 
+kanalların uyumlu ve dengeli kullanılması, 
+markaların daha geniş kitlelere ulaşması 
+ve etkili bir müşteri deneyimi sunması 
+açısından kritik önem taşımaktadır. Çok 
+kanallı perakendecilik yaklaşımı, fiziksel 
+mağazalar, çevrimiçi satış kanalları ve 
+mobil uygulamalar arasında kesintisiz bir 
+alışveriş deneyimi sunmaktadır. 
+Müşteriler, ürünleri çevrimiçi olarak 
+araştırıp mağazada deneyebilmekte, 
+mağazada beğendikleri ürünleri mobil 
+cihazları üzerinden satın alabilmektedirler. 
+Bu yaklaşım, müşteri verilerini entegre 
+ederek kişiselleştirilmiş pazarlama 
+stratejileri geliştirmeyi ve müşteri 
+sadakatini artırmayı mümkün kılmaktadır. 
+Çok kanallı perakendecilik stratejileri, 
+esnek teslimat seçenekleri sunarak 
+(örneğin, çevrimiçi sipariş verip 
+mağazadan teslim alma, diğer adıyla 
+Click & Collect) alışveriş sürecini daha da 
+kolaylaştırmakta ve tatmin edici hale 
+getirmektedir. Sosyal ticareti de entegre 
+ederek, daha geniş kitlelere ulaşma fırsatı 
+sunmaktadır.
+Ünlülerle iş birlikleri 
+Ünlülerle yapılan iş birlikleri ve sosyal 
+medyada viral pazarlama, markaların 
+hedef kitlelerine hızlı ve etkili bir şekilde 
+ulaşmasını sağlamaktadır. Ünlü 
+pazarlaması, markaların mesajlarını geniş 
+kitlelere daha kişisel ve etkili bir biçimde 
+ulaştırabilmektedir. Bu işbirlikleri, tüketici 
+davranışlarını analiz ederek ve veri 
+toplama araçları kullanarak pazarlama 
+stratejilerini optimize edebilmektedir. 
+Ünlülerin doğrudan markalarla etkileşime 
+geçmesi, markanın görünürlüğünü 
+artırmakta ve tüketici ihtiyaçlarını daha iyi 
+anlama kabiliyetini geliştirmektedir. Bu 
+durum, markaların rekabet gücünü 
+artırmaktadır.
+Not: (1) Sosyal Ticaret: sosyal medya platformları üzerinden doğrudan alışveriş yapılmasına olanak tanıyan bir e -ticaret modelidir.
+Kaynak: Masaüstü araştırmaları
+Trendler – Kanal trendleri
+===== PAGE 90 =====
+Document Classification: KPMG Public
+Bu dokümanda yer alan bilgiler genel içeriklidir ve herhangi bir gerçek veya tüzel 
+kişinin özel durumuna hitap etmemektedir. Doğru ve zamanında bilgi sağlamak için 
+çalışmamıza rağmen, bilginin alındığı tarihte doğru olduğu veya gelecekte olmaya 
+devam edeceği garantisi yoktur. Hiç kimse özel durumuna uygun bir uzman görüşü 
+almaksızın, bu dokümanda yer alan bilgilere dayanarak hareket etmemelidir. KPMG 
+adı ve KPMG logosu, bağımsız üye şirketlerden oluşan KPMG küresel 
+organizasyonun lisansı altında tescilli ticari markalardır. KPMG International Limited 
+ve ilişkili kuruluşları müşterilere herhangi bir hizmet sunmamaktadır. 
+© 2024 KPMG Yönetim Danışmanlığı A.Ş., şirket üyelerinin sorumluluğu sundukları 
+garantiyle sınırlı özel bir İngiliz şirketi olan KPMG International Limited ile ilişkili 
+bağımsız şirketlerden oluşan KPMG küresel organizasyonuna üye bir Türk şirketidir. 
+Tüm hakları saklıdır. Türkiye’de basılmıştır. 
+KPMG adı ve KPMG logosu, bağımsız üye şirketlerden oluşan KPMG küresel 
+organizasyonun lisansı altında tescilli ticari markalardır.
+kpmg.com/socialmedia
+İletişim
+İstanbul
+İş Kuleleri, Kule 3, Kat:2-9
+Levent/ İstanbul/ Türkiye
+34330
+T: +90 212 316 60 00
+Ankara
+The Paragon İş Merkezi Kızılırmak 
+Mah. Ufuk Üniversitesi Cad. 1445 Sok. 
+No:2 Kat:13 Çukurambar/ Ankara / 
+Türkiye
+06550 
+T: +90 312 491 7231
+İzmir
+Folkart Towers, Adalet Mah. 
+Manas Bulvarı No:39 B Blok 
+Kat:35 Bayraklı/ İzmir / Türkiye 
+35210 
+T: +90 232 464 2045
+Bursa
+İnallar Cadde Plaza, Balat Mah. 
+Mudanya Yolu Sanayi Cad. 
+No:435 Kat:5 D: 19-20
+Nilüfer/ Bursa / Türkiye 
+16225
+T: +90 224 503 8000
+Bükre Bektaş
+Strateji ve Operasyonlar Şirket Ortağı
+T: +90 (212) 316 60 00
+M:+90 539 663 59 57 
+E: bbektas@kpmg.com 
+KPMG Turkey
+İş Kuleleri Kule 3 Kat: 2-9
+Levent 34330 İstanbul

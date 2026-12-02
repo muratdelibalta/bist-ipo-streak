@@ -1,0 +1,85 @@
+{
+ "code": "EKSUN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1122928,
+   "publishDate": "10.03.2023 18:44:58",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Eksun Gıda Tarım Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1122928_1.pdf",
+     "name": "Eksun Gıda Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d868461840186cc1bcddf4643",
+     "bytes": 73308
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1122927,
+   "publishDate": "10.03.2023 18:43:50",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Eksun Gıda Tarım Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1122927_1.pdf",
+     "name": "Eksun Gıda Fiyat Tespit Raporu.pdf",
+     "id": "4028328d868461840186cc1920ca45a1",
+     "bytes": 1987055
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1122922,
+   "publishDate": "10.03.2023 18:40:28",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Eksun Gıda Tarım Sanayi ve Ticaret A.Ş. İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1122922_1.pdf",
+     "name": "Eksun Gıda_SPK Onaylı İzahname_1. kısım.pdf",
+     "id": "4028328d868461840186cc1e84bf46c9",
+     "bytes": 3979213
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1126548,
+   "publishDate": "21.03.2023 08:39:04",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Eksun Gıda Tarım Sanayi ve Ticaret Anonim Şirketi paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1126548_1.pdf",
+     "name": "Eksun Gıda Halka Arz Sonuçları.pdf",
+     "id": "4028328d86d233bd01870280e8973a5f",
+     "bytes": 227372
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1126548_2.pdf",
+     "name": "Eksun Gıda İdari Sorumluluğu Bulunanların Pay Alımları.pdf",
+     "id": "4028328d86d233bd01870280e89d3a60",
+     "bytes": 186714
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

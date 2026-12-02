@@ -1,0 +1,85 @@
+{
+ "code": "TCKRC",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1323578,
+   "publishDate": "09.08.2024 18:48:48",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Kıraç Galvaniz Telekominikasyon Metal Makine İnşaat Elektrik Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1323578_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c9132faf0019137be16d52897",
+     "bytes": 140214
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1323579,
+   "publishDate": "09.08.2024 18:49:29",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Kıraç Galvaniz Telekominikasyon Metal Makine İnşaat Elektrik Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1323579_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9132faf0019137bccfd1282b",
+     "bytes": 4300061
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1323568,
+   "publishDate": "09.08.2024 18:46:39",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Kıraç Galvaniz Telekominikasyon Metal Makine İnşaat Elektrik Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1323568_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328c9132faf0019137c885cd2b80",
+     "bytes": 4307749
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1325614,
+   "publishDate": "16.08.2024 15:43:21",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "TCKRC Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1325614_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c9132faf001915a2c12095b48",
+     "bytes": 146967
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1325614_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c9132faf001915a2c12125b49",
+     "bytes": 287964
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

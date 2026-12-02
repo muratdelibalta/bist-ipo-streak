@@ -1,0 +1,60 @@
+{
+ "code": "ASTOR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1091095,
+   "publishDate": "29.12.2022 11:36:47",
+   "kapTitle": "TEB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TBY, TEBYT",
+   "summary": "Astor Enerji A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1091095_1.pdf",
+     "name": "Astor_SPK Onaylı TSSD.pdf",
+     "id": "4028328c853ff1c801855cb1992107da",
+     "bytes": 230186
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1091099,
+   "publishDate": "29.12.2022 11:40:42",
+   "kapTitle": "TEB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TBY, TEBYT",
+   "summary": "Astor Enerji A.Ş. SPK Onaylı İzahname Sayfa 1-70",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1091099_1.pdf",
+     "name": "Astor_SPK Onaylı İzahname (Sayfa 1-70).pdf",
+     "id": "4028328c853ff1c801855cb8747e0866",
+     "bytes": 5181243
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1102477,
+   "publishDate": "16.01.2023 11:56:05",
+   "kapTitle": "TEB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TBY, TEBYT",
+   "summary": "ASTOR Halka Arzı Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1102477_1.pdf",
+     "name": "1.Halka Arz Sonuçları.pdf",
+     "id": "4028328c8588f3010185b9c6ca075f80",
+     "bytes": 232988
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

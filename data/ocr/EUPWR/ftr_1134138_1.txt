@@ -1,0 +1,1040 @@
+===== PAGE 1 =====
+europower
+EUROPOWER ENERJİ
+VE OTOMASYON TE1ffOLOJİLERİ
+SANAYİ- TİCARET Aş.
+FİYAT TESPİT RAPORU
+16 MART 2023
+Ak Yatırım Menkul Değerler A.Ş.
+AK' Yatınım
+ş
+===== PAGE 2 =====
+İÇİNDEKİLER
+KISALTMALAR
+YÖNETİCİ ÖZETİ
+ı. RAPORUN AMACI VE
+u. EUROPOWER HAmNDA ÖZET
+Tarihçe
+Hissedarlık Yapısı
+Europowa'a Genel Bakış
+m. SEKTÖREL BDGtLER
+V. DEĞERLENE YÖNTENLERİ
+W. DEĞERLEME ANALtzt
+Vu SONUÇ
+vm.
+Ek 1 : Uluslararası Piyasalarda İşlem Gören Benzer Şirketlerin Bilgileri
+Ek 2: Sorumluluk Beyanı
+Ek 3: Yethnl.ik Beyanı
+Ek 4: Lisa.ns Belgelai
+Arz Fiyat Tespit Raporu
+2
+4
+5
+7
+9
+9
+15
+21
+29
+31
+46
+47
+YA
+47
+49
+7)
+9
+2
+===== PAGE 3 =====
+MSALTMALAR
+MSALTMA
+A.ş.
+AC
+AG
+Ak Yaünm
+Altıncı Fabrika
+Ar-ge
+Beşinci Fabrika
+Birinci Fabrika
+BişT, Borsa İstanbul, BiAş
+DC
+Dördüncü Fabrika
+Emek Elekrik
+GES
+Girişim Elehrik
+Grup
+GW
+ICNRT
+LAC
+OHSAS 18001
+iKnci Fabrika
+kV
+Ltd.
+Makedonya
+MVA
+MVAR
+OG
+Halka Arz Fiyat Tespit Raporu
+TANM
+Anonim Şirket
+Değişen Akım (Alternating Cıment)
+Alçak Gerilim
+Ak Yaünm Menkul Değerler A.Ş.
+Ankara ili Sincan ilçesi Taıe1WMalıköy Mahallesi
+100550 ada, 9 no.1u parselde bulunan fabrika
+Araştırma Geliştirme
+Ankara ili Kahramankazan ilçesi Saray Mahallesi, 3322
+ada, 8 no.111 parselde bulunan fabrika
+Ankara ili Kahramankazan ilçesi Saray Mahallesi, 603
+ada, 2 no.111 arselde bulunan fabrika
+Borsa İstanbul Anonim Şirketi
+Doğu Ahm (Direct Current)
+Ankara ili Kahramankazan ilçesi Saray Mahallesi, 3289
+ada, 10 no.1u parselde bulunan fabrika
+Emek Laboratuvar Urünleri Sanayi Ticaret Ltd. Şü.
+Güneş Eneği Santrali
+Girişim Elekfrik Sanayi Taahhüt ve Ticaret A.Ş.
+Şirket, Şirket'in bağlı orükhkları ve iştirakleri, Girişim
+Elektrik, Girişim Elektik'in bağlı ortaklıkları ve iştirakleri,
+Elecüex Dış Ticaret A.Ş., Gınsh.ım Power Enerji Savunma
+Havacılık ve Uzay Otomasyon Teknolojileri Sanayi
+Taahhüt Ticaret A.Ş., Sam Elekfrik Taahhüt Sanayi Dış
+Ticaret A.Ş. ve Euroconü•ol Teholoji Enerji ve Sanayi
+Ticaret A.Ş.
+Giga Watt
+Romanya Ulusal Elekfrotehik Araştırma, Geliştirme ve
+Test Ensütüsü
+Uluslararası Komisyonu (Intemational
+Electrotechical Commission)
+Uluslararası Laboratuvar A.kreditasyon İşbirliği
+(International Laboratory Accreditation Cooperation)
+Orta
+İş Sağlığı ve Güvenliği Yöneüm Sistemi
+Ankara ili Kahramankazan ilçesi Saray Mahallesi, 603
+ada, 3 no.1u parselde bulunan fabrika
+Kamuyu Aydınlatma Platformu
+Kilo Volt
+Limited
+Kuzey Makedon Cumhuriyeti
+Mega Volt Amper
+Mega Volt Amper Reacüve
+Mey Watt
+Numara
+Orta Gerilim
+Ml
+2
+===== PAGE 4 =====
+3
+OSB
+P.F.
+RTU
+SCADA
+Şirket, Europower
+SPK
+SS veya TM
+TC
+TEİAŞ
+TEYDEB
+TÜBİTAK TEYDEB Destekli 1501
+Progamı
+Türkak
+Üçüncü Fabrika
+Ür-ge
+VPN
+YBBO
+Yedinci Fabrika
+YEKA
+Arz Fiyat Raporu
+Organize Sanayi Bölgesi
+Güç Faktörü (Power Factor)
+Uzahan Yönetme Ünitesi (Remote Terminal Unit)
+Supervisory Control and Data Acquisition olarak
+adlandırılan Denetleyici Kontrol ve Veri Toplama Sistani
+Europower Enaji ve Otomasyon Teknolojileri Sanayi
+Ticaret Anonim Şirketi
+Sermaye Piyasası Kurulu
+Trafo Makezi (Subsmion)
+Türh e Cumhuriyeü
+Türkiye Elektik netim Anonim Şirked
+Teholoji ve Yenilik Destek Progamlan Başkanlığı
+Türk Lirası
+Türhye Bilimsel ve Tehıolojik Araştırma Kurumu
+TEYDEB 1501- Sanayi Araştırma Teholoji Geliştirme Ve
+Yenilik Projelai Provamı
+Türk Aheditasyon Kurumu
+Tera Watt Saat
+A.nhra ili Kahramankazan ilçesi Saray Mahallesi, 604
+ada, 5 no.1u parselde bulunan fabrika
+Uıün gelişürme
+Volt
+Sanal özel ağ (Virtual private network)
+Bileşik Yıllık Büyüme Oram
+Güneş Paneli Fabrikası
+Yenilenebilir Enerji Kaynak Alanları
+Yüksek gerilim
+ŞIR
+3
+===== PAGE 5 =====
+Halka An Fiyat Raporu
+YÖNETİCİ ÖZETİ
+Değerleme çalışması kapsanunda, piyasa çarpanlan analizi ve indirgenmiş naht ahmlan analizi kullanılmışür.
+Tablo: Euro ower Solo eri
+(TL)
+Euro ower'm Solo Önerma e D eri
+Yöntemin A 11
+H•aplama
+Formülü
+Piyasa Çarpanları
+Analhi
+6.919.031.447
+500/0
+İNA Analid
+6.134.448.677
+500/0
+Euro wer'ın Ort. Solo Ömerma e De eri C— E A x B
+Tablo: Peak PV'ninD erleme Sonucu ve Euro ower'a Katkısı
+PeakPV'nin Özsema eD eri %100
+Peak PWnin Özserma e D eri %60
+6.526.740.062
+İNA Analizi
+3.925.032.329
+2.355.019.397
+Peak P V'nin özsermaye değeri hesaplandıktan sonra, Europower'ın Peak PV'deK hissedarlık oram %60 olduğu
+için bulunan değerin 9/060'1, Buropower'ın Solo Öaamaye Değeri'ne ilave edilerek, Europower'ın konsolide
+özsemaye değeri hesaplanmaktadır.
+Tablo: Konsolide Euro ower Ömerma e D eri
+Euro owa Özserma De eri Solo)
+Peak PVÖzserma e De eri (%60)
+Euro ower solo Önerma eD eri
+Tablo: Euro wer'm 1 Adet Pa Ba ma Dü en D er
+(TL)
+E owa'ın Solo Özsermaye Değeri
+Peak PV'nin %60 Oranında Özserma De eri
+Euro ower Konsolide e D eri
+Euro wa'l.n ıkarılm Sema si
+Hesaplama
+Formülü
+B
+C-A+B
+1 Adet Euro owerPa Başına Döşen De er (TL E— C + D
+Fi at
+6.526.740.062
+2.355.019.397
+8.881.759.459
+Değer
+6.526.740.062
+2.355.019.397
+8.881.759.459
+175.wo.ooo
+50,75
+Değerleme çalışmasında 1 adet Europowa payı başına düşen ortalama değer 50,75 TL olarak hesaplanmıştır.
+Halka uz fiyaü olarak belirlenen 40,60 TL için halh uz iskontogu %20,00 olarak hesaplanmaküdır.
+Tablo: Halka Arz Fi atına Göre İskonto Oranı laması
+1 Adet Europower Payı Başına Hesaplanan Değer
+Halka Arz İskontosu
+1 Adet Europower Payının Halka Arz Fiyatı
+Fiyat
+50,75
+40,60
+Aşağıda.h übloda, halka arz fiyaü olan 40,60 TL ile Buropowa'ın 2022 yılı finansal üblolarında ile elde etüğ
+Net Kâr ve FAVÖK'üne göre FK ve FDffiAVÖK çarpanları ile işbu Fiyat Tespit Raporu'nda hülanılm 2023 yılı
+ühmini FAVÖK tuünna göre oluşan FDİFAVÖK çarpanlan bilgilendirme amaçlı sunulmaktadır,
+Tablo: D erleme a anları
+FD/FAVÖK
+* 2023 yılı için uhmdnj F/K
+2022
+14,3x
+18,9x
+2023T
+5,61x
+4
+===== PAGE 6 =====
+Halka Am Fiyat Raporu
+ı. RAPORUN AMACI VE ETİK DKELER
+15 Mart 2023 ürihli bu rapor, Saray Mah. Atom Cad. No:17 — 17/A Kahramankuan / ANK.ARA adresinde mukim
+BumpowM Enaji ve Otomasyon Teknolojilai Sanayi Ticaret AŞ. ('Şirket', 'Europower') ile Sabancı Center
+Kule: 2 Kat: 7 4. Levent Beşiküş, İstanbul adresinde mukim Ak Yaünm Menkul Değerler A.Ş. ('Ak Yatınm')
+arasında 27.06.2022 tarihinde imzalanmış olan Halka An Aracılık Sözleşmesi gereği, Şirket paylarının halka
+aranda fiyaü esas teşkil edecek değerin, Sermaye Piyasası Kurulu'nun m.62-I sayılı "Sermaye Piyasasında
+Değerleme Sündartları Hakkında Tebliğ”i gereği Uluslararası Değerleme Sündartlan'na uygun olarak
+belirlenmesi amacıyla ve Sermaye Piyasası Kunılu'nun 2019/19 sayılı ile kamuya duyurulan 11.04.2019
+tarih ve 21/500 uyılı Kurul karan uyarınca Gayrimenkul Dışındaki Varlıklarm Semaye Piyasası Mevzuatı
+Kapsamındaki Değerlemelerinde Uyulacak Esaslar başhğmn F maddesine uygun olarak belirlenmesi amacıyla
+27.10.2015 ürih ve G-014(300) sayılı Geniş Yetkili Aracı Kurum yetki belgesine sahip Ak Yaünm ürafindan
+hazırlanmıştır. Ayrıca Ak Yaünm, işbu Fiyat Tespit tarihi iübarıyla Semaye Piyasası mevzuatl
+çerçevesinde Gayrimenhıl Dışındaki Vrlı.klan Değerlemeye Yetkffi Kuruluşlar yer almaktadır.
+Şirket ile halka amda Konsorsiyum Lideri olarak görev alan Ak Yaürım Menkul Değerler A.Ş arasında çıkar
+çatışması veya hahangi bir menfaat çatışması bulurımamaktadr. Ak Yatınm ve Şirket arasında herhangi bir
+sermaye ilişkisi yoktur. Ak Yaürım'ın halka arz işlemi elde edeceği aracılık komisyonu haricinde
+doğudan ya da dolaylı olarak halka mın başansına bağlanmış bir ekonomik çıkarı bulunmamaküdır.
+Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının, SPK'nın Sermaye Piyasasında Değerleme
+Hakhnda Tebliğ (m-62.1) ve Uluslararası Değerleme Standarüan dikkate alınarak aşağıda
+"Değerleme Çalışması Sırasında Uygulanan Ed.k İlkeler ve Sınırlamalar” başlığı altında belirtilen etik
+çerçevesinde huırlandığını beyan «lai.z.
+Çalışması Sırasında Uygulanmı Etik İlkeler ve Sınrlamalm•:
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket pay
+sahiplerine zarar vameyecek bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bila•ek yanlış, yanıltıcı ve abarülı beyanlarda bulunulmamış ve bu şekilde
+reklam yapılmamışür.
+Bilaek aldatıcı, hamlı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve bildirilmemiştir.
+Ak Yatırım, önceden belirlenmiş fihrlai ve sonuçlan ipen bir görevi kabul etmemiştir, Değerleme işi
+ğzlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Görev, bağmsızlık ve objeküflik içinde kişisel çıhrları gözemıek8izin yerine gedilmiştir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan
+diğer bağmsız, objeküfüvsiyelere bağlı değildir.
+Değerleme çalışmasında kullanılan yaklaşım ve yöntemler değerlemenin amacına uygun şekilde
+değerlendirilmiş ve belirlenmişür.
+Ak Yaünm, değerlemede kullanılan analiz verilainin doğru ve güvenilir olduğunu özen ve dikkatle
+sorgulamakta ve araşürmaktadır. Kullanılan yıllara ait finansal bilgiler (Bağımsız Deneümden
+geçmiş finansal üblolar ve dipnotlar) Şirket yönetiminin ve bağmsız denedm firmasının görüşünden
+geçmiş olup güvenilir bir kaynak olduğu varsayılmıştır. Bilgi ve belgeler makul ölçüde
+değerlendirildiğinde bariz şekilde gerçeğe aykırı olduğuna ilişkin bir şüpheye ulaşılmamışür; bununla
+birlike, Ak Yaürım elde edilmiş olan bilgi ve belgelerin doğru olduğunu ve ücari ve hukuh olarak gizli
+ve beklenmedik herhangi bir durum veya engelin olmadığnı taahhüt edememehedir.
+Proje Ekibi
+Değaleme çalışması, Ak YaürımMenkul Değerler AŞ. 'nin Kunımsa.l Finansman Bölümü çalışanlarından oluşan
+ve konusunda uzman bir ekip ürafindan yürütülmü.ştür. Çalışma ekibi üyeleri, SPK mevzuatı uyarınca hamlanan
+bu mporu hamrlayabilmek için gerekli bilgi birikimine sahip olup, toplamda 47 yılı aşkın tecrübeye sahiptir.
+Enğn Yegül, çalışma hayatına 2000 yılında Demir Yaünm Araştıma Bölümü'nde Analist olarak başlamış ve
+2002 yılında Ak Yaünm Araştırma Bölümü'nde görev almşür. Ak Yaünm Kurumsal Finansman Bölümü'nde
+2005 yılından çalışan Enğn Yegül, bölüm faaliyetleri kapsamında pay halka arzım, özel sektör borçlanma
+aracı ihraçları, şirket birleşmeleri ve saün almaları ile özelleşirme projelerinde aküf olarak görev almaküdır.
+Lisans öğrenimini Orm Doğu Tehik Üniversitesi'nde İn.şaat Mühendisliği alanmda ve Yüksek Li
+EN
+5
+===== PAGE 7 =====
+Halka Arz Fiyat Raporu
+Virğnia Tech'te Finans alanmda ümamlayan Engin Yegül, SPK Düzey 3 Lisansına ve Türev Lisansına sa.hiptir.
+(SPL Düzey 3 Lisansı, sicil no: 202350; SPL Türev Lisansı, sicil no: 300695).
+Duygu Haker Şen, çalışma hayaüna 2007 yılında Ata Holding'de Yardımcı Danışman olarak başlamıştır. 2009-
+2012 yıllan arasında ise Ata Yağrım Kunımsal Finansman Bölümünde çeşitli şirket birleşme ve devralma
+projela•inde gözev almıştır. 2012 yılından bu yana da Ak Yaürım Kurumsal Finansman Bölümünde halka arz,
+şirket birleşme ve devralma ile borçlanma aracı ihracı projelerinde görev almaküdır, Sabancı Ûnivasitesi'nden
+Biyomühendislik alanında lisans derecesi ile Boğaziçi Üniversitesi'nda Ekonomi ve Finans alanında yüksek
+lisans derecesine sahiptir. Ayrıca, SPK Düzey 3 Lisansına sahipür. (SPL Düzey 3 Lisans, sicil no: 204467).
+Kemal Ulaş Ünalan, çalışma hayatına 2012 yılında KPMG TürKye'de bağımsız deneüm analisti olarak
+başlamıştr. 2015-2017 yılları arasında ise EY Türkiye Kunımsal Finansman Bölümünde çeşitli şirket birleşme ve
+devralma projelerinde görev almıştır. 2017 yılından bu yana da Ak Yünm Kunımsal Finansman Bölümünde
+halka an, şirket birleşme ve devralma ile borçlanma amcı ihracı projelerinde görev almaküdr. Bilkent
+Üniversitesi'nden İşletme alanında ligans derecesine sahipür. Ayrıca, SPK Düzey 3 Lisansına sahiptir. (SPL Düzey
+3 Lisans, sicil no: 912658).
+Sınırlayıcı Şartlar
+Değerleme çalışmasında kullamlan vailer; Şirket Adına Eren Bağımsız Denetim ve Yeminli Mali Müşavirlik AŞ.
+tarafindan hazırlanan 31 Aralık 2019 tarihli bağımsız denetim raporu, Ban-Den Bağımsız Denetim Himıetleri AŞ.
+ürafindan hazırlanan 31 Aralık 2020 tarihli bağımsız deneüm raporu, Deneyim Bağımsız Deneüm ve Danışmanlık
+A.Ş. tarafından hazırlanan 31 Aralık 2021 ve 31 Aralık 2022 ürihli bağımsız denedm raporlan, Şirket'e ait
+izahname, Şirket Yönetimi'nin 2022-2027 ühmini döneme ilişkin iş planı, sektöre ilişkin kamuya açık olan
+kaynaklardan edinilm bilğler ve Ak Yaünm'm bulguları ve tahminlerine dayanmaktadır.
+Bu raporda, analizlai için kullamlan halka açık şirketlerin mali yapılanna ve piyasa değerlerine ilişkin
+'mila için ilğli şirketlerin intemet sayman, diğer kamuya açık ilgili kaynaklar ve Capital IQ adlı veri platformu
+kullanılmışür.
+Şirket ha.khnda analiz yapmak isteyen yatırımcıların Eumpower'a ait olan ve KAP'ta ilan bulunan tüm
+finansal tabloları, finansal tabloların dipnotlanm ve bağımsız denetçi raporlanm ve yine K4P'ü ilan edilmiş
+bulunan ve Şirket'in faaliyetleri ile finansal durumu hakknda kapsamlı bilgi ve görüş içeren izahnameyi ayrınüh
+bir şekilde incelemeleri gerekmektedir.
+Ak Yatırım değerleme çalışması kapsamında Şirket'in aküflerinin fiziki mevcudiyeü ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibi bu konularda hahangi bir sorumluluğu bulunmamaküdır.
+Değerleme çalışmasına esas teşkil emek üzere Ak Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve
+hukuki olarak gizli ve beklenmedik hahangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin
+güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket basiretli hueket etüği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu
+varsayılmıştır. Ayrıca, Şirket'in yöneüm ve personel kadrosunda işlemenin bilğ ve tecrübe
+birikimini etkileyecek, personel dönüşümü dışında olumsuz önemli bir değişimin olmayacağı
+varsayılmıştır.
+Kullanılan yıllara ait finansal bilgiler (bağımsız denetimden geçmiş finansal üblolar ve dipnotlar) Şirket
+yönetiminin ve bağmsız denetim frmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır.
+Şirket'in, maliyetlerini ciddi anlamda etkileyen (olağandışı mali kriz, doğl afetler, olağandışı siyasi ve yasal
+değişiklikler, öngörülemez hukuki gelişmeler vs. gibi) alışılagelen dışında bir engel olmadan işlemenin
+sürdürülebilirliği esasına göre öngörülebilir gelecekte haliyet göstameye devam edeceği varsayılmıştır.
+Türkiye ve dünya ekonomisinde yakın gerçekleşmelerin bu raporda.ki varsayımlar bölümündeki
+ekonomik ciddi sapma göstermeyeceği varsayılmıştır.
+Farklı tarihla•deE finansal verilerle, ürklı değerleme yörüemleri ve ağırlık oranlarının kullanılrrwsı durumunda
+ürklı değerlere ulaşılabilir.
+Tarafim.ızca Şirket ile ilgili herhangi bir hukuK veya verğsel durum tespit çalışması yapılmamıştır.
+AN
+6
+===== PAGE 8 =====
+Halka Am Fiyat Raporu
+n. EUROPOWER ÖZET BDGİ
+Tarihçe
+Tarih
+2008
+2010
+2011
+2014
+2015
+2016
+2018
+2019
+Önemli Gelişmeler
+Europower Enaji 300.W0 TL (ÜçyüzbinTürkLirası) kuruluş sermayesi ile Ankara
+Kahramankazan'da bulunan Girişim Elektik'e ait hbrika Girişim Elektrik,
+Muhittin Behiç Harmanlı, Ali Gökhan Öztürk, Ramin Malek ve Mesut Bu ürafindan
+kurulmuş olup kuruluş sözleşmesi 18.07.2008 tarihinde tescil edilmiş ve 23.07.2008
+ürihli ve 7111 sayılı Türkiye Ticaret Sicil Gazetesinde ilan edilmişdr.
+Ankara Kahramankazan'd8 bulunan 5.626 m2 arsa üzerinde 7.925 m2 kapalı alana sahip
+ilk hbrika devıeye ğrmiştir. Fabrikada orta gerilim modüler hücre, alçak gerilim
+pmolan, beton ve sac köşk üreümi başlamıştır,
+Elehiksel projelerin Şirket bünyesinde çizilebilmesi için "prime?' ve "sekonder” elektiksel
+tasanm/proje bölümü kurulmuştur. Bu bölüm, haliyet konusu tüm projeleri tasarlamakta ve
+onay sür*rinin ümamlanmasını üKben projeleri üredme veya müşteriye
+Üretim için ön yapmak ve Ar-ge haliyetlerinde bulunmak için Şirket bünyesinde, LAC
+(International Laboratory Acreditaüon Cooperation) ve TÜRKAK (Türk Akrediüsyon
+Kummu) ahediüsyonuna sa.hip yüksek gerilim test laboratuvarı kurulmuştur,
+Şirket, Ankara Kahramankuan'daki ilk hbrikagına bitişik parseldeki 5.626 m2 arsa üzerinde
+5.129 m2 kapalı alana sahip olan Fabrika'smda, orü gerilim metalclad ile kontrol
+kumanda panosu üretimine başlamıştır.
+30 adet indirici merkeğ 5-10 ve 20 MVAR'11k şönt kapasitor banklardan oluşan toplam 400
+MVAR'lık kompanzasyon sistemi kurulumu yapılmışür. Şirket, zaman içerisinde orü gerilim
+kapasitor bankı ve reahör tesislerini mobil hale gedrmiş, mobil konpa.nzasyon makezi olarak
+adlandırılan ürünler için tip testlaini tamamlayarak ürün yelpazesine eklemiştir.
+Güneş panelleri üşıyıcı konüüksiyon sistemi tasarımı tamamlanarak sai üretimine
+başlanmıştır.
+Yeni ürün olarak;
+Tü.rkiye Elektrik Üretim AŞ. (TEİAŞ) için Avrupa karayollan yönetmeliklaine
+uygun, karayolu ile nakledilebilen ve köprülerden geçebilen dört adet 170 kV
+50MVA'11k reyler üzeri mobil tafo merkezi üreülm.işür.
+170 kV ayırıcı üreülmiş ve 125 adet 170 kV ayırıcı TEİAŞ'a ihale sonucu sözleşme
+kapsamında teslim edilmiştir. Rüzgâr sanü•ali yatırımcıları ve TEİAŞ müteahhitlai,
+ürün yelpazesine eklenen 170 kV ayırıcılar için Şirket adına yeni bir Puar
+oluşturmuştur.
+Şirket bünyesinde Ar-ge merkezi açılmıştır.
+Bugüne kadar dokuz adet projeye iliğ TÜBİTAK TEYDEB (Teknoloji ve Yenilik
+Destek Progamlan Başkanlığ) onayı alınmış ve bir hsmı tamamlanmıştır.
+TÜBİTAK pmjesi kapsamında yerli malı belgeli enerji yazılım platformuna sahip
+RTU (Remote taminal unit — Uzak taminal birim) imal edilmiş ve seri üretime
+geçilmişür.
+13.320 m2 arsa üzerinde kunılu 16.666 m2 kapalı alana sahip Üçüncü Fabrika
+Kahramankamn'da devreye alınarak üretim kapasitesi artınlmıştır. Bu tesis
+içerisinde epokBi imalat hattı ve buna bağlı orü gerilim kesici ve ayıncı üredm hatlan
+kurulmuştur. Bu imalat ve ürün konularının kapsama eklenmesiyle
+e
+YA
+7
+===== PAGE 9 =====
+2020
+2021
+2022
+Halka An Fiyat Tespit Raporu
+kadar %100 dışa (Schneider ve ABB gibi global imalatçılar) bağımlı olunan kesici,
+ayıncı, yük ayıncı gibi ana yan mamuller, gerekli kimyasal ve mekanik alt yapıya da
+sahip olunacak şekilde Europowa markasıyla yerli ve milli olarak üretilmeye
+başlanmıştır.
+Yüksek gerilim kesici imalatına başlanmış ve ilk olarak TEİAŞ ile 125 adet 170 kV
+kesici tedariKne ilişhn sözleşme imzalanmıştır. Böylece yerli malı belgesine sahip
+bir ürün daha piyasaya sunulmuştur.
+Ar-ge merkezi kuruluşundan bir yıl sonra, Turkishtime tarafindan 2020 yılında
+yayınlanan Ar-ge 250 listesi içerisinde 243. Sımda almıştır.l
+10.804 m2 arsa üzerinde kurulu 8.591 kapalı alana sahip Dördüncü Fabrika yine
+Kahramankazan'da devreye alınarak fransfomatör üreümine başlanmıştır.
+Büyüme hedefleri dahilinde Kahramankuan'da komşu paneldeki 14.127 m2 arsa
+üzerinde kurulu 13.010 m2'lik kapalı alana sahip Beşinci Fabrika'yı montaj tesisi
+olarak devreye almışür.
+Altıncı olarak, Temelli'de 20.000 m2 arsa üzerinde kurulu 23.314 m2'lik kapalı
+alana sahip Şirket'in imalaüm yaptığı ürünlere uygun makine ve teçhizatları içinde
+banndıran, AG-OG (alçak gerilim-orü gafilim) şalt cihazları üretimi yapan bir tesis
+satın alınmışür. Halen üretimi yapılan Güneş Santalleri Taşıyıcı Konsüüksiyon
+Sistemleri imalatı Dördüncü Fabrikadan Altıncı Fabrika olarak anılan bu tesise
+üşınmışür.
+Ar-ge merkezi 2021 yılında yayınlanan TurKshüme dergisinde Ar-ge 250 li"sinde
+125. Sırada yer almıştır.2
+Üretilm orta gerilim panoların içinde bir alt konponent olarak dışardan temin edilen
+orta gerilim akım ve gerilim rafolarımn imalatına başlanmıştır.
+2021 yılında montaj tesisi olarak devreye alınmış olan Beşinci Fabrika'ya ek bina
+inşaatına başlanmıştır.
+Şirket yenilenebilir enerji ükeüminin yakın gelecekte meskaı ve küçük işletmelae
+de sirayet ön görerek bir Ar-ge projesi olarak öncelikle 10 kW ve altı güçler
+için Sunjunior adını verdiği kompakt tip güneş enerjisi sistemi tasarımına Altıncı
+Fabrika'da başladı ve aynı yıl içerisinde Ar-ge projesini tamamlayarak projeyi
+hpatü. Bu proje tamm.landıktan sonra daha yüksek güçler için tip ve ürün
+ümamladı,
+Şirket yenilenebilir enerji sektöründe yaşanan gelişmelere istinaden bu alanda panel
+üreümi başü olmak iizae yaünm yapmaya karar vermiştir. Bu yatırımları
+gerçekleştimek üzere Peak PV Solar Teholojüeri A.Ş. ünvanlı bağlı orüklık
+kurmuştur. Bu bağlı oıükl.ık Girişim Eleküik'e ait 29.140 m2 arsa üza•inde kurulu
+9.000 m2'1ik kapalı alana sahip ve ilk eüp inşası amamlanan hbrikada (Yedinci
+Fabrika) yenilenebilir eneği teknolojileri (gün5 paneli, SunJunior olarak adlandırılan
+mesken ve dükkân tipi güneş enerjisi sistemleri, ev tipi poweıbanklar, endüstriyel ve
+ücari tip depolama sistemleri, araç şad isüsyonlan vb.) ü.zerine üretim yapmayı
+amaçlamaküdır.
+2021 yılında kurulmuş olan tansfomatör fabrikasında (Dördüncü Fabrika) kapasite
+arü.nmı yapılmışür.
+1 Kaynak:
+2 Kaynak: https:/Ğurkişhtimedergi.çQ*gş250/
+YAIIR
+8
+===== PAGE 10 =====
+Halka Arz Fiyat Tespit Raporu
+4
+Yapısı
+Şirket'in deüylı oraklık yapısı aşağdaki tabloda sunulmaktadır.
+Tablo: EuroB)wer Ortaklık Yapısı
+Halka An
+181
+Halka Arz Sonrası Ek
+Sat Hari
+Arz Sonrası Ek
+Satı Dahil
+Pay Sahibi
+Girişim Elektik Sn.
+Taah. ve Tic. AŞ.
+Muhitün Behiç
+Harmanlı
+Ali Gökhan ztürk
+Ramin Malek
+Baz
+Halh Açık
+TOPLAM
+Pay
+Grubu
+A
+B
+B
+B
+B
+B
+(TL)
+28.000.wo
+94.500.000
+23.625.ow
+10.500.000
+9.625.ow
+1.750.000
+175.000"
+Oram
+16,00
+54,00
+13,50
+6,00
+5,50
+1,00
+100 w
+Tutar (TL)
+28ffl0.ooo
+94.500.000
+7.000.ow
+19.837.500
+9.775.000
+9.137.500
+1.750.wo
+50.000.000
+220.wo.ow
+Oranı
+12,73
+42,95
+3,18
+9,02
+4,44
+4, 15
+0,80
+22,73
+100 w
+Tutar (TL)
+28.000.000
+94.500.0N
+7.000.000
+9.837.500
+9.775.000
+9.137.500
+1.750.000
+Oranı
+12,73
+42,95
+3,18
+4,47
+4,15
+0,80
+27,27
+100
+Şirket Faaliyetlerine Genel Bak.ış
+Europwer, sektörde farklı sündarüara uygun Alçak Gerilim, Ora Gerilim ve Yüksek Gerilim (AG, OG ve YG)
+thpmanı ve malzemeleri üreten bir şirket olup Ar-ge makeziyle de yeni üzünlerin tasarlanması, geliştirilmesi ve
+üretimi konusunda Maliyet göstermektedir. Şirket, ürettiği bu elektiksel ve eleküomekaniksel ürünlain ve
+sistemlerin ihracatını bugüne kadar 66 ülkeye gerçekleşürmiş olup ülEtüği tüm ürünler ve bu ürünlerin kullanıldığ
+sistemlerin tamamı için mühendislik, tasarım, anahür teslim kurulum, uygulama, test, devreye alma ve eğiüm
+hizmetlai de vermektedir.
+Buropowa Bnşi'nin üretiği ürün, himnet ve çözümlerin özet li"si aşağıda sunulmaktadır.
+YG Ürünler:
+Elektik ileüm şebekesi veya yüksek gerilim tafo merkezi hırulan yüksek güçlü elektik üredm
+şirketleri bu Alanda ana müşterilerdir.
+• YG ayırıcılar,
+OG Ürünler:
+Elektik dağtım şirketleri, tüm endügü•iyel tesisler, konutlu, büyüklü küçüklü tüm ticari ğşletme ve kompleksler,
+elehi.k üretim şirketleri, elektik ileüm şirketlai, organiR sanayi bölgeleri bu alanda ana müşerilerdir.
+OG metal clad, metal muhaüzalı hava yalıtımlı ve gaz yalıtımlı
+OG hücreler için SF6 gaz yalıtımlı kesiciler, ayırıcılar ve yük ayırıcılar,
+OG direk üpi ayırıcılar ve yük ayırıcılar,
+Monoblok beton üp köşkler, trafo merkezleri ve inva•tör isüsyonları,
+Meülik ve sandviç panel tip ü•afo ve invertör isüsyonlan,
+Demiryolu katener sistemleri için ayırıcı ve yük aymcılar,
+YG-OG-AG konpanzasyon Cower Factor Correcüon) sistemm kapasitör bankları,
+Monoblok beton ve metalik tip kompanzasyon (PFC) sistemleri,
+Mobil kompanzasyon (PFC) sistemleri; YG-OG-AG,
+AG Ürünler:
+Blehrik dağıtım şirketlai, tüm endüsüiyel tesisler, konutlar, büyüklü küçüklü tüm ücari işletme ve koqleksler,
+elektrik üretim şirketleri, elektik ileü.m şirketleri, organize sanayi bu alanda ma müşterilerdir.
+A YATIRI
+9
+===== PAGE 11 =====
+Halka Arz Fiyat Tespit Raporu
+Form4b'ye kadar çekmeceli panolar dahil, alçak gerilim pano ve saha dağıtım/toplama
+panoları, (AC) ve doğru akım (DC) panoları, motor kontrol merkezi (MCC) panoları,
+Otomasyon ve SCADA (Supervisory Contol and Daü Acquisiüon olarak adlandırılan Denetleyici Konüol
+ve Veri Toplama Sistemi) panoları, röle panoları, kumanda ve kontrol panoları,
+Transfomıatör:
+Elektik dağüm şirketleri, tüm endüsü•iyel tesisler, konutlar, büyüklü küçüklü tüm ticari işletme ve kompleksler,
+elektrik üredm şirketleri, elekfrik iletim şirketleri, organize sanayi bölgeleri bu alanda ana müşterilerdir.
+• 66 kV gerilim seviyesi ve 3195 MVAgüç seviyesine kadar transfomatörler,
+SunJunior:
+Mesken ve 40 kW ve alü elektrik tüketen küçük işletneler bu ürünün ana müşterileridir.
+• Mesken ve küçük işletmeler için hibrid ve a.kü depolama sistemli paket güneş enerjisi
+Diğer Ürünler:
+Elektrik dağıtım şirketleri, tüm endüsüiyel tesisler, konutlu, büyüklü küçüklü tüm icari işleüne ve koqleksler,
+elektik üretim şirketleri, elektrik ileüm şirketleri, organize sanayi bölgeleri, epoksi ekipmana ihtiyacı duyan
+üreücila bu alanda ana
+Otomasyon ve SCADA panoları, sistemleri ve yanlımlan,
+RTU (Remote Terminal Unit) ve otomasyon donanımları,
+Güneş sanralleri için arazi tipi konsüüksiyon sistemlai,
+Güneş santralleri için çağ, otopark ve yüzer öp üşıyıcı
+Bleh•ikli araç şarj isüsyonları,
+Elektikgel ve eleh•omekani.ksel ürünler için epoksi reçine komponentler,
+Epoksi ve kornpozit izolatörler,
+Mobil ü-afo merkezleri; YG-YG, YG-OG, OG-OG, OG-YG,
+Hibrit akü depolama sistemlai
+Bu ürün ve him:ıetlae ek olarak Şirket, hbrika kampüsü içinde bulunan TÜRK4K (Türk Akrediüsyon Kurumu)
+akreditasyonuna sahip (Akrediüsyon No: AB-051 IT) yüksek plim laboratuvarında da 245 kV'a kadar ürünla•i
+test kapasiwe sahipür. Şirket'in test laboratuvarı, 134 için ahedite edilmiş olup Avrupa
+standartlarına (EC'ye) uygun özel, ruth ve tip gerçekleştimektedir. Europower test mühendisi ve
+teknisyenleriyle YG, OG, AG seviyelerinde saha testleri ve devreye alma hizmetleri, enerji kalitesinin ölçümü,
+raporla.nması ve servis konulannda da hizmet vamektedfr, Test labomtuvanna eklenen yeni kapsam ile
+beraber yüksek gafilim laboratuvan ve saha test-devreye alma hsmı şirketin Ar-ge ve Ür-ge çalışmalarına destek
+sağlayan bölümüdür. Bu laboratuvar Ar-ge ve Ür-ge çalışmaları nedcesinde ortaya çıkan ürünlerin testlerinin
+yapılması ve seri imalaü hazır hale geldiğinin doğrulanması amacıyla kullamlmaktadır.
+Europower bir mühendislik firması olup eleh•i.k sektörüne yönelik birçok alanda mühendislik ve usanm
+çalışmalarını yürütmektedir, Aynı zamanda bünyesinde bulundurduğu mühendislik kadrosu ile ha türde elehik,
+inşaat ve mekanik projeyi kendi bünyesinde dizayn edebilmektedir ve hem gnıp şirketlerine hem de yurt içi ve
+yurt dışındaki devlet ve özel sektör müşta•ilerine himet ve çözüm sunmaküdır.
+Europower içeriğine bağlı olarak zamm uman farklı üplerde eneği santali, yüksek gerilim/eksüa yüksek
+fr8fo nwkezleri, altyapı ve üstyapı elekü•ifihsyon projeleri, endüstiyel elektrifikasyon, otomasyon projeleri,
+konpanzasyon pmjela•i ve hem elektiksel hem eleküomekaniksel projelerinin anahtar teslimi olarak yapımım
+gerçekleşürmektdir.
+31.12.2022 iübarıyla 816'31 mavi, 186'sı beyaz yaka olrıa.k üzere, toplam 1.002 personeli ile, elektrik ekipman
+üreümi ve otomasyon sektörlerinde himıet Şirket Türkiye'deki maliyetlerini Ankara
+Kahramankaan'da bulunan toplam 49.503'lik açık alan üzainde kurulu beş aküf hbrika ve Anka.m Temelli'de
+bulunan 20.000 m2'lik açık alan üzerinde kurulu bir aktifhbrika ve yönetim binası olmak üzae toplam altı hbrih
+ile yürüüektedir. Ayrıca Ankara, Kahramankazan'da mevcut beşinci fabrikasında yapılacak genişlemıe ve
+10
+===== PAGE 12 =====
+Halka Arz Fiyat Tespit Raporu
+Şirket'in ana orağı Girişim ait Temelli'de inşaatı bitmek üzere olan Yedinci Fabrika'nın Şirket'in,
+'ım elinde bulundurduğu bağlı ortaklığı Peak PV Solar Teknolojileri A. Ş. üz*den kiralanması
+ile üreüm sahası açık alanı 52.754 m2 daha genişleülmiştir.
+Eumpower, Türkiye dışında Cezayir, Makedonyg Hollanda'dan ibaret üç ülkede fiilen kurulmuş şirketleri ile
+IMI.ık göstermekte olup bugüne kadar 66 ülkeye himet ve tedarik sağlamıştır.
+Şirket'in haliyet gösterdiği sektörler elektik ekipman üreümi ve otomasyon sektörleri olup bu sehörlerde kamu
+kuruluşları ve özel sektör kunıluşlan başta olmak üzere, son kullanıcıların da dahil olduğu geniş bir müşteri
+yelpazesine sahiptir. Müşeri portayündeki kamu hıruluşlan ve özel sektör kuruluşları enedi üretim sanüalleri,
+ileüm ve dağüm şebekeleri, endüsthyel tesisler, ulaşım sektörü oyunculanm kapsamaküdır. Şirket, bu
+müşterilerine ve son kullanıcı olarak adlandırılan enii tüketicilerine yönelik ürün üretimi, tesis kurulumu
+mühendislik hizmetlai, test ve devreye alma hizmetleri, işletme ve bakım himnetleri, bilgi teknolojileri ve yanlım
+sistemleri kurulumunu Müşterilerine kurulacak olan tesislerde kullanılacak ürünlai.n bir
+kısmım üretip tedarik incirinin ümamlanması, projelendirme, dizayn, mühendislik himıetleri,
+elehomekan.ik ve yapısal tesis işleri, sistemlerin ahllı hale getirilerek kontrol, huna.nda, koruma ve izleme
+altyapısının kurulumu, yuılım hizmetleri ve hakmleşme altyapısının kurulumu, ve devreye alma,
+işleüne ve bakım hizmetlerinin üma.m.ım bir noküdan sunabilmektedir.
+Şirket kuruluşundan bu yana ilgili sektörlade üretmekte olduğu ürünler ve sunmakü olduğu himetleri sürekli
+geliştimek ve genişletmeye yönelik çalışmalar yapmaküdır. Bu doğultuda Şirket bünyesinde bulunan Ar-ge
+merkezinin aküf çalışmalan ile sürekli yeni ürünler geliştirilmekte ve Ki imalat zincirine
+Gelişürilen teknolojiler ile sunulan ürün ve himetler için sehörel gelişmeleri takip emekte, uzun soluklu bayilik
+anlaşmaları, parmerlik sözleşmeleri, çözüm ortaklıkları oluştumaküdır,
+Ürün ve Faaliydler
+mektdk iledm ve dağm sMeml*de kullmdacak alçak, ona ve "bek golüm aranlerğ,
+tranşformalör, dmjryoüan ekipmanları, yağlaebğür aerNyeyöneIjk Aranlerh imalat
+Şirket elektik üretim, iletim ve dağıtım sistemlerinde kullanılan h.rkll dünya sündartlannda birçok arklı üpte ve
+teknik özellikte yüksek gerilim, orü gailim ve alçak gailim ürün ve sistemin üreüm.ini yapmaküdır. Ürettiği bu
+elektriksel ve elektomekaniksel ürünlerin ve sistemlerin çok sayıda ülkeye ihracatım gerçekleştirmehe, ayrıca
+üreüiği tüm ürünler ve bu ürünlerin kullanıldığı sistemlerin tamamı için mühendislik, üsanm, mahür teslimi
+kurulum, uygulama, test, devreye alma ve eğitim de vermektedir.
+Mihadlsük himalert, Akredüe üst laboratuvan, Tip ve saha est himaled, Enerji tesisleri devreye alma ve
+ğşlehte•'bakm
+Şirket, uluslararası tecrübeye sahip ve 120'den hzla kişiden oluşan bir mühendislik kadrosuna sahipür.
+Mühendislik kadrosu, tüm eleh•iksel, mekanik, çelik ve yapısal projelerinin tasanmı, kontol sistemleri,
+obmasyon, SCADA, yazılım ve donanım entegasyonu ve programlama, maliyet analizi, proje yönetinıi ve
+süpervizörlük gibi kendi alanlarda deneyimli profesyonellerden oluşmaktadır. Müşerilerin beHerıti1Eini ve sistem
+gereksinimlerini karşılayan tasarım fihrla•i oluşturmak için müşterilerle, ekipman tedarikçileriyle, özel sektör ve
+kamu sehörü müşterilerin temsilcilaiyle ve üredcilale koordinasyon içinde çalışılmaktadır. Bunun yanı sıra proje
+mühendisleri, üsanmın sağlıklı bir şekilde hayata geçmesini sağlamak için diğer proje yönedmi ekipleriyle, üreüm
+departmanlarıyla ve kurulum/yapım ekipla•iyle yahn iş birliği içindedirler. Tasarım ve proje yönetim
+himnetlainde Şirket'in mühendislik kadrosu, Şirket'in dünyanın çeşitli yerlainde ümamladıklan birçok projeden
+elde ettikleri uzmanlık ve deneyimden hem Şirket'in ve dahil olduğu grubun kendi projelerine, hem de yurt içinden
+ve yurt dışından kamu ve özel sektörden birçok müşterinin projelerinde himet verirken
+Şirket'in proje yönetiminde, projenin uygun maliyetli bir şehide etkin ve zamanında ümamlanmasını h«lefiyle
+Ekipler, proje yönetiminde, proje üplerinde göre istenen verimliliği ve etkinliği sağlamak için
+yöntem ve yaklaşımlar kullanmaktadır. Pmje yönetiminde doğru kararlan alabilmek için elzem olan bilgi akışının
+sağlanmagı böylece gerçek zamanlı proje ilerleme bilgisini sağlayabilmek için gelişmiş planlama ve izleme
+sisemla•i kullanılmaktadır.
+Proje üsarımı, gelişürilmesi, proje yönedmi ve s*vizörlük himnetlerine ek olarak Şirket mühendisleri geniş bir
+yelpazede test ve devreye alma himnetleri da sunmaktadır. 100'den üzla test için test laboratuvarında
+YA ı
+11
+===== PAGE 13 =====
+Arz Fiyat Tespit Raporu
+himetler dışında Şirket'in test mühendis ve tehisyenleriyle çok geniş bir yelpazede YG-OG-AG "Saha
+Testleri ve devreye alma hizmetleri”, eneği kalitesinin ölçümü, raporlanması, savis, tesis işletme/bakımı
+konula.rında da himıetla Şirket mühendis ve teknisyenleri, Şirket birinci hbrika iça•isinde yer alan
+laboratuvar tesislerindeki geniş test ehpmanını kullanarak sistem güvenilirliğini sürdümek için dünyanın
+her yerindeki YG-OG-AG eleh•ik iletim, dağımm ve üreüm sistemlerini est ve kalibre ve devreye
+Saha testleri hizmetlai ile beklenmedik anaların ve onanm maliyetlerinin önüne geçilmesi
+hedeflenmektedir.
+Üretim, hizmetlerine ve saha testlerine ek olarak Şirket kampüsü içinde bulunan akredite test
+laboratuvarında (TÜRKAK akreditasyonuna sahip (Akreditasyon No: AB-0517T) yüksek gerilim
+laboratuvannda) 245kV'a kadar 1200kV BL ve 500kV P.F. seviyelerine kadar OG-YG testleri
+uygulamakta, RC'ye göre rutin ve üp testla gerçekleştirmehedir.
+Aynca, mühendislik kadrosu değişik deneyim seviyeleri için birçok arklı dilde çeşitli eğimler sunmakadır.
+Eğiümler, verimliliğ yükselmıek, çeşitli zorluklan karşılamaya hamr bir iş gücü geliştirerek performansı artırmak
+ve özel ihtiyaçları karşılamak için kamu ve özel, yerli ve yabancı şirketla•e özel eğitimler Şirket
+teorik ve uygulamalı eğitimlerle ilgili olarak Türkiye'deki birçok kamu kuruluşu, üniversite ve eğitim kurumu ile
+iş birliği yapmaküdır.
+Otomasyon, SC4DA, Yaghm, Donanım ve Kontrol Sl"mlerğ
+Şirket müştailerine Ar-ge merkezi çaüsı altında özellikle elekü•iğin üretimi, ileümi ve dağıtımının izlenebilmesi,
+uzakün kont•ol ve kumanda edilebilmesi, BC 61850 tabanlı haberleşme dili ile enterkonnekte sistemde şebekenin
+genel izlenebilirliğini sağlayabilmek için gerek işbirlikleriyle gerek kendi gelişürdiği yazılım porüh
+üzerinden sistemlai otomatize ederek, uzaktan konüol ve kumanda edilebilmesi için gerekli yanlım ve donanım
+sistemlerini sağlayabilmektedir. Bu kapsamda Şirket uluslararası iş birliğ partnerliği anlamında Fransız menşeili
+çok uluslu bir şirket olan Schneider 2016 yılı itibari ile global Master EcoExpert sistem
+entegratörlerindendir. Şirket, Türkiye'deki tek sistem entegratörü olarak3 Schneider tarafindan için
+2020 yılı En İyi Projeyi hayata geçiraı entegatörü ödülüne layık görülmüştür. Şirket son 6 sene içerisinde
+3 ülkede 80 'den fula projeyi hayam geçirmiştir.4 İlgili projela genellikle ülkelerin elehik ileüm sistemini kontol
+eden kamu veya özel şirketlae yapılmaktadır.
+Şirket ayrıca kendi otomasyon ve yanlım platformunu oluşturmuştur. EuroScada isimli bu otomasyon ve yanlım
+platformuyla yenilenebilir enaji santallerinin ımkün web übanlı bir yazılım ile izlenebilmesini ve kontol
+sağlamaktadr. Bu yanlım platformuyla yaünmcı ve işletmeye arklı deüy seviyesinde eh•anlar
+sunabilmekte ve çok sayıda santralin uzakün izleme yoluyla işletme ve kontol hizmetlerini vermehedir. İlğli
+yazılım platformunun daha geniş bir alanda farklı haberleşme protokolleriyle uyumlu çalışması ve üst seviye siba
+güvenliğe sahip olabilmesi için Ar-ge çalışmaları gerçekleştirmektedir. Bu anlamda yazılım geliştiren Şirket aynı
+zamanda ethemet switch, ps modem, RTU gibi donanımsal ürünler için de ürün
+Güneş Enerjisi Teknolojileri, Günq Paneli, Depolama Sl.stmılerl, Araba Şarj İstasyonlan Ürehğ
+Şirket dünya genelinde yenilenebilir enerji santrallerine gerçekleşen yoğun talep sebebiyle fotovolüik panel
+(güneş paneli) üretimine başlamıştır. Bununla birlikte güneş panellerinin çatı, zemin, yüzer platform üzcine monte
+edilmesi için kıllan.ılan çelik veya alüminyum konsüüksiyon imalatı gerçekleştirmektedir.
+Özellikle yenilenebilir enerji santrallerinin devreye gimEsiyle beraber eneğin üıetim ve tüketiminin arklı
+zamanlarda ve hrklı yoğunluklarda olması sebebiyle küçük, orü ve büyük çapü depolama sistemlai üreümine
+hız vermişür.
+Bleküikli araç ve iş münesi kullanımının artması sebebiyle AC ve DC elekffikli şarj igüsyonları üremıeye
+başlamışür.
+3 Kaynak:
+integraççr-tp-thş-frşt-certified-şççpeğ-jg-şubgüüon-avtçmqtion/
+ienc 0
+4Kaynak:
+t-en
+r ide-
+YAT
+liM
+12
+===== PAGE 14 =====
+Arz Fiyat Raporu
+Şirket, güneş eneğisinden elektik üretimi ve depolanarak ürklı zaman dilimlerinde kullanılmasına ilişkin eğilimin
+ev üpi standart uygulamalara dönüşmesi gereksinimini görerek SunJunior isimli mesken ve küçük ticari işleme
+tipi güneş eneğisi paket çözümleri oluşturmuş ve geri imalata başlamıştır. Satış kanalı olarak yurtiçi ve yurtdışında
+çoklu veya ülke bazlı tek bayi mantığı ile kanallan oluşturulacakür. Bayi seçiminde ilgili firmanın konu
+ülkede yaygın monüj veya saüş organizasyonu olup olmaması incelenecehir. Ülkelere bağlı olarak yıllık bazda
+arklı kapasitede satış ve monüj hedefi olan farklı sepentte bayiler seçilebilir. Bayiler belirli periyotlarda
+eğiülecek ve denetlenecekür.
+Üratm Tameri
+Şirket Türkiye 'deki maliyetla•ini Ankara Kahramanhzan'da bulunan 49.503 m2'lik alan üzerinde hırulu beş aktif
+fabrika (Birinci Fabrika, Fabrika, Üçüncü Fabrika, Dördüncü Fabrika, Beşinci Fabrika) ve Ankara
+Temelli 'de bulunan 20.000 m2'lik alan üzerinde kurulu bir ahifhbrika (Alüncı Fabrika) ile toplam alü fabrika ile
+Ayrıca Anka.ra, Kahramankazan'da mevcut beşinci hbrikasında yapılacak genişleme ve Şirket'in
+ana ortağ Girişim Elektik'e ait Ankara Temelli'de inşaatının birinci hm tamamlanan olan Ydinci Fabrika ile
+toplam üretim sahasını 52.754 m2 daha genişletilmişdr.
+Bğrğncl Fabrika: Ankara ili Kahramankazan ilçesi Saray Mahallesinde 5,626 m2 arsa üzm•inde 7.925 m2
+kapalı alana sahip übrika ve ofisladen oluşmaktadır. İlgili hbrikada alçak gerilim panoları, konüol kumanda
+panoları imalatı yapılmakta, akredie yüksek gerilim laboratuvan ve mekanik imalat tesisi (lazer kesim pres,
+abkant ve mmba presi (punch press) himeti verilmektdir. Fabrika binası Şirket'in ana orüğl Girişim
+Blekfrik'e ait olw kiralık olarak
+Ikhcl Fabrika: Ankara ili Kahramankazan ilçesi Saray Mahallesinde 5.626 m2 arsa üzerinde 5.129 m2 hpalı
+alana sahip hbrika ve ofisladen oluşmaküdır. Şirket'in ana ortağı Girişim Elektik'e ait alıp kiralık olarak
+kullanılan übrikada orta gerilim meülclad imalaü yapılmaktadır.
+Üçüncü Fabrika: Ankara ili Kahramankazan ilçesi Saray Mahallesinde 13.320 m2 arsa 16.666 m2
+kapalı alana sahip übrih ve oluşmaküdır. Şirket'in ana ortağ Girişim Elektrik'e ait olıp kiralık
+olarak kullanılan hbrikada epoksi tesisi, yiiksek gerilim ve orm gerilim kesici, ayırıcı ve modüler hücre
+imalaü, beton köşk imalatı yapılmaküdır.
+WrdAncA Fabrika: Ankara ili K.ahraman.kazan ilçesi Saray 10.804 m2 arsa üzerinde 8.591 m2
+kapalı alana sahiptir. Şirket'in ana orüğı Girişim Elektrik'e ait olup kiralık olarak kullamlan übrihnın bir
+bölümünde ü•ansformatör imalatı yapılmaktadır. Binanın bir bölümü de ana depo olarak kullanılmaktadır.
+Transformatör übrikasınd8 gelecek yıl %100 kapasite arürımı düşünülmektedir.
+Bqğnct Fabrika: Ankara ili Kahramankuan ilçesi Saray Mahallesinde 14.127 m2 arsa üzerinde 13.010 m2
+kapalı alana sahipür. Şirket'in ana ortağı Girişim Elektrik'ten kiralanmış olan hbrihda genişletme ve
+yenileme çalışmaları devam etrnektedir. Ar-ge çalışmaları sonucunda oluşan ürünler sai imalat hatları ve var
+olan ürünlerden Orta Gailim Metalclad ve Gaz İzoleli Ürünlerin (RMU ve GIS) kapasite arünmı için
+kullanılacahr.
+Altncı Fabrika: Ank8ra ili Sincan ilçesi Temelli/Malıköy Mahallesinde 20.000 m2 arsa üzerinde 23.314 ne
+kapalı alana sahip hbrika ve ofislerden oluşmaküdır. Mülkiyeti Şirket'e ait olan hbrikada güneş
+konstrükiyon sistemla•i ve SunJunior isminde küçük işletme- mesken üpi paket solar invertör ve depolama
+sistemleri imalaü yapılmaktadır.
+Yedncl Fabrika: Ankara ili Sincan ilçesi Alcı OSB Mahallesinde 29.140 m2 arsa üzerinde 9.000 m2 kapalı
+alana sahip olan ve 2022 yılı başında birinci faz inşaaü ümamlanan Girişim Eleküik'e ait übrik8, Peak PV
+Solar Teholojileri A.Ş. ürafind.an kiralanmıştır. Güneş paneli üredmi yapılacak şekilde üreüm için gerekli
+makine siparişleri verilmiş olup, mah.nalar için gerekli olan altyapı kurulumu ümamlanmştır ve mahnaların
+2023 yılında devreye almması beklenmektedir. Panel üredmi.nde aran kapasiteye bağlı olarak halihazırda
+Altıncı Fabrika'da üretim planlaması bulunan SunJunior isminde küçük işletme- mesken ipi paket solar
+invatör ve depola.ma sistemleri imalaünın da bu yapılması planlanmaktadır.
+Tedarik Zinciri
+Şirket'in ana bakır, demir sac, silisli sac, giimüş, alüminyum ve epokBi olarak listele ilir.
+isi
+Şirket'in hammadde ve sarf malzemelerinde her kalem için en u İH tacihen üç veya daha üzla
+YATIRI
+13
+===== PAGE 15 =====
+Halka An Fiyat Tespit Raporu
+bulunmaktadır. Mgili belirli periyotlarda Şirket'in kalite konüol deparm•ıanı üraânda.n denetlenmekte
+ve puanlanmahdır. Şirket'in hülanmış olduğu ERP sisteminde uyan veren minimum stok seviye bildirim sistemi
+ve aküf olarak kullanılmaktadır. Saün alması yapılan malzemeler şirket depo ya da üreüm alanına
+girmeden önce tanımlı ğriş hlite konü•ol prosedürlerinden geçmektedir. Giriş kalite kontolünü tamamlamış
+malzemela depo alanında ilgili için ümmlanmış raf alanlannda prosedürlere uygun olarak
+depolanmaktadır. Şirket'in saünalma biriminin alanda varolan stratejik saünalma departmanı ve planlama ve
+saünalma arasındaki bir birim olan tedarik incir yöneümi birimi; satınalma planlaması, üretim
+planlamanm bu doğultuda koordinasyonu, depolama ve güvenlik belirleme gibi görevleri
+yerine gedmektedir,
+Şirket'in tedarikçileri ağrlıklı olarak yurt içi olmak üzere yurt içi ve yurt dışı Şirket'in kullandığı
+yarı mamul ve hammaddeler planlama, satınalma ve zinciri birimlerinin belirlemiş olduğu güvenlik
+stoklarının alana düşmeyecek şekilde satın alımlar gerçekleşirilmektedir. Sadece yurt dışından tedarik edilebilen
+epoksi, röle ğbi bam hammadde ve suf malzemelerde ise minimum stok seviyesi yüksek tutularak tedarik
+edilememe durumuna önlem alınmaktadır. Saün alma hammadde ve yan mamullerin
+alımında, ürün ve malzeme satışlarında aynı döviz tih•iinden işlem gerçekleştirilmesine dikkat
+Depblma ve Lojistik
+Şirket'in bir adet ana deposu, ayrıca imalat sahaları içerisinde yer alan beş adet hammadde ve sarfınalzeme deposu
+bulunmaktadır. Bitmiş ürünler için ise her fabrih binası içerisinde depolama alanları bulunmahadır. Şirket'in
+depolama ve lojisük kullanmış olduğu ERP progamı üzerinden anhk ükip edilmektedir. Lojisük
+hizmetleri anlamında yükleme işlemleri Şirket'in kendi lojistik kadrosu tarafindan yapılmakü olup nakliye
+himetleri alt yüklenicilerle sağlanmaktadır. Depolama için harici himet alım bulunmamakta olup depo personeli
+Şirket bünyesinde istihdam edilmektedir. Şirket'te on iki kişiden oluşan lojistik kadrosu mevcuttur.
+Şirket fabrikalmmn beş tanesi Ankam gümrük ve lojigük üssü ile Ankara-İstanbu1 çevreyoluna, diğer iki fabrika
+ise Ankara-B3kişehir yoluna yakın konumdadır.
+Kmallan
+Şirket, müşteri gupları anlamında elektrik üretim, iletim ve dağıtımı sektöründe haliyet gösteren özel ve kamu
+kuruluşları, endüstriyel organize sanayi bölgeleri, alt ve üst yapı inşaat şirketleri ve bayi İbi haliyet
+gösteren ara tedari.ği şirketlere ürün satışı
+Yun dışı ve yurt içi satış haliyeüeri ve organizasyonu Şirket bünyesindeki bölge ve sektör bazında sorumlulukları
+aynştınlmış saüş kadrosu ürafindan yönetilmektedir. Bunun haricinde, hem yurdçi hem de yurtdışında bölgesel
+veya sehörel bayiliklai mevcuttur. Bu bayiler ile Şirket arasında yazılı ve imzalı bir bayilik anlaşması yoktur.
+Ancak yüksek tuürh alım gerçekleştiren bam sabit müşterilere bağlayıcılığı bulunmayacak şekilde bayi ğbi
+hareket emıe izni verilmektedir. Ayrıca, Şirket'in yurtdışı saüş opauyonlarını yönettiği alt şirketleri
+bulunmaküdır. Şirket, bölgesel bazda bayilikler veraek bayilere toplu satışlar yapmaktadır. Böylece pazarda
+malzeme bulunurluğu sağlanmaküdır.
+Şirket'in sıcak satış haricinde ihalelere hazırlanan ve ihalelere katılım göstaen ayrı bir kadrosu mevcuttur. Bu
+kadro ile sadece ihaleler ükip ve katılım için gerekli olan teknik ve ücari çalışmalar yapılmaktadır.
+Şirket, tüm ürün ve himnet kategorileri için yurdçi ve yurdışı kamu ve özel sektörlerinin alım ihalelerine katılım
+sağlayabilmektedir. Yurt dışı satış organizasyonu için Şirket bünyesinde bölgeler bamnda görev yapan ve o
+bölgelerde kullanılan dilleri konuşabilen yerli ve yabancı satış kadrosu istihdam edilmehedir.
+Yukarıda açıklanan saüş kanalları Satış ve Pazarlama Müdürlüğü ve İş Gelişürme Müdürlüğü üzerinden Şirket'in
+tüm ürün ve himnetlaini organize
+Şirket, pazarlama poliükasına uygun, düzenli olarak katıldığı fuar ve sıcak puar geliştime çalışmalan ile coğrafi
+bölgeye uygun satış kanalları oluşturmaktadır, Pazarlama politikası kapsamında, satış personelinin sorumlu olduğu
+sehör ve bölge bazında özel 018î8k belirlenmiş ciro ve kar mevcut 0114 bunun haricinde dönemsel olarak
+da yeni pazar, yeni sektör ve yeni müşteri hedefleri tespit
+14
+===== PAGE 16 =====
+Halka Arz Fiyat Rapru
+SEKTÖREL BİLGİLER
+A. Dünya Genelinde SeWöreI Genel Bilgiler:
+Dünya genelinde enerji ve elektik sektörü.nde hızlı bir kaynak değişimi, tükeüm arüşı ve buna bağlı alt ve üst yapı
+değişim süreci peüol, kömür, doğalgaz gibi enerji kaynaklanmn, yerini güneş, rüzgâr,
+biyokütle, gibi yenilenebilir enedi kaynaklarına bıraktığı, bunu.nla ilgili global bir ürkmdmlık
+aktif olduğu bir değişim süreci hız kazanmıştır, Dünya genelinde sürdürülebilirlik, karbon emisyonu ve iklim
+değişimine yönelik önemli kararların alındığı, global değerlendirme çevresel etkenlerin önemini
+gitgide artırdığı bir dönem süregelmekedir. Yaşanan bu değişim, tükeümin farklı kaynaklardan elektriğe doğru
+kaymasına, bunun da alt yapı geliştirme, yenileme ve ekleme çalışmalarını getirdiğ
+Birincil Enerji Talebi
+Kdlmıa
+top
+16 •
+Afr%
+@ HMd"n
+YakR
+N*fx
+15
+Grafik-l : Dünya Birincil Enedi Talebi, hıllamcı- bölge ve enerji kaynağ dağılım15
+COJ
+2010
+Yal
+10
+Dal*
+10
+Da-ba (DM)
+2n 'Alo 2m 2M
+Grafik-2: 2040 yılına kadar Yakıt bazlı birincil enerji tükeümi ve karbon emisyonunun seyri
+projeksiyonu6
+s Kaynak: 2018 BP Bnagy Outlook, htşs://www.duqyşçnşrji.çrg.ğ•/bp-çnşrji-gçtunumu-2018/
+6 2018 BP Energy Outlook,
+run u-
+===== PAGE 17 =====
+Halim Am Fiyat Tespit Raporu
+Yukarıda görüleceği gibi birincil enerji tüketimi sürekli olarak artarken, yaht bazlı birincil enerji tüketiminde
+yenilenebilir enedinin kapladığı hacim ğt İde artmakü ve karbon emisyonuna yönelik düşüş öngörüleri ön plana
+çıkmaküdır.
+Dünya pelinde aıerji ihtiyacının sürekli arması ve altanatif enerji kaynaklarının orüya çıkması sebebi ile talep
+artmakü ve eknolojik olra.k bir dönüşüm Enedi kaynaklarındaki yenilenebilir enerjiye
+dönüşüm, elektrik tükeüm noktalarının sayısının, ç«itliliğinin ve ihtiyaç olunan güç seviyesinin sürekli artması
+dinamik bir büyümeyi beraberinde geürmektedir. Enerji kaynaklarında yaşanan bu değşim trendi ba•aberinde
+birçok altyapı değişikliğini gaekli himaküdır. Çevreye ve doğaya bilincin Eması tüm dünyanın enerji alt
+yapısının gaz, peü•ol gibi yeralü kaynakları yerine yenilenebilir enedi kaynaklarına yönelmesine, sebebiyet
+vermişdr. Günümüzde enaji ithalatım azalücak şekilde önlemler almaya başlamıştır. Bu dunım hızlı bir
+şekilde yenilenebilir enerji yatırımlarında artışa neden olmuştur, Aşağıdaki tabloda dünya genelinde 2019-2050
+yılları aruı.nd8 gerçekleşecek Kiresel elektik üredminin artışı ve bunun içinde yenilenebilir eneğinin payındaki
+artış gösterilmekedir.7
+Oroö•nı (1Wh, 2019-2050)
+Yerür*şr ,
+mıa
+Grafik-3 : Küresel Elektrik Üretimi
+Yaşanan bu gelişmeler elektik şebekelerinin tesisini eleh•iğin dağıtımı, iletimi ve üreü.mi
+açısından yeni yatırımları beraba•inde getimektedir. Bu durum elektik şebekesinde kullanılan yüksek, orta ve
+alçak gailim ürünlerine olan gereksinimin adetsel olarak a.rüşına ve var olan ürünlerin de daha yük8ek güç
+ürünlerle değimine sebep olmaküdır. Yaşanan teholojik değişim ve gelişmeler de eleh•ik
+sektörü için imalat yapan firmalann önemli Ar-ge ve Ûr-ge çalışmalan içinde yer almalarım, değen teknolojiyi
+yakalamalanm ve arun talep sebebi ile imalat kapasitelerinde arüş sağlamaları gerekliğni ortaya koymuştur.
+Aşağıdaki gafikte dünya genelinde güneş enajisi kurulu güç değişim ühminleri belirtilmişür. 2010-2020 yılları
+arasında yıllık ortalama %33 büyüme gösteren güneş enerjisi kurulu gücü 2020 yılında 710 GW seviyesine
+ulaşnuşür. 2030 yılında ise 4 kRhna çıkacak bir büyüme ile 3.063 GW seviyesine ulaşması beklenmektedir.8
+7 Kaynak:
+i-
+8 Kaynak:
+çperjişj-şektoru.html
+sehorla
+8No»ıü şl
+16
+===== PAGE 18 =====
+Halka Arz Fiyat Tespit Raporu
+ıc.n
+Kwuıu «BşhnlXGW, 2010-2050)
+1474
+710
+2010
+Grafik4: Güneş Enşisi Kurulu Güç Gelişimi
+B, Türkiye Açısından Sektörel Genel Bilgiler:
+Türkiye'nin enerji ihüyacı yüksek olup, bu ihüyacın önemli bir hsmı ithal edilmehedir. Enerji ihtiyacı, nüfiıs
+arÜşı ve global anlamda değişen yeni teknolojilerin insan yaşamına daha fazla gimesiyle her geçen gün
+Türkiye İstatigdk Kurumu verilerine göR TürKye'nin nüfus projeksiyonu 2069 yılında nüfiısun en yüksek
+seviyeye çıkarak 107.664.079 olması, bu tarihten iübaren düşmeye başlaması öngörülmektedir (Türkiye İstaüsük
+Kurumu, 2020). Tihkiye'de nüfusun arüşıyla doğru orantılı olarak enerji tü.keümi de artmaya başlamıştır.
+Teholojik gelişmela, insan yaşanunda elektonik ürün kullanımının artışı ve bu ürünlerin çeşitlenmesi, yaşam
+alanlarında daha fRT1" konfora ihtiyaç duyulması, enerjinin sanayinin en temel girdilerinden biri olması gibi pek
+çok önemli âküriin yam sıra yük ve yolcu üşımacılığında enedi tükeüminin amşıyla birlikte enerjiye duyulan
+ihüyaç her geçen gün artmaktadır.
+Türkiye'de son zamanlarda global medi hiziyle mücadeleye yönelik yayınlanan tqvikler (Ömeğin, 24 Şubat
+2022 Tarihli Resmi Gazeede yayımlanarak yürürlüğe ğren 5209 Sayılı Cumhurbaşkanı karan ile Lisanssız GES
+yaünmlarma ilişkin yünm teşviki) ve artan enŞi fiyatları sebebiyle yael piyasada da enerji santralleri ve
+enerjinin dağıtımına ilişkin yaünmlar hızlanmşür. Yapılan yeni yaünmlar incirleme olarak ülkenin bütün
+elekrik alt yapısının yenilenmesi, güçlendirilmesi, daha yüksek akım ve Filim seviyelaine taşınması ğbi
+gereklilikleri de beraberinde getirnwktedir. Bu da Şirket'in üretmiş olduğu ürünlere yael ve global pazarda yeni
+talepler yaratrna.küdır. Aşağıdaki gafiklade Türkiye pazarında yıllar bazlı enerji üretimi, tüketimi ve
+enerji kaynaklarının genel enerji üretimindeh payının artışıyla ilgili verila paylaşılmıştır.
+• Üreüm Tükeüm
+162 161
+125 128
+211 210
+2010
+262 266
+2015
+307 306
+2020
+335 333
+2021
+211 210
+2022
+Grafik-5: Yıllar İdbarıyla Türkiye Eleküik Üredmi ve Tüketimi Gelişimi (TWh)
+Türkiye'nin elektik üretimi ve tüketimi 2000-2022 yılları arasında genel itibarıyla bir arüş tendi göstermişdr. Bu
+doğultuda 2000 yılında sırasıyla 125 TWh ve 128 TWh olan elektik üreümi ve tüketimi 2022 yılına gelindiğinde
+sırasıyla %161 ve %157 oranında arürak 326 TWh ve 329 TWh'e ulaşmıştır.
+17
+===== PAGE 19 =====
+Halka Arz Fiyat Tespit Raporu
+99.8
+73,1
+49,5
+38,8
+27,3
+104
+31.12.2022
+31.12.2021
+31.12.2020
+31.12.2010
+31.12.2013
+31.12.zow
+Grafik-6: Yıllu İübanyla Türkiye Kurulu Gücü Gelişimi (GW)
+92
+005
+31.12.2wo
+32,2
+13,8
+31.12-2010
+31,0
+31.12.2020
+46,6
+31.12.2021
+47,8
+31.12.2022
+• Fosil Yahtlar s Diğer Yenilenebilir Kaynaklar
+Grafik-7: Yıllar İtibarıyla Kurulu Gücün Kaynaklara Göre Dağlım (GW)
+Yukarıdaki gafik Türkiye'de son 22 yıl içerisinde yenilenebilir enerjinin toplam enerji üretiminde yüzdesel olarak
+arüş göğrdiğine işaret eüektedir.
+Gafik-6'dan görüldüğü üzere, 2000 yılında 27,3 GW olan Türkiye toplam kurulu gücü 2022 yılı Aralık ayı
+itibanyla 0/081 oranında artarak 104 GW seviyesine ulaşmıştır.
+Bu kurulu güç dağlımı Gmfik-7 çerçevesinde incelendiğnde kaynak olan hidroelektriğin %30,4 ile ilk sırada
+yer aldığı görülmektedir. İthal kaynak olan doğal gaz ile bir kısnu yerli üretim ve önemli bir hsnu ise ithal kaynak
+olan kömür gibi fosil yakıtlann payı gibi yüksek bir miktarda olup, bunun da dışa bağmlılığ arürdığı
+Tüm bu veriler Türkiye'nin eleh•ik eneğisi üredminde dışa bağımlılığının yüksek olduğunu
+TEİAŞ vailerine göre 2022 yılsonu idbarıyla Türkiye'nin yenilenebilir enerji kaynaklanmn
+kurulu güç içerisindeki dağlımı; %30,4 hidroelektrik, %11,0 rüzgâr, %9,1 güneş, %1,6 jeotermal, %1,9 biyokütle
+olmak üzere TürKye'nin eleh•i.k enerjisi kurulu gücünün hemen yandan fulasım yenilenebilir enerji
+kaynaklan Yenilenebilir enedi kaynaklan içinde hidroelektriğin oranının yüksek olduğu, güneş
+ve rüzgâr enerjilerinin paylannın mevcut potansiyellerine göre değerIendirildiğinde düşük olduğu görülmektedir.
+Türkiye rüzgâr ve güneş poünsiyeli açısından oldukça avantajlı bir coğrafik konumda bulunmakta olup,
+güneş eneğisini değerIendirme hususunda her geçen gün daha iyiye gimektedir. Güneş konusunda
+Türkiye'de yali teknolojiler hızlı bir gelişim göstemekte ve bunun sonucu olarak bu enerji kaynağının kullanım
+alanları ç*enmekte ve fayda kayda değer miktarda armıaküdır.
+Grafik 8- Türkiye'nin geleceğe yönelik nüfus gafiğ
+YATI ı
+N
+DE
+18
+===== PAGE 20 =====
+Halka Arz Fiyat Raporu
+Gmfik 9- Türkiye'nin elektrik enerjisi kurulu gücü9
+Elektikli araçlar/makinalar başta olmak üzere domestik ve endüstriyel kullanımda enerjiye olan ibüyacın dramadk
+olarak arttığ bir dönemde olduğumuz gerçeği, gelişen teknolojila ile elektiğin günlük hayatü kapladığ yerin
+sürekli arüyor olması yeni enerji santrallerinin kurulumunu ve bunların iledm hatlarına bağlanabilmesi için yüksek
+pilim ü•afo merkezlerinin kurulumunu Yeni kırulacak santaller için de küresel çevre
+hassasiyetleri ve protokolleri gereği, Rüzgâr, Güneş, Hidro, Jeotermal ve Biyoküt1e-Çöp başü olmak üzae
+yenilenebilir enerji santrallerinin ön plana çıktığ görülmektedir. Bunun yanı sıra, enaji santallai haricinde
+şehirsel büyümeler, şehirler için enerji gerekliliğinin yayılması, ülkeler veya şehirlerarası nüfusun yer
+YG Trafo Merkezlerinin kurulumunda arüşı beraberinde getirmektedir. Bu dunm aynı zamanda büyük şehirler
+içinde ya alm tafo merkezlerinin kapasitesinin arünlması, modemize edilmesi, daha az yer kaplayacak, yeni
+teknolojilerin dönüştürülmesi ihtiyacım getirmekte ve YG Trafo Makezi kurulum pamnnı hareketli
+Eneği sektöründeki bu hareketlilik alt yapı kurulumu ve ekipmanlarına olan gereksinimde önemli ölçüde afişi,
+var olan elektik altyapısının daha yüksek güç seviyesindeki ürünlerle değişürilmesini beraberinde gedmektedir.
+Elektik sehörüne yönelik yüksek, orta ve alçak gailim komponentlerine olan talep ve bu ürünlerde gaçekleşmesi
+beklenen teknolojik dönüşümlere olan yönelimde önemli ölçüde bir arÜş görülmektedir. Eneği arz güvenliği ve
+elektiğin sürekliliği ha gün önem kazanmı bir konu olup, bunu sağlamak için gerekli olan sanayii ve yapım
+işlerini büyüme yönelik olarak Mvik
+C. Şirket'in Faaliyet Gösterildiği SeMör ve PamrIardaM Yeri Hakkında Bilgiler:
+Şirket Enerji ve Elektrik sektöründe faaliyet göstermekedir. İlgili sektörler dünya genelinde enerji ihüyacının
+ğtğde aması ve alternaüf enşi hynaklanmn ortaya çıhnası sebebi ile sürekli ülebin arttığ ve teknolojik
+olarak seri bir dönüşümün söz konusu olduğu sektörlerdir. Özellikle enedi kaynaklarındaki yenilenebilir enerjiye
+dönüşüm, elektrik tüketim noktalanmn sayısının, çeşitliliğinin ve ihdyaç olunan güç seviyesinin gitgide arması
+ilgili *kürleri yayınlanan global mevzuatlar desteği ile de dinamik bir şekilde büyümeye yönlendimektedir.
+Enerji kaynaklarında yaşanan bu değişim rendi beraberinde birçok altyapı değşikliğini gerekli himaküdır. Eneği
+ve Elektrik bölgesel anlamda hrklı oranlarda rekabet barındıran ve hemen hemen her coğrafya için
+rekabeün söz konusu olduğu Sürekli değşen teknoloji ve kaynaklarla büyüme ve değişimi süreğendir,
+bu dunı.mda rekabet içinde barınabilmeyi değişime ayak uydurma hızı ile orantılı olduğu sürece mümkün
+himaktadır. Sehöre ilişkin yapılan yahnmlar yüksek yadrım bedelleri gerektirmekedir.
+Şirket'in sektör içinde aşağıdaki değişim rendleri içinde kendine yer edinmeyi ve global rekabet içerisinde
+bulunmayı hedeflemiş ve bu yolda anlımlarda bulunmaktadır. Türkiye içinde aküf olunan bu sektörler için Şirket
+maliyet alanları ile önemli bir elde Sektöre yönelik birçok aküviteyi gup iça•isinde barındırması
+rekabette öne çıkması ve yaptığı işin her alanınd"ki anlayışını denetleyebilme, yönetebilme imkanını ortaya
+çıkarmıştır.
+9 Kaynak: Nacile Yılankırhn, Hikmet Doğan (2020), Türkiye'nin Enerji Görünümü ve 2023 Yılı Birincil En 'i
+- e/131
+Arz Projeksiyonu
+19

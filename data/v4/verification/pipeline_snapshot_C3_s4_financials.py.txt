@@ -1,0 +1,1014 @@
+"""Step 4 - company financials from the price determination reports (inputs of block C) and the IPO discount.
+
+Second version (29 November 2026). The first version read every statement line on its own and was checked by an
+independent reader on 18 IPOs: 35 of 181 values were wrong, none through a misread digit, all through a wrong choice
+(an interim column taken for the fiscal year, a forecast table, a table in dollars, an affiliate's statements, a
+thousand-lira table read as liras). This version therefore reads TABLES, not lines:
+
+  1. A table is a period header and the rows under it. Headers printed on two rows ("31 Aralık | 31 Mart" above
+     "2019 2020 | 2021") are put together; a bare year counts as a December column only when nothing says otherwise.
+  2. A table with a forecast column ("2024T", "2025/4Ç" ...) or in a foreign currency is never a source. Unit, currency
+     and forecast marks travel with a header that continues on the next page.
+  3. The balance sheet is ONE table (it must carry total assets and equity) and every balance-sheet item comes from
+     the same column of it; likewise the income statement (revenue and profit). The income statement is tied to the
+     balance sheet through the profit for the period printed in the equity block, where the report prints it.
+  4. Identities are enforced: equity, cash and borrowings cannot exceed total assets; profit and EBITDA are compared
+     with revenue. A value that breaks one is withheld together with its partner.
+  5. Two copies of the same page (a report published twice) are one reading. "Agree" means the same number, not a
+     number within half a per cent.
+
+Status: A = the same number for the same item and period in a second, different table; B+ = one table, on a
+text-layer page or confirmed by a second OCR pass; B = one table; X = withheld. A report in which several balance
+sheets with different totals are printed (subsidiaries, segments) is flagged: its values stay at B and are listed.
+
+Usage:  uv run python dataset_v4/s4_financials.py [--codes A,B] [--show]
+Output: data/v4/out/fin_readings.csv (every table row read), data/v4/out/fin_wide.csv (one row per IPO)
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import re
+import sys
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from dataset_v4 import docs  # noqa: E402
+from dataset_v4.common import OUT, fold, page_text, tr_number  # noqa: E402
+from dataset_v4.tables import Row, page_rows  # noqa: E402
+
+# label patterns on the folded label with everything but letters removed ("Dönem Kârı / (Zararı)" -> "donemkarizarari")
+ITEMS: list[tuple[str, str, str]] = [   # (item, statement: flow | stock, pattern)
+    ("revenue", "flow", r"^(net)?(hasilat|satisgelirleri|satislar|satishasilati)(net)?(tl)?$"),
+    ("gross_profit", "flow", r"^(ticarifaaliyetlerden)?brutkar(i)?(zarar(i)?)?(tl)?$"),
+    ("operating_profit", "flow", r"^esasfaaliyetkar(i)?(zarar(i)?)?(tl)?$"),
+    ("net_profit", "flow", r"^(net)?donem(net)?kar(i)?(veya)?(zarar(i)?)?(tl)?$|^surdurulenfaaliyetlerdonemkar(i)?(zarar(i)?)?$|^netkar(zarar)?(tl)?$"),
+    ("net_profit_parent", "flow", r"^anaortaklik(paylari|payi|aaitnetdonemkari|hissedarlari)(nadusenkar)?$"),
+    ("ebitda", "flow", r"^favok(tl)?$"),
+    ("ebitda_adjusted", "flow", r"^duzeltilmisfavok(tl)?$"),
+    ("equity", "stock", r"^(toplam)?ozkaynaklar(toplami)?(tl)?$|^ozkaynaktoplami$"),
+    ("equity_parent", "stock", r"^anaortakligaaitozkaynaklar(toplami)?$|^anaortakozkaynaklari?$"),
+    ("minority", "stock", r"^kontrolgucuolmayanpaylar$|^azinlikpaylari$"),
+    ("total_assets", "stock", r"^toplamvarliklar(tl)?$|^aktiftoplami?$|^toplamaktifler$|^varliklartoplami$"),
+    ("total_liabilities_equity", "stock", r"^toplamkaynaklar$|^pasiftoplami?$|^toplamyukumluluklerveozkaynaklar$|^kaynaklartoplami$"
+                                           r"|^(toplam)?ozkaynak(lar)?veyukumlulukler(toplami)?$|^yukumluluklerveozkaynaklar(toplami)?$"),
+    ("cash", "stock", r"^nakitve(nakit)?benzerleri$"),
+    ("debt_short", "stock", r"^kisavadeliborclanmalar$"),
+    ("debt_short_ltpart", "stock", r"^uzunvadeliborclanmalarinkisavadelikisimlari$"),
+    ("debt_long", "stock", r"^uzunvadeliborclanmalar$"),
+    ("net_debt", "stock", r"^net(finansal)?borc(nakit)?(pozisyonu)?(tl)?$"),
+]
+KIND = {k: kind for k, kind, _ in ITEMS}
+BS_ITEMS = ("total_assets", "equity", "cash", "debt_short", "debt_short_ltpart", "debt_long")
+IS_ITEMS = ("revenue", "gross_profit", "operating_profit", "net_profit")
+MONTHS = {"ocak": 1, "subat": 2, "mart": 3, "nisan": 4, "mayis": 5, "haziran": 6, "temmuz": 7, "agustos": 8, "eylul": 9, "ekim": 10,
+          "kasim": 11, "aralik": 12}
+# OCR prints the dots of a date as commas or colons now and then ("31,12.2021", "31.12:2024")
+DATE_RE = re.compile(r"(?<!\d)([0-3]?\d)[./,:;]([01]?\d)[./,:;](20[0-3]\d)(?!\d)")
+FOREIGN_CCY = re.compile(r"dolar|\busd\b|\bl'?sd\b|\babd\b|\beuro\b|\bavro\b|\beur\b|(?<![a-z0-9])\$(?![a-z])|€")
+
+_CANON = str.maketrans("luh", "iii")
+
+
+def canon(s: str, inner_only: bool = False) -> str:
+    """OCR-neutral form of folded text. In scanned Turkish print OCR reads ı, i, l and 1 for one another, ü as i or
+    ui, "lı" as h and ö as 0 ("zararl", "brit kar", "arahk", "0zkaynaklar"). Here all of them fall together, so a
+    label and its misread twin compare equal. ``inner_only`` turns a digit into a letter only between two letters
+    (for header text, where "31aralik" must keep its day)."""
+    if inner_only:
+        s = re.sub(r"(?<=[a-z])0(?=[a-z])", "o", s)
+        s = re.sub(r"(?<=[a-z])1(?=[a-z])", "i", s)
+    else:
+        s = re.sub(r"(?<=[a-z])0|0(?=[a-z])", "o", s)
+        s = re.sub(r"(?<=[a-z])1|1(?=[a-z])", "i", s)
+    return re.sub(r"i{2,}", "i", s.translate(_CANON))
+
+
+CMONTHS = {canon(k): v for k, v in MONTHS.items()}
+assert len(CMONTHS) == 12
+_CM = "|".join(sorted(CMONTHS, key=len, reverse=True))
+MONTH_RANGE = re.compile(rf"(?<![a-z])({_CM})\s?[.]?\s?[-–]\s?(?:\d{{1,2}}\s?)?({_CM})(?![a-z])")
+MONTH_ONE = re.compile(rf"(?<![a-z])({_CM})(?![a-z])|(?<![\d.])([23]\d)[./]([01]?\d)\.?(?![\d.])")
+
+
+def month_of(word: str) -> int | None:
+    """Month number if the word is a month name, also with the day glued in front ("31aralik") or misread ("arahk")."""
+    w = re.sub(r"^[0-3]?\d(?=[a-z])", "", word.strip("().,:;-/ "))
+    if not re.fullmatch(r"[a-z01]{3,}", w):
+        return None
+    return CMONTHS.get(canon(w))
+UNIT_RE = [(1e6, re.compile(r"milyon\s*tl|\bmn\s*tl|\(mn\)|milyon turk lirasi")),
+           (1e3, re.compile(r"\bbin\s*tl|\(000\s*tl\)|\b000\s?tl\b|tl\s*\(?000\)?|bin turk lirasi")),
+           (1.0, re.compile(r"\(tl\)|\btl\b"))]
+FORECAST_WORDS = re.compile(r"tahmin|projeksiyon|\bbutce")
+
+
+@dataclass
+class Col:
+    x: float
+    period: str | None        # 'YYYY-MM' of the period end; None = the column could not be dated
+    months: int               # length of the period if the header states it (12 = fiscal year), else 0
+    kind: str                 # actual | forecast | undated
+
+
+@dataclass
+class Table:
+    doc: str
+    page: int
+    y: float
+    cols: list[Col]
+    unit: float               # 1, 1e3, 1e6; 0 = not stated (liras assumed)
+    foreign: bool
+    forecast: bool
+    carried: bool = False
+    text_layer: bool = False
+    signature: str = ""
+    rows: dict = field(default_factory=dict)     # item -> list of (column index, value in liras, line, page)
+    last_page: int = 0
+    second_cells: set = field(default_factory=set)     # (item, column index) read by the second OCR pass only
+    equity_is_parent: bool = False                     # no total-equity line: "ana ortaklığa ait özkaynaklar" stands in
+
+    def value(self, item: str, period: str) -> float | None:
+        for j, v, *_ in self.rows.get(item, []):
+            if self.cols[j].period == period and self.cols[j].kind == "actual":
+                return v
+        return None
+
+    def page_of(self, item: str, period: str) -> int:
+        for j, v, _, pg in self.rows.get(item, []):
+            if self.cols[j].period == period:
+                return pg
+        return self.page
+
+    def periods(self, flow: bool) -> list[str]:
+        out = []
+        for c in self.cols:
+            if c.kind != "actual" or c.period is None:
+                continue
+            if flow and not (c.months == 12 or (c.months == 0 and c.period.endswith("-12"))):
+                continue
+            out.append(c.period)
+        return sorted(set(out))
+
+
+def key_of(label: str) -> str:
+    return re.sub(r"[^a-z]", "", label)
+
+
+# ----------------------------------------------------------------------------- statement lines
+
+def _expand(seq) -> set[str]:
+    """Every label a pattern of ITEMS accepts (the patterns use only letters, groups, "?" and "|")."""
+    outs = {""}
+    for op, av in seq:
+        name = str(op)
+        if name == "LITERAL":
+            parts = {chr(av)}
+        elif name == "IN" and all(str(o) == "LITERAL" for o, _ in av):
+            parts = {chr(v) for _, v in av}
+        elif name == "AT":
+            parts = {""}
+        elif name == "SUBPATTERN":
+            parts = _expand(av[3])
+        elif name == "BRANCH":
+            parts = set().union(*(_expand(b) for b in av[1]))
+        elif name == "MAX_REPEAT" and (av[0], av[1]) == (0, 1):
+            parts = {""} | _expand(av[2])
+        else:
+            raise ValueError(f"pattern element not supported: {name}")
+        outs = {a + b for a in outs for b in parts}
+    return outs
+
+
+FUZZY_MIN = 10                      # shorter labels ("hasilat", "favok") must be read exactly
+ACCEPT: dict[str, str] = {}         # OCR-neutral label -> item (the first item in ITEMS wins)
+for _item, _kind, _pat in ITEMS:
+    for _s in _expand(re._parser.parse(_pat)):
+        ACCEPT.setdefault(canon(_s), _item)
+NEAR: dict[str, set[str]] = {}      # an accepted label with one letter taken out -> the accepted labels
+for _s in ACCEPT:
+    if len(_s) >= FUZZY_MIN:
+        for _j in range(len(_s)):
+            NEAR.setdefault(_s[:_j] + _s[_j + 1:], set()).add(_s)
+
+
+def dist1(a: str, b: str) -> bool:
+    """True if a and b differ by one letter replaced, added or left out."""
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) > len(b):
+        a, b = b, a
+    k = 0
+    while k < len(a) and a[k] == b[k]:
+        k += 1
+    return a[k + 1:] == b[k + 1:] if len(a) == len(b) else a[k:] == b[k + 1:]
+
+
+def item_of(label: str) -> str | None:
+    """The statement line a row label names. The label is compared in its OCR-neutral form; a long label may also
+    differ by one letter ("nakit ve nakit penzerleri"), provided that it then fits one line only."""
+    words = [re.sub(r"[01]", "", canon(w)) for w in re.findall(r"[a-z01]+", label) if re.search(r"[a-z]", w)]
+    key = re.sub(r"i{2,}", "i", "".join(words))
+    item = ACCEPT.get(key)
+    if item is not None or len(key) < FUZZY_MIN:
+        return item
+    cands = set(NEAR.get(key, ()))
+    for j in range(len(key)):
+        d = key[:j] + key[j + 1:]
+        if d in ACCEPT and len(d) >= FUZZY_MIN:
+            cands.add(d)
+        cands |= NEAR.get(d, set())
+    items = {ACCEPT[s] for s in cands if dist1(key, s)}
+    return items.pop() if len(items) == 1 else None
+
+
+# ----------------------------------------------------------------------------- period headers
+
+@dataclass
+class Piece:
+    raw: str                  # folded text
+    x0: float
+    x1: float
+
+    @property
+    def xc(self) -> float:
+        return (self.x0 + self.x1) / 2
+
+
+_YEAR = re.compile(r"(20[0-3]\d)")
+_WHOLE = re.compile(r"20[0-3]\d\s?(t|e|f|b|p|\(t\))|(t|e|f|b|p)\s?20[0-3]\d|20[0-3]\d\s?[/.-]?\s?[1-4]\.?\s?c(eyrek)?"
+                    r"|[1-4]\.?\s?c(eyrek)?\s?[/.-]?\s?20[0-3]\d|20[0-3]\d[/.-][01]?\d(a|ay)?|\d{1,2}\s?a(y|ylik)?\s?20[0-3]\d")
+
+
+def pieces(r: Row) -> list[Piece]:
+    """The tokens of a row for reading a period header. A token in which OCR glued a month name, a year and a day
+    together ("arahk202131", "30eylul2024") is cut at the year and after the day."""
+    out: list[Piece] = []
+    for t in r.toks:
+        raw = fold(t.raw)
+        core = raw.strip("()*:;")
+        if DATE_RE.search(raw) or not re.search(r"[a-z]", core) or not _YEAR.search(core) or _WHOLE.fullmatch(core):
+            out.append(Piece(raw, t.x0, t.x1))
+            continue
+        parts: list[str] = []
+        for p in _YEAR.split(raw):
+            m = re.fullmatch(r"([0-3]?\d)([a-z].*)", p)
+            parts += [m.group(1), m.group(2)] if m else ([p] if p else [])
+        n, pos, width = max(1, len(raw)), 0, t.x1 - t.x0
+        for p in parts:
+            out.append(Piece(p, t.x0 + width * pos / n, t.x0 + width * (pos + len(p)) / n))
+            pos += len(p)
+    return out
+
+
+def period_cells(r: Row) -> list[tuple[float, str, int, int, int]]:
+    """(x, kind, year, month, months) for the period expressions of a row.
+    kind: date | year | month | forecast | quarter | unknown (a date whose month could not be read)."""
+    out = []
+    toks = pieces(r)
+    for i, t in enumerate(toks):
+        raw = t.raw.strip("()*:;")
+        raw = re.sub(r"(20[0-3]\d)(?=[0-3]?\d[./,:;][01]?\d[./,:;]20[0-3]\d)", r"\1 ", raw)      # two dates glued by OCR
+        dates = [(m.start(), int(m.group(1)), int(m.group(2)), int(m.group(3))) for m in DATE_RE.finditer(raw)]
+        if dates:
+            width = t.x1 - t.x0
+            valid = all(1 <= d[2] <= 12 for d in dates)
+            if valid and len(dates) == 2 and dates[0][1] == 1 and (dates[1][3], dates[1][2]) > (dates[0][3], dates[0][2]):
+                months = (dates[1][3] - dates[0][3]) * 12 + dates[1][2] - dates[0][2] + 1      # "01.01.2022-31.12.2022"
+                out.append((t.xc, "date", dates[1][3], dates[1][2], months))
+            else:
+                for pos, _, mo, yr in dates:        # "31.17.2024": a date whose month was misread still stands over a column
+                    out.append((t.x0 + width * (pos + 5) / max(1, len(raw)), "date" if 1 <= mo <= 12 else "unknown", yr, mo, 0))
+            continue
+        if re.fullmatch(r"20[0-3]\d\s?(t|e|f|b|p|\(t\))", raw) or re.fullmatch(r"(t|e|f|b|p)\s?20[0-3]\d", raw):
+            out.append((t.xc, "forecast", int(re.search(r"20[0-3]\d", raw).group(0)), 12, 0))        # 2024T: tahmin
+            continue
+        if re.fullmatch(r"20[0-3]\d\s?[/.-]?\s?[1-4]\.?\s?c(eyrek)?", raw) or re.fullmatch(r"[1-4]\.?\s?c(eyrek)?\s?[/.-]?\s?20[0-3]\d", raw):
+            out.append((t.xc, "quarter", int(re.search(r"20[0-3]\d", raw).group(0)), 0, 3))           # 2024/4Ç
+            continue
+        m = re.fullmatch(r"(20[0-3]\d)[/.-]([01]?\d)(?:a|ay)?", raw)
+        if m and 1 <= int(m.group(2)) <= 12:
+            out.append((t.xc, "date", int(m.group(1)), int(m.group(2)), 0))
+            continue
+        m = re.fullmatch(r"(\d{1,2})\s?a(?:y|ylik)?\s?(20[0-3]\d)", raw)                             # 9A2020
+        if m and 1 <= int(m.group(1)) <= 12:
+            out.append((t.xc, "date", int(m.group(2)), int(m.group(1)), int(m.group(1))))
+            continue
+        if re.fullmatch(r"20[0-3]\d", raw):
+            year = int(raw)
+            prev = toks[i - 1].raw.strip("().,") if i > 0 else ""
+            prev2 = toks[i - 2].raw.strip("().,") if i > 1 else ""
+            nxt = toks[i + 1].raw if i + 1 < len(toks) else ""
+            mprev = month_of(prev)
+            if mprev:                                                                              # "31 Aralık 2020" on one line
+                out.append((t.xc, "date", year, mprev, 0))
+            elif (re.fullmatch(r"[a-z]{2,8}", prev) and re.fullmatch(r"[0-3]?\d", prev2) and 1 <= int(prev2) <= 31) \
+                    or re.fullmatch(r"[0-3]?\d[a-z]{2,8}", prev):
+                out.append((t.xc, "unknown", year, 0, 0))                                          # "30 el 2023": a date, month unreadable
+            elif re.fullmatch(r"[/(]?\s?\d{1,2}\.?\s?(c|ceyrek|a|ay|aylik)\W*", nxt) and (t.x1 + 14 > toks[i + 1].x0):
+                out.append((t.xc, "quarter", year, 0, 3))
+            elif nxt in ("t", "(t)") and (t.x1 + 10 > toks[i + 1].x0):
+                out.append((t.xc, "forecast", year, 12, 0))                                        # "2024 T"
+            else:
+                out.append((t.xc, "year", year, 0, 0))
+            continue
+        mo = month_of(raw)
+        if mo:
+            nxt = toks[i + 1].raw.strip("().,") if i + 1 < len(toks) else ""
+            if not re.fullmatch(r"20[0-3]\d", nxt):
+                out.append((t.xc, "month", 0, mo, 0))
+            continue
+        m = re.fullmatch(r"([0-3]?\d)[./]([01]?\d)\.?", raw)                                        # "31.12" without a year
+        if m and 1 <= int(m.group(2)) <= 12 and 28 <= int(m.group(1)) <= 31:
+            out.append((t.xc, "month", 0, int(m.group(2)), 0))
+    return out
+
+
+def month_labels(r: Row) -> list[tuple[float, int, int]]:
+    """(x, month of the period end, months of the period or 0) of the month captions of a row. A caption may be glued
+    ("31aralik") or split over tokens ("01 ocak-31 mart"); its x is the middle of the tokens it covers."""
+    text, spans, pos = "", [], 0
+    for t in r.toks:
+        raw = canon(fold(t.raw), inner_only=True)
+        spans.append((pos, pos + len(raw), t))
+        text += raw + " "
+        pos += len(raw) + 1
+
+    def x_of(a: int, b: int) -> float:
+        cover = [t for s0, s1, t in spans if s0 < b and s1 > a]
+        return sum(t.xc for t in cover) / len(cover) if cover else 0.0
+
+    out, taken = [], []
+    for m in MONTH_RANGE.finditer(text):
+        m1, m2 = CMONTHS[m.group(1)], CMONTHS[m.group(2)]
+        out.append((x_of(m.start(), m.end()), m2, (m2 - m1) % 12 + 1))
+        taken.append((m.start(), m.end()))
+    for m in MONTH_ONE.finditer(text):
+        if any(a <= m.start() < b for a, b in taken):
+            continue
+        after = text[m.end():m.end() + 6]
+        if re.match(r"\s?20[0-3]\d", after) or re.match(r"[./]20[0-3]\d", after):
+            continue                                 # a full date, handled with the years
+        if m.group(1):
+            out.append((x_of(m.start(), m.end()), CMONTHS[m.group(1)], 0))
+        elif 1 <= int(m.group(3)) <= 12 and 28 <= int(m.group(2)) <= 31:
+            out.append((x_of(m.start(), m.end()), int(m.group(3)), 0))
+    return sorted(out)
+
+
+def spread(labels: list[tuple[float, int, int]], years: list[int]) -> list[tuple[int, int] | None]:
+    """Which month caption stands over which year column (columns from left to right).
+
+    One caption, or the same caption repeated, stands over every column; as many captions as columns stand one over
+    each. Otherwise the statement is printed in groups: "31 Aralık: 2018 2019 2020 | 31 Mart: 2020 2021". The years
+    run in one direction inside a group and jump back where the next group starts, so the breaks in the year sequence
+    are the group borders. A balance sheet has no repeated year ("31 Aralık: 2018 2019 2020 | 31 Mart: 2021"): then
+    each interim caption stands over one column at the end the years run to. Anything else is left undated."""
+    n, k = len(years), len(labels)
+    caps = [(m, mo) for _, m, mo in labels]
+    if len(set(caps)) == 1:
+        return [caps[0]] * n
+    if k == n:
+        return list(caps)
+    falling = years[0] > years[-1]
+    breaks = [j + 1 for j in range(n - 1) if (years[j + 1] >= years[j] if falling else years[j + 1] <= years[j])]
+    if len(breaks) == k - 1:
+        bounds = [0] + breaks + [n]
+    elif not breaks and n >= k:
+        bounds = ([0] + list(range(1, k)) + [n]) if falling else ([0] + [n - (k - 1) + j for j in range(k - 1)] + [n])
+    else:
+        return [None] * n
+    out: list[tuple[int, int] | None] = []
+    for g in range(k):
+        out += [caps[g]] * (bounds[g + 1] - bounds[g])
+    return out
+
+
+def header_at(rows: list[Row], i: int) -> list[Col] | None:
+    """Period columns if row i is a period header (looking at the rows next to it for the other half of a
+    two-row header), else None."""
+    r = rows[i]
+    cells = [c for c in period_cells(r) if c[1] != "month"]
+    if len(cells) < 2:
+        return None
+    ps = pieces(r)
+    words = [p for p in ps if re.search(r"[a-z]{4,}", p.raw) and month_of(p.raw) is None and not DATE_RE.search(p.raw)]
+    # the day and the month of "31 Aralık 2021" belong to the date: they are not counted as other content of the row
+    part_of_date = sum(1 for k, p in enumerate(ps) if month_of(p.raw) is not None
+                       or (re.fullmatch(r"[0-3]?\d", p.raw.strip(".,")) and k + 1 < len(ps) and re.match(r"[a-z]", ps[k + 1].raw)))
+    if len(words) > 4 or len(cells) < 0.5 * (len(ps) - len(words) - part_of_date):
+        return None
+    raws = [p.raw for p in ps]
+    if ("ve" in raws and any(x.endswith(",") for x in raws)) or re.search(r"[a-z]{5,}\.$", raws[-1]):
+        return None                                  # a sentence that lists dates is not a table header
+    labels: list[tuple[float, int, int]] = []
+    for k in (i - 1, i - 2, i + 1):                  # the caption row is usually right above the years
+        if 0 <= k < len(rows) and abs(rows[k].y - r.y) <= 30 and not labels:
+            labels = month_labels(rows[k])
+    years = [c[2] for c in cells if c[1] == "year"]
+    year_cells = [c for c in sorted(cells) if c[1] == "year"]
+    caption = dict(zip([c[0] for c in year_cells], spread(labels, [c[2] for c in year_cells]))) if labels and year_cells else {}
+    out = []
+    for x, kind, year, month, months in sorted(cells):
+        if kind == "forecast":
+            out.append(Col(x, f"{year}-12", 0, "forecast"))
+        elif kind == "unknown":
+            out.append(Col(x, None, 0, "undated"))
+        elif kind == "quarter":
+            out.append(Col(x, None, 3, "undated"))
+        elif kind == "date":
+            out.append(Col(x, f"{year}-{month:02d}", months, "actual"))
+        else:                       # a bare year
+            if labels:
+                cap = caption.get(x)
+                out.append(Col(x, f"{year}-{cap[0]:02d}", cap[1], "actual") if cap else Col(x, None, 0, "undated"))
+            elif years.count(year) > 1:
+                out.append(Col(x, None, 0, "undated"))          # "2020 2021 2021": one of the two is an interim column
+            else:
+                out.append(Col(x, f"{year}-12", 12, "actual"))
+    return out
+
+
+def header_context(rows: list[Row], i: int) -> tuple[float, bool, bool]:
+    """(unit, foreign currency?, forecast?) from the header row and the three short lines above it."""
+    unit, foreign, forecast = 0.0, False, False
+    for k in range(max(0, i - 3), i + 1):
+        txt = fold(rows[k].raw)
+        if k != i and (len(rows[k].toks) > 12 or len(txt) > 120):
+            continue                                 # a sentence of running text is not a table title
+        if FOREIGN_CCY.search(txt):
+            foreign = True
+        if FORECAST_WORDS.search(txt) and (k == i or len(rows[k].toks) <= 10):
+            forecast = True
+        for u, pat in UNIT_RE:
+            if pat.search(txt):
+                unit = u
+                break
+    return unit, foreign, forecast
+
+
+def page_signature(page: dict) -> str:
+    """Two copies of the same page (a report published twice) give the same signature."""
+    words = sorted(re.sub(r"[^0-9a-z]", "", fold(str(w[4]))) for w in (page.get(page["main"]) or []))
+    return hashlib.md5(" ".join(w for w in words if len(w) >= 4).encode()).hexdigest()
+
+
+ROW_UNIT = [(1e6, re.compile(r"\b(mn|milyon)\s*tl\b")), (1e3, re.compile(r"\b(000|bin)\s*tl\b"))]
+GROUPED = re.compile(r"\(?-?\d{1,3}(?:[.,]\d{3})+(?:[.,]\d{1,2})?\)?")      # 1.234.567 or 1.234.567,89
+BARE = re.compile(r"\(?-?\d{5,}\)?")                                        # 1234567: no thousands separator
+LABELLED: dict[tuple[str, int], int] = {}      # (file, page) -> rows that name a statement line and carry numbers
+
+
+def page_tables(doc: str, page: dict, carried: Table | None, source: str | None = None) -> tuple[list[Table], Table | None]:
+    rows = page_rows(page, source)
+    sig = page_signature(page)
+    tables: list[Table] = []
+    cur: Table | None = None
+    carry_ended = False
+    calibrated = False
+    labelled = 0
+    page_grouped = sum(1 for r in rows for t in r.nums if GROUPED.fullmatch(t.raw.strip("()-")))
+    if carried is not None:
+        cur = Table(doc, page["n"], -1.0, [Col(c.x, c.period, c.months, c.kind) for c in carried.cols], carried.unit, carried.foreign,
+                    carried.forecast, carried=True, text_layer=page["main"] == "text" and source is None, signature=sig)
+        tables.append(cur)
+    for i, r in enumerate(rows):
+        cols = header_at(rows, i)
+        if cols is not None:
+            unit, foreign, forecast = header_context(rows, i)
+            cur = Table(doc, page["n"], r.y, cols, unit, foreign, forecast or any(c.kind == "forecast" for c in cols),
+                        text_layer=page["main"] == "text" and source is None, signature=sig)
+            tables.append(cur)
+            continue
+        if cur is not None and cur.carried and sum(1 for t in r.toks if not t.is_num) >= 8 and not r.toks[-1].is_num:
+            cur, carry_ended = None, True            # running text: the table that came over from the last page has ended
+            continue
+        if not r.nums:
+            continue
+        plain = [t for t in r.nums if not t.pct]
+        if cur is not None and cur.carried and not calibrated and r.label and len(plain) == len(cur.cols) >= 2:
+            for c, t in zip(cur.cols, plain):        # any full row shows where the columns stand on this page
+                c.x = t.xc
+            calibrated = True
+        item = item_of(r.label)
+        if item is None:
+            # a long label printed on two lines ("Uzun vadeli borçlanmaların kısa vadeli" / "kısımları"): the amounts
+            # stand on one of the lines, the rest of the label on the line right above or below, which has no amounts
+            prev, nxt = (rows[i - 1] if i > 0 else None), (rows[i + 1] if i + 1 < len(rows) else None)
+            up = prev.label if (prev is not None and not prev.nums and prev.label and 0 < r.y - prev.y <= 16) else ""
+            down = nxt.label if (nxt is not None and not nxt.nums and nxt.label and 0 < nxt.y - r.y <= 16) else ""
+            joins = [f"{up} {r.label}" if up and r.label else "", f"{r.label} {down}" if down and r.label else "",
+                     f"{up} {r.label} {down}" if up and down else ""]
+            if not r.label and up and r.y - prev.y <= 9:
+                joins.append(up)                     # the label stands a few points above its amounts (two OCR lines for one row)
+            item = next((it for j in joins if j and (it := item_of(j)) is not None), None)
+        if item is None:
+            continue
+        labelled += 1
+        if cur is None:
+            continue
+        raw = fold(r.raw)
+        row_unit = next((u for u, pat in ROW_UNIT if pat.search(raw)), None)      # a unit column inside the table ("000 TL")
+        nums = [t for t in r.nums if not t.pct]
+        if row_unit is not None and nums and nums[0].value == 0 and re.fullmatch(r"0{3}", nums[0].raw.strip()):
+            nums = nums[1:]                          # the "000" of "000 TL" is not an amount
+        if len(nums) == len(cur.cols) + 1 and abs(nums[0].value) < 100 and float(nums[0].value).is_integer():
+            nums = nums[1:]                          # footnote reference printed before the amounts
+        if len(nums) > len(cur.cols) and not (cur.carried and not calibrated):
+            # columns without a period to the right of the dated ones ("son 4 çeyrek", "değişim"): their amounts are left out
+            xs = [c.x for c in cur.cols]
+            edge = xs[-1] + max(20.0, 0.6 * min((b - a for a, b in zip(xs, xs[1:])), default=60.0))
+            inside = [t for t in nums if not (t.xc > edge and t.x1 > edge)]
+            if len(inside) == len(cur.cols):
+                nums = inside
+        if not nums or len(nums) > len(cur.cols):
+            continue
+        if all(float(t.value).is_integer() and 2000 <= t.value <= 2040 for t in nums):
+            continue                                 # years under a label (a chart axis, a sub-header), not amounts
+        if cur.carried and len(nums) != len(cur.cols) and not calibrated:
+            continue                                 # a carried header has no column positions on this page yet
+        if len(nums) == len(cur.cols):
+            mapping = list(enumerate(nums))
+            if cur.carried and not calibrated:       # the first full row shows where the columns stand on this page
+                for c, t in zip(cur.cols, nums):
+                    c.x = t.xc
+                calibrated = True
+        else:
+            xs = [c.x for c in cur.cols]
+            gap = min((b - a for a, b in zip(xs, xs[1:])), default=60.0)
+            mapping, used, ok = [], set(), True
+            for t in nums:
+                j = min((j for j in range(len(xs)) if j not in used), key=lambda j: min(abs(xs[j] - t.xc), abs(xs[j] - t.x1)), default=None)
+                if j is None or min(abs(xs[j] - t.xc), abs(xs[j] - t.x1)) > max(20.0, 0.6 * gap):
+                    ok = False
+                    break
+                used.add(j)
+                mapping.append((j, t))
+            if not ok:
+                continue
+        for j, t in mapping:
+            raw_num = t.raw.strip("()-")
+            v = float(t.value)
+            if "," in raw_num and re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", raw_num):      # "1.000.336,259", "21,469.709": OCR slip for a thousands dot
+                v = float(re.sub(r"[.,]", "", raw_num)) * (-1 if t.value < 0 else 1)
+            shape = "g" if GROUPED.fullmatch(raw_num) else ("b" if BARE.fullmatch(raw_num) else "")
+            cur.rows.setdefault(item, []).append((j, v, r.raw[:200], row_unit, page["n"], shape))
+    if source is None:
+        LABELLED[(doc, page["n"])] = labelled
+    for t in tables:
+        # A long number without thousands separators on a page that prints them is a damaged reading (a cell read
+        # upside down by the OCR comes out as "808267691"): the cell is left empty, never used.
+        if page_grouped >= 3:
+            t.rows = {k: kept for k, lst in t.rows.items() if (kept := [x for x in lst if x[5] != "b"])}
+        # unit: a row-level unit wins; a table said to be in millions whose numbers have seven digits is in liras
+        vals = [abs(x[1]) for lst in t.rows.values() for x in lst if x[1]]
+        unit = t.unit
+        ru = {x[3] for lst in t.rows.values() for x in lst if x[3]}
+        if len(ru) == 1:
+            unit = ru.pop()
+        if vals:
+            med = sorted(vals)[len(vals) // 2]
+            if (unit == 1e6 and med >= 1e6) or (unit == 1e3 and med >= 1e9):
+                unit = 1.0
+        t.unit = unit
+        t.rows = {k: [(j, v * (unit or 1.0), q, pg) for j, v, q, _, pg, _ in lst] for k, lst in t.rows.items()}
+        t.last_page = t.page
+        fill_sequence(t.cols)
+    last = next((t for t in reversed(tables) if t.y >= 0), None)
+    if last is None and tables and not carry_ended:
+        last = tables[-1]                            # a page of table rows only: the header goes on to the next page
+    return [t for t in tables if t.rows], last
+
+
+def fill_sequence(cols: list[Col]) -> None:
+    """A single undated column between two dated neighbours two years (or periods) apart is the year in between
+    ("2021 | ? | 2019" with an unreadable middle date)."""
+    for k in range(1, len(cols) - 1):
+        a, b, c = cols[k - 1], cols[k], cols[k + 1]
+        if b.period is None and b.kind == "undated" and b.months == 0 and a.period and c.period and a.kind == c.kind == "actual" \
+                and a.period[5:] == c.period[5:] and abs(int(a.period[:4]) - int(c.period[:4])) == 2:
+            cols[k] = Col(b.x, f"{(int(a.period[:4]) + int(c.period[:4])) // 2}-{a.period[5:]}", min(a.months, c.months), "actual")
+
+
+def group_tables(tables: list[Table]) -> list[Table]:
+    """Statements are printed in pieces: assets under one header and liabilities under the same header repeated, or a
+    statement that runs on to the next page. Consecutive tables of one file with the same period columns, on the same
+    or the next page, are one statement, unless they repeat an item with another value (then they belong to
+    different companies or segments)."""
+    out: list[Table] = []
+    for t in tables:
+        g = out[-1] if out else None
+        key = [(c.period, c.kind) for c in t.cols]
+        if (g is not None and g.doc == t.doc and 0 <= t.page - g.last_page <= 1 and [(c.period, c.kind) for c in g.cols] == key
+                and g.foreign == t.foreign and g.forecast == t.forecast and not (g.unit and t.unit and g.unit != t.unit)):
+            clash = False
+            for item, lst in t.rows.items():
+                for j, v, *_ in lst:
+                    old = [w for jj, w, *_ in g.rows.get(item, []) if jj == j]
+                    if old and not same(old[0], v):
+                        clash = True
+            if not clash:
+                for item, lst in t.rows.items():
+                    have = {jj for jj, *_ in g.rows.get(item, [])}
+                    g.rows.setdefault(item, []).extend(x for x in lst if x[0] not in have)
+                g.unit = g.unit or t.unit
+                g.last_page = t.page
+                g.text_layer = g.text_layer and t.text_layer
+                g.second_cells |= t.second_cells
+                continue
+        out.append(t)
+    return out
+
+
+def merge_second(first: list[Table], second: list[Table]) -> list[Table]:
+    """The second OCR reading of a page fills what the first left open: a cell the first reading has no number for,
+    or a table whose header the first reading could not read. It never replaces a number of the first reading
+    (where the two readings differ, the value is withheld later, see ``confirm``)."""
+    out = list(first)
+    for t2 in second:
+        key = [(c.period, c.kind) for c in t2.cols]
+        same_place = [t for t in first if [(c.period, c.kind) for c in t.cols] == key and t.foreign == t2.foreign and t.forecast == t2.forecast
+                      and abs(t.y - t2.y) <= 15]                   # the same header row (both readings are in page points)
+        t1 = min(same_place, key=lambda t: abs(t.y - t2.y), default=None)
+        if t1 is None:
+            t2.second_cells = {(item, j) for item, lst in t2.rows.items() for j, *_ in lst}
+            out.append(t2)
+            continue
+        for item, lst in t2.rows.items():
+            have = {j for j, *_ in t1.rows.get(item, [])}
+            for cell in lst:
+                if cell[0] not in have:
+                    t1.rows.setdefault(item, []).append(cell)
+                    t1.second_cells.add((item, cell[0]))
+    return out
+
+
+PAGE_KIND: dict[tuple[str, str, int], str] = {}
+SECOND: dict[tuple[str, str, int], list[Table]] = {}
+STATEMENT_PAGES: set[tuple[str, str, int]] = set()      # scanned pages with statement lines: read a second time
+
+
+def ipo_tables(code: str) -> list[Table]:
+    import copy
+    out: list[Table] = []
+    for disc in docs.index(code)["disclosures"]:
+        if disc["kind"] != "ftr":
+            continue
+        for f, d in docs.file_docs(code, disc):
+            carried = carried2 = None
+            for p in d["pages"]:
+                PAGE_KIND[(code, f["file"], p["n"])] = p["main"]
+                tabs, carried = page_tables(f["file"], p, carried)
+                if p["main"] == "ocr" and LABELLED.get((f["file"], p["n"]), 0) >= 2:
+                    STATEMENT_PAGES.add((code, f["file"], p["n"]))
+                if "ocr2" in p:
+                    tabs2, carried2 = page_tables(f["file"], p, carried2, "ocr2")
+                    SECOND[(code, f["file"], p["n"])] = tabs2
+                    tabs = merge_second(tabs, copy.deepcopy(tabs2))
+                    if carried is None:
+                        carried = carried2           # the header the first reading missed goes on to the next page
+                else:
+                    carried2 = carried
+                out += tabs
+    return group_tables(out)
+
+
+# ----------------------------------------------------------------------------- IPO discount
+
+DISCOUNT_RE = [re.compile(r"%\s?(\d{1,2}(?:[.,]\d{1,2})?)\s*(?:oraninda\s*)?(?:bir\s*)?(?:halka\s*arz\s*)?iskonto"),
+               re.compile(r"(?:halka\s*arz\s*)?iskonto(?:su)?(?:\s*orani)?\s*[:(]?\s*%?\s?(\d{1,2}(?:[.,]\d{1,2})?)\s?%"),
+               re.compile(r"(?:halka\s*arz\s*)?iskonto(?:su)?(?:\s*orani)?\s*[:(]?\s*%\s?(\d{1,2}(?:[.,]\d{1,2})?)")]
+
+
+def discount_readings(code: str) -> list[tuple[float, str, int, str, str]]:
+    """Stated IPO discount in per cent: (value, file, page, quote, page signature)."""
+    out = []
+    for disc in docs.index(code)["disclosures"]:
+        if disc["kind"] != "ftr":
+            continue
+        for f, d in docs.file_docs(code, disc):
+            for p in d["pages"]:
+                t = re.sub(r"\s+", " ", fold(page_text(p)))
+                for pat in DISCOUNT_RE:
+                    for m in pat.finditer(t):
+                        v = tr_number(m.group(1))
+                        if v is not None and 0 < v <= 60:
+                            out.append((v, f["file"], p["n"], t[max(0, m.start() - 40):m.end() + 30], page_signature(p)))
+    return out
+
+
+# ----------------------------------------------------------------------------- one IPO
+
+def same(a: float, b: float) -> bool:
+    return abs(a - b) <= max(1.0, 1e-9 * abs(b))
+
+
+def unit_unknown(t: Table) -> bool:
+    """A table that states no unit and whose amounts are too small to be liras ("Hasılat 211,6" in a summary printed
+    in million TL): the unit cannot be known, so the table is never a source. The lines read here (revenue, profit,
+    totals, cash, borrowings) run to millions of liras for every company that goes public."""
+    if t.unit:
+        return False
+    vals = sorted(abs(v) for lst in t.rows.values() for _, v, *_ in lst if v)
+    return bool(vals) and vals[len(vals) // 2] < 100_000
+
+
+def confirm(code: str, t: Table, item: str, period: str, value: float) -> str:
+    """B+ if the table is on a text-layer page or the second OCR pass reads the same number there; X if the second
+    pass reads another number; B otherwise."""
+    if t.text_layer:
+        return "B+"
+    if any(t.cols[j].period == period for it, j in t.second_cells if it == item):
+        return "B"                                   # read by the second pass only: nothing to compare it with
+    second = SECOND.get((code, t.doc, t.page_of(item, period)))
+    if not second:
+        return "B"
+    vals = [u.value(item, period) for u in second]
+    vals = [v for v in vals if v is not None]
+    if any(same(v, value) for v in vals):
+        return "B+"
+    return "X" if vals else "B"
+
+
+def one_ipo(code: str, first_day: pd.Timestamp) -> tuple[dict, list[dict]]:
+    tables = ipo_tables(code)
+    rec: dict = {"code": code, "n_tables": len(tables)}
+    notes: list[str] = []
+    readings: list[dict] = []
+    second_pass: list[tuple[str, int]] = []
+    limit = f"{first_day.year}-{first_day.month:02d}"
+
+    dr = discount_readings(code)
+    if dr:
+        pages: dict[float, set] = {}
+        for v, fn, pg, _, sig in dr:
+            pages.setdefault(v, set()).add(sig)
+        counts = {v: len(s) for v, s in pages.items()}
+        top = max(counts, key=lambda v: counts[v])
+        others = [n for v, n in counts.items() if v != top]
+        if not others or counts[top] > max(others):
+            rec["discount_pct"], rec["discount_pct__st"] = top, ("A" if counts[top] >= 2 else "B")
+            rec["discount_quote"] = next(x[3] for x in dr if x[0] == top)[:160]
+        else:
+            rec["discount_pct"], rec["discount_pct__st"] = None, "X"
+            notes.append("discount: " + ", ".join(f"{v:g}% on {n} page(s)" for v, n in counts.items()))
+
+    usable = [t for t in tables if not t.foreign and not t.forecast and not unit_unknown(t)]
+    for t in tables:
+        for item, lst in t.rows.items():
+            for j, v, q, pg in lst:
+                c = t.cols[j]
+                readings.append({"code": code, "doc": t.doc, "page": pg, "item": item, "period": c.period, "months": c.months, "column": c.kind,
+                                 "value": v, "unit": t.unit, "foreign": t.foreign, "forecast": t.forecast, "carried": t.carried, "quote": q})
+    rec["n_usable_tables"] = len(usable)
+    rec["tables_skipped_foreign"] = sum(t.foreign for t in tables)
+    rec["tables_skipped_forecast"] = sum(t.forecast and not t.foreign for t in tables)
+    rec["tables_skipped_unit"] = sum(unit_unknown(t) and not t.foreign and not t.forecast for t in tables)
+
+    def score(t: Table, items: tuple[str, ...]) -> int:
+        return sum(1 for it in items if it in t.rows)
+
+    def other_tables(t: Table, item: str, period: str, value: float) -> bool:
+        return any(u.signature != t.signature and (v := u.value(item, period)) is not None and same(v, value) for u in usable)
+
+    # ---- balance sheet: one table with total assets and equity; latest dated column not after the listing month
+    bs_cands = []
+    for t in usable:
+        if "total_liabilities_equity" in t.rows:                                  # the two totals are equal by definition:
+            have = {j for j, *_ in t.rows.get("total_assets", [])}               # one stands in where the other was not read
+            extra = [x for x in t.rows["total_liabilities_equity"] if x[0] not in have]
+            if extra:
+                t.rows.setdefault("total_assets", []).extend(extra)
+        if "equity" not in t.rows and "equity_parent" in t.rows and not any(abs(v) > 0 for _, v, *_ in t.rows.get("minority", [])):
+            t.rows["equity"], t.equity_is_parent = list(t.rows["equity_parent"]), True
+        if "total_assets" in t.rows and "equity" in t.rows:
+            pers = [p for p in t.periods(False) if p <= limit and t.value("total_assets", p) is not None and t.value("equity", p) is not None]
+            if pers:
+                bs_cands.append((max(pers), score(t, BS_ITEMS), t))
+    bs = None
+    if bs_cands:
+        latest = max(p for p, _, _ in bs_cands)
+        at_latest = [(s, t) for p, s, t in bs_cands if p == latest]
+        totals = {round(t.value("total_assets", latest)) for _, t in at_latest}
+        if len(totals) > 1:
+            notes.append(f"several balance sheets for {latest} with different total assets ({', '.join(f'{v:,.0f}' for v in sorted(totals))}): "
+                         "subsidiaries or segments are printed too; the first one in the report is used")
+            rec["several_entities"] = True
+        bs = at_latest[0][1]                                        # document order: the issuer's own statements come first
+        rec["bs_date"], rec["bs_page"] = latest, f"{bs.doc} p{bs.page}"
+        if bs.equity_is_parent:
+            notes.append("equity is the line 'ana ortaklığa ait özkaynaklar': the table prints no total-equity line and no minority interest")
+        ta, eq = bs.value("total_assets", latest), bs.value("equity", latest)
+        tle = bs.value("total_liabilities_equity", latest)
+        ok = True
+        if eq > 1.001 * ta:
+            notes.append(f"balance sheet {latest}: equity {eq:,.0f} above total assets {ta:,.0f}: balance sheet withheld")
+            ok = False
+        if tle is not None and not same(tle, ta) and abs(tle - ta) > 0.005 * ta:
+            notes.append(f"balance sheet {latest}: total assets {ta:,.0f} differ from total liabilities and equity {tle:,.0f}: withheld")
+            ok = False
+        for item in BS_ITEMS:
+            v = bs.value(item, latest)
+            if v is None:
+                continue
+            if not ok or (item not in ("total_assets", "equity") and (v < 0 or v > 1.001 * ta)):
+                rec[item], rec[item + "__st"] = None, "X"
+                if ok:
+                    notes.append(f"{item} {v:,.0f} above total assets {ta:,.0f}: withheld")
+                continue
+            st = "A" if other_tables(bs, item, latest, v) else confirm(code, bs, item, latest, v)
+            if st == "X":
+                notes.append(f"{item} {latest}: the second OCR pass reads another number than {v:,.0f}: withheld")
+                rec[item], rec[item + "__st"] = None, "X"
+                continue
+            if st == "B" and not bs.text_layer:
+                second_pass.append((bs.doc, bs.page_of(item, latest)))
+            if rec.get("several_entities") and st == "A":
+                st = "B"
+            rec[item], rec[item + "__st"], rec[item + "__unit"] = v, st, bs.unit
+    # ---- income statement: one table with revenue and a profit line; last fiscal year not after the listing month
+    is_cands = []
+    for t in usable:
+        if "revenue" in t.rows and ("net_profit" in t.rows or "operating_profit" in t.rows or "gross_profit" in t.rows):
+            pers = [p for p in t.periods(True) if p <= limit and any(t.value(it, p) is not None for it in IS_ITEMS)]
+            if pers:
+                is_cands.append((max(pers), score(t, IS_ITEMS), t))
+    if is_cands:
+        fy = max(p for p, _, _ in is_cands)
+        at_fy = [(s, t) for p, s, t in is_cands if p == fy]
+        revs = {round(t.value("revenue", fy)) for _, t in at_fy if t.value("revenue", fy) is not None}
+        tie = None
+        if bs is not None and "net_profit" in bs.rows:
+            # the equity block of the balance sheet prints the profit for the period: the statement that shows the same
+            # profit belongs to the same company
+            for p_bs in (rec.get("bs_date"), fy):
+                target = bs.value("net_profit", p_bs) if p_bs else None
+                if target is not None:
+                    tie = next((t for _, t in at_fy if (v := t.value("net_profit", p_bs)) is not None and same(v, target)), None)
+                    if tie is not None:
+                        break
+        if len(revs) > 1 and tie is None:
+            notes.append(f"several income statements for {fy} with different revenue ({', '.join(f'{v:,.0f}' for v in sorted(revs))}): "
+                         "the first one in the report is used")
+            rec["several_entities"] = True
+        inc = tie or at_fy[0][1]                                    # tied to the balance sheet, else the first in the report
+        rec["fy"], rec["is_page"] = fy, f"{inc.doc} p{inc.page}"
+        prev = f"{int(fy[:4]) - 1}-{fy[5:]}"
+        rev = inc.value("revenue", fy)
+        for item in IS_ITEMS:
+            for tag, per in (("", fy), ("_prev", prev)):
+                v = inc.value(item, per)
+                if v is None:
+                    continue
+                r0 = inc.value("revenue", per)
+                if item == "revenue" and v <= 0:
+                    continue
+                if item != "revenue" and r0 and abs(v) > 20 * abs(r0):
+                    notes.append(f"{item}{tag} {v:,.0f} is more than 20 times revenue {r0:,.0f}: withheld")
+                    rec[item + tag], rec[item + tag + "__st"] = None, "X"
+                    continue
+                st = "A" if other_tables(inc, item, per, v) else confirm(code, inc, item, per, v)
+                if st == "X":
+                    notes.append(f"{item}{tag} {per}: the second OCR pass reads another number than {v:,.0f}: withheld")
+                    rec[item + tag], rec[item + tag + "__st"] = None, "X"
+                    continue
+                if st == "B" and not inc.text_layer:
+                    second_pass.append((inc.doc, inc.page_of(item, per)))
+                if rec.get("several_entities") and st == "A":
+                    st = "B"
+                rec[item + tag], rec[item + tag + "__st"], rec[item + tag + "__unit"] = v, st, inc.unit
+        # ---- EBITDA of the same fiscal year: one value across all usable tables, the plain label before "adjusted"
+        def tied(t0: Table, per: str) -> bool:
+            """The table shows a line of the chosen income statement with the same amount: it is about the same company."""
+            return t0 is inc or any(same(a, b) for it in IS_ITEMS if (a := t0.value(it, per)) is not None and (b := inc.value(it, per)) is not None)
+
+        for tag, per in (("", fy), ("_prev", prev)):
+            found = [(t, v) for t in usable if (v := t.value("ebitda", per)) is not None]
+            if found and rec.get("several_entities"):
+                # the report prints statements of several companies (subsidiaries, affiliates): an EBITDA line counts only
+                # if its table can be tied to the issuer's income statement
+                kept = [(t, v) for t, v in found if tied(t, per)]
+                if not kept:
+                    notes.append(f"EBITDA {per}: printed only in tables that cannot be tied to the issuer's income statement "
+                                 "(the report prints several companies): withheld")
+                    rec["ebitda" + tag], rec["ebitda" + tag + "__st"] = None, "X"
+                    continue
+                found = kept
+            vals = sorted({round(v) for _, v in found})
+            if len(vals) == 1:
+                t0, v = found[0]
+                sigs = {t.signature for t, _ in found}
+                if rev and per == fy and abs(v) > 3 * abs(rev):
+                    notes.append(f"EBITDA {v:,.0f} is more than 3 times revenue {rev:,.0f}: withheld")
+                    rec["ebitda" + tag], rec["ebitda" + tag + "__st"] = None, "X"
+                    continue
+                st = "A" if len(sigs) >= 2 else confirm(code, t0, "ebitda", per, v)
+                if st == "B" and not t0.text_layer:
+                    second_pass.append((t0.doc, t0.page_of("ebitda", per)))
+                rec["ebitda" + tag], rec["ebitda" + tag + "__st"], rec["ebitda" + tag + "__unit"] = (v if st != "X" else None), st, t0.unit
+            elif len(vals) > 1:
+                rec["ebitda" + tag], rec["ebitda" + tag + "__st"] = None, "X"
+                notes.append(f"EBITDA {per}: the report prints several values ({', '.join(f'{v:,.0f}' for v in vals[:4])}): withheld")
+    # ---- net debt as the report itself states it at the balance-sheet date: a cross-check for "borrowings - cash" in
+    # step 5 (reports differ in the sign they print it with, so the absolute value is kept)
+    if rec.get("bs_date") and rec.get("total_assets") is not None:
+        found = [(t, v) for t in usable if (v := t.value("net_debt", rec["bs_date"])) is not None]
+        vals = sorted({round(abs(v)) for _, v in found})
+        if len(vals) == 1 and vals[0] <= rec["total_assets"]:
+            rec["net_debt_stated"], rec["net_debt_stated__unit"] = float(vals[0]), found[0][0].unit
+    # ---- freshness: a price report prints the last fiscal year and the latest balance sheet. An older column is the
+    # sign of a header that was not read (the interim column was lost), so the statement is withheld, not published.
+    def age(period: str) -> int:
+        return (first_day.year - int(period[:4])) * 12 + first_day.month - int(period[5:])
+
+    def withhold(items: tuple[str, ...], why: str) -> None:
+        hit = False
+        for item in items:
+            for tag in ("", "_prev"):
+                if rec.get(item + tag) is not None:
+                    rec[item + tag], rec[item + tag + "__st"] = None, "X"
+                    hit = True
+        if hit:
+            notes.append(why)
+
+    fy_, bs_ = rec.get("fy"), rec.get("bs_date")
+    flow_items = IS_ITEMS + ("ebitda",)
+    # ---- gross profit is revenue less the cost of sales: it cannot exceed revenue. If it does, the two lines do not
+    # belong to the same statement or unit (a sales table in thousand TL that follows the income statement), and it
+    # is the revenue line that cannot be trusted: the income statement is withheld.
+    for tag in ("", "_prev"):
+        gp, rv = rec.get("gross_profit" + tag), rec.get("revenue" + tag)
+        gp_withheld = rec.get("gross_profit" + tag + "__st") == "X" and any("gross_profit" + tag + " " in n and "times revenue" in n for n in notes)
+        if (gp is not None and rv is not None and gp > 1.001 * rv) or (gp_withheld and rv is not None):
+            withhold(flow_items, "gross profit above revenue: the lines read as revenue and gross profit do not belong to one statement, income statement withheld")
+            break
+    # ---- unit: a statement without a stated unit whose total is below what any listed company has was printed in
+    # thousand or million liras ("Toplam varlıklar 604.972" for 605 million): the unit is not known, withheld
+    if rec.get("total_assets") is not None and not rec.get("total_assets__unit") and rec["total_assets"] < 10e6:
+        withhold(BS_ITEMS, f"balance sheet without a stated unit and total assets of {rec['total_assets']:,.0f}: printed in thousand or million TL, unit unknown, withheld")
+    if rec.get("revenue") is not None and not rec.get("revenue__unit") and rec["revenue"] < 1e6:
+        withhold(flow_items, f"income statement without a stated unit and revenue of {rec['revenue']:,.0f}: printed in thousand or million TL, unit unknown, withheld")
+    if bs_ and age(bs_) > 15:
+        withhold(BS_ITEMS, f"the balance sheet read is of {bs_}, more than 15 months before the listing: an older column, withheld")
+        bs_ = None
+    if fy_ and age(fy_) > 20:
+        withhold(flow_items, f"the fiscal year read is {fy_}, more than 20 months before the listing: an older column, withheld")
+        fy_ = None
+    if fy_ and bs_:
+        expected = int(bs_[:4]) if bs_[5:] == "12" else int(bs_[:4]) - 1
+        if fy_[5:] == "12" and int(fy_[:4]) < expected:
+            withhold(flow_items, f"fiscal year {fy_} is older than the last full year before the balance sheet of {bs_}: withheld")
+        elif fy_[5:] == "12" and int(fy_[:4]) > int(bs_[:4]) or (fy_ > bs_):
+            withhold(BS_ITEMS, f"the balance sheet of {bs_} is older than the fiscal year {fy_}: withheld")
+    rec["_second_pass"] = sorted(set(second_pass))
+    rec["notes"] = " | ".join(notes)
+    return rec, readings
+
+
+def run(codes: list[str] | None = None, show: bool = False) -> pd.DataFrame:
+    uni = docs.universe()
+    if codes:
+        uni = uni[uni.code.isin(codes)]
+    recs, allr = [], []
+    for _, u in uni.iterrows():
+        rec, rs = one_ipo(u.code, u.first_day)
+        recs.append(rec)
+        allr += rs
+        if show:
+            print({k: v for k, v in rec.items() if k not in ("notes", "_second_pass", "discount_quote") and not k.endswith("__unit")})
+            if rec.get("notes"):
+                print("   notes:", rec["notes"][:600])
+    # pages for the second OCR pass: every scanned page with statement lines (the second pass reads without the text
+    # direction classifier, which now and then turns a cell upside down), and every page a single reading came from
+    pages = {(r["code"], doc, page) for r in recs for doc, page in r.pop("_second_pass", [])} | {k for k in STATEMENT_PAGES if not codes or k[0] in codes}
+    todo = [{"code": c, "file": doc, "page": page} for c, doc, page in sorted(pages)]
+    wide = pd.DataFrame(recs)
+    if not codes:
+        wide.to_csv(OUT / "fin_wide.csv", index=False, encoding="utf-8")
+        pd.DataFrame(allr).to_csv(OUT / "fin_readings.csv", index=False, encoding="utf-8")
+        pd.DataFrame(todo, columns=["code", "file", "page"]).to_csv(OUT / "second_pass_pages.csv", index=False, encoding="utf-8")
+        print(f"pages whose single reading could be confirmed by a second OCR pass: {len(todo)}")
+    return wide
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--codes", default="")
+    ap.add_argument("--show", action="store_true")
+    args = ap.parse_args()
+    wide = run(args.codes.split(",") if args.codes else None, args.show)
+    n = len(wide)
+    print(f"IPOs with a usable table: {int((wide.n_usable_tables > 0).sum())}/{n}; with a balance sheet: {int(wide.get('bs_date', pd.Series(dtype=object)).notna().sum())}; "
+          f"with an income statement: {int(wide.get('fy', pd.Series(dtype=object)).notna().sum())}; flagged several entities: {int(wide.get('several_entities', pd.Series(dtype=bool)).fillna(False).sum())}")
+    for f in ("discount_pct", "revenue", "revenue_prev", "net_profit", "net_profit_prev", "ebitda", "equity", "total_assets", "cash", "debt_short", "debt_long"):
+        if f in wide and f + "__st" in wide:
+            st = wide[f + "__st"].fillna("-")
+            print(f"{f:16s} value {wide[f].notna().sum():3d}/{n}  A {int((st == 'A').sum()):3d}  B+ {int((st == 'B+').sum()):3d}  B {int((st == 'B').sum()):3d}  X {int((st == 'X').sum()):3d}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,60 @@
+{
+ "code": "SUNTK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1026067,
+   "publishDate": "29.04.2022 21:13:33",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Sun Tekstil Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu hk.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1026067_1.pdf",
+     "name": "Sun Tekstil Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8029261b0180761fc4cb6b72",
+     "bytes": 765977
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1026058,
+   "publishDate": "29.04.2022 21:11:02",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Sun Tekstil Sanayi ve Ticaret A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi Ekte Yer Almaktadır. 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1026058_1.pdf",
+     "name": "1-SPK Onaylı İzahname.pdf",
+     "id": "4028328d8029261b01807673dc5675b2",
+     "bytes": 4446249
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1030468,
+   "publishDate": "16.05.2022 09:49:24",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Sun Tekstil Sanayi ve Ticaret A.Ş.  Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1030468_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c802924490180cb9089ee2a04",
+     "bytes": 147786
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

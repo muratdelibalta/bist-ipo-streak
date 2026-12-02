@@ -1,0 +1,78 @@
+{
+ "code": "AGROT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1217189,
+   "publishDate": "10.11.2023 22:53:38",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Agrotech Yüksek Teknoloji ve Yatırım A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1217189_1.pdf",
+     "name": "Tasarruf_Sahiplerine_Satis_Duyurusu.pdf",
+     "id": "4028328d8b2fcee7018bbaaadbb90ba4",
+     "bytes": 1457061
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1217190,
+   "publishDate": "10.11.2023 22:53:49",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Agrotech Yüksek Teknoloji ve Yatırım A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1217190_1.pdf",
+     "name": "Ek.8-Fiyat_Tespit_Raporu_1-21.pdf",
+     "id": "4028328d8b2fcee7018bbaac09520bd1",
+     "bytes": 4648131
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1217159,
+   "publishDate": "10.11.2023 22:46:21",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Agrotech Yüksek Teknoloji ve Yatırım A.Ş. paylarının halka arzına ilişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1217159_1.pdf",
+     "name": "Izahname_1-62.pdf",
+     "id": "4028328d8b2fcee7018bba8d12870653",
+     "bytes": 4730852
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1218827,
+   "publishDate": "20.11.2023 08:39:01",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Agrotech Yüksek Teknoloji ve Yatırım A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1218827_1.pdf",
+     "name": "AGROT_Halka_Arz_Sonuclari.pdf",
+     "id": "4028328d8b2fcee7018beb3372e378c3",
+     "bytes": 230286
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,97 @@
+{
+ "code": "ASGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1174378,
+   "publishDate": "21.07.2023 19:24:56",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "ASCE Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1174378_1.pdf",
+     "name": "ASCE_GYO_Onayli_TSSD.pdf",
+     "id": "4028328c89555baa0189794265986329",
+     "bytes": 184976
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1174380,
+   "publishDate": "21.07.2023 19:26:57",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "ASCE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN FİYAT TESPİT RAPORU",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1174380_1.pdf",
+     "name": "ASCE GYO_FTR.pdf",
+     "id": "4028328c89555baa01897945c5116366",
+     "bytes": 2669422
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1174222,
+   "publishDate": "21.07.2023 17:10:44",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "ASCE Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin izahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1174222_1.pdf",
+     "name": "ASCEGYO_OnayliIzahname_1.Kisim(Sf.1-75).pdf",
+     "id": "4028328c89555baa018978c8d5414ddd",
+     "bytes": 4537820
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1176967,
+   "publishDate": "31.07.2023 08:56:05",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "ASCE Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1176967_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c89555baa0189aa7a0f6f364b",
+     "bytes": 391278
+    }
+   ]
+  }
+ ],
+ "rejected_results": [
+  {
+   "kind": "sonuc",
+   "index": 1174410,
+   "publishDate": "24.07.2023 07:37:28",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Fuzul Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1174410_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c89555baa0189862df0a374fc",
+     "bytes": 393500
+    }
+   ]
+  }
+ ]
+}

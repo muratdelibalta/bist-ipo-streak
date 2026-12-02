@@ -1,0 +1,67 @@
+{
+ "code": "PSGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 980992,
+   "publishDate": "03.12.2021 18:37:12",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_980992_1.pdf",
+     "name": "Tasarruf_Sahiplerine_Satış_Duyurusu.pdf",
+     "id": "4028328d7d3c303f017d80f0d0866da2",
+     "bytes": 1315064
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 981481,
+   "publishDate": "07.12.2021 13:00:26",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_981481_1.pdf",
+     "name": "Fiyat Tespit Raporu - İmzalı_SON.pdf",
+     "id": "4028328d7d3c3042017d945543512c69",
+     "bytes": 3489275
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 982811,
+   "publishDate": "13.12.2021 07:39:27",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. Halka Arz Sonuçları ile İdari Sorumluluğu Bulunan ve İçsel Bilgiye Ulaşan Kişiler",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_982811_1.pdf",
+     "name": "Halka Arz Satis Sonuclari.pdf",
+     "id": "4028328d7da7e96e017daf7f551d0651",
+     "bytes": 203865
+    },
+    {
+     "n": 2,
+     "file": "sonuc_982811_2.pdf",
+     "name": "Idari Sorumlulugu Bulunan ve Icsel Bilgi.pdf",
+     "id": "4028328d7da7e96e017daf7f552a0652",
+     "bytes": 193189
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

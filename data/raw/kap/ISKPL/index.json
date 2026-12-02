@@ -1,0 +1,95 @@
+{
+ "code": "ISKPL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 902929,
+   "publishDate": "16.01.2021 02:44:22",
+   "kapTitle": "IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.",
+   "stockCodes": "ISKPL",
+   "summary": "IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.'NİN SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN TASARRUF SAHİPLERİNE SATIŞ DUYURUSU HK. - TALEP TOPLAMA 21-22 Ocak 2021",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_902929_1.pdf",
+     "name": "Işık Plastik Tasarruf Sahiplerine satış duyurusu.pdf",
+     "id": "4028328c7707357b0177086ed0690739",
+     "bytes": 779917
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 902930,
+   "publishDate": "16.01.2021 03:20:41",
+   "kapTitle": "IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.",
+   "stockCodes": "ISKPL",
+   "summary": "IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş. PAY HALKA ARZINA İLİŞKİN FİYAT TESPİT RAPORU HK. - TALEP TOPLAMA 21-22 Ocak 2021",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_902930_1.pdf",
+     "name": "Fiyat Tesbit Raporu.pdf",
+     "id": "4028328d7707357e0177088fbd960338",
+     "bytes": 3167633
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 902919,
+   "publishDate": "16.01.2021 01:36:58",
+   "kapTitle": "IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.",
+   "stockCodes": "ISKPL",
+   "summary": "IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.'NİN SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN İZAHNAMESİNİN EKLERİ HK.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_902919_1.pdf",
+     "name": "Işık Plastik İzahname (1-70 sayfa).pdf",
+     "id": "4028328c7707357b0177082d233b04fa",
+     "bytes": 4279009
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 903309,
+   "publishDate": "19.01.2021 17:49:06",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 904444,
+   "publishDate": "26.01.2021 15:35:59",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Işık Plastik Sanayi ve Dış Ticaret Pazarlama A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_904444_1.pdf",
+     "name": "Isik Plastik Halka Arz Sonuclari.pdf",
+     "id": "4028328d7707357e01773e2b94c14b84",
+     "bytes": 283340
+    },
+    {
+     "n": 2,
+     "file": "sonuc_904444_2.pdf",
+     "name": "Isik Plastik Halka Arzi Idari Sorumlulugu Bulunan ve Icsel Bilgiye Sahiplerin Alimlari .pdf",
+     "id": "4028328d7707357e01773e2b94cb4b85",
+     "bytes": 185779
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,110 @@
+{
+ "code": "YYLGD",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1023938,
+   "publishDate": "26.04.2022 17:24:50",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Yayla Agro Gıda Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1023938_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328d8029261b0180660fb2a170c0",
+     "bytes": 118386
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1024060,
+   "publishDate": "26.04.2022 18:59:13",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Yayla Agro Gıda Sanayi ve Ticaret A.Ş Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1024060_1.pdf",
+     "name": "Yayla - Fiyat Tespit Raporu.pdf",
+     "id": "4028328d8029261b0180668b748c6e81",
+     "bytes": 5486041
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1023901,
+   "publishDate": "26.04.2022 17:17:08",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Yayla Agro Gıda Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1023901_1.pdf",
+     "name": "İzahname_1.pdf",
+     "id": "4028328d8029261b018065f349446d57",
+     "bytes": 4982047
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1030460,
+   "publishDate": "16.05.2022 09:04:42",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Yayla Agro Gıda Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1030460_1.pdf",
+     "name": "YAYLA İdari Sorumluluğu Bulunanların Pay Alımları.pdf",
+     "id": "4028328c802924490180cb5cab782789",
+     "bytes": 172717
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1030460_2.pdf",
+     "name": "YAYLA Halka Arz Sonuçları.pdf",
+     "id": "4028328c802924490180cb5cab81278a",
+     "bytes": 228201
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1030504,
+   "publishDate": "16.05.2022 12:00:07",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Yayla Agro Gıda Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1030504_1.pdf",
+     "name": "YAYLA Halka Arz Sonuçları.pdf",
+     "id": "4028328d8029261b0180cbf2a3e65537",
+     "bytes": 228355
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1030504_2.pdf",
+     "name": "YAYLA İdari Sorumluluğu Bulunanların Pay Alımları.pdf",
+     "id": "4028328d8029261b0180cbf2a3ee5538",
+     "bytes": 172717
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

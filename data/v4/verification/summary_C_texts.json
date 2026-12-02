@@ -1,0 +1,66 @@
+{
+ "c1_first_reader": {
+  "title": "C bloğu, birinci örnek (rastgele 18 arz): İLK finansal okuyucu geçemedi",
+  "intro": "Doğrulayan ajan 18 arzın fiyat tespit raporlarını sayfa görüntülerinden okudu (OCR kullanmadan) ve hattın o günkü çıktısıyla karşılaştırdı. Karşılaştırılan 181 finansal değerin <b>35'i yanlıştı (%19)</b>; ajan kendi okumasında hata bulmadı. Bu sonuç üzerine okuyucu baştan yazıldı (6.9). Aşağıdaki tablo ilk okuyucuya aittir ve veri setinde artık kullanılmıyor.",
+  "findings": [
+   "<b>Yanlışların hiçbiri yanlış okunmuş rakam değildi; hepsi yanlış seçimdi:</b> ara dönem sütununun mali yıl sanılması, tahmin (projeksiyon) tablosundan değer alınması, dolar cinsinden tablonun TL sanılması, bağlı ortaklığın ya da bir bölümün tablosunun alınması, bin TL tablonun TL diye okunması.",
+   "<b>“İki okuma tutarlı” durumu güvenli çıkmadı:</b> A durumundaki değerlerde hata oranı B durumundakilerden düşük değildi, çünkü aynı yanlış tablo raporda iki kez basılmış olabiliyordu. Yeni okuyucuda A, aynı sayının <i>başka bir sayfadaki</i> tabloda da bulunması demek.",
+   "<b>Halka arz iskontosu doğruydu:</b> 16 arzın 16'sında aynı."
+  ]
+ },
+ "c2_frozen": {
+  "title": "C bloğu, ikinci örnek (sonradan çekilen 16 arz): yeniden yazılan okuyucunun KÖR sınavı",
+  "intro": "Okuyucu yeniden yazıldıktan sonra, ilk örnekte olmayan 16 arz sabit tohumla çekildi (12'si okuyucunun değer yayımladığı, 4'ü yayımlamadığı arzlardan). Okuyucunun çıktısı karşılaştırmadan <b>önce</b> donduruldu; iki ajan raporları sayfa görüntülerinden okudu. Sonuç: yayımlanan {compared} değerin {equal}'i aynı, <b>{pipeline_wrong}'u yanlış</b>, {missing} değer hatta yok (rapor basıyor ama okuyucu yayımlamamış). Duruma göre: {status}.",
+  "findings": [
+   "<b>Yanlışların dokuzu tek arzda ve tek nedenden:</b> ATATP'nin tabloları “mn TL” biriminde ve birim başlığın <i>altındaki</i> satırda yazılı; okuyucu birimi görmedi ve 211,6 milyon TL'yi 212 TL olarak yayımladı. Düzeltme: birimi yazmayan ve tutarları lira olamayacak kadar küçük tablolar artık kaynak olmuyor (değer boş kalıyor).",
+   "<b>Onuncu yanlış baş aşağı okunmuş bir rakam:</b> BMSTL'de nakit 36.470.877 yerine 22.804.790 (OCR'ın ayıraçsız okuduğu sayı). Ayıraçsız sayıyı eleyen kural yalnızca aynı tablodaki satırlara bakıyordu; artık sayfanın bütününe bakıyor.",
+   "<b>A durumundaki 28 değerin hepsi doğruydu;</b> yanlışların hepsi tek okumaya dayanan (B) değerlerdeydi. Yeni okuyucuda A, ilk okuyucudakinin aksine daha güvenli.",
+   "<b>Eksiklerin nedenleri:</b> AKFYE'nin raporu yaklaşık 50 dpi taranmış (OCR okuyamıyor); ARTMS, BARMA ve GRTRK aynı aracı kurumun kısaltmalı etiketli (“Aktifler”, “Ana Ortak. Özkaynakları”, “EBITDA”) tablolarını kullanıyor; BVSAN'ın sayfalarında baş aşağı okunmuş kutular var; EKDMR bilançoda yalnız “ana ortaklığa ait özkaynaklar” satırını basıyor. Bunların bir bölümü için genel kurallar eklendi (alt tablo).",
+   "<b>Doğrulayanların tanım uyarıları (veri setinde düzeltilmedi, bilinmeli):</b> AGROT'ta “dönem kârı” etiketli satır azınlık payları düşüldükten sonraki tutar (ana ortaklık payı); toplam basılı değil. AKFYE'de “kısa vadeli borçlanmalar” satırı “uzun vadelilerin kısa vadeli kısmı”nı zaten içeriyor (iç içe satırlar): ikisini toplamak borcu iki kez sayar. ARTMS, BARMA ve VEYAS'ta kiralama borçları ayrı satır; net borç tanımımız bunları içermiyor. BARMA'da iskonto aynı sayfada hem %21 hem %20 yazıyor."
+  ]
+ },
+ "c2_live": {
+  "title": "C bloğu, ikinci örnek: düzeltmelerden SONRA (artık kör değil)",
+  "intro": "İkinci örneğin bulgularıyla eklenen genel kurallardan sonra aynı 16 arzda yayımlanan {compared} değerin {equal}'i doğrulayanla aynı, {pipeline_wrong} yanlış, {missing} değer hatta yok. Bu sayı yalnızca düzeltmelerin işlediğini gösterir; kurallar bu örneğe bakılarak yazıldığı için doğruluk ölçüsü değildir. Yeni kuralların kör sınavı üçüncü örnektir.",
+  "findings": []
+ },
+ "c3_frozen": {
+  "title": "C bloğu, üçüncü örnek (10 arz): ikinci örnekten sonraki hâlin KÖR sınavı",
+  "intro": "İkinci örnekten sonra eklenen kurallar daha çok tablo okuttu (bilanço 97 → 114 arz); bu yüzden kendi kör sınavları gerekti. İlk iki örnekte olmayan, okuyucunun değer yayımladığı arzlardan 10'u sabit tohumla çekildi, çıktı karşılaştırmadan önce donduruldu, iki ajan raporları sayfa görüntülerinden okudu. Sonuç: yayımlanan {compared} değerin {equal}'i aynı, <b>{pipeline_wrong}'ü yanlış</b>, {missing} değer hatta yok. Doğrulayanların okumasında hata bulunmadı. Duruma göre: {status}.",
+  "findings": [
+   "<b>İki yanlış aynı nedenden (TUREX, net kâr ve önceki yılın net kârı):</b> okuyucu net kârı gelir tablosundan değil, bilançonun özkaynak bloğundaki “net dönem kârı” satırından almıştı. O satır ana ortaklık payıdır (60.251.635); dönem kârı azınlık paylarıyla birlikte 60.383.710'dur. Fark binde iki, ama yanlış. Düzeltme: özkaynak bloğundaki satır artık ayrı bir kalem; dönem kârının kaynağı olamıyor.",
+   "<b>Üçüncü yanlış iskontoda ve A durumundaydı (HUNER):</b> rapor elektrik satış fiyatına ve benzer şirket ortalamalarına %15 iskonto uyguluyor (üç sayfada), halka arz iskontosu ise %20 (bir sayfada). Okuyucu her “%X iskonto” ifadesini sayıyordu. Düzeltme: yalnızca raporun “halka arz iskontosu” dediği oran alınıyor; bu ifadeyi hiç kullanmayan raporlarda “halka arz” ile aynı pasajdaki düz “iskonto” ikinci basamak olarak (durum en çok B) kullanılıyor. Aynı düzeltme örnek dışında iki arzın değerini daha değiştirdi (SUWEN %15 → %20, TCKRC %20 → %27; ikisi de kaynak cümlesinden doğrulandı) ve çelişki nedeniyle geri çekilen değerleri 11'den 1'e indirdi.",
+   "<b>Sonuç:</b> bu örnekte 73 değerin 3'ü yanlıştı; arz bazında, değer yayımlanan 10 arzın 2'sinde en az bir yanlış vardı. Bulunan iki neden giderildi. Önceki örneklerle yan yana konan oranlar (%19, %10, %4) bir iyileşme eğilimi olarak okunmamalı: ilk sayı başka bir okuyucuya ait, örnekler farklı ve güven aralıkları örtüşüyor.",
+   "<b>Eksiklerin nedenleri:</b> ESCAR aracı kurumun kısaltmalı etiketli tablolarını kullanıyor (“Net Satışlar … Kısa Vad. Borç.”) ve gelir tablosunda ara satırlar var; FZLGY'nin gelir tablosunda ara dönem sütunları önce geliyor; ENTRA'nın bilançosunda her tarih sütunundan sonra yüzde sütunu var; HUNER'de özkaynak toplamı “Ana Ortak. Özkaynakları” etiketli ama azınlık paylarını içeriyor; TUREX'in bilançosu iki sayfaya bölünmüş ve taraması bozuk.",
+   "<b>Doğrulayanların tanım uyarıları:</b> AHSGY'de “uzun vadeli borçlanmaların kısa vadeli kısmı” satırı gerçekte kiralama borcu; AHSGY iki iskonto basıyor (%19,94 halka arz iskontosu ve %1,94 vergi etkisi); ENTRA ve FZLGY'de bilançodaki “net dönem kârı” ana ortaklık payı; MCARD'da FAVÖK yalnızca projeksiyon tablosunun geçmiş yıl sütununda; IZENR'de bir sütun başlığı yanlış basılmış (“01.01.2023-31.12.2023” aslında üç aylık dönem)."
+  ]
+ },
+ "c1_regression": {
+  "title": "C bloğu, birinci örnek: son okuyucu (yalnızca gerileme testi)",
+  "intro": "Son okuyucu ilk 18 arzda yayımladığı {compared} değerin {equal}'inde doğrulayanla aynı; {pipeline_wrong} yanlış, {missing} değer hatta yok. <b>Bu bir doğruluk ölçüsü değildir:</b> okuyucu bu 18 arzın bulgularıyla yazıldı.",
+  "findings": []
+ },
+ "c3_live": {
+  "title": "C bloğu, üçüncü örnek: düzeltmelerden SONRA (artık kör değil)",
+  "intro": "Üçüncü örneğin iki bulgusu giderildikten sonra aynı 10 arzda yayımlanan {compared} değerin {equal}'i doğrulayanla aynı, {pipeline_wrong} yanlış, {missing} değer hatta yok. Doğruluk ölçüsü değildir; yalnızca düzeltmelerin işlediğini gösterir.",
+  "findings": []
+ },
+ "c4_frozen": {
+  "title": "C bloğu, dördüncü örnek (10 arz): bağımsız incelemeden sonraki hâlin KÖR sınavı",
+  "intro": "Bağımsız incelemenin (6.11) bulguları üzerine dönem kuralları yeniden yazıldı. Bu son hâlin kendi kör sınavı için, önceki üç örnekte olmayan ve incelemenin bakmadığı arzlardan 10'u sabit tohumla çekildi; çıktı karşılaştırmadan önce donduruldu, iki ajan raporları sayfa görüntülerinden okudu. Sonuç: yayımlanan {compared} değerin {equal}'i aynı, <b>{pipeline_wrong} yanlış</b>, {missing} değer hatta yok. Duruma göre: {status}.",
+  "findings": [
+   "<b>Sonuç:</b> 83 değerin hepsi doğrulayanla aynı; 10 arzın hiçbirinde yanlış yok. Bu, incelemeden sonraki kuralların ilk kör ölçümü; 10 arzlık bir örnekte sıfır yanlış, gerçek arz bazında hata oranının %30'a kadar olabileceğini dışlamaz.",
+   "<b>Eksikler:</b> ATAKP'nin gelir tablosu ve BESTE'nin bilançosu hiç yayımlanmadı (kurallar en yeni sütun okunamayınca tabloyu yayımlamıyor); 32 değer raporda olduğu hâlde boş."
+  ]
+ },
+ "c5_frozen": {
+  "title": "C bloğu, beşinci örnek (10 arz, K–Z kodları): son hâlin KÖR sınavı",
+  "intro": "OCR bütün raporlar için bittikten ve ikinci okuma yapıldıktan sonra, daha önce hiçbir örneğe girememiş K–Z kodlarından (OCR sırası alfabetik olduğu için önceki örneklerin ulaşamadığı arzlar) 10 arz sabit tohumla çekildi; çıktı karşılaştırmadan önce donduruldu, iki ajan raporları sayfa görüntülerinden okudu. Sonuç: yayımlanan {compared} değerin {equal}'i aynı, <b>{pipeline_wrong} yanlış</b>, {missing} değer hatta yok. Duruma göre: {status}.",
+  "findings": [
+   "<b>Tek yanlış, yeni bir hata türü (MOPAS, 2022 net kârı):</b> rapor 356.230.584 basıyor; OCR'ın iki okuması da aynı rakamı yanlış okuyup 366.230.584 verdi, bu yüzden değer B+ durumundaydı. İki okumanın aynı olması rakamın doğru okunduğunu garanti etmiyor: aynı model aynı hatayı tekrarlayabiliyor.",
+   "<b>Düzeltme (kör değil):</b> gelir tablosunun aritmetiği denetleniyor: net kâr = vergi öncesi kâr − vergi (cari ve ertelenmiş), brüt kâr = hasılat − satışların maliyeti. Fark tek bir rakamdan oluşuyorsa (10.000.000, 300 gibi; tablonun biriminde ölçülür) bu bir okuma hatasının izidir ve ilgili değer geri çekilir. Ayıraçları boşluk olarak okunmuş parantezli tutarlar (“(92.415 776)”) da artık okunuyor; MOPAS'ta vergi satırları bu yüzden okunamıyordu. MOPAS'ın 2022 net kârı artık geri çekiliyor (X). Denetim yalnızca gelir tablosunun parçaları basılı olduğunda çalışır; bilançoda ve tek satırlık özet tablolarda aynı türden bir hatayı yakalayamaz.",
+   "<b>Eksiklerin nedenleri:</b> SEGYO için iki farklı aracı kurumun iki ayrı fiyat tespit raporu yayımlanmış (Tera ve Global Menkul); bilanço geri çekildi. VAKFA bir faktoring şirketi: tablolarında “hasılat” satırı yok (BDDK biçimi). MOPAS'ta toplam özkaynak satırı yok ve bilanço yayımlanmadı. PLTUR'da net kâr, VBTYZ'de net kâr ve FAVÖK yayımlanmadı.",
+   "<b>Beş kör sınavın özeti:</b> kör sınavlarda değer başına yanlış oranı ilk okuyucuda %19, yeniden yazılan okuyucuda sırasıyla %10, %4, %0 ve %1,4 oldu; arz bazında son iki sınavda 20 arzın 1'inde yanlış çıktı. Her sınav aynı sürümü ölçmediği için bu bir eğilim değildir; son sınav (aritmetik denetiminden önceki son hâl) 10 arzda 1 yanlış gösterdi."
+  ]
+ }
+}

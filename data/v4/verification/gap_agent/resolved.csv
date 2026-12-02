@@ -1,0 +1,3 @@
+code,input,item,period,value,document,page,row_label,how
+BIENY,net_profit,net_profit_prev,FY2021,579909221,izahname_1148351_1.pdf,10,Dönem net karı,"third reading 2 Dec 2026 on the page image: 579.909.221 = continuing 575.195.343 + discontinued 4.713.878 (reader B right, reader A misread one digit)"
+AAGYO,ebitda,depreciation,FY2025,2153046,izahname_1577762_3.pdf,12,Amortisman Ve İtfa Gideri İle İlgili Düzeltmeler,"third reading 2 Dec 2026: the last digit is blurred on the cash-flow scan (6 or 8); the clean print of the PP&E note (izahname_1577759_1.pdf p48) gives Dönem gideri 1.991.426 + 161.620 = 2.153.046, also the price report ftr_1577786_1.pdf p6 and p10"

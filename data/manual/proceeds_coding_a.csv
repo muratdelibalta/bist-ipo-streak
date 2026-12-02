@@ -1,0 +1,230 @@
+code,invest_pct,debt_pct,wc_pct,other_pct,page,note
+AGROT,55.0,,45.0,,46,range; 28.2 table: Antalya glass greenhouse rebuild 40-50 (45) + revision of systems in all greenhouses 5-15 (10) = invest; 'isletme sermayesinin guclendirilmesi 40-50' wc 45
+AHGAZ,100.0,,,,34,range; 28.2 (text continues p35): '%80-90' acquisitions/other energy investments/financial-sector company purchases (85) + '%10-20' renewal and expansion infrastructure investments (15)
+AKHAN,,55.0,45.0,,41,"28.2 p41-42 (list continues on p42, read from page image): 'isletme sermayesi %45'; 'finansal borclarin kapatilmasi' bank loans %40 + 'finansal kiralama borclarinin geri odenmesi' (leasing debt) %15 = debt 55"
+ATAKP,65.0,35.0,0.0,,57,"passage is not about the use of proceeds (p8: SPK/Borsa conditions; p57: interests section that only refers to item 28.2) | batch 8 (2 Dec 2026, gap coders): debt_pct 35 from izahname_1172461_1.pdf p61 | batch 8 (2 Dec 2026, gap coders): invest_pct 65 from izahname_1172461_1.pdf p61 | batch 8 (2 Dec 2026, gap coders): wc_pct 0 from izahname_1172461_1.pdf p61"
+AYDEM,,100.0,,,27,"28.2: 'halka arz gelirlerinin tamamini ... mali borclarinin bir kisminin geri odemesinde' (all proceeds to debt repayment; no % sign, 'tamamini' read as 100); p21 is not about use"
+BALSU,40.0,30.0,30.0,,53,28.2 table: ongoing domestic/foreign investments '%40'; working capital '%30'; 'banka kredilerinin odenmesi %30'
+BESTE,100.0,,,,223,28.2: 'yeni yatirim yapilmasi %100' (new RES/GES plants and plant purchases); summary p34 and p141 agree
+BORSK,55.0,,45.0,,35,"28.2 p35-36 (item C on p36, read from page image): 'isletme sermayesi %45' (advances to farmers); 'yatirimlar %50'; 'AR-GE faaliyetleri %5' coded as invest; shift clause ignored"
+BULGS,90.0,,10.0,,42,summary item only (E.2b; venture capital trust): 'yeni girisim sermayesi imkanlarinin finansmani 90' (investments in defence 40 + other-sector companies 50) = invest; 'isletme sermayesi 10'; shift clause ignored
+BVSAN,70.0,,30.0,,53,28.2 (garbled OCR checked on page image): '%40' factory building construction + '%30' machinery and equipment = invest 70; 'kalan %30 isletme sermayesi'
+CITAS,65.0,,35.0,,233,range; 28.2 table: 'isletme sermayesinin guclendirilmesi 30-40'; new branch and other investments 30-40 (35) + new depot 10-20 (15) + GES 10-20 (15) = invest 65
+EBEBK,65.0,,35.0,,122,28.2: 'magazalasma ve online kanal yatirimlari %55' + 'yenilenebilir enerji (GES) yatirimlari %10' = invest; 'net isletme sermaye finansmani %35'; also on p121
+EKDMR,,0.0,,,254,"no shares in passage: p38 and p254 passages hold only the shift clause ('%10u gecmeyecektir'); page images show only rolling-mill ~%25 and billet welding %10, full table on an earlier page; left empty | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_1603859_1.pdf p252"
+EKOS,67.5,,27.5,5.0,15,"range; 28.2 table (also p14): capacity 15-25, transformer plant 5-10, energy storage/e-house plant 25-30, EV charging 4-6, GES/RES 5-10 = invest 67.5; 'isletme sermayesi 25-30'; 'kuresel izdusum ... ihracat potansiyeli 4-6' (sales/marketing abroad, p16) = other"
+EKSUN,30.0,30.0,40.0,,105,"28.2 table (izahname_1122925_1.pdf): renewable plant %20 + flour silo/plant/machinery %10 = invest; 'finansal borclarin odenmesi %30'; 'isletme sermayesinin finansmani %40'; p103 agrees | batch 8 (2 Dec 2026, gap coders): debt_pct 30 from izahname_1122925_1.pdf p105 | batch 8 (2 Dec 2026, gap coders): invest_pct 30 from izahname_1122925_1.pdf p105 | batch 8 (2 Dec 2026, gap coders): wc_pct 40 from izahname_1122925_1.pdf p105"
+FZLGY,100.0,,,,21,"28.2 (REIT): 'halka arz gelirinin tamaminin ... devam etmekte olan projelerin finansmaninda'; table on gross proceeds gives projects 37+17+32+8=94 and 'tahmini halka arz maliyeti 6', the cost is not a use of net proceeds so all net proceeds = invest (alternative reading: 94)"
+GESAN,46.0,23.0,31.0,,53,28.2 table (garbled OCR checked on page image): new investment opportunities %14 + ongoing investments/capacity/machinery %32 = invest; raw material %7 + 'faaliyet giderleri' %6 + 'isletme sermayesi olarak tutulmasi' %18 = wc; 'finansman ve kisa vadeli borc odemeleri %23'
+INTET,65.0,,35.0,,319,28.2 (starts p318): 'isletme sermayesinin guclendirilmesi 35'; 'yatirimlarin finansmani 65'; summary p27 agrees
+ISKPL,22.5,32.5,42.5,,47,range; 28.2 table: 'isletme sermayesi %35-%50'; 'mevcut kredi borclarinin bir kisminin geri odenmesi %25-%40'; ongoing investments/organic or acquisition growth %15-%30
+ISSEN,17.5,50.0,32.5,,131,"range; 28.2 table: 'isletme sermayesi 27,5-37,5'; 'mevcut kredi borclarinin ... geri odenmesi 47,5-52,5'; ongoing investments/growth 15-20"
+KAYSE,52.5,,57.5,,58,"range; 28.2 runs p58-62, items read from page images p59-61 (pages 60-61 not in the CSV): 'AR-GE faaliyetleri %10-%15' + 'GES %15-%20' + 'entegrasyon ve modernizasyon %20-%25' = invest; 'isletme sermayesi %55-%60' (farmer advances)"
+KCAER,67.5,,32.5,,25,range; 28.2 p25-26 (p26 read from page image): 'yatirim harcamalari %65-%70'; 'isletme sermayesi %30-%35'
+KONKA,,,,,25,no new shares: 'halka arz ortak satisi seklinde ... sirket'e dogrudan nakit girisi olmayacaktir'
+LIDER,70.0,20.0,10.0,,38,28.2: '%70 yeni tasit yatirimlari'; '%20 kisa vadeli kredi borclarinin kapatilmasi'; '%10 filo kiralama faaliyetine iliskin giderlerin karsilanmasi' (operating expenses) = wc; shift clause ignored
+LXGYO,92.5,,7.5,,213,range; 28.2 table (checked on page image): 'proje maliyetlerinin finansmani %100-%85' (92.5); 'isletme sermayesi ve faaliyet giderleri %0-%15' (7.5)
+MAKIM,,,,,28,no new shares: 'dogrudan ortak satisi ... sirket'e herhangi bir nakit girisi olmayacaktir'
+MCARD,70.0,,30.0,,222,28.2 table: fleet vehicle renewal/expansion %25 + 'ar-ge yatirimlari %15' + fintech/startup investments %30 = invest; 'isletme sermayesi ve operasyonel faaliyetler %30'; text also calls vehicle renewal 'isletme sermayesi' (ambiguous); summary p53-54 and p219 agree
+MEKAG,56.5,,43.5,,7,range; 28.2 table: 'yatirim harcamalari %42-%45' + 'GES %5-%8' + 'ar-ge ve urun gelistirme harcamalari %5-%8' = invest; 'isletme sermayesi %42-%45'; shift clause ignored
+NETCD,52.5,,40.0,7.5,22,split; range; summary p22 (28.2 on p31 agrees but is cut): '%75-85 ar-ge yatirimlarinin finansmani ile ... ilave isletme sermayesi' 80 split 40/40; '%5-10 pazarlama' other; '%10-15 fiziki ve teknolojik ortamlar' invest; '%10 gecis' ignored
+OBAMS,45.0,15.0,35.0,,10,"range; 28.2 table p10-11 (p11 read from page image): 'urun cesitlendirme, enerji ve kapasite artisi yatirimlari %40-%50'; 'isletme sermayesi %30-%40'; 'finansal borcluluk seviyesinin azaltilmasi %10-%20'"
+OZATD,40.0,42.5,17.5,,2,"range; passage is annex EK-1 fund-use report, not 28.2 (garbled OCR checked on page image): 'finansman giderlerinin azaltilmasi %40-45' (bank loan repayment) = debt; 'ust yapi ve alt yapi %20-25' + 'GES %15-20' = invest; 'isletme sermayesi %15-20'"
+PATEK,80.0,,20.0,,28,28.2 table: 'yatirim harcamalari %45' + 'ar-ge (urun gelistirme) yeni urun yatirimlari %35' = invest; 'isletme sermayesi %20'
+RUBNS,70.0,,30.0,,6,28.2: dye-fabric factory %40 + GES %20 + 'atakoy prestij konaklari insaati yatirimi' %10 = invest; '%30 hammadde alimi ve isletme sermayesi' = wc
+SARAE,15.0,30.0,55.0,,296,28.2 table (same in both files): 'yatirim harcamalari 15'; 'isletme sermayesi finansmani 55'; 'finansal borc odemesi 30'
+SEGMN,50.0,,50.0,,153,28.2 table (OCR '%3' checked on page image = %30): 'isletme sermayesi %50'; 'entegrasyon ve modernizasyon %20' + 'yeni yatirimlar %30' = invest
+SEGYO,25.0,65.0,0.0,,17,"range; 28.2 p17-18 (p18 read from page image): '%60-%70' early repayment of FX loans = debt; remaining '%20-%30' housing project 'Seker Sile Evleri' = invest; leftover to Izmir building strengthening has no share | batch 8 (2 Dec 2026, gap coders): wc_pct 0 from izahname_1033112_1.pdf p18"
+SNICA,40.0,30.0,30.0,,35,28.2 (table on next page): 'yurtdisinda yatirim yapilmasi 40' (acquisition or new plant abroad); 'isletme sermayesi 30'; 'finansal borclarin odenmesi 30'
+SOHOE,30.0,,60.0,10.0,96,"28.2 p96-97 (p97 from text layer): 'magazalasma yatirimlari 30' (stores: rent, fixed assets, staff) = invest; 'markalasma yatirimlari 10' (advertising) = other; 'kreasyon yatirimlari 60' (design, raw material, operating expenses) = wc; labels say 'yatirim' (ambiguous)"
+SUWEN,50.0,20.0,30.0,,16,"28.2 p16-17: 'yatirim finansmani %50' (new stores, domestic 30 + Romania 20); 'isletme sermayesi finansmani %30'; 'finansal borclarin azaltilmasi %20'"
+TABGD,80.0,20.0,,,84,28.2 table: 'yatirim finansmani 40' (new restaurants) + 'yenilenebilir enerji yatirimlari 25' + 'dijitallesme ve teknoloji yatirimlari 15' = invest; 'finansal borcluluk seviyesinin azaltilmasi 20'
+TERA,,,100.0,,34,"28.2 (text on p35, garbled OCR checked on page image): 'fonun tamaminin isletme sermayesi ihtiyaci icin kullanilacak' ('tamaminin' read as 100)"
+TKNKA,30.0,30.0,40.0,,279,28.2 table: 'buyume yatirimlarinin finansmani 30'; 'isletme sermayesi 40'; 'finansal borcluluk seviyesinin azaltilmasi 30'
+UCAYM,100.0,,,,136,range; 28.2.1 table: GES %40-%50 + new branches 'sube aginin genisletilmesi' %10-%15 + sustainability investments %30-%40 + EV charging network %5-%10 = invest (branch item could be read as sales network)
+UNLU,10.0,,45.0,45.0,54,"28.2 p54-55 (table on p55): 'yatirim harcamalari 10' = invest; margin lending to clients 25 + overdue-receivable portfolio purchases 20 = wc (financing of receivables); 'hazine yonetimine iliskin kaynak 45' = other (financial firm, ambiguous)"
+ZGYO,55.0,30.0,15.0,,47,range; 28.2 (table on p48; also p19 of izahname_1532545_1): REIT land projects %20-30 + 'Z Lagun diplomatik site' %25-35 = invest; 'finansal yukumluluk odemesi %25-35'; 'isletme sermayesi %10-20'; '%10 gecis' ignored
+ADGYO,87.5,0.0,0.0,,izahname_1193993_1.pdf p64,"range; REIT projects Sehzadeler 25-30, Narli Edremit 20-25, Edremit-Yoloren 15-20, Turgutlu 10-15, 'potansiyel gayrimenkul alimlari ve proje gelistirme' 5-10, all investment | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_1193993_1.pdf p64 | batch 8 (2 Dec 2026, gap coders): wc_pct 0 from izahname_1193993_1.pdf p64"
+AHSGY,90.0,12.5,2.5,,izahname_1325684_1.pdf p60-61,range; 'iliskili taraflara olan borcun odemesi' 10-15 = debt (footnote: related parties paid the company's 14.06.2024 bank loan); capital payment to affiliates 10-15 + land development/construction 75-80 = investment; 'isletme sermayesi' 0-5
+AKFIS,60.0,40.0,5.0,,izahname_1378660_1.pdf p56-57,range; loans closed 35-45 ('kredilerin kapatilmasi'); 'yatirim finansmani' 55-65; 'isletme sermayesi' 0-10 read on page image p57
+ALFAS,55.0,,45.0,,izahname_1076864_1.pdf p39-40,new factory 2nd phase + depot 45 and GES 10 = investment; 'isletme sermayesi' 45; p40 read on page image
+ALKLC,14.5,13.5,67.5,4.5,izahname_1290988_1.pdf p49-50,range; wc 65-70; Burhaniye OSB plant 10-12 + machinery 3-4 = investment; 'reklam ve pazarlama' 4-5 = other; 'finansal borclarin kapatilmasi' 12-15; 10% shift line ignored
+ARMGD,45.0,0.0,47.5,,izahname_1367580_1.pdf p65-67,"range; 'yatirimlarin fonlanmasi' 40-50 (factory 35-40, GES 5-10); 'isletme sermayesi' 45-50; p66-67 read on page image; file 1367808 identical | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_1367580_1.pdf p65"
+BARMA,,45.0,55.0,,izahname_1050064_1.pdf p39-40,"table: 'finansal borclarin odenmesi 45', 'isletme sermayesi ihtiyaclarinin karsilanmasi 55' (raw materials); shift line ignored"
+BEGYO,4.0,96.0,,,izahname_1219978_1.pdf p1,"range; F2 block construction 3-5; bank financial debts 87-90 plus 'iliskili taraflara olan borclarin bir bolumunun odenmesi' 5-10, both counted as debt (related-party debt not explained; ambiguous)"
+BIENY,50.0,,50.0,,izahname_1148343_1.pdf p40-41,range; new factory 45-55; 'isletme sermayesi' 45-55; p41 read on page image
+BKRGY,95.0,2.5,2.5,,izahname_1654210_1.pdf p211,range; 'projelerin finansmani' 100-90; split: 'isletme sermayesinin guclendirilmesi ve borc geri odemesi' 0-10 halved into wc and debt; shift line ignored
+BYDNR,37.5,17.5,55.0,,izahname_1184379_1.pdf p19-20,"range; split: plant 25-35 '...yatiriminin tamamlanmasi ve ... hammadde alimlarinin yapilmasi' halved invest/wc; 'finansal borclarin azaltilmasi' 15-20; 'sirketin buyumesi' 15-30 (new branches, renovations, brand purchases) = investment; wc 35-45; p19-20 read on page image"
+CANTE,,100.0,,,izahname_928977_1.pdf p37,"'halka arz gelirlerinin tamami' for partial repayment of Can2 Termik bank loans (Yapi Kredi, Halkbank) = debt 100"
+CONSE,40.0,50.0,10.0,,izahname_1018573_1.pdf p78-79,"table on p79 (page image): 'kisa vadeli kredilerin kapatilmasi 50', capacity/renewable plant investments 40, 'isletme sermayesi' 10; file 1018680 p108 same text"
+CVKMD,85.0,0.0,15.0,,izahname_1130622_1.pdf p4-5,"split: 'ruhsat alimi ve/veya isletme sermayesi' 30 halved invest/wc; 70 'maden ocagi uretim tesisinin finansmani' = investment. Ambiguous: the 70 block itself lists consumables 7, fuel/electricity 3.5, labour 3.5 (operating costs); by sub-rows it would be invest 71 / wc 29 | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_1130622_1.pdf p4"
+CWENE,50.0,6.0,44.0,,izahname_1140343_1.pdf p140-142,"range; table p142 (page image): wc 43-45; investment/modernisation 13-15, GES plant purchases 11-13, own-use GES 10-12, storage 8-10, land for turnkey projects 3-5 = investment; 'finansman maliyetinin azaltilmasi' (loan repayment) 5-7 = debt"
+DSTKF,,,100.0,,izahname_1383317_1.pdf p26,"'gelirin tamamini faktoring islemlerinin finansmaninda' = financing of receivables, wc 100"
+EFORC,30.0,30.0,40.0,,izahname_1299701_1.pdf p66,"table: 'yatirimlar 25' (buying leased plants, depots) + 'girisim sermayesi yatirimi 5' = investment; 'finansal borclarin odenmesi 30'; 'isletme sermayesi' 40"
+EKIM,100.0,,,,izahname_1621258_1.pdf p127,table: 'operasyonel kiralamada kullanilacak kara araclarinin satin alinmasi 100' (vehicles for the leasing fleet) = investment
+ENDAE,100.0,,,,izahname_1385627_1.pdf p28-29,"table: growth via subsidiaries' plant capacity/hybrid investments, capital increases in subsidiaries, investment opportunities and acquisitions '%100' = investment"
+ENERY,87.5,,12.5,,izahname_1184080_1.pdf p13-14,range; acquisitions/new companies/energy investments 75-85 + gas distribution capex 5-10 = investment; 'isletme sermayesi' 10-15
+ESCAR,70.0,20.0,10.0,,izahname_945843_1.pdf p37-38,fleet vehicle purchases 70 = investment; 'finansal borc faiz ve anapara' 20; wc 10 read on page image p38
+EUREN,40.0,10.0,50.0,,izahname_1033036_1.pdf p85-88,range; (1) 'yatirimlarin finansmani' 35-45; (2) wc for the investments 15-25 + (3) wc for current operations 25-35; (4) 'kisa vadeli kredilerin kapatilmasi' 5-15; p86-88 read on page images
+EYGYO,70.0,30.0,,,izahname_1088184_1.pdf p23-24,70 to remaining costs of Narli Bahce Evleri project = investment; 30 to bank loan repayment; p24 read on page image (p22/p23 are duplicate pages)
+GENIL,80.0,,21.25,6.25,izahname_950534_1.pdf p23-24,range; split: (1) 'devam eden yatirimlarin finansmani ve hammadde temini' 15-20 halved invest/wc; (2) acquisitions/new plants 60-70; (3) wc 10-15; split: (4) 'yeni urun gelistirme ve pazar arastirmalari' 10-15 halved invest/other; ambiguous: body text of (1) names only factory investment
+GENKM,10.0,20.0,50.0,20.0,izahname_1562104_1.pdf p49,range; wc 45-55; 'yeni pazarlara erisilmesi' 15-25 (marketing/sales) = other; 'finansal borclulugun azaltilmasi' 15-25; product R&D 5-15 = investment
+GIPTA,37.5,27.5,42.5,,izahname_1191093_1.pdf p30,range; capacity/machinery/GES/factory 35-40; 'isletme sermayesi' 40-45; 'finansal borclarin odenmesi' 25-30
+GOLDA,55.0,,45.0,,izahname_1620942_1.pdf p2,range; fund-use report (Ek-1): 'kapasite artisi-modernizasyon' 50-60; 'isletme sermayesinin guclendirilmesi' 40-50
+HUNER,65.0,,35.0,,izahname_1001225_1.pdf p111-113,range; passage p113 starts after the list; item 28.2 read on page images p111-112: renewable energy development investments 60-70; subsidiaries' wc 30-40; shift line ignored
+ISVEA,50.0,20.0,20.0,,izahname_1620814_1.pdf p77-78,"range; renewable energy 10-15 + machinery/equipment 20-30 + purchase of rented machinery (to cut rental costs, p78 page image) 10-15 = investment; 'finansal borclulugun azaltilmasi' 15-25; 'buyumenin finansmani (isletme sermayesi)' 15-25"
+KARCL,10.0,,90.0,,izahname_1634594_1.pdf p146-147,'hammadde tedariki ve isletme sermayesi' 90; renewable energy 4 and plant modernisation/capacity 6 = investment (p147 page image)
+KLYPV,25.0,30.0,45.0,,izahname_1387688_1.pdf p41,"passage is not about the use of proceeds (interests of advisers section; it only refers to item 28.2) | batch 8 (2 Dec 2026, gap coders): debt_pct 30 from izahname_1387688_1.pdf p47 | batch 8 (2 Dec 2026, gap coders): invest_pct 25 from izahname_1387688_1.pdf p47 | batch 8 (2 Dec 2026, gap coders): wc_pct 45 from izahname_1387688_1.pdf p47"
+KOTON,35.0,,65.0,,izahname_1277950_1.pdf p49,"range; item 6.2.3 table: store openings/renovations, depot automation, IT investments 30-40; 'net isletme sermayesi' 60-70 (OCR '2024', read on page image)"
+KPEKS,45.0,,55.0,,izahname_1645055_1.pdf p260,"range; new plants/depots, acquisitions, automation, capacity, product development 40-50; 'isletme sermayesinin guclendirilmesi ve hammadde tedariginin finansmani' 50-60"
+KTLEV,40.0,,40.0,20.0,izahname_1155781_1.pdf p44-45,'isletme sermayesi' 40; new branch openings/renovation 20 + IT infrastructure/software 20 = investment; 'pazarlama ve reklam' 20 = other; shift line ignored
+KZGYO,22.5,70.0,7.5,,izahname_1186797_1.pdf p36-37,range; Halkbank loan repayment 65-75; 'rezidanslarin tefrisi yatirimi' 20-25 = investment; 'isletme sermayesi' 5-10
+METEN,85.0,,15.0,,izahname_1634674_1.pdf p131-132,range; renewable plant/storage investments 80-90; 'isletme sermayesi' 10-20; shift line ignored
+MHRGY,77.5,0.0,0.0,,izahname_1201258_1.pdf p32,"range; '%0-75' land purchase, '%0-50' villa project, '%0-30' urban-renewal projects, all real estate investment (midpoints 37.5+25+15; read on page image); company may put all into one use | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_1201258_1.pdf p32 | batch 8 (2 Dec 2026, gap coders): wc_pct 0 from izahname_1201258_1.pdf p32"
+MOBTL,,70.0,30.0,,izahname_977452_1.pdf p54-55,'finansal borc anapara ve faiz' 70; 'isletme sermayesi' 30; shift line ignored
+MOGAN,45.0,45.0,10.0,,izahname_1251698_1.pdf p27,energy growth investments 45; 'mevcut finansal borclarin azaltilmasi' 45; 'isletme sermayesi giderleri' 10
+MOPAS,85.0,,15.0,,izahname_1382348_1.pdf p26,"range; new stores 40-45, GES 15-20, agricultural investments 15, e-commerce and technology 10 = investment; 'isletme sermayesi' 15; shift line ignored"
+NETGL,45.0,25.0,30.0,,izahname_1659205_1.pdf p97,range; capacity/corrugated-pipe machinery 15-25 + wagon factory/machinery 20-30 = investment; 'kisa vadeli banka kredilerinin azaltilmasi' 20-30; wc 25-35; p91 passage is not about use
+OBASE,43.75,,11.875,44.375,izahname_1047469_1.pdf p9-10,"range; new products/solutions development 25-30 (R&D) + 'sirket alimlari' 15-17.5 = investment; 'yurt disi yatirimlari' 30-35 described as supporting foreign sales and marketing + 'yurt ici pazarlama & satis' 10-13.75 = other; 'insan kaynaklari yatirimlari' 10-13.75 (staff development) = wc; ambiguous (labels vs substance), p10 read on page image"
+ODINE,65.0,,35.0,,izahname_1257194_3.pdf p3-4,"range; fund-use report: 'yurt disi yatirimlari' 52.5-62.5 (incl. buying company shares, R&D, technology) + new products/solutions 5-10 = investment; 'isletme sermayesi ihtiyaclari' 30-40; p3-4 read on page images"
+OFSYM,17.5,55.0,15.0,,izahname_1181114_1.pdf p11,range; 'finansal borclarin kapamasi' 50-60; 'net isletme sermayesi' 10-20; 'yatirim harcamalari' 15-20
+ONCSM,77.0,,23.0,,izahname_1089306_1.pdf p75-76,foreign high-tech investments 13 + factory 36 + machinery 28 = investment; 'isletme sermayesi' 23; shift line ignored
+ONRYT,67.5,20.0,12.5,,izahname_1287729_1.pdf p45,table: renewable plants/M&A 57.5 + R&D 5 + office/technical capacity 5 = investment; 'finansal borc odemeleri' 20; 'is gelistirme faaliyetleri ile diger isletme sermaye ihtiyaclari' 12.5 coded wc (heading says wc; not split)
+ORZAX,50.0,30.0,20.0,,izahname_1620807_1.pdf p84-85,ongoing and new investments 50; 'finansal borc anapara ve faiz' 30; wc 20; shift line ignored
+PCILT,95.0,,5.0,,izahname_978807_1.pdf p45-47,"table p47 (page image): 'isletme sermayesi kullanimi 5,0' (KDV tevkifati); 'yatirim harcamalari 95,0' (content purchase/early-payment discount 60, company acquisitions 30, data platform/R&D 5); ambiguous: content purchase/early payment may be wc in substance; file 978836 identical"
+QUAGR,62.29,16.76,20.95,,izahname_920710_1.pdf p33-34,"company proceeds: %62,29 capacity investments, %20,95 'isletme sermayesi', %16,76 'finansal borc faiz ve anapara'"
+REEDR,50.0,,50.0,,izahname_1193512_1.pdf p6,"table: 'isletme sermayesinin guclendirilmesi' 50; plant/machinery 20, LCD plant 15, battery plant 5, R&D 5, venture/technology 5 = investment"
+RNPOL,27.5,40.0,30.0,,izahname_979937_1.pdf p37,range; 'finansal borc faiz ve anapara' 35-45; 'isletme sermayesi' 25-35; capacity investment 15-25 + GES 5-10 = investment; shift line ignored
+SDTTR,90.0,0.0,5.0,5.0,izahname_1089533_1.pdf p55-57,"new campus/machinery 70 + 'arastirma ve gelistirme faaliyetleri' 20 = investment; split: 'mevcut ve olasi projelerin gelistirilmesi ve isletme sermayesi ihtiyacinin karsilanmasi' 10 (p57: business development + wc) halved other/wc; ambiguous | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_1089533_1.pdf p56"
+SERNT,7.5,55.0,30.0,7.5,izahname_1384335_1.pdf p27-28,"table: 'finansal borclarin odenmesi' 55; 'isletme sermayesi' 30 (text: 17 raw materials, 13 sales campaigns); split: 'satis pazarlama aginin guclendirilmesi ve dijitallesme sureci' 15 halved other/invest; ambiguous: by sub-items wc 17, other 20.5; p22 passage not about use; file 1384678 identical | batch 8 (2 Dec 2026, gap coders): wc_pct 30 from izahname_1384335_1.pdf p28"
+SOKE,65.0,,35.0,,izahname_1089555_1.pdf p43-44,"table p44 (page image): GES 30, depot 12.5, bakery plant 15, 'finansal yatirim' (stakes in companies/start-ups) 7.5 = investment; 'isletme sermayesi' 35"
+SSAAT,,20.0,80.0,,izahname_1623453_1.pdf p148,"table: 'finansal borclarin odenmesi 20', 'isletme sermayesi 80'"
+SUNTK,59.0,22.5,17.5,,izahname_1026063_1.pdf p12-14,"range; 'yatirim harcamalari' 50-60 + 'ar-ge ve ur-ge' 3-5 (OCR '$%-5%', read on page image) = investment; 'finansman maliyetinin azaltilmasi' 20-25 = repayment of existing loans (p14); wc 15-20"
+SURGY,87.5,,12.5,,izahname_1222160_1.pdf p10,range; 'isletme sermayesi' 10-15; Sur Tatil Evleri Antalya project 85-90 = investment
+TATEN,70.0,32.5,3.0,,izahname_1180949_1.pdf p56-58,range; wind capacity 30-35 + hybrid solar 35-40 = investment; 'kredi geri odemeleri' 30-35; (4) 'isletme sermayesi' 1-5 read on page image p58
+TNZTP,80.0,,20.0,,izahname_1092279_1.pdf p24-25,"solar plant 20, hospital licence/new hospital 40, elderly-care tourism/labs/vaccine plants 20 = investment; 'isletme sermayesi' 20; p25 read on page image"
+ULUFA,3.0,,97.0,,izahname_972170_1.pdf p15-16,IT/system infrastructure investments ~3; 'faktoring islemlerinin finansmani' ~97 = financing of receivables (wc); table on p16 page image
+VEYAS,65.0,,35.0,,izahname_1644854_1.pdf p33,range; VEDAS distribution capex 60-70; company and subsidiaries' wc 30-40
+YYLGD,62.5,,37.5,,izahname_1023912_1.pdf p75-77,range; 'yatirim finansmani' 55-60 + 'dijital donusum ve startup yatirimlari' ~5 = investment; 'isletme sermayesi' 35-40; p76-77 read on page images
+ZRGYO,85.0,7.5,7.5,,izahname_930693_1.pdf p7-10,approx shares: ongoing projects ~65 + Bayrakli project ~20 = investment; split: ~15 'kredi borclarinin tamaminin kapatilmasi ve isletme sermayesinin guclendirilmesi' halved debt/wc; p8-10 read on page images
+NTGAZ,70.0,20.0,10.0,,21-22,table p22: wc 10; Ekbank debt repayment 20 -> debt; CNG/LNG capacity+inorganic growth 50 and investment abroad 20 -> invest
+MTRKS,,,,,5,no new shares (only shareholder sale)
+TUREX,75.0,25.0,,,40-43,item 28.2 runs to p43 (image): 70-80% planned vehicle investments -> invest 75; 20-30% short-term bank loans -> debt 25 (both files identical)
+GWIND,,,,,15,no new shares (only shareholder sale)
+PENTA,,100.0,,,12,tamami to syndication loan debt reduction -> debt 100
+BOBET,20.0,50.0,30.0,,28-30,p29 image: 20% investment/vehicle-machine purchases -> invest; 30% wc; 50% financial debt -> debt
+ATATP,52.0,,9.0,39.0,18,table p18 (p14 only refers to 28.2): R&D 23 + tech/cloud infra 21 + TS China 51% acquisition payable 4 + physical premises 4 -> invest; global opening structure 28 + global marketing 11 -> other (opening-structure line unsure); wc 9
+OYYAT,15.0,21.25,42.5,21.25,46-47,IT investment 15 -> invest; financing of customer credit 42.5 -> wc (receivables); 'other debts and portfolio securities investments' 42.5 -> split debt/other
+BASGZ,,,,,18,no new shares (only shareholder sale)
+SELVA,100.0,,,,24,"price report (ftr): company net proceeds to be used for funding the listed investments (single use, read as all -> invest 100); selling holding's proceeds ignored; no % printed, unsure"
+MEDTR,47.5,17.5,32.5,7.5,33-35,ranges at midpoints: R&D 7.5 + capacity 12.5 + domestic/foreign investment opportunities 27.5 -> invest; wc 32.5; debt 17.5; marketing/sales 7.5 -> other
+KTSKR,,,,,18,no new shares (only shareholder sale)
+VBTYZ,85.0,,15.0,,9-10,"price report (ftr, no prospectus): acquisitions 25 + R&D centre 20 + new/expanded offices 40 -> invest; wc 15; p10 read on image"
+YEOTK,63.75,,30.0,6.25,25-27,"midpoints: wc 30; foreign offices/affiliates and foreign marketing 12.5 split invest/other; capacity+new investments 25, R&D 12.5, renewable licences/investments 20 -> invest; summary E.3 (959859 p35) agrees"
+TEZOL,,,,,23,no new shares (only shareholder sale)
+ANGEN,50.0,,,50.0,13,"price report (ftr): international market growth 50 (sales/marketing offices, staff, fairs) -> other; acquisitions 30 + R&D 20 -> invest; p13 image (acquisition share cut in OCR); line I unsure invest vs other"
+HEDEF,,,,,38-39,"no shares stated: only TL amounts (90.0m TL of 94.48m to capitalise a planned investment bank, rest in securities); no % printed"
+MIATK,55.0,10.0,25.0,10.0,10,price report (ftr): R&D/software 30 + offices 10 + acquisitions 15 -> invest; loans 10 -> debt; wc 25; reorganisation/sales processes 10 -> other; p10 image
+PNLSN,52.5,7.5,47.5,,45-46,ranges midpoints: capacity/machinery/factory 52.5 -> invest; wc 47.5; debt 7.5 (sum 107.5)
+INVES,100.0,,,,9,price report (ftr): 60 new company investments + 40 capital increases in existing investees -> invest
+KLSYN,7.5,57.5,35.0,,97-98,bank loans 55-60 -> debt 57.5; machinery/tech 5-10 -> invest 7.5; wc 30-40 -> 35; shifting line ignored
+ENSRI,,40.0,60.0,,9,price report (ftr): debt repayment 40 -> debt; leather purchase 30 + wheat purchase 15 (raw materials) + wc 15 -> wc
+SMRTG,65.5,,32.5,,4-5,midpoints: cell plant 32.5 + R&D 4 + new investments 22.5 + vertical integration 2.5 + start-up investments 4 -> invest; wc 32.5
+OZSUB,22.5,52.5,22.5,,45-47,"midpoints: capital increase in subsidiary Unifeed 22.5 -> invest (stake; unsure, its purpose is feed plant wc); wc 22.5; debt 52.5"
+MACKO,,,,,50-51,no new shares (only shareholder sale)
+KOPOL,,77.5,22.5,,54,loan repayment 75-80 -> debt 77.5; net wc 20-25 -> wc 22.5
+A1CAP,,,100.0,,93-94,all net proceeds (remaining after costs) to wc for investment services -> wc 100
+DMRGD,65.0,,35.0,,78-79,new investments 20 + store openings/acquisitions 45 (rule 9) -> invest; wc 35 (p79 image confirms 35)
+VRGYO,100.0,,2.5,,43,REIT: contractor payments 25-35 (30) + commercial project 30-40 (35) + land/projects 30-40 (35) -> invest; wc 0-5 -> 2.5
+BINHO,82.5,8.5,9.0,,53-54,ongoing/new investments and goods-services purchases 80-85 -> invest; wc 8-10 -> 9; financing/debt payments 7-10 -> debt 8.5
+KBORU,55.0,25.0,15.0,,74-75,item 28.2 p74 (p10 only refers): CTP plant 50-60 -> invest; short-term bank loans 20-30 -> debt; wc 10-20
+ALVES,37.5,32.5,32.5,,80-81,machinery/tech investment 35-40 -> invest; bank loan payments 30-35 -> debt; wc 30-35; 10% shift line ignored
+ALTNY,75.0,5.0,15.0,5.0,83,new plant/production tech 50 + test/R&D 15 + acquisitions/JVs 10 -> invest; global sales & marketing network 5 -> other; wc 15; debt 5
+KOCMT,80.0,,20.0,,49-51,rolling mill 35 + modernisation 10 + renewable energy 35 -> invest; raw materials/wc 20 -> wc
+BAHKM,25.0,,80.0,,58-59,new plant/investments 20-30 -> invest 25; raw material supply 60-70 (65) + wc 10-20 (15) -> wc 80; summary 1320645 p26 agrees
+GUNDG,,,100.0,,50-51,raw milk 25 + feed 50 + packaging/consumables 25 (all raw material purchases) -> wc
+VSNMD,77.5,22.5,,,65,"plant lines 40-45, 3-7, 8-10, 19-23 (midpoints 42.5+5+9+21) -> invest; loans for ongoing investments 20-25 -> debt 22.5"
+ZERGY,95.0,5.0,2.5,,178-180,REIT: land/projects 20-30 (25) + contractor progress payments 65-75 (70) -> invest; debt 0-10 -> 5; wc 0-5 -> 2.5
+ARFYE,25.0,30.0,55.0,,75-77,raw materials/wc 55 -> wc; micro-algae plant 15 + solar 10 -> invest; financial debt 30 -> debt (p77 image)
+MEYSU,45.0,,55.0,,32-33,fund-use table in section 10 (not 28.2): capacity lines/hangars 40-50 -> invest 45; wc 50-60 -> 55
+ATATR,97.5,,7.5,,3,fund-use board report (file _3): purchase of leased hotel/restaurant properties 80-90 (85) + renovation 0-10 (5) + quarry capacity 5-10 (7.5) -> invest; wc 5-10 -> 7.5; table read on image
+QUICK,,,,100.0,71-72,insurer: tamami to strengthen equity for premium capacity (capital adequacy) -> other 100; unsure (not capex/wc/debt)
+AAGYO,67.5,17.5,12.5,,51,28.2 (file 1577761): new real estate/REIT projects 65-70 invest; financial debt 15-20; wc 10-15; midpoints
+ALBTN,70.0,10.0,20.0,,37-38,28.2: vehicles/machinery 10 + new investments and construction projects 60 = invest 70; wc 20; debt 10
+ARTMS,45.0,27.5,27.5,,58-59,28.2 (file 1251630): capacity machinery + roof GES 40-50 invest (sub-shares 80-85/15-20 are of that block); debt 25-30; wc 25-30; midpoints
+ASGYO,,,,,61,28.2: fixed TL 150m to related-party debts first; 60/20/20 (projects/land/operating expenses) are shares of the REMAINDER only; no shares of net proceeds printed - not coded
+AVPGY,100.0,,,,49-50,28.2 (file 1224108): investment financing (land/commercial/tourism real estate) 80 + Sisli project 20 = invest 100
+BIGCH,55.0,25.0,25.0,,1-2,28.2 (file 1143530): domestic/foreign restaurant growth 50-60 invest (new restaurants + buying franchise restaurants); wc 20-30; debt 20-30; midpoints
+BIGEN,52.5,40.0,7.5,,111-112,28.2 (file 1384313): financial structure/bank loan repayment 35-45 debt; inorganic growth 20-25 + capacity increase 15-25 + renewal/R&D 5-15 = invest; wc 5-10; midpoints
+BINBN,50.0,30.0,20.0,,48-49,"28.2 (file 1338206): alternative investments (mainly acquisitions) 20 + machinery/vehicles (e-scooter fleet) 30 = invest 50; 'trade debts and group company debts' 30 coded debt (text: bank/financial institution debts and group debts); wc 20 | batch 8 (2 Dec 2026, gap coders): debt_pct 30 from izahname_1338206_1.pdf p49"
+BIOEN,50.0,25.0,25.0,,65-66,28.2: capacity/infrastructure + potential inorganic growth 40-60 invest; wc 20-30; loan repayment 20-30 debt; midpoints
+BMSCH,30.0,30.0,40.0,,16-17,item 3.4 use of proceeds (only passage): wc 30-50; loan repayment 25-35; investment expenditure 25-35; midpoints
+BMSTL,25.0,25.0,50.0,,94,28.2: production investments 20-30 invest; debt 20-30; wc 45-55; midpoints
+BORLS,67.5,16.25,16.25,,71,28.2 (file 1201400): new vehicle purchases 65-70 invest; one line 30-35 'net wc need and repayment of part of bank loans' split equally wc/debt
+BRKVY,,25.0,75.0,,35,28.2: new NPL portfolio purchases 75 coded wc (asset manager's operating portfolio); Takasbank loan repayment 25 debt
+BRLSM,25.0,40.0,35.0,,25-26,28.2 (file 955401): bank loan repayment 40 debt; inorganic growth (acquisitions) 20-30 invest; wc 30-40; midpoints
+CATES,,100.0,,,53,28.2: all ('tamamini') of net proceeds to reduce financial indebtedness / debt repayment
+CEMZY,25.0,37.5,32.5,,22-23,28.2: working-capital loan repayment 35-40 debt; existing investments 20-30 invest (table line; sub-items GES/Mut/modernisation); wc 30-35; midpoints; table on p23 image
+CGCAM,61.0,,39.0,,34-35,28.2 (file 1363766): building 30-35 + machinery 12-16 + GES 10-15 + digital/lean transformation 1-3 = invest; wc 36-42; midpoints; table on p35 image
+DAPGM,,,,,42,no new shares (only existing shareholders sell; company receives no proceeds)
+DCTTR,60.0,,40.0,,30-31,28.2: gin factory/warehouse 40 + share purchases/new partnerships 10 + Yaka/Bluefarm capacity and GES 10 = invest 60; wc 40
+DURKN,42.5,20.0,37.5,,77-78,28.2: capacity investments and/or GES 40-45 invest; wc 35-40; debt 15-25; midpoints
+EGEGY,95.0,,,5.0,45,28.2 (file 1369413): Modernyaka 45 + Kekliktepe 40 + other projects 10 = invest 95 (REIT projects); marketing and G&A 5 other
+ELITE,45.0,46.5,,8.5,24-25,28.2: plantation (orchard/land) 33-40 + solar plant 7-10 = invest; marketing (e-commerce investment/infrastructure) 7-10 other; short/long-term loan repayment 40-53 debt; midpoints
+EMPAE,40.0,15.0,30.0,15.0,15-16,"28.2 (file 1556689): new technology areas and R&D 40 invest; regional sales-marketing network and logistics 15 other (rule 9 sales network); wc 30; debt 15 | batch 8 (2 Dec 2026, gap coders): invest_pct 40 from izahname_1556689_1.pdf p15"
+ENTRA,99.0,,,,58-59,28.2: Bagistas GES 8-15 + Erzin-2 GES 25-55 (as printed) + storage RES/GES 10-20 + new plants/acquisitions 25-40 all invest; sum of midpoints 99 (rule 11); range 25-55 checked on image p58
+FORTE,25.0,35.0,35.0,5.0,61-62,28.2: R&D investment 20 + opening foreign offices/project development 5 = invest (rule 9 offices); debt 35; wc 35; reorganisation/process improvement 5 other
+FRMPL,75.0,,25.0,,111-112,28.2: investments (land and factory buildings) 75; wc 25
+GLRMK,47.5,22.5,32.5,,22-23,28.2: machinery/TBM purchase 45-50 invest; KOI project working capital 30-35 wc (labelled wc); financing cost reduction 20-25 debt; midpoints
+GOKNR,65.0,20.0,15.0,,34-35,28.2 (file 1109596): orchards 35 + solar 15 + machinery 15 = invest 65; wc 15; financial debt 20
+GRSEL,70.0,20.0,10.0,,47,28.2: vehicles/plates/software/service investments 70 invest; debt principal and interest 20; wc 10
+GRTRK,42.5,,57.5,,44-45,28.2 (file 1138529): wc 55-60; green energy investments 40-45 invest; midpoints
+GZNMI,50.0,,52.5,,71-72,28.2 (file 1004825): wc 50-55; IT investments 25-30 + planned company acquisitions 20-25 = invest; midpoints; third line read on p72 image
+HKTM,40.0,22.5,37.5,,26-27,summary E.2a (file 1052596; no 28.2 passage in batch): new plant 20-25 + acquisitions 15-20 = invest; wc 35-40; debt 20-25; midpoints; read on p26-27 images
+HTTBT,100.0,,,,55-57,28.2 (file 1002974): software/infrastructure development 35 + cloud infrastructure 30 + new business lines 25 + foreign investments/offices 10 all coded invest (technology investment; offices rule 9); table on p57 image
+IMASM,20.0,20.0,60.0,,21-23,28.2 (file 1021333 p40) shows only capacity/technology investment 20 and the file jumps to item 29; full list from summary E.2 (file 1021330 p21-23 images): investment 20; bank debt 20; supplier payments 30 + advance raw material purchase 30 = wc 60
+IZENR,77.5,,22.5,,42,28.2: GES investment 75-80 invest; wc 20-25; midpoints
+KLRHO,,,,,42,no new shares (offer only by existing shareholders)
+KLSER,80.0,20.0,,,69-70,28.2 (file 1172847): slab 50 + sustainability 15 + foreign 6 + bathroom 5 + frit 4 = invest 80; loan repayment 20 debt; table on p70 image (summary line 'frit + kredi 20' not used)
+KMPUR,50.0,25.0,25.0,,23-24,28.2 (file 1021363): Duzce plant capacity investment 50; remaining 50 for wc and bank loan repayment in one line - split
+KRPLS,,100.0,,,58-59,28.2: all ('tamamini') of proceeds to repay TSKB-Is Bankasi loan (excess to Eurobond purchase)
+LILAK,60.0,10.0,30.0,,42-45,28.2 (file 1277994): Erzurum factory 30 + Ergene factory 15 + renewable energy 15 = invest 60; wc 30; debt reduction 10
+MARBL,32.5,37.5,32.5,,32-33,28.2: financing cost reduction (loan repayment) 35-40 debt; capacity/technology/energy investments 30-35 invest; wc 30-35; midpoints
+MEGMT,60.0,10.0,30.0,,90-92,28.2 (file 1222127): acquisitions 30 + organic machinery 20 + renewable energy 10 = invest 60; raw material/wc 30; financial debt 10 (read on p91 image)
+MERCN,30.0,30.0,40.0,,37-38,28.2 (file 935374): wc (stock purchases) 40; warehouse and vehicles 30 invest; financial debt 30
+OZYSR,30.0,40.0,30.0,,116-117,28.2: wc 30; financing cost reduction (bank debt) 40; investment/machinery 30
+PAHOL,80.0,10.0,10.0,,76,28.2: investment (energy/logistics/real estate/technology/other) 80; financial debt of investees 10; wc 10
+PLTUR,25.0,25.0,50.0,,85-86,28.2: short-term financial debt 20-30; new vehicles/plates 20-30 invest; wc 40-60; midpoints; 10% shift line ignored
+PRDGS,95.0,,,,72-73,28.2 (file 1035013): ~40 to pay the payable from buying 25% of Erham Enerji (stake acquisition - coded invest not financial debt) + ~55 Erham capital increase/solar plants = invest 95; remainder to venture investments no share
+RGYAS,17.5,70.0,12.5,,52-54,"28.2 (file 1268737): financial debt 60-65 + related-party non-trade (interest-bearing) loans 5-10 = debt 70; Maltepe Park housing 15-20 invest; wc 10-15; midpoints | batch 8 (2 Dec 2026, gap coders): debt_pct 70 from izahname_1268737_1.pdf p53"
+SKYMD,,,100.0,,22-23,28.2: the whole net proceeds used for the working-capital need of investment services (single use; rule 10 by analogy)
+SMRVA,,50.0,50.0,,39-40,28.2: NPL portfolio purchases 50 coded wc (asset manager's operating portfolio); financial debt repayment 50
+SVGYO,100.0,,7.5,,65-66,28.2: Kandilli project 25-40 + new real estate investments 60-75 = invest 100; wc and operating expenses 0-15 wc; midpoints (sum 107.5 rule 11)
+TARKM,50.0,25.0,25.0,,40,28.2: factory investment 50 (+/-10) invest; short-term debt 25; wc 25 (first share read on p40 image)
+TCKRC,45.0,15.0,40.0,,82-83,28.2 (file 1323571): plant and machinery 45 invest; wc 40; financial debt 15
+TRILC,15.0,35.0,50.0,,13-14,use-of-proceeds board report (file 911218): capacity investment 15 invest; raw material 30 + wc 20 = wc 50; financial debt/cheques 35 debt; read on p13-14 images
+VAKFA,,,100.0,,23,28.2 (file 1513677): financing of factoring transactions 100 coded wc (financing of receivables)
+AZTEK,30.0,27.5,45.0,0.0,3-4,"passage cut off in item 3, page 4 read on the image (rule 8); midpoints (rule 1/11, sum 102.5): venture investment in companies 15-20 -> invest 17.5; new stores 10-15 -> invest 12.5 (rule 9); working capital 30-35 -> wc 32.5; loan to subsidiary OOO Aztek for its working capital 10-15 -> wc 12.5; repay existing bank loans 25-30 -> debt 27.5; closing line that shares may change ignored (rule 3); 25,000,000 shares sold by existing shareholders give the company nothing; text is a board letter on page 3-4, not headed 28.2"
+ASTOR,62.5,22.5,22.5,,53,"item 28.2, izahname_1091102_1.pdf p.53-54; ranges at midpoints: production 40-45, solar 10-15, EV charging 5-10 = invest; wc 20-25; debt 20-25 (sum 107.5, rule 11); summary table izahname_1091099_1.pdf p.25 agrees; +-10 shift line ignored"
+BETAE,45.0,,55.0,,35,"item 28.2, izahname_1616573_1.pdf p.35-36 (p.36 read on page image: table 45 / 55); 45 'financing of growth investments' coded as investment although the text says it includes repaying loans taken for that investment and buying machinery (not split); annex izahname_1616581_1.pdf p.2 agrees"
+DOFER,45.0,20.0,35.0,,2,"fund-use report annex only, izahname_1201487_1.pdf p.2 (no item 28.2 passage given); debt 20 and wc 35 read on page image (stamp over the table)"
+DOFRB,37.5,15.0,37.5,10.0,128,"item 28.2, izahname_1484023_1.pdf p.127-128; invest = premises 10 + solar 5 + R&D 5-10 (7.5) + machinery 10 + venture stakes 5; debt 15; wc 35-40 (37.5); marketing and sales 10 = other; annex izahname_1484032_3.pdf p.2 agrees"
+EDATA,48.0,,47.0,5.0,82,"item 28.2, izahname_944162_1.pdf p.82-83 (p.83 read on page image); wc ~47; invest = acquisitions ~40 + depot and logistics ~8; reorganisation (new staff) ~5 = other; annex izahname_944178_1.pdf p.1 agrees on 47"
+EGEPO,62.5,0.0,15.0,7.5,30,"item 28.2, izahname_959789_1.pdf p.29-30; ranges at midpoints; invest = new hospital equipment 20-30 + modernisation 15-25 + home/online/mobile health projects 5-15 + new units 5-10; wc 10-20; health tourism start 5-10 = other; the remainder (opportunity investments) has no printed share and is left out; summary izahname_959788_1.pdf p.32 agrees; category of the health-project and health-tourism lines uncertain | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_959789_1.pdf p30"
+EUPWR,97.5,15.0,30.0,,104,"item 28.2, izahname_1134101_1.pdf p.104-105; ranges at midpoints (do not add to 100, rule 11); invest = seven investment lines 5-25, 5-20, 5-25, 5-25, 5-20, 5-30, 5-15; debt 10-20; wc 20-40; first line 5-25 read on page image under a stamp"
+HRKET,55.0,22.5,22.5,,25,"item 28.2, izahname_1285228_1.pdf p.24-25; invest 50-60, debt 20-25, wc 20-25 at midpoints; +-10 shift line ignored"
+IHAAS,,,,,3,"no shares stated; item 28.2, izahname_972070_1.pdf p.3 gives TL amounts only (47.5m, 20m, 16m, 14.5m), not computed"
+KARYE,85.0,,15.0,,26,"item 28.2, izahname_945992_1.pdf p.26-27; renewable energy plants 85, wc 15; izahname_945990_1.pdf p.3-4 agrees"
+KIMMR,42.5,0.0,32.5,17.5,64,"item 28.2, izahname_963289_1.pdf p.64-65 (p.64 checked on page image); organic/inorganic growth incl. new stores 35-50 = invest; wc and cash purchases 25-40; alternative sales channels (e-commerce), logistics and general operations 10-25 = other; midpoints; category of the third line uncertain | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_963289_1.pdf p64"
+KLKIM,95.0,,10.0,,144,"item 28.2, izahname_933270_1.pdf p.143-144; domestic acquisitions/new plants 60-70 + new plants abroad 25-35 = invest; wc of existing foreign subsidiaries 5-15 = wc; midpoints (sum 105, rule 11); annex izahname_933298_2.pdf p.2 agrees on 60-70"
+LMKDC,100.0,,,,64,"izahname_1248610_1.pdf p.64 (item 6.2.x, refers to item 28.2): all proceeds ('tamamini') for the purchase of the Ergani plant (rule 10); item 28.2 itself is not among the pages given"
+MANAS,15.0,30.0,55.0,,23,"item 28.2, izahname_946120_1.pdf p.23-24; short-term debt 30, R&D and new investments 15, wc 55"
+MAREN,40.0,22.5,,,15,"item 28.2, izahname_964360_1.pdf p.15; debt 20-25, renewable investments 30-50 at midpoints; 'may be raised to 75-80' ignored (rule 3); wc is 'the remainder' with no printed share, left empty"
+MASFN,75.0,,25.0,,3,"fund-use report annex only, izahname_1634700_1.pdf p.3 (no item 28.2 passage given); renewable energy investments 75, wc 25"
+ORCAY,20.0,30.0,50.0,,19,"item 28.2, izahname_959911_1.pdf p.19; loans 30, wc 50, new investments and modernisation 20"
+PASEU,90.0,,10.0,,45,"item 28.2, izahname_1155834_1.pdf p.44-45; railway train operation 40 + terminal investments 30 + airline and other investments 20 = invest; wc 10; the 40 for train operation is taken as investment (listed among the investments), uncertain"
+PSGYO,70.0,30.0,,,36,"item 28.2, izahname_980987_1.pdf p.35-36; 30 repayment of debts to Pasifik Gayrimenkul Yatirim Insaat coded as debt (the line adds 'thereby supporting working capital', not split; debt is to a related company, uncertain); 70 REIT projects = invest; summary izahname_980982_1.pdf p.36 agrees"
+YIGIT,60.0,10.0,30.0,,2,"fund-use report annex only, izahname_1290971_1.pdf p.2 (no item 28.2 passage given); production 20 + lithium battery plant 40 = invest; wc 30; debt 10"
+ECOGR,70.0,20.0,10.0,,," | batch 8 (2 Dec 2026, gap coders): debt_pct 20 from izahname_1505591_1.pdf p28 | batch 8 (2 Dec 2026, gap coders): invest_pct 70 from izahname_1505591_1.pdf p28 | batch 8 (2 Dec 2026, gap coders): wc_pct 10 from izahname_1505591_1.pdf p28"
+GLCVY,40.0,60.0,0.0,,," | batch 8 (2 Dec 2026, gap coders): debt_pct 60 from izahname_969606_1.pdf p52 | batch 8 (2 Dec 2026, gap coders): invest_pct 40 from izahname_969606_1.pdf p52 | batch 8 (2 Dec 2026, gap coders): wc_pct 0 from izahname_969606_1.pdf p52"
+HOROZ,55.0,0.0,42.5,,," | batch 8 (2 Dec 2026, gap coders): debt_pct 0 from izahname_1290921_1.pdf p124 | batch 8 (2 Dec 2026, gap coders): invest_pct 55 from izahname_1290921_1.pdf p124 | batch 8 (2 Dec 2026, gap coders): wc_pct 42.5 from izahname_1290921_1.pdf p124"

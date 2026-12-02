@@ -1,0 +1,78 @@
+{
+ "code": "ECOGR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1505610,
+   "publishDate": "18.10.2025 23:48:02",
+   "kapTitle": "ECOGREEN ENERJİ HOLDİNG A.Ş.",
+   "stockCodes": "ECOGR",
+   "summary": "ECOGR Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1505610_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c998ee9d50199f913ce900a04",
+     "bytes": 732110
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1505592,
+   "publishDate": "18.10.2025 23:07:31",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Ecogreen Enerji Holding AŞ Fiyat Tespit Raporu ve Sorumluluk Beyanı Sayfa 1-35",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1505592_1.pdf",
+     "name": "Ecogreen_Fiyat Tespit Raporu_1-35.pdf",
+     "id": "4028328d998eebe80199f896624c2e85",
+     "bytes": 4861552
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1505588,
+   "publishDate": "18.10.2025 22:43:40",
+   "kapTitle": "ECOGREEN ENERJİ HOLDİNG A.Ş.",
+   "stockCodes": "ECOGR",
+   "summary": "ECOGR Onaylı İzahname 1. Bölüm (1-141 Sayfalar)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1505588_1.pdf",
+     "name": "ECOGR Onaylı İzahname 1. Bölüm (1-141 Sayfalar).pdf",
+     "id": "4028328c998ee9d50199f8cc309804e3",
+     "bytes": 4661508
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1508194,
+   "publishDate": "27.10.2025 13:13:57",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Ecogreen Enerji Holding AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1508194_1.pdf",
+     "name": "ECOGREEN ENERJİ HOLDİNG AŞ PAYLARININ HALKA ARZINA İLİŞKİN SONUÇLAR.pdf",
+     "id": "4028328c998ee9d5019a25177a607602",
+     "bytes": 172783
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

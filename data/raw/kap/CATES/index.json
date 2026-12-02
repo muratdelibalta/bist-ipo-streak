@@ -1,0 +1,114 @@
+{
+ "code": "CATES",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1219896,
+   "publishDate": "24.11.2023 16:32:12",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Çates Elektrik Üretim A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1219896_1.pdf",
+     "name": "Çates-Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8b2fcee7018c018206f91463",
+     "bytes": 187673
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1219895,
+   "publishDate": "24.11.2023 16:31:59",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Çates Elektrik Üretim A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1219895_1.pdf",
+     "name": "Çates - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8b2fcee8018bfc4b319c2b8b",
+     "bytes": 4345309
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1219882,
+   "publishDate": "24.11.2023 16:29:05",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Çates Elektrik Üretim A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1219882_1.pdf",
+     "name": "Çates-İzahname 1. Bölüm.pdf",
+     "id": "4028328c8b2fcee7018c0171027a125b",
+     "bytes": 3282357
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1221731,
+   "publishDate": "04.12.2023 08:39:54",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "CATES Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1221731_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c8b2fcee8018c27dfa8f31956",
+     "bytes": 402971
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1221731_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c8b2fcee8018c27dfa8fc1957",
+     "bytes": 291529
+    }
+   ]
+  }
+ ],
+ "rejected_results": [
+  {
+   "kind": "sonuc",
+   "index": 1218674,
+   "publishDate": "17.11.2023 15:09:57",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Ekos Teknoloji ve Elektrik A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1218674_1.pdf",
+     "name": "KAP EKOS Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328d8b2fcee7018bdd0c76d11a1c",
+     "bytes": 215792
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1218675,
+   "publishDate": "17.11.2023 15:10:34",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Ekos Teknoloji ve Elektrik A.Ş. Paylarının Halka Arz Sonuçları (İdari Sorumluluk)",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": []
+  }
+ ]
+}

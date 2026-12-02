@@ -1,0 +1,85 @@
+{
+ "code": "BIGEN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1384321,
+   "publishDate": "24.01.2025 19:49:01",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Birleşim Grup Enerji Yatırımları A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1384321_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c944ba53d0194992072186e85",
+     "bytes": 195500
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1384319,
+   "publishDate": "24.01.2025 19:48:11",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Birleşim Grup Enerji Yatırımları A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1384319_1.pdf",
+     "name": "Birleşim Grup Enerji-Fiyat Tespit Raporu.pdf",
+     "id": "4028328c944ba53d019498d7ed0569a0",
+     "bytes": 4303931
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1384311,
+   "publishDate": "24.01.2025 19:45:18",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Birleşim Grup Enerji Yatırımları A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1384311_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328c944ba53d019499287a1d6ec3",
+     "bytes": 5105506
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1387058,
+   "publishDate": "31.01.2025 10:20:56",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "BIGEN Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1387058_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d949955a90194bb2f6b8e4c1c",
+     "bytes": 212300
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1387058_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d949955a90194bb2f6b934c1d",
+     "bytes": 101433
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

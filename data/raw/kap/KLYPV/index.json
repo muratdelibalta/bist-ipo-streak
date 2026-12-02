@@ -1,0 +1,85 @@
+{
+ "code": "KLYPV",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1387710,
+   "publishDate": "31.01.2025 16:23:09",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "Kalyon Güneş Teknolojileri Üretim A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1387710_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu_Kalyon PV.pdf",
+     "id": "4028328c949953a30194bc7c012e7753",
+     "bytes": 289371
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1387706,
+   "publishDate": "31.01.2025 16:22:19",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "Kalyon Güneş Teknolojileri Üretim A.Ş. Fiyat Tespit Raporu Ek-7 (a)",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1387706_1.pdf",
+     "name": "Ek-7 (a) Kalyon Güneş Teknolojileri Üretim A.Ş. Fiyat Tespit Raporu.pdf",
+     "id": "4028328c949953a00194bc0ce09d7923",
+     "bytes": 3734788
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1387669,
+   "publishDate": "31.01.2025 16:12:01",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "Kalyon Güneş Teknolojileri Üretim A.Ş. SPK Tarafından Onaylanan İzahname Birinci Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1387669_1.pdf",
+     "name": "Onaylı İzahname_Kalyon PV (1).pdf",
+     "id": "4028328c949953a30194bc736a777530",
+     "bytes": 3722997
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1391270,
+   "publishDate": "10.02.2025 12:30:23",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Kalyon Güneş Teknolojileri Üretim A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1391270_1.pdf",
+     "name": "KLYPV_Halka Arz Sonucu.pdf",
+     "id": "4028328c949953a30194ef2a0fe27a74",
+     "bytes": 153165
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1391270_2.pdf",
+     "name": "KLYPV_İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c949953a30194ef2a0fe77a75",
+     "bytes": 94379
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

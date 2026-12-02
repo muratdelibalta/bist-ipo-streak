@@ -1,0 +1,85 @@
+{
+ "code": "AYDEM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 926311,
+   "publishDate": "09.04.2021 18:11:55",
+   "kapTitle": "AYDEM YENİLENEBİLİR ENERJİ A.Ş.",
+   "stockCodes": "AYDEM",
+   "summary": "AYDEM Yenilenebilir Enerji A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_926311_1.pdf",
+     "name": "Tasarruf Sahiplerine Satis Duyurusu.pdf",
+     "id": "4028328c7850aacc0178b72859934b27",
+     "bytes": 389007
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 926410,
+   "publishDate": "09.04.2021 20:30:01",
+   "kapTitle": "AYDEM YENİLENEBİLİR ENERJİ A.Ş.",
+   "stockCodes": "AYDEM",
+   "summary": "Aydem Yenilenebilir Enerji A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_926410_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7887c5400178b7aad80c40ec",
+     "bytes": 1561378
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 926397,
+   "publishDate": "09.04.2021 19:59:02",
+   "kapTitle": "AYDEM YENİLENEBİLİR ENERJİ A.Ş.",
+   "stockCodes": "AYDEM",
+   "summary": "Aydem Yenilenebilir Enerji A.Ş.?nin Sermaye Piyasası Kurulu tarafından onaylanan İzahnamesi",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_926397_1.pdf",
+     "name": "Aydem Yenilenebilir Izahname 1. Kisim (1-61 Sayfa).pdf",
+     "id": "4028328c7850aacc0178b76f2fd264c7",
+     "bytes": 3865386
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 930781,
+   "publishDate": "26.04.2021 08:30:10",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Aydem Yenilenebilir Enerji A.Ş. paylarının halka arzına ilişkin sonuçlar ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_930781_1.pdf",
+     "name": "KAP_Aydem Satış Sonuçları.pdf",
+     "id": "4028328c7902c29f01790c9560660ae8",
+     "bytes": 217458
+    },
+    {
+     "n": 2,
+     "file": "sonuc_930781_2.pdf",
+     "name": "KAP_Aydem İdari Sorumluluk.pdf",
+     "id": "4028328c7902c29f01790c9560760ae9",
+     "bytes": 375680
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

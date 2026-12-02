@@ -1,0 +1,96 @@
+{
+ "code": "SARAE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1624186,
+   "publishDate": "03.07.2026 19:34:19",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "ŞA-RA Enerji İnşaat Ticaret ve Sanayi A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1624186_1.pdf",
+     "name": "Şa-Ra Enerji TSSD.pdf",
+     "id": "4028328c9f0a085b019f28b8c39d7c50",
+     "bytes": 184251
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1624187,
+   "publishDate": "03.07.2026 19:34:32",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "ŞA-RA Enerji İnşaat Ticaret ve Sanayi A.Ş. Fiyat Tespit raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1624187_1.pdf",
+     "name": "EK-7 ŞA-RA Enerji Fiyat Tespit Raporu_3103.pdf",
+     "id": "4028328c9f0a085b019f28d0d4ea7da7",
+     "bytes": 4665344
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1624169,
+   "publishDate": "03.07.2026 19:30:47",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "ŞA-RA Enerji İnşaat Ticaret ve Sanayi A.Ş. İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1624169_1.pdf",
+     "name": "Şa-Ra Enerji Onaylı İzahname.pdf",
+     "id": "4028328c9f0a085b019f28bd7c5a7c7d",
+     "bytes": 9656354
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1632601,
+   "publishDate": "13.07.2026 17:30:59",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "ŞA-RA Enerji İnşaat Ticaret ve Sanayi A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1632601_1.pdf",
+     "name": "Şa-Ra Enerji Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c9f52dc40019f5bd6da6b208c",
+     "bytes": 116533
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1633123,
+   "publishDate": "14.07.2026 11:58:43",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "ŞA-RA Enerji İnşaat Ticaret ve Sanayi A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1633123_1.pdf",
+     "name": "Şa-Ra Enerji Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d9f52dddd019f5fd679813438",
+     "bytes": 116533
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

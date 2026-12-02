@@ -1,0 +1,96 @@
+{
+ "code": "BIENY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1148359,
+   "publishDate": "08.05.2023 21:03:16",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Bien Yapı Ürünleri Sanayi Turizm ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1148359_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328d86d233be0187fc37128d3a79",
+     "bytes": 533274
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1148358,
+   "publishDate": "08.05.2023 21:02:58",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Bien Yapı Ürünleri Sanayi Turizm ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1148358_1.pdf",
+     "name": "Fiyat-Tespit-Raporu.pdf",
+     "id": "4028328c86d231ff0187fc2e4ba43e38",
+     "bytes": 1987903
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1148333,
+   "publishDate": "08.05.2023 20:57:04",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Bien Yapı Ürünleri Sanayi Turizm ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1148333_1.pdf",
+     "name": "Izahname_1-56.pdf",
+     "id": "4028328c86d231ff0187fc420edb03bd",
+     "bytes": 4730825
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1151312,
+   "publishDate": "15.05.2023 15:06:26",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Bien Yapı Ürünleri Sanayi Turizm ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1151312_1.pdf",
+     "name": "BIENY Halka Arz Sonucu.pdf",
+     "id": "4028328d86d233bf01881f3d1d667eda",
+     "bytes": 277808
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1151614,
+   "publishDate": "16.05.2023 10:45:23",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Bien Yapı Ürünleri Sanayi Turizm ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1151614_1.pdf",
+     "name": "BIENY Halka Arz Sonucu - Düzeltme.pdf",
+     "id": "4028328c86d231ff0188237f549f69dd",
+     "bytes": 277879
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

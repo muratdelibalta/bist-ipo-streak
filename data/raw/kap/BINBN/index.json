@@ -1,0 +1,95 @@
+{
+ "code": "BINBN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1338220,
+   "publishDate": "26.09.2024 21:26:05",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "Bin Ulaşım ve Akıllı Şehir Teknolojileri A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1338220_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328d919f184a01922f89fed64970",
+     "bytes": 284915
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1338224,
+   "publishDate": "26.09.2024 21:59:34",
+   "kapTitle": "BİZİM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BMK",
+   "summary": "Bin Ulaşım ve Akıllı Şehir Teknolojileri A.Ş. Halka Arzına İlişkin Bizim Menkul Değerler A.Ş. tarafından hazırlanan Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1338224_1.pdf",
+     "name": "Bin Ulasim Fiyat Tespit Raporu BMD_23.09.2024.pdf",
+     "id": "4028328c919f164b01922fafec1357b7",
+     "bytes": 3834835
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1338204,
+   "publishDate": "26.09.2024 21:16:50",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "Bin Ulaşım ve Akıllı Şehir Teknolojileri A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1338204_1.pdf",
+     "name": "Onayli İzahname_Part1.pdf",
+     "id": "4028328d919f184a01922f4b76b9443e",
+     "bytes": 4148416
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1338954,
+   "publishDate": "30.09.2024 18:11:35",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1343205,
+   "publishDate": "07.10.2024 15:15:56",
+   "kapTitle": "BULLS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "BLS, BLSMD",
+   "summary": "BINBN Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1343205_1.pdf",
+     "name": "BINBN_Halka Arz Satis Sonuclari.pdf",
+     "id": "4028328c919f164a019266df25dd4f24",
+     "bytes": 121985
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1343205_2.pdf",
+     "name": "BINBN_Idari Sorumlulugu Bulunan Kisilerin Alimi.pdf",
+     "id": "4028328c919f164a019266df25e24f25",
+     "bytes": 93558
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

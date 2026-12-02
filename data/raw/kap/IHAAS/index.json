@@ -1,0 +1,52 @@
+{
+ "code": "IHAAS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 972071,
+   "publishDate": "22.10.2021 18:32:37",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "İhlas Haber Ajansı A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_972071_1.pdf",
+     "name": "TASARRUF_SAHIPLERI_SATIS_DUYURUSU.pdf",
+     "id": "4028328d7bf4b81d017ca8a0cc3a573b",
+     "bytes": 145529
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 972072,
+   "publishDate": "22.10.2021 18:32:43",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 973160,
+   "publishDate": "28.10.2021 12:03:06",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "İhlas Haber Ajansı A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_973160_1.pdf",
+     "name": "İHA Halka Arz Sonucları.pdf",
+     "id": "4028328c7bf4b5e4017cc6223b0c45e5",
+     "bytes": 388951
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

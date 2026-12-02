@@ -1,0 +1,78 @@
+{
+ "code": "SEGMN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1299930,
+   "publishDate": "14.06.2024 23:07:07",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Seğmen Kardeşler Gıda Üretim ve Ambalaj Sanayi AŞ Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1299930_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d90137b63019018402bd25ac6",
+     "bytes": 1211368
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1299929,
+   "publishDate": "14.06.2024 23:05:31",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Seğmen Kardeşler Gıda Üretim ve Ambalaj Sanayi AŞ Fiyat Tespit Raporu ve Sorumluluk Beyanı",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1299929_1.pdf",
+     "name": "Segmen Gıda Fiyat Tespit Raporu.pdf",
+     "id": "4028328d90137b630190180fa83255c0",
+     "bytes": 4382700
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1299912,
+   "publishDate": "14.06.2024 22:55:03",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Seğmen Kardeşler Gıda Üretim ve Ambalaj Sanayi AŞ İzahname Sayfa 1-150",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1299912_1.pdf",
+     "name": "Seğmen Gıda Onaylı İzahname Sayfa 1 - 150.pdf",
+     "id": "4028328d90137b63019017cfb0d351e5",
+     "bytes": 3972935
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1303434,
+   "publishDate": "01.07.2024 11:19:31",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Seğmen Kardeşler Gıda Üretim ve Ambalaj San. AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1303434_1.pdf",
+     "name": "SEĞMEN KARDEŞLER GIDA ÜRETİM VE AMBALAJ SAN. AŞ HALKA ARZINA İLİŞKİN SONUÇLAR.pdf",
+     "id": "4028328d90137b6401906d5e1fcb0992",
+     "bytes": 187384
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

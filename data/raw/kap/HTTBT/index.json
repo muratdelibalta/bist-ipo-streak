@@ -1,0 +1,85 @@
+{
+ "code": "HTTBT",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1002985,
+   "publishDate": "18.02.2022 21:18:46",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "Hitit Bilgisayar Hizmetleri A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1002985_1.pdf",
+     "name": "Hitit_Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7da7e96d017f0dfb5b6c6dba",
+     "bytes": 793862
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1002986,
+   "publishDate": "18.02.2022 21:19:05",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "Hitit Bilgisayar Hizmetleri A.Ş.Fiyat Tespit Raporu/1",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1002986_1.pdf",
+     "name": "Fiyat Tespit Raporu (Sayfa 1-34).pdf",
+     "id": "4028328d7da7e96d017f0e00d46e6e13",
+     "bytes": 3929400
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1002970,
+   "publishDate": "18.02.2022 21:14:39",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "Hitit Bilgisayar Hizmetleri A.Ş. Halka Arzına İlişkin İzahname/1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1002970_1.pdf",
+     "name": "SPK Onaylı Hitit Bilgisayar Hizmetleri A.Ş. İzahname (sayfa 1-70).pdf",
+     "id": "4028328d7da7e96d017f0df11ec86bc6",
+     "bytes": 3757992
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1004940,
+   "publishDate": "27.02.2022 19:42:46",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "Hitit Bilgisayar Hizmetleri A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1004940_1.pdf",
+     "name": "Idari Sorumlulugu Bulunanların Pay Alımları.pdf",
+     "id": "4028328c7da7e73d017f3c0816e95202",
+     "bytes": 95499
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1004940_2.pdf",
+     "name": "Hitit Halka Arz Sonuçları_KAP Açıklaması.pdf",
+     "id": "4028328c7da7e73d017f3c0816f25203",
+     "bytes": 147024
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,1363 @@
+===== PAGE 1 =====
+Ziraat GYO
+FİYAT TESPİT RAPORU
+09/04/2021
+===== PAGE 2 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+İçindekiler
+1. Yönetici özeti
+2. Ekonomik Görünüm
+1. Küresel Gelişmeler
+2.
+2.2. Türkiye Ekonomisi
+1. Ekonomik Büyüme ve İstihdam ....................................................................................4
+Enflasyon ve Para Politikası
+2.2.2.
+Cari Denge
+2.2.3.
+Bütçe
+2.2.4.
+3. Türkiye Gayrimenkul Sektörü
+3.1 . Gayrimenkul Yatırım Ortaklıkları
+12
+4. Ziraat Gayrimenkul Yatırım Ortaklığı A.Ş
+14
+1 . Kuruluş ve Ortaklık Yapısı
+4.
+14
+4.2. Tarihçe
+14
+4.3. Faaliyet Alanları .......................................................
+4.4. Portföy Hakkında Bilgiler
+... ... ... ... 17
+17
+4.5. Finansal Tablolar........................................................................................................... 25
+5. Değerleme
+28
+5.1 . Net Aktif Değer Analizi
+28
+5.2. İndirgenmiş Nakit Akımları Analizi
+29
+5.3. Benzer şirket Çarpanı Analizi
+34
+5.4. Değerleme ve Sonuç
+35
+6. Sorumluluk Beyanı
+35
+M-
+KUL
+YATIRIM
+FİNANSMAN
+===== PAGE 3 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+1. Yönetici Özeti
+09/04/2021 tarihinde hazırlanan bu rapor; Sahrayı Cedit Mah. Atatürk Caddesi No: 48, Kat: 8-9, 34734
+Kozyatağı Kadıköy/lstanbul adresinde mukim Ziraat Gayrimenkul Yatırtm Ortaklığı A.Ş. (Ziraat G YO"
+ya da 'Şirket") ile Meclisi Mebusan Caddesi No:81 Fındıklı, Beyoğlu /jstanbul adresinde mukim Yatırım
+Finansman Menkul Değerler A.Ş. arasında 19.02.2021 tarihinde imzalanan, Halka Arz Fiyat Tespit
+Raporu hizmeti sözleşmesi gereği, Ziraat GYO A.Ş.'nin şirket değeri ve pay başına değeri Sermaye
+Piyasası Kurul'unun 111.62-1 sayılı 'Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ'
+gereği Uluslararası Değerleme Standartları çerçevesinde hazırlanmış ve etik ilkelere uyulmuştur.
+Değerleme Çalışma Ekibi: Kurumsal Finansman Müdürlüğü ve Araştırma Müdürlüğü'nde görev yapan
+konusunda deneyimli aşağıdaki kişilerden oluşmaktadır. Çalışma Ekibi, Kurumsal Finansman Müdürü
+Peıvin Bakankuş tarafından yönetilmiştir.
+Pervin Bakankuş: 24 yıllık aracı kurumların araştırma ve kurumsal finansman müdürlüklerinde
+tecrübesi bulunan Pervin Bakankuş, çok sayıda halka arz projelerinde yönetici olarak görev almış ve
+halka arz fiyat tespit raporları hazırlamıştır. Ayrıca çok sayıda şirket için değerleme raporu hazırlamıştır.
+Dolayısıyla, SPK mevzuatlarınca hazırlanan işbu raporun hazırlanması ve proje ekibinin yönetilmesi için
+gerekli teknik bilgi, kalite, ehliyet ve tecrübeye sahiptir. (SPK ileri Düzey 3 Lisansı, Sicil No: 4005)
+Serhan Gök: Araştırma Müdürü: Aracı kurumların araştırma müdürlüklerinde 21 yıllık tecrübesi olan
+Serhan Gök, çok sayıda şirket değerleme raporu hazırlamıştır. Dolayısıyla, SPK mevzuatlarınca
+hazırlanan işbu raporun hazırlanması için gerekli teknik bilgi, kalite, ehliyet ve tecrübeye sahiptir. (SPK
+İleri Düzey 3 Lisansı, Sicil No: 6950)
+Miraç Başcı: Araştırma Uzmanı: Yatırım Finansman Menkul Değerler A.Ş. Araştırma Müdürlüğü'nde
+2018 yılından itibaren çalışmaktadır. Dolayısıyla, SPK mevzuatlarınca hazırlanan işbu raporun
+hazırlanması için gerekli teknik bilgi, kalite, ehliyet ve tecrübeye sahiptir. (SPK İleri Düzey 3 Lisansı, Sicil
+No: 913650)
+İşbu rapor, Ziraat Gayrimenkul Yatırım Ortaklığı A.Ş.'nin tarafımıza ilettiği bilgi ve belgeler doğrultusunda
+hazırlanmıştır. Yatırım Finansman Menkul Değerler A.Ş, elde edilmiş bilgi ve belgelerin doğru olduğunu
+ve hukuki ve ticari gizli ve beklenmedik durum veya engeli olmadığını taahhüt edememektedir. Bağımsız
+denetimden geçmiş finansal raporlar ve gayrimenkul değerleme şirketi tarafından hazırlanan değerleme
+raporlarının güvenilir kaynak olduğu varsayılmıştır.
+Ziraat GYO A.Ş.'nin pay başına değeri tespit edilirken 'Net Aktif Değer', 'İndirgenmiş Nakit Akımları
+Analizi' ve Benzer Şirket Çarpanı' yöntemleri kullanılmıştır. Gayrimenkul Yatırım Ortaklıklarında gelir
+tablosu bazlı çarpanlar, dönemsellik etkisi rakamlarda oynaklığa yol açtığından Ziraat GYO için benzer
+şirket çarpanı değerlemesinde sadece PD/DD çarpanı baz alınmıştır. Her üç yöntemin
+ağırlıklandırılması sonucu Ziraat GYO için hesaplanan piyasa değeri 7.530.847.582 TL olup, %25 halka
+arz iskontosu sonrası bulunan değer 5.648.135.686 TL ve pay başna halka arz fiyatı da 1.60 TL olarak
+hesaplanmıştır.
+3
+YATIRIM
+FİNANSMAN
+===== PAGE 4 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+2. Ekonomik Görünüm
+2.1. Küresel Gelişmeler
+2020 yılı başlarında küresel ekonomiyi önemli ölçüde olumsuz etkilemeye başlayan ve birçok ülke
+ekonomisinin önemli boyutlarda daralmasına neden olan yeni tip koronavirüs (Covid-19) pandemisi
+kaynaklı belirsizlikler, 2021 yılında da sürmektedir. Salgının olumsuz etkilerini sınırlamak adına birçok
+ülke tarafından para ve maliye politikası tarafında atılan genişleyici adımlar ve yakın dönemde başlayan
+aşı uygulamalarının etkisiylej 2020 yılındaki sert daralmanın ardından 2021 yılında küresel ekonominin
+genelinde toparlanma görülmesi beklenmektedir. Ancak, hem ekonomik teşvik hem de aşıya erişim
+konusunda ülkeler arasında önemli farklılıklar olması nedeniyle olası toparlanmanın da ülkeler/bölgeler
+arasında farklılıklar göstermesi son derece muhtemel görünmektedir.
+Salgına ilişkin belirsizlikler, ekonomilerde devam eden destek ihtiyacı ve gelişmiş ülke merkez
+bankalarının kurduğu iletişim ile projeksiyonları, genişleyici ekonomi politikalarının kısa vadede geri
+alınma olasılığının düşük olduğunu işaret etmektedir. Bu durum bir süredir gelişmiş ülkelere yönelik risk
+iştahını desteklemektedir. Diğer taraftan, sene başından itibaren öne çıkan toparlanma beklentilerinin
+etkisiyle emtia fiyatlarında gözlenen yükseliş ile ABD'nin salgının olumsuz etkilerini sınırlamaya yönelik
+yeni teşvik paketine ilişkin beklentilerin enflasyon tarafındaki beklentileri güçlendirmesi, ABD tahvil
+faizlerinde yükselişi tetikleyerek küresel risk iştahını sınırlayıcı etki oluşturmaya başlamıştır. Beklenen
+toparlanmanın gelişmekte olan ülkelere kıyasla gelişmiş ülkelerde daha hızlı gerçekleşmesi olasılığı,
+sermaye hareketlerinin, ağırlıklı olarak gelişmiş ülkeler lehine seyretmesi ve gelişmekte olan ülkeler
+tarafında çok daha seçici bir görüntü vermesi beklenebilir. İstihdam piyasası ve enflasyon görünümüne
+ilişkin gelişmeler ile salgının seyrine karşılık olarak özellikle gelişmiş ülke merkez bankalarının izleyeceği
+politika duruşu küresel ekonomi ve piyasaların seyri açısından oldukça önemli olacaktır. Bu anlamda,
+küresel risk iştahını azaltacak yöndeki olası gelişmelerin, gelişmekte olan ülkelerin dış finansmana
+erişim maliyetlerinde artışa yol açabileceğini vurgulamakta fayda bulunmaktadır.
+ABD Enflasyon ve Tahvil Faizleri
+3.5
+3.0
+2.5
+2.0
+1.5
+1.0
+0.5
+0.0
+——TÜFE
+Kaynak: bls.gov, bea.gov, Matriks
+22. Türkiye Ekonomisi
+2.2.1 .Ekonomik Büyüme ve İstihdam
+Türkiye'de ilk resmi Covid-19 vakası Mart 2020
+Kişisel Tüketim Harcamalan
+ortalarında tespit edilirken, 1Ç20 döneminde yıllık
+büyüme %4,5 seviyesinde gerçekleşmiştir. Salgın kaynaklı kısıtlamaların ön planda olduğu 2Ç20
+döneminde yıllık bazda %10,3 oranında daralma kaydedilirken, kısıtlamaların ardından kademeli
+normalleşme adımlarının görüldüğü ve güçlü kredi büyümesinin ön plana çıktığı 3Ç20 döneminde yıllık
+bazda %6,3 oranında büyüme kaydedilmiştir.
+ATIRIIM
+viENKUL
+4
+YATIRIM
+FİNANSMAN
+===== PAGE 5 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+TCMB'nin attığı adımların finansal koşullan sıkılaştırmaya başlamasına karşın 4Ç20 döneminde de
+güçlü kredi büyümesinin etkileri gözlenmeye devam etmektedir ve yıllık bazda %5,9 oranında büyüme
+gözlenmiştir. Böylelikle, Türkiye Ekonomisi, pandemi nedeniyle birçok ülkenin önemli oranlarda
+daraldığı 2020 yılını %1 ile pozitif ekonomik büyüme ile tamamlayan nadir ülkeler arasında yer almıştır.
+Ancak, büyük ölçüde güçlü kredi büyümesiyle sağlanan ekonomik büyüme, birçok önemli
+makroekonomik gösterge üzerinde olumsuz etkilere yol açmıştır.
+Benzer görüntü 2017 sonrasında da görülmüştür. 2017'de Kredi Garanti Fonu kaynaklı görülen güçlü
+kredi büyümesi, ekonomide ısınmaya neden olmuştur; 2018'deki kur şoku sonrasında dengelenme
+ihtiyacı ön plana çıkmıştır. 2017'deki büyümenin oluşturduğu kırılganlıklar ve devamında
+yaşanan zorluklar 2018-2020 döneminde ortalama %1,9 ile potansiyelinin oldukça altında bir
+performansına neden olmuştur. 4Ç18-2Ç19 dönemindeki 3 çeyreklik daralma ve enflasyonda gözlenen
+düşüş eğilimi sonrasında Türkiye Cumhuriyet Merkez Bankası (TCMB) 3Ç19 itibariyle önden yüklemeli
+faiz indirimlerine başlamıştır, Bu durum kaynaklı toparlanma eğiliminin henüz başlarında ortaya çıkan
+salgının olumsuz etkilerini sınırlamaya yönelik alınan genişleyici tedbirler ve özellikle güçlü kredi
+büyümesi 2020 için pozitif büyümeyi sağlamıştır. Ancak, bu durum fiyat istikrarı ve finansal istikrar
+üzerinde ciddi olumsuz yan etkilere yol açmıştır ve 2021 yılında yeni bir dengelenme ihtiyacını da
+beraberinde getirmiştir.
+Ekonomik büyümeye ilişkin öncü göstergeler, finansal koşullardaki sıkılaşmaya rağmen pozitif
+büyümenin sürdüğünü işaret etmektedir. Ekonomik büyümenin en önemli öncü göstergelerinden olan
+Sanayi Üretimi Ocak 2021 döneminde geçen yılın aynı dönemine göre %11 oranında artmıştır. Nisan
+2020'de 33,4 seviyesine kadar gerileyen ve 2020 yılı sonunda 50,8 olan imalat Sanayi Satın Alma
+Yöneticileri Endeksi (PMI, endeksin 50'nin üzerinde olması büyümeyi, 50'nin altında olması daralmayı
+işaret etmektedir) Ocak 2021 'de 54,4 ve şubat 2021 'de 51,7 ve Mart 2021'de 52,6 olarak
+gerçekleşmiştir. 2007-2019 döneminde ortalama %76,3 olan İmalat Sanayi Kapasite Kullanım Oranı,
+Nisan 2020'de %61 seviyesine kadar geriledikten ve 2020 yılı sonunda %75,4'e yükseldikten sonra
+Ocak 2021'de %75,6 ve Şubat 2021 'de %75,5 seviyesinde gerçekleşmiştir. Güven Endeksleri, kredi
+büyümesi, elektrik tüketimi ve kredi kartı harcamaları gibi diğer öncü göstergelerin de büyük ölçüde
+benzer bir görünüm sergilediği gözlenmektedir. Bu veriler ışığında, 1 Ç21 dönemi büyüme rakamının da
+bir önceki çeyrekte olduğu gibi potansiyelin üzerinde ve görece güçlü seviyelerde gerçekleşebileceğini;
+2Ç21 döneminde de geçen yılın dönemindeki %10,3 sert daralmanın oluşturduğu güçlü baz etkilerinin
+etkisiyle yüksek tek hanelere yakın seviyede bir büyüme rakamı görülebileceğini değerlendirmekteyiz.
+Finansal koşullardaki sıkılaşma ve yakın dönemde artan oynaklıkları göz önüne alarak yılın ikinci
+yarısında ekonomik büyümenin potansiyelin bir miktar daha altında gerçekleşme olasılığının arttığını
+düşünmekteyiz.
+Salgın, zayıf büyüme ortamı nedeniyle işsizliğin yüksek seyrettiği bir dönemde ortaya çıkmıştır. 2020'de
+12 aylık ortalama işsizlik oranı %13,2 seviyesinde olup, Ocak 2021 itibariyle %122 seviyesinde
+gerçekleşmiştir. Zamana bağlı eksik istihdam, işsizler ve potansiyel işgücünün toplamının işgücü ve
+potansiyel işgücünün toplamına oranını gösteren atıl iş gücü oranı (geniş tanımlı işsizlik oranı) 2020'de
+12 aylık ortalama rakamlarla %25,4 olarak gerçekleşirken, Ocak 2021 itibariyle %29,1 olmuştur. Atıl iş
+gücü oranı ve işsizlik oranı arasındaki fark pandeminin getirdiği zorluklar nedeniyle sert bir şekilde
+açılmıştır. İstihdamı koruma odaklı önlemlere karşın pandemi öncesine dönüşün kolay görünmediğini
+not etmekte fayda bulunmaktadır. Bu anlamda, salgından en olumsuz etkilenen hizmet sektörünün
+toplam istihdamda %56 paya sahip olması ve olası toparlanma sürecinde iş arama ümidi olmayanların
+da yeniden iş gücüne dâhil olabilecek olması başlıca zorluklar arasında değerlendirilebilir.
+5
+YATIRIM
+FİNANSMAN
+===== PAGE 6 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+60/0
+3
+Türkiye Ekonomik Büyüme
+Yıllık Büyüme
+Kaynak: TÜIK, Yatırım Finansman
+2.2.2.EnfIasyon ve Para Politikası
+1999-2020 Ortalama
+2019 yılsonunda Tüketici Fiyatları Endeksi (TÜFE) Üretici Fiyatları Endeksi (ÜFE) %7,4
+seviyelerindeyken; 2020 yılı sonunda TÜFE %14,6 ve ÜFE %25,2 seviyelerinde gerçekleşmiştir. Söz
+konusu yükselişte; kredi büyümesi nedeniyle beklenenin üzerinde seyreden iç talep, pandemi kaynaklı
+ortaya çıkan arz kısıtları kaynaklı maliyet etkileri ile kur kaynaklı gelişmeler önemli ölçüde belirleyici
+olmuştur. Mart sonu itibariyle yıllık TÜFE %16,2 ve yıllık ÜFE %31 seviyelerine ulaşmıştır. Düşük baz
+nedeniyle yıllık TÜFE'deki yükselişin en azından Nisan sonuna kadar yükselişini sürdüreceği
+görülmektedir. Kısa vadede düşük baza ek olarak da enflasyon görünümüne ilişkin hâlen önemli yukarı
+yönlü riskler (iç talep, birikimli maliyet etkileri, uluslararası gıda ve emtia fiyatları, enflasyon
+beklentilerindeki yüksek seviyeler, bazı sektörlerdeki arz kısıtları, ücret ve yönetilen fiyat artışları)
+bulunmaktadır. Özellikle, TCMB Başkan değişikliği sonrasında TL'de gözlenen değer kaybının da kısa
+vadede yukarı yönlü ilâve baskı oluşturması son derece muhtemel görünmektedir. Mayıs ayından
+itibaren baz etkilerinin destekleyici rol oynamaya başlayacağı ve bu durumun özellikle yılın son aylarında
+daha belirgin hâle geleceği değerIendirilebilir.
+Daha öncesinde olası bir faiz indiriminin en erken yılın 3. çeyreğinde gerçekleşebileceğini
+değerIendirmekteydik. Yaşanan gelişmeler ve ilgili otoriteler tarafından verilen mesajları dikkate alarak
+ekonomik gerçekleşmeler doğrultusunda ve piyasa koşullarının el verdiği ölçüde olası indirimlerin bir
+süre daha erken gerçekleşme olasılığının arttığı söylenebilir. TCMB Başkan değişikliği sonrasında yeni
+başkanın ilk açıklamasında enflasyonda kalıcı düşüşü sağlama temel hedefini işaret etmesini dikkate
+alarak, para politikası duruşundaki sıkılığın dezenflasyonist patikaya ciddi zarar vermeyecek şekilde
+ayarlanacağını varsaymaktayız.
+6
+YATIRIM
+FİNANSMAN
+===== PAGE 7 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+30
+25
+20
+15
+10
+5
+o
+Enflasyon ve TCMB Fonlama Faizi
+o
+En flaşYO n
+Kaynak: TÜR, TCMB, Yatınm Finansman
+2.2.3.Cari Denge
+—TCMB AOFF
+Cari denge 2020'de yıllık bazda 43,5 milyar dolar bozulma ile 36,7 milyar dolar açık verirken; cari açık /
+GSYH oranı %5,1 oranında gerçekleşmiştir (2013'ten bu yana görülen en yüksek oran). Söz konusu
+bozulmadaki temel belirleyiciler net hizmet gelirlerindeki 25,9 milyar dolarlık sert düşüş ve dış ticaret
+açığındaki 21,1 milyar dolarlık artış olmuştur. Diğer bir ifadeyle, döviz girişinde önemli katkıya sahip olan
+turizmin salgın nedeniyle durma noktasına gelmesi ve kredi büyümesinin ithalatı artırıcı etkisi önemli bir
+bozulmaya yol açmıştır. 2020'de ihracat 14,0 milyar dolar düşüşle 168,2 milyar dolara gerilerken, ithalat
+7,1 milyar dolar artışla 206,1 milyar dolara yükselmiştir. Dolarizasyonun altın ithalatında yol açtığı
+sıçrama; petrol fiyatlanndaki zayıf seyrin enerji ithalatında oluşturduğu olumlu etkiyi aşmıştır. Net enerji
+ithalatı 9 milyar dolar azalarak 24,2 milyar dolara gerilerken; net altın ithalatı 13,1 milyar dolar artarak
+22,4 milyar dolara yükselmiştir. Doğrudan yatırımlardaki zayıflık, portföy yatırımlarındaki çıkış ve reel
+sektördeki borç azaltma eğilimi nedeniyle cari açığın finansmanı büyük ölçüde rezervlerle sağlanmıştır.
+Para politikasında sıkılaşma yönündeki adımlar ve kredi büyümesindeki normalleşme eğilimi
+sonrasında, dış ticaret ve altın ithalatı görece daha dengeli bir seyir izlemeye başlamıştır. Turizm
+gelirlerindeki mevcut zayıf görünüme rağmen, salgına karş edinilen tecrübe ve aşılama sayesinde
+ilerleyen aylarda geçen yıla kıyasla daha olumlu bir tablo görülebilecektir. Ayrıca, reel efektif döviz
+kurundaki mevcut düşük seviyelerin oluşturduğu potansiyele ek olarak küreselde beklenen toparlanma
+da ihracat tarafına katkı sağlayabilecektir. Diğer taraftan, emtia (özellikle enerji) fiyatlarındaki yukarı
+yönlü eğilim mevcut cari denge görünümü açısından negatif risk oluşturmaktadır. Pandeminin, emtia
+fiyatlarının, ekonomik aktivitenin ve para politikasındaki sıkılığın seyri cari denge görünümü açısından
+önemli belirleyiciler olacaktır.
+2.2.4.Bütçe
+2020 yılında bütçe açığı 172,7 milyar TL (2020 İlk Hedef: -138,9 milyar TL, 2020 Revize Hedef: -239,2
+milyar TL, 2019:-123,7 milyar TL), bütçe açığı/GSYH oranı %3,4 olarak gerçekleşmiştir (2020 ilk Hedef:-
+%2,9, 2020 Revize Hedef: -%4,9, 201 9: -%2,9). Kısaca, pandeminin etkisiyle ilk hedefler ıskalanmış
+olsa da, gerçekleşmeler, revize tahminlerden belirgin biçimde olumlu seviyelerde olmuştur. Bütçede
+sahip olunan manevra alanı, üst üste yaşanan negatif şoklar ve salgın nedeniyle önemli ölçüde
+kullanılmıştır.
+Yaşanan olağanüstü koşullar, bu durumu kısa vadede kabul edilebilir kılmakla birlikte; teşvik ihtiyacının
+azalacağı dönemde olası şoklara karşı kutlanılan manevra alanının yeniden tesis edilebilmesi önemli
+olacaktır.
+7
+YATIRIM
+FİNANSMAN
+===== PAGE 8 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+2021-2023 Orta Vadeli Programı'na göre, yılsonu bütçe açığı hedefi 245 milyar TL, GSYH oranı %4,3
+olarak açıklanmıştır. Ancak, yılın başında bütçe açığı/GSYH hedefinin %3,5'e revize edildiğini
+duyurulmuştur. Ayrıca, ekonomik reformlar kapsamında kamu finansmanına yönelik de bazı tedbirler de
+paylaşılmıştır. Buna göre, iç borçlanma ağırlıklı olarak TL üzerinden yapılacak, harcama tarafında çeşitli
+tasarruf tedbirleri alınacak ve esnaflara yönelik bazı vergi teşvikleri uygulanacaktır. Ekonomideki destek
+ihtiyacı ile sıkı para politikası gerekliliği eş anlı yaşanmaktadır. Bu durum önümüzdeki süreçte bütçe
+görünümü üzerinde olumsuz etkiler oluşturmaya devam edebilecektir. Yakın dönemde iktisadi faaliyetin
+görece güçlü seyretmesi vergi gelirlerini desteklemekte olsa da bu eğilimin sürdürülebilirliğine yönelik
+belirsizlikler de hâlen sürmektedir.
+3. Türkiye Gayrimenkul Sektörü
+Türkiye Gayrimenkul Sektörü analizi için faydalandığımız ve Türkiye Jones Lang LaSaIIe ('JLL') 'nin
+halka arz danışmanlığı kapsamında Ziraat Gayrimenkul Yatırım Ortaklığı A.Ş. ('Ziraat G YO') 'ye özel
+hazırladığı raporda da belirtildiği üzere, Türkiye'de ekonomik alanda yaşanan iyileşme ve gelişmeler
+tüm sektörleri olduğu gibi gayrimenkul sektörünü de büyüme yönünde desteklemekte ve buna bağlı
+olarak da gayrimenkul sektörü gelişmesini sürdürmektedir. Bu gelişme hem konut hem de ticari
+gayrimenkul alanlarında birlikte yaşanmaktadır. Buna paralel olarak bir yandan nitelikli şehirlerin
+oluşturulması ihtiyacı diğer yandan sürdürülebilir ve kaliteli yaşam alanlarına duyulan gereksinim ile
+birlikte Türkiye'de gayrimenkul sektörü yeni bir gelişme sürecine girmiştir. Gayrimenkul sektörü sayısal
+büyüklükler ile ölçülen büyümesinin yanı sıra nitelik yönünden de gelişmesinin değerlendirileceği bir
+aşamaya ulaşmış bulunmaktadır.
+Ülkemizde yıllardır yaşanan hızlı nüfus artışı, kültürel değişimler sonucu çoğalan haneler, kentleşme,
+gelir düzeylerinin artması ve yaşam standartlarının yükselmesi nedeniyle gayrimenkullere olan talep
+sürekli bir artış göstermektedir.
+Sektör özelinde hem arzı hem de talebi etkileyen pek çok unsur bulunmaktadır. Bu tip kıstasların en
+önemlileri arasında; projelerin konumu, mimarisi, sosyal yaşam alanları ve ulaşım kolaylıkları gibi
+alıcının kararını etkileyen unsurlar yer almaktadır. Ancak bunlarla birlikte gerek talep kararları açısından
+gerekse arzın satış kolaylığı yönünden, konutun finansmanında kolaylık sağlanması diğer şartlar ne
+olursa olsun alım kararını önemli ölçüde hızlandırmaktadır.
+İnşaat firmalarının uzun vadeli güçlü bir finansman modeli ile desteklenmesi benzer satış modellerinin
+çoğalmasını sağlayarak, talebin arz ile buluşmasını kolaylaştıran önemli bir unsurdur.
+İnşaat sektörünün dünya genelinde kabul gören en önemli alt kırılımı, gerek hane halkı tarafından bir
+yatırım aracı olarak görülmesi, gerekse de beslediği alt sektörler sebebiyle konut sektörüdür. Diğer
+yandan, konut sahipliği toplumsal açıdan da büyük öneme sahip bir olgudur. Ülkemizde konut sektörü,
+içinden geçtiği zorlu döneme rağmen orta-uzun vadede büyük potansiyel barındırmaktadır.
+Türkiye Gayrimenkul Yatırım Pazarı, COVID-19 salgını nedeniyle dünya piyasalarıyla benzer bir dönem
+geçirmiştir. Alternatif yatırım kaynaklarının yüksek getiri sunması ve sıkılaşan para politikasının etkisiyle
+kira getirili mülk arayışındaki yatırımcı adaylarının özellikle yaz aylarında bekle-gör stratejisini
+benimsediği görülmüştür. Söz konusu yatırımlarda güvenilir kiracı ve sürdürülebilir sözleşme
+koşullarının mülkün değerini arttırdığı göz önüne alındığında, salgın tedbirlerinin sona ermesiyle tek ve
+uzun süreli kiracı barındıran mülklerin yeniden ciddi bir talep görmesi beklenmektedir.
+8
+YATIRIM
+FİNANSMAN
+===== PAGE 9 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Sektöre! Veriler
+Belediyeler tarafından verilen yapı ruhsatlan verilerine göre, 2020 yılında bir önceki yıla göre bina sayısı
+%69,4, yüzölçümü %48,7, değeri %71,1, daire sayısı %68,5 artış göstermiştir. Yapı ruhsatı verilen
+yapıların 2020 yılında toplam yüzölçümü 1 1 1 milyon rn2 iken; bunun 63,2 milyon m2'si konut, 26,2 milyon
+rn%i konut dışı ve 21 milyon rn2!si ise ortak kullanım alanı olarak gerçekleşmiştir.
+2020 yılında yapı ruhsatı verilen yapıların kullanma amacına bakıldığında en yüksek paya 80,5 milyon
+m2 ile iki ve daha fazla daireli ikamet amaçlı binalar sahip olurken, bunu 6,9 milyon rn2 ile sanayi binaları
+ve depolar izlemiştir.
+Grafik: Yapı ruhsatı ve yapı kullanma izin belgesi
+payları
+Yapı
+—Yap kıtta_mu izn
+Kaynak: TÜ/K, JİL 'in Ziraat G YO için hazırladığı rapor
+Grafik: Yapı ruhsatına göre yüzölçümü
+10
+ata
+• Knt8'yn
+2020 yılında yapı ruhsatı verilen yapıların kullanma amacına bakıldığında en yüksek paya 80,5 milyon
+m2 ile iki ve daha fazla daireli ikamet amaçlı binalar sahip olurken, bunu 6,9 milyon m2 ile sanayi binaları
+ve depolar izlemiştir.
+Konut Pazarı
+TÜIK verilerine göre Türkiye'de konut satışları, 2013-17 yılları arasında yıllık ortalama %5 büyüyerek
+1 ,41 milyona ulaşmıştır. Ardından 2018'de yaşanan kur krizi ve aylık konut kredisi faizlerindeki yükselişle
+satışlar 2018 ve 2019'da sırasıyla %2,4 ve %1 ,9 oranında azalmıştır. Talebin düştüğü bu dönemde, arz
+talepten daha hızlı gerilemiş ve mevcut inşaatlar devam ederken, aylık ortalama 72,000 düzeyinde
+seyreden yeni yapı ruhsatları, 2019 yılının Haziran ayında verinin tutulmaya başladığı tarihten beri en
+düşük seviyesi olan aylık 9.000 daireye kadar düşmüştür. 2019 son çeyreği itibariyle başlayan hızlı faiz
+düşüşüyle birlikte konut kredisi faiz oranlarının yeniden %1 'in altına gerilemesiyle canlanan konut
+satışları, salgın sürecinde yaşanan göreli zayıflıkla birlikte Nisan ve Mayıs aylarında sırasıyla 43 bin ve
+51 bin seviyesine gerileyerek verinin tutulmaya başlandığı dönemden itibaren en düşük seviyeleri
+görmüştür.
+02.06.2020 tarihinden itibaren kamu bankaları öncülüğünde Covid-19 korana virüs etkilerine karşı,
+normalleşme sürecine geçiş ve sosyal hayatın canlanması için açıklanan kredi destek paketi
+kapsamında konut kredisi faiz oranlarında meydana gelen düşüş ve uzun vadeli ödeme imkânları
+özellikle konut satış rakamlarında artışa ve talebin artmasına neden olmuştur. Talepteki artışla konut
+satışları Temmuz'da 229 bin üniteyle rekor seviyelere yükselmiştir.
+9
+YATIRIM
+FİNANSMAN
+===== PAGE 10 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Eylül ayı başından itibaren geçen 3 ay boyunca kredi destek paketi çerçevesinde yapılmış olan
+kampanyaların kademeli olarak sona ermesi, buna bağlı olarak kamu ve özel bankaların gerek konut
+kredi faiz oranlarında gerekse diğer kredilerin faiz oranlarında yukarı yönde değişiklik yapmaları, döviz
+kurlarında meydana gelen değişiklikler tüm sektörleri etkilediği gibi gayrimenkul sektörünü de
+etkilemiştir. Faiz artışları ve cazip kampanyaların sona ermesiyle 2020'nin son çeyreğinde görülen
+talepteki kademeli daralmaya rağmen yaz aylarındaki rekor seviyelerdeki satışlarla konut satışları
+2020'de yıllık %11 büyümeyle 1,5 milyon üniteye ulaşmıştır.
+2021'in ilk iki ayında ise konut satışları konut faizlerindeki artış trendi ve yukarıda bahsedilen
+kampanyaların da bitişiyle yıllık bazda daralmaya devam ederek Ocak'ta 71 bin ünite ve Şubat'ta 81 bin
+ünite olarak gerçekleşmiştir.
+Grafik: Satış şekline göre aylık konut satışları
+oranları
+120
+80
+40
+20
+Kaynak: TÜ/K
+tin
+250
+230
+210
+190
+170
+150
+130
+1 10
+70
+50
+30
+Grafik: Aylık konut satışları ve kredi faiz
+27
+2.2
+1.7
+1.2
+07
+0.2
+z
+—aylık konut kred faizkri
+İpotekli ut. şiar
+satış18Y
+—Aylık konuş sat şiarı
+Kaynak; TÜIK, TCMB
+Turizm Pazarı
+Türkiye'de turizm ve otel pazarı, 2015 yılı sonuna kadar iyi bir trend yakalamış, ancak daha sonra
+jeopolitik etmenler nedeniyle düşüş eğilimi göstermiştir. 2017'den sonra iyileşme gösteren Türkiye
+Turizm Piyasası, 2020'ye kadar yabancı ziyaretçi sayısı, ortalama günlük oda fiyatı ve oda başına düşen
+gelir gibi performans parametrelerinde de iyi bir görünüm sergileyerek gelişme trendini devam ettirmiştir.
+2017'den sonra iyileşme gösteren Türkiye Turizm Piyasası, 2020'ye kadar yabancı ziyaretçi sayısı,
+ortalama günlük oda fiyatı ve oda başına düşen gelir gibi performans parametrelerinde de iyi bir
+görünüm sergileyerek gelişme trendini devam ettirmiştir.
+Türkiye Sehayat Acentaları Birliği istatistiklerine göre, 2020 itibariyle Türkiye genelinde konaklama tesisi
+sayısı 13,382 olup, toplam yatak kapasitesi ise 1.75 milyondur. Yatak arzının %67'si bakanlık belgeli
+tesislerde karşılanmaktadır.
+Grafik: Turizm gelirleri ve kişi başına harcama
+40
+35
+30
+25
+20
+15
+10
+o
+Tunzm,ÇdllI S)
+Kaynak: TUIK
+Tablo: Türkiye Konaklama Tesisi Envanteri,2020
+İşletme
+Tesislerde Ort.
+Oda Sayısı Yatak Sayısı
+Bakanlık işletme Belgeli
+Bakan:ık Yat nm Beteli
+Beled ye Be'gelt
+Toplam
+Sayısı
+4,053
+727
+8,602
+13.382
+473895 992.544
+85.228
+183.992
+253.268 575315
+812.391 1.751.851
+Oda Sayışt
+117
+117
+29
+61
+ı— Orl (Ş
+ITIRI? A F
+,CNKU , AŞ,
+Kaynak; TÜIK, Kültür ve Turizm Bakanlığı, JLL tin Ziraat G YO
+için hazırladığı rapor
+10
+YATIRIM
+FİNANSMAN
+===== PAGE 11 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Perakende Pazarı
+Geçtiğimiz 10 yıllık süreçte Türkiye organize perakende pazarı kayda değer bir gelişim göstererek,
+organize perakende stoku yaklaşık 2 milyon m2'den 2020 yılsonu itibariyle 13,6 milyon m2'ye ulaşmıştır.
+Türkiye perakende pazarının kayda değer büyümesinde geniş tüketici pazarı, yoğun genç nüfus, hızlı
+bir şekilde yükselen satın alma gücü ve modernleşen tüketici davranışlarının etkisiyle meydana gelen
+yüksek perakende talebi etkili olmuştur.
+Türkiye'deki mevcut alışveriş merkezi arzı 447 alışveriş merkezinde 13,6 milyon rn2 seviyesine gelmiştir
+ve İstanbul %37'Iik pay ile mevcut arzın çoğunluğuna ev sahipliği yapmaktadır. Diğer yandan, 29
+alışveriş merkezinde yaklaşık 958 bin m2 inşaat halinde olan kiralanabilir alan bulunmaktadır. 2022
+yılsonu itibarıyla tamamlanması beklenen arz ile birlikte toplam alışveriş merkezi stokunun 14,5 milyon
+m2 seviyesini aşması beklenmektedir. Organize perakende yoğunluğuna bakıldığında ise ülke genelinde
+1.000 kişi başna 161 m2 kiralanabilir alan olduğu görülmektedir. İstanbul 323 rn2 perakende yoğunluğu
+ile ülke genelinin iki katı yoğunluğa sahip görünürken, Ankara 300 m2 üzerinde perakende yoğunluğuna
+sahip diğer bir şehir olarak öne çıkmaktadır.
+4Ç 2020 itibariyle İstanbul'da konumlanan 133 alışveriş merkezinin toplam kiralanabilir alanı (TKA)
+yaklaşık 5 milyon m2'yi aşmıştır. Şehirdeki alışveriş merkezi gelişiminin 2020 ile 2023 yılları arasında
+güçlü bir gelişim göstereceği beklenirken, 2023 yılının sonunda 146 alışveriş merkezinin 5,5 milyon m2
+stoku aşması öngörülmektedir.
+Grafik: Açık AVM sayısı ve Toplam kiralanabilir alan Tablo: Alışveriş Merkezi Gelişimi
+500
+450
+400
+250
+ı omn
+12.mo
+tomo
+Toplam
+İstanbul
+mara
+Aktif
+Birim TKA
+133 5.094.890
+44 1.686%4
+İnşaat halındet
+270 6.809.293
+Türkiye
+447 13.591.147
+Birim
+13
+2
+14
+29
+TKA
+434.486
+57
+466.417
+957,903
+Birim
+146
+46
+284
+476
+TKA
+5.529.376
+1.741*
+7.275,710
+14.549.050
+*XIYnh mu tamamhnmaşJ kkknmektdr
+Kaynak: JLL7n Ziraat GYO için hazırladığı rapor
+Açık AVM aoyısı — T KA
+Kaynak: • 3Ç20 verisi, JLL 'in Ziraat GYO için hazırladığı rapor
+Ofis Pazarı
+İstanbul A Sınıfı ofis arzı, Avrupa yakasında Büyükdere Caddesi boyunca Levent-Etiler, Gayrettepe-
+Şişli ve Zincirlikuyu-MasIak bölgelerinde yer alan Merkezi iş Alanı (MIA) olarak adlandırılan bölgede
+yoğunlaşmıştır. Levent, ulaşım ve altyapı imkânı ile barındırdığı kaliteli ofis stoku sebebiyle en prestijli
+ofis bölgesi olarak nitelendirilmektedir. Havalimanı bölgesi ile Kağıthane dolayları da Avrupa yakasının
+ikincil ofis bölgesi olarak ön plana çıkmaktadır. Asya yakasında yer alan Kozyatağı, Altunizade, Kavacık
+ve Ataşehir ikincil ofis bölgeleri olarak nitelendirilmektedir. Asya tarafındaki Ümraniye ise gelişmiş ulaşım
+ağı, düşük ofis kiraları ve kiracıların istediği özelliklere göre proje geliştirilmesine elverişli olan geniş
+emlak ve arsa mevcudiyeti sayesinde MİA ile rekabet etmektedir. Özellikle tüketici ürünleri, sağlık ve
+ulaşım sektörlerinde hizmet veren bazı şirketler son yıllarda Asya tarafına taşınmışlardır. Ümraniye, ofis
+piyasasının gelişimi, 2005 sonrası yeni A sınıfı ofis projeleri geliştirilmeye başlanmasının ardından bu
+arza cevap olarak bölgede talebin güçlenmesi ile başlamıştır. Zamanla bölgenin toplu taşma ağına
+entegrasyonun sağlanması ve MlA'na göre daha düşük kira seviyesi sunuyor olması bu ait pazarın
+güçlenmesini sağlamıştır. Ataşehir, son yıllarda gelişen bir ofis alt pazarıdır. A Sınıfı ofis stoku şu an
+için sınırlıdır ancak özelikle İstanbul Uluslararası Finans Merkezi bölgedeki gelişmekte olan arza katkıda
+bulunacaktır. İstanbul Uluslararası Finans Merkezi'yle yaklaşık 1,45 milyon m2 ofis stokunun ortaya
+çıkması beklenmektedir. Proje sadece bulunduğu hinterlandın değil, tüm İstanbul'un ofis piyasasında
+arz- talep dengesini değiştirebilecek nitelikte stok sunmaktadır. Aşağıdaki tablo İstanbul'daki mevcut ve
+gelecek A Sınıfı ofis arzını göstermektedir.
+11
+YATIRIM
+FİNANSMAN
+===== PAGE 12 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Tablo: Mevcut ve Gelecek A Sınıfı Ofis Arzı
+Aktif
+İnşaat halinde'
+Toplam
+MİA
+Avrupa Yakası
+MİA dışı
+Anadolu Yakası
+Toplam
+Birim
+88
+55
+111
+254
+TKA (nü)
+5.641,011
+Birim
+3
+2
+13
+18
+TKA(m2)
+184,400
+165,000
+Birim
+91
+57
+124
+272
+TKA(m2)
+7,5861011
+Kaynak: JLL, 4Ç 2020, 2023 sonu itibari ile bitmesi planlanan
+4Ç 2020 itibariyle İstanbul'daki mevcut A Sınıfı ofis stoku 5,64 milyon m2 seviyesine ulaşmıştır. Ofis
+pazarındaki yıllık TKA artış en yüksek değeri 2017 yılında %10,5 iken, 2020 yılında hiçbir proje
+tamamlanmadığından %0 olarak kaydedilmiştir. 2017-2020 arasındaki A sınıfı ofis stok artışı %5,5
+seviyesindedir.
+Büyükdere Caddesi boyunca yer alan MIA'da istenen en yüksek kiralar 2012'den beri 45 USD/m2/ay
+bandında iken talep daralması nedeniyle 2016'nın son çeyreğinde birincil kira 40 USD/m2/ay seviyesine,
+2017 sonunda ise 30 USD/m2/ay seviyesine gerilemiştir. İstanbul'daki birincil kira seviyesi 2018 yılı 3.
+çeyreğinde 25 USD/m2/ay'a kadar gerilemeye devam ederken son çeyrekte "Türk Parası Kıymetini
+Koruma Hakkında 32 nolu Karara İlişkin Tebliğ" ile birlikte Türkiye'de yerleşik şirketlerin döviz cinsinden
+ve dövize endeksli sözleşmeler yapılması engellenmesi ile birlikte bu tarih itibari ile USD bazında
+ölçümde 2019 ikinci çeyreğine kadar bu seviyede devam etmiştir. İstanbul birincil kira seviyesi yıllara
+göre değişimi USD bazında aşağıdaki grafikte verilmiştir. Son verilere göre bu ofislerin kira getirileri
+%7,75 seviyelerindedir. Bu oran tarihsel olarak %7 ile %8 arasında dalgalanmaktadır.
+2019 yılı ile karşılaştırıldığında 2020 yılındaki toplam kiralama işlemleri %45 düşüş göstermiştir. 2020
+yılındaki kiralamaların 9638'i MİA bölgesinde, de Asya alt bölgesinde gerçekleşmiştir, bu durum
+İstanbul ofis pazarında Asya yakasında yer alan binalara karşı artan talebi göstermektedir. Diğer
+yandan, Covid-19 salgını nedeniyle önümüzdeki dönemde ofis alanına ihtiyacın azalması talebi negatif
+etkileyebilir.
+Grafik: İstanbul MİA A-sınıfı aylık ofis kirası (Dolar/m2) Grafik: İstanbul MİA A-sınıfı aylık ofis kira
+getirisi (%)
+13
+3
+Kaynak: JLL, Colliers, Cushman&Wakefield
+7.402'
+3.1 Gayrimenkul Yatırım Ortaklıkları (GYO)
+Gayrimenkul yatırım ortaklıkları, gayrimenkullere, gayrimenkul projelerine, gayrimenkule dayalı haklara
+ve sermaye piyasası araçlarına yatırım yapabilen, belirli projeleri gerçekleştirmek ya da belirli bir
+gayrimenkule yatırım yapmak amacıyla kurulabilen ve izin verilen diğer faaliyetlerde bulunabilen,
+gelirleri kurumlar vergisinden istisna tutulmuş sermaye piyasası kurumlarıdır.
+- Fi
+12
+YATIRIM
+FİNANSMAN
+===== PAGE 13 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Grafik: XGMYO ve XUIOO, ı Ocak 20192100
+300
+250
+150
+50
+Kaynak: Rasyonet
+2
+KG MYO XV 1 W
+1998 yılında çıkan ilk tebliğ ile birlikte yıllar içinde birçok GYO halka arz olmuştur ve bugün itibariyle
+BlST'te işlem gören 33 adet gayrimenkul yatırım ortaklığı bulunmaktadır. Bu gayrimenkul ortaklıklarının
+toplam net aktif değeri, 4Ç20 sonu itibarıyla 69,4 milyar TL seviyesindeyken, piyasa değerleri, 9 Nisan
+2021 itibariyle 56,7 milyar TL dolayındadır. Mevcut durum itibariyle BlST'teki GYO'lar, ağırlıklandırılmış
+net aktif değerlerine göre yaklaşık %21 seviyesinde iskonto ite işlem görmektedirler, sektörün toplam
+net aktif değerinin yaklaşık %33'ünü oluşturan Emlak Konut GYO hariç bakıldığında ise G YO hisseleri
+ortalama %3 prim ile işlem görmektedirler. Gayrimenkul yatırım ortaklıklarının oluşturduğu XGMYO
+endeksi, son on iki ayda %73 oranında artarak, 612,37 seviyesine ulaşırken, bu dönemde BIST-100
+endeksinin %17 üzerinde performans göstermiştir. Bu dönemde öz sermaye değeri olarak en büyük 10
+GYO, ortalama %82 oranında değer kazanmıştır.
+Tablo: Halka açık GYO'lar ve iskonto/prim seviyeleri (9 Nisan 2021 kapanışı itibariyle)
+Hisse Kodu
+rmTL
+Emlak G,MY.O.
+EKGYO
+Torunlar G.MY.O.
+TRGYO
+G.MY,O.
+ISGYO
+Özak G.MY.O.
+OZ(GY
+AKSGY
+töJdş G.MYO.
+G.MY.O.
+HLGYO
+SFEYO
+Slnpaş G.MY.O.
+Yeni GMY.O
+YGGYO
+servet G.MY.O.
+SRVGY
+Reysaş G.MY.O.
+RYGYO
+Narko G.MY.O.
+ALGYO
+Kiler G MY.O+
+KLGYO
+Mmerkez G.MY.O.
+AKNEY
+Vakıf
+VKGYO
+PAGYO
+Panora
+özdedci G.MY.O.
+OZGYO
+Aklen G.MY.O.
+AKFGY
+Doğuş G.MY.O.
+DGGYO
+Nurol G.MY.O.
+NUGYO
+Nakuıe G.MY.O.
+AGYO
+Peker G.MY.O.
+PEKGY
+T.S.KB, G.MY.O.
+TSGYO
+Deniz G.MY.O.
+DZGYO
+Avrasya G.MY.O.
+AVGYO
+Mstraı G.MY„O
+NEGYO
+NFGYO
+G.MY.O.
+Körfez G.MY,O.
+KRGYO
+Yapı Kredi Koray G.MY.O.
+YKGYO
+Pera G,MY.O.
+PEGYO
+Trend GMY.O.
+TDGYO
+Na GMY.O.
+ATAGY
+Healist GMY.O.
+İDGYO
+Yeşil G.MY.O.
+YGYO
+Toplam
+EKGYO Hariç
+KaynakŞirket verileri, Rasyonet
+Piyasa Değeri
+7.144
+1.802
+1.751
+1.578
+3.220
+3.641
+2.032
+4.885
+1.134
+1.587
+1.845
+1.389
+473
+1.292
+3.835
+4.960
+658
+471
+2.635
+450
+263
+396
+292
+244
+207
+109
+103
+299
+55,089
+47.945
+NAD NAD Primi/İskontosu
+9.953
+3.701
+3.137
+2.915
+2.524
+2.354
+2.158
+2086
+1.906
+1.812
+1.578
+1.487
+925
+726
+717
+535
+494
+488
+465
+351
+292
+289
+199
+186
+127
+114
+62
+35
+7
+-18
+69.448
+46.742
+13
+-6026
+-500/0
+1026
+440/0
+-140/0
+12696
+-460/0
+-179'a
+-29%
+17%
+-350/0
+-350/0
+800/0
+474%
+827%
+4670/0
+889'.
+540/0
+124%
+112%
+13026
+1140/0
+233%
+211%
+131096
+a.d.
+-21 %
+396
+YATIRIM
+FİNANSMAN
+===== PAGE 14 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+4. Ziraat Gayrimenkul Yatırım Ortaklığı A.Ş.
+4.1 Kuruluş ve Ortaklık Yapısı
+Şirket 1 Kasım 2016 tarihinde T.C. Ziraat Bankası A.Ş. ("Ziraat Bankası") tarafından 1.300.000.000 TL
+ödenmiş sermaye ile kurulmuştur. Kuruluşta taahhüt edilen sermayenin tamamı Ziraat Bankası
+tarafından sahip olunan 1.036.242.000 TL değerinde gayrimenkullerin ayni, 263.758.000 TL nakdi
+olarak verilmiştir.
+8 Temmuz 2020 tarihine tescil edilen 2.220.215.000 TL sermaye artırımı ile sermayedar Ziraat Bankası
+toplam değeri 1.886.279.500 TL olan gayrimenkulleri ayni ve 1.000.000.000 TL nakdi sermayeyi 1
+TL hisse fiyatından koyarak ödenmiş sermayeyi 3.520.215.000 TL'ye yükseltmiştir.
+Şirket'in mevcut durumda 3 adet iştiraki bulunmaktadır. %100 iştirak olunan gayrimenkul proje
+geliştirme, yatırım ve kiralama faaliyetlerinde bulunan Ziraat GYO d.o.o. Sarajevo'nun sermayesi 160,6
+milyon TL'dir. %100 iştirak olunan gayrimenkul işletme ve kiralama, proje geliştirme faaliyetlerinde
+bulunan Ziraat İşletme Yönetimi ve Gayrimenkul Geliştirme A.Ş'nin sermayesi 5 milyon TL'dir. %50
+iştirak olunan gayrimenkul proje geliştirme ve yatırım faaliyetlerinde bulunan Konkur İnşaat Yatırım ve
+Pazarlama A.Ş.'nin sermayesi 32 milyon TL'dir.
+Şirket'in halka arz öncesi ve sonrası ortaklık yapısı aşağıdaki tabloda sunulmuştur.
+Ziraat GYO Ortaklık Yapısı
+Halka Arz Öncesi
+Unvanı
+T.C. Ziraat Bankası A.Ş.
+T.C. Ziraat Bankası A.Ş.
+Toplam
+Halka Arz Sonrası
+Unvanı
+T.C. Ziraat Bankası A.Ş.
+T.C. Ziraat Bankası A.Ş.
+Halka Arz Yatırımcısı
+Toplam
+Sınıf
+Toplam Pay Tutarı (TL)
+714.219.129
+2.805.995.871
+3.520.215.000
+Toplam Pay Tutarı (TL)
+714.219.129
+2.805.995.871
+ı. 173.405.000
+4.693.620.000
+Pay Oranı
+20,290/0
+Pay Oranı
+59,780/0
+25,000/0
+• A grubu payların yönetim kurulu üyelerinin seçiminde aday gösterme imtiyazı vardır. Yönetim kumlu üyelerinin bağımsızlar
+dışındaki tüm üyeleri A grubu pay sahiplerinin gösterdiği adaylar arasından, bağımsız adaylar ise A ve B grubu pay sahiplerinin
+gösterdiği adaylar arasından Genel Kurul tarafından seçilir. Oy kullanımına ilişkin imtiyazı bulunmamaktadır,
+Kaynak: Şirket verisi
+4.2 Tarihçe
+2016
+T.C. Ziraat Bankası A.Ş. tarafından 1 Kasım 2016 tarihinde 1.036.242.000 TL ayni ve 263.758.000 TL
+de nakdi olmak üzere toplam 1.300.000.000 TL sermaye ile kurulmuştur.
+27.195,50 m2ilik İstanbul Uluslararası Finans Merkezi arsası ile İstanbul'da yer alan 10 adet ofis binası
+kuruluştaki şirket portföyü içinde yer almıştır.
+2017
+İzmir ili, Konak İlçesindeki 395 rn2 arsa niteliğindeki gayrimenkulün 248/300 hissesi, üzerinde dükkân
+ve konaklama tesisi (misafirhane) projesi geliştirilmek üzere 16.323.000 TL bedelle satın alınmıştır.
+14
+YATIRIM
+FİNANSMAN
+===== PAGE 15 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Ziraat GYO'ya ait alan Ziraat Bankası şube hizmet atanı ve konaklama tesisi, diğer hissedarın alanı
+dükkân olarak tasarlanmıştır. Iş bitim tarihi 06 Mart 2021 olarak belirlenmiştir.
+İstanbul İli, Kartal ilçesi, 108/1 pafta, 2710 ada ve 399 parselde kayıtlı Rota Mavi Sitesinde yer alan A,
+B ve C Bloklarındaki toplam 140 adet bağımsız bölüm, 17 Ağustos 2017 tarihinde imzalanan "Satış
+Vaadi Sözleşmesi" ile KDV dâhil toplam 62.700.000 TL bedelle satın alınmıştır.
+2018
+İstanbul Uluslararası Finans Merkezi (IUFM) Ziraat Kuleleri Projesi için Kalyon inşaat Sanayi ve Ticaret
+A.Ş. İle 28.05.2018 tarihinde yüklenici firma olarak anahtar teslim götürü bedel inşaat sözleşmesi
+imzalanmıştır. İstanbul Uluslararası Finans Merkezi Ziraat Kuleleri Projesinin, 1UFMnin tümü için
+belirlenen takvime uygun olarak tamamlanması ve 2022 yılı içerisinde faaliyete geçmesi
+planlanmaktadır.
+İlk yurt dışı gayrimenkul yatırımı 23 Nisan 2018 tarihinde Frankfurt Mylius Caddesi 14'de kayıttı binanın
+10,2 milyon Euro bedelle satın alınması ile gerçekleştirilmiştir. Binanın dördüncü katı hariç tadilat ve
+onarım işi 2019 yılı Eylül ayında tamamlanmış ve Ziraat Bank A.G'ye kiraya verilmiştir. Binanın 4. katı
+ise yerel bir avukatlık bürosu ve notere kiraya verilmiştir.
+Ankara İli, Çankaya ilçesi, Güzeltepe Mahallesi'nde müstakil bina 2.525.000 TL bedelle portföye dâhil
+edilip, Orko Mümessillik Teknik Cihazlar Ltd Şti 'ne kiraya verilmiştir.
+İzmir mobilya sektörünün merkezi sayılan Karabağlar İlçesi'nde 10872 ada ve 5 parselde yer alan bina
+yıkılarak arsası üzerinde proje geliştirmek üzere 28.03.2018 tarihinde 4.800.000,- TL'ye satın alınmıştır.
+Bina, riskli yapı kapsamında yıkılmış olup dükkân ve ofis projesi geliştirilmiştir. Yüklenici Yenikar
+Mühendislik Gıda inşaat Emlak Nakliye Turizm Temizlik San. ve Tic. Ltd. Şti projeyi 15 Haziran 2020
+tarihinde tamamlamış olup, yapı kullanma izin belgesi alınma aşamasındadır.
+İzmir İli, Konak İlçesinde 14 adet bağımsız bölümden oluşan ve birinci kattan itibaren iki blok halinde
+yükselen bina, bulunduğu bölgeye uygun olarak 45 odalı, 81 yataklı otel yapılmak üzere 28.03.2018
+tarihinde 11.601.000 TL'ye satın alınmıştır. Yüklenici Otto 312 Tasarım Danışmanlık İnş. Tic. Ltd. Şti.'ne
+06 Kasım 2020 tarihinde yer teslimi yapılmış olup, sözleşmeye göre iş bitim tarihi 31 Ekim 2021 'dir.
+Merkezi ticari konumu nedeniyle bankacılık sektörü açısından cazibesi yüksek, Kahramanmaraş ili,
+Dulkadiroğlu İlçesi Yenişehir Mahallesi'ndeki bina yıkılıp yeni bir proje geliştirmek üzere 23.05.2018
+tarihinde 3.500.000 TL'ye satın alınmıştır. Yüklenici Mülazımoğlu İnşaat ve San. ve Tic. Ltd. Şti.'ne 3
+Ocak 2020 tarihinde yer teslimi yapılmıştır.
+Konut projeleri açısından yüksek talep gören İstanbul ili, Kadıköy ilçesi, Erenköy Mahallesindeki bina,
+yıkılıp arsa üzerinde dükkân ve konut içerikli yeni bir proje geliştirmek üzere 26.04.2018 tarihinde
+26.500.000 TL'ye satın alınmıştır. 3 bodrum, zemin ve 14 normal kattan oluşan proje; zemin katta
+dükkân, üst katlarda konut olarak planlanmıştır. 24.12.2020 tarihinde Kaan Ayyıldız inşaat A.Ş. yüklenici
+olarak belirlenmiş olup, işin süresi 16 ay olarak planlanmıştır.
+inşaat halindeki Şehir Hastanesine komşu konumundaki Ankara ili, Yenimahalle ilçesi, Varlık
+Mahallesi'ndeki bina, yıkılıp yeni bir konut projesi geliştirmek üzere 13.06.2018 tarihinde 7.000.000
+TL'ye satın alınmıştır. Proje; bodrum, zemin ve 4 normal kat olarak planlanmış olup, toplam 5.413 m2
+inşaat alanına sahiptir. Birinci İnşaat Mühendislik Temizlik Gıda Taahhüt San. ve Tic. Ltd. Şti.
+yükleniminde projenin inşaatı devam etmektedir
+İstanbul'un Başakşehir ilçesi, Kayaşehir Mahallesinde geliştirilen konut, ofis ve alışveriş merkezinden
+oluşan karma bir proje içinde yer alan brüt 27.700 m2 alanlı Palladium Kayaşehir Alışveriş Merkezi,
+Emlak Konut Gayrimenkul Yatırım Ortaklığı A.Ş'nin garantör olduğu "Satış Vaadi Sözleşmesi" ile
+02.10.2018 tarihinde KDV hariç 195.000.000 TL bedelle satın alınmıştır. Projenin inşaatı devam
+etmektedir.
+15
+YATIRIM
+FİNANSMAN
+===== PAGE 16 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+2019
+İstanbul İli, Silivri İlçesi'nde yüzölçümü 98.146 m2 olan arsa üzerinde yüklenici Makro İnşaat Ticaret A.Ş.
+tarafından geliştirilen Herdem — Silivri / İstanbul Yaşam Köyü Projesi'nin 22.201 m2 inşaat alanına sahip
+304 adet bağımsız bölümü, kira ve işletme geliri sağlanmak üzere 22.05.2019 tarihinde imzalanan "Satış
+Vaadi Sözleşmesi" ile KDV dâhil 73.677.000 TL'ye satın alınmıştır. Projenin inşaatı devam etmektedir.
+Muğla İli, Bodrum ilçesi, Çarşı Mahallesi'nde 417,89 m2 olan arsa üzerindeki "Avlulu Kargir Ziraat
+Bankası Binası” 12.06.2019 tarihinde 11.000.000 TL'ye satın alınmıştır. Parsel üzerinde "İşyeri ve
+Konaklama Tesisi (otel)" projesi geliştirilecektir. Proje için Koruma Amaçlı Nazım ve Uygulama İmar
+Planı Değişikliği çalışmaları devam etmektedir.
+Ziraat GYO'nun portföyünde yer alan gayrimenkullerin işletilmesi başta olmak üzere, proje geliştirme,
+yatırım ve kiralama yönetimi faaliyetleri göstermek amacıyla %100 hissesi Ziraat GYO'ya ait 5.000.000
+TL sermayeli Ziraat işletme Yönetimi ve Gayrimenkul Geliştirme A.Ş. 27.06.2019 tarihinde kurulmuştur.
+Portföyünde Sabiha Gökçen Havaalanı karşısında yer alan ve her türlü ticari faaliyete uygun toplam
+93.188 rn2 alana sahip iki adet arsanın bulunduğu Konkur İnşaat Yatırım ve Pazarlama A.Ş. hisselerinin
+%50'si 30.10.2019 tarihinde 82.160.535 TL bedelle alınmıştır.
+2020
+1.886.279.500 TL ayni (30 adette toplam 119 bağımsız bölümden oluşan gayrimenkul) ve
+1.000.000.000 TL nakdi olmak üzere toplam 2.886.279.500 TL büyüklüğünde varlık karşılığında toplam
+2.220.215.000 TL sermaye artışı yapılarak Şirket'in çıkarılmış sermayesi 3.520.215.000 TL'ye
+yükselmiştir.
+Yurt dışında gayrimenkul yatırımı yapılmasına devam edilmesi projeksiyonuna yönelik olarak, Bosna'da
+ZiraatBank BH d.d. ve 3. şahıslara kiralama işlemi yapmak amacıyla %100 ortaklık payı ve 34.931.112
+KM sermaye ile Ziraat G YO d.o.o Sarajevo şirketi 22.06.2020 tarihinde kurulmuştur. Bu kapsamda
+Saraybosna'da bulunan ZiraatBank BH d.d. Genel Müdürlük binası satın alınmıştır. Zemin ve ilk 7 kat
+Ziraat Bank BH d.d.lye kiralanmıştır. Diğer katların kiralama işlemi devam etmektedir.
+Portföyde bulunan İstanbul Kozyatağı Binası, 1UFM'de bulunan Ziraat Kuleleritnin tamamlanması
+sonrasında üst katlarının boşaltılacak olması dikkate alınarak 15.09.2020 tarihinde KDV dâhil
+45.000.000 TL'ye satılmıştır.
+İstanbul İli, Üsküdar ilçesi, Burhaniye Mahallesi'nde, yüzölçümü 1.548,87 rn2 olan arsanın 343/492
+hissesi 11.08.2020 tarihinde 5.576.000 TL'ye portföye dâhil edilmiştir. 12.08.2020 tarihinde Güneri
+Şehircilik inşaat Pazarlama ve Tic. A.Ş. ile Kat Karşılığı Usülü Anahtar Teslim İnşaat Yapım Sözleşmesi
+imzalanmıştır. Projede toplam 13 konut, 3 dükkân bulunmakta olup, 4 konut ve 1 dükkân Ziraat GYO'ya
+aittir. Projenin inşaatı devam etmektedir.
+Ayni sermaye yolu ile portföye dâhil edilen İstanbul Göztepe Pırlanta Sitesinde yer alan 70 adet
+bağımsız bölümün 58 adedi toplam 53.105.095 TL'ye satılmıştır.
+Satış Vaadi Sözleşmesi ile alınan İstanbul Kartal Rota Mavi Sitesinde yer alan 140 adet bağımsız
+bölümden 44 adedinin satış toplam 21.138.613 TL olarak gerçekleşmiştir.
+Muğla İli, Fethiye ilçesi, Cumhuriyet Mahallesi'nde toplam yüzölçümü 1.590 m2 olan arsa niteliğindeki
+ve limana komşu durumda gayrimenkuller 26.11.2020 tarihinde 9.939.500 TL bedelle satın alınmıştır.
+Mevcut binalar yıkım aşamasında olup, gayrimenkuller üzerinde işyeri ve konaklama tesisi (otel) projesi
+geliştirilmektedir.
+İstanbul ili, Fatih ilçesi, Alemdar Mahallesi'ndeki "Bahçeli Ziraat Bankası Binası" nitelikli gayrimenkul
+13.07.2020 tarihinde Ziraat GYO'ya ayni sermaye olarak 45.000.000 TL bedel ile devrolmuştur. Tarihi
+eser tescilli taşınmaz, Şirket'e ait Cağaloğlu Binası ile bir bütün halinde otel ve işyeri olarak
+projelendirilmektedir.
+16
+YATIRIM
+FİNANSMAN
+===== PAGE 17 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+İstanbul ili, Kadıköy ilçesi, Osmanağa Mahallesitndeki "Kargir Apartman" nitelikli gayrimenkul
+10.07.2020 tarihinde Ziraat G YO'ya ayni sermaye olarak 28.213.000 TL bedel ile devrolmuştur. Kiraya
+verilmesi planlanan taşınmaz üzerinde çelik takviyeli statik iyileştirme, tadilat, bakım ve onarım
+yapılması kararlaştırılmış olup, bu işlemlerin ilk basamağı olan söküm işlerine başlanmıştır.
+4.3 Faaliyet Alanları
+Ziraat GYO, gayrimenkuller, gayrimenkul projeleri, gayrimenkule dayalı haklar, sermaye piyasası
+araçları ve Sermaye Piyasası Kurulunca belirlenecek diğer varlık ve haklardan oluşan portföyü işletmek
+amacıyla paylarını ihraç etmek üzere kurulan ve sermaye piyasası mevzuatında izin verilen diğer
+faaliyetlerde bulunabilen sermaye piyasası kurumudur.
+Şirket; faaliyet esasları, yapamayacağı işler, yatırım faaliyetleri, yatırım yasakları, yönetim sınırlamaları,
+portföy sınırlamaları ve portföy çeşitlendirmesi ile mutlak hakların tesisi ve tapu işlemleri hususunda
+Sermaye Piyasası Kurulu'nun düzenlemelerine ve ilgili mevzuata uymaktadır.
+Ziraat GYO tüm gayrimenkul portföyünü "yatırım amaçlı gayrimenkuller" ve "stoklar" altında takip
+etmektedir.
+Şirket'in tüm yatırım amaçlı gayrimenkul portföyü; kira getirili gayrimenkuller, projeler ve arsalardan
+oluşmaktadır.
+4.4 Portföy Hakkında Bilgiler
+Şirket'in hâlihazırda portföyünde, 15 adet projesi, 3 adet arsası ve 30'u yurtiçinde, 2'si yurtdışında olmak
+üzere 32 adet binası bulunmaktadır. Son değerleme raporlarına göre bu gayrimenkullerin toplam
+değerleri 4,6 milyar TL seviyesindedir. Toplam değerin %46'sını projeler, %36'sını kira getirili varlıklar
+ve %18'ini arsalar oluşturmaktadır. Şirket'in yurtdışındaki varlıkları Frankfurt (Almanya) ve Saraybosna
+(Bosna) şehirlerinde bulunurken, diğer varlıkları Türkiye'nin 9 farklı şehrinde yer almaktadır. Şirket'in
+toplam portföy değerinin %64jünü İstanbul'da bulunan gayrimenkuller oluşturmaktadır.
+FRANKFURT
+2
+ı Bina (2.353 m )
+ALMANYA
+BOSNA
+SARAYBOSNA
+2
+ı Bina (9.009 m )
+İZMİR
+2
+2 Bina (11.255 m )
+2
+3 Proje (9.945 m )
+2
+ı Arsa (79.745 m )
+MUĞLA
+2 Proje (4.353 m )
+Kaynak: Şirket sunumu, Değerleme raporlan
+İSTANBUL
+16 Bina (49.595 m )
+2
+7 Proje (453.197 m )
+2
+2 Arsa (8.185 m )
+KOCAELİ
+2
+1 Bina (641 m )
+1 Proje (25.164 m2)
+ANTALYA
+2
+ı Bina (2.782m )
+ANKARA
+8 Bina (130.808 m2)
+2
+ı Prole (5.413m )
+KAHRAMANMARAŞ
+ı Proje (3.075 m )
+17
+ERZURUM
+1 Bina
+(8.400 m2)
+ŞANLIURFA
+2
+ı Bina (11.247 m )
+YATIRIM
+FİNANSMAN
+===== PAGE 18 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Gayrimenkullerin Ekspertiz Değerlerinin Coğrafi Dağılımı (TL)
+TL
+Yurti i
+İstanbul
+İzmir
+Ankara
+Kocaeli
+anlıurfa
+Mu la
+Erzurum
+Antal a
+K.Mara
+Yurtdı ı
+Alman a
+Bosna
+Portfö
+Arsa
+867.005.000
+301.650.ooo
+565.355.000
+867.005.000
+Bina
+1.407.468.250
+692.538.750
+39.505.000
+572.475.000
+4.000.000
+40.330.000
+22.939.500
+17.300.000
+18.380.000
+293.209.177
+131.494.000
+161.715.177
+1.700.677.427
+proje
+2.113.799.675
+ı .998.599.675
+60.600.000
+12.960.000
+30.500.000
+11.140.000
+2.113.799.675
+Toplam
+Portföydeki Payı
+4.388.272.925
+2.992.788.425
+665.460.000
+585.435.000
+34.500.000
+40.330.000
+22.939.500
+17.300.000
+18.380.000
+ı ı .140.000
+293.209.177
+131*494.000
+161.715.177
+4.681.482.102
+93,70/0
+63,90/0
+14,20/0
+12,50/0
+0,70/0
+0,90/0
+0,50/0
+0,40/0
+0,40/0
+0,20/0
+6,30/0
+2,80/0
+3,50/0
+Kaynak: D*rleme raporları
+Kira Getirili Gayrimenkuller
+Kira Getirili Gayrimenkuller
+Next Level Ahşvenş Merkezi
+Sarajevo Binası
+Maslak Bınalan
+Frankfurt Ofis Binası
+Beyoğlu Binası
+Bahçekapı Binası
+Beyazıt Bınası
+Okul Binası
+Otel Binası
+Aksaray Binası (Turgut Özal Millet Cd )
+Bahçekapı Postane Cad Binası
+Beşiktaş Binası
+Kadıköy Rıhtım Binası
+Cağaloğlu Binası
+Galatasaray Binas:
+Yenişehir Binası
+Mecidiyeköy Binası
+Cınarfr Binası
+Aksaray Binası (Cerrahpaşa Cd )
+Göztepe Binası
+Kızılay Binası
+Bornova Binası
+Antalya Banası
+Erzurum Bınası
+Adakale Binatan
+Cebecı Bınası
+Şehreminı Binası
+Yenişehir Ihlamur Sokak gınası
+Tünet Binası
+Bayrampaşa
+Karamursel Binası
+Çankaya Binası
+Toplam
+Kaynak: Şirket verisi, D*rlema raporları
+Şehir
+Ankara
+Sarajevo
+İstanbul
+Frankfurt
+İstanbul
+İstanbul
+İstanbul
+Ankara
+Şanlıurfa
+İstanbul
+İstanbul
+İstanbul
+İstanbul
+jstanbıN
+İstanbul
+Ankara
+İstanbul
+İzmir
+İstanbul
+İstanbul
+Ankara
+İzmir
+Antalya
+Erzurum
+Ankara
+Ankara
+İstanbul
+Ankara
+İstanbul
+İstanbul
+Kocaeli
+Ankara
+Kiralanabilir Alan (m2)
+32.188
+9009
+15.027
+2253
+4 304
+3170
+1.926
+11 282
+11 247
+5640
+1198
+1 408
+2887
+ı .480
+1 302
+3.361
+2230
+7 904
+2 168
+1,950
+2 450
+3351
+2 527
+7.045
+2610
+2358
+1770
+2 498
+418
+862
+679
+528
+149.930
+18
+2020 Yıl Sonu Değeri (mn TL)
+433,70
+161
+152,20
+13150
+116,70
+68,50
+5580
+45,00
+40,30
+39,40
+39,10
+36,50
+36,10
+31.30
+2930
+2720
+26,10
+20,50
+20,20
+20,00
+19,80
+19.00
+18.40
+17,30
+16,90
+14,10
+12,60
+12,00
+4,60
+4,30
+4,00
+380
+1.677,90
+YATIRIM
+FİNANSMAN
+===== PAGE 19 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Ekspertiz Değerine Göre 10 Büyük Kira Getirili Gayrimenkul
+Ankara Next Level AVM
+2020 yılsonu değerleme raporlarına göre, kira getirili
+gayrimenkullerden en değerli taşınmaz ticari hayatın ve yaya
+yoğunluğunun olduğu, önemli kamu binalarının yer aldığı
+Ankara'nın merkezi lokasyonlarından birinde bulunan Next Level
+AVM'dir. 9 Temmuz 2020 tarihinde 421,7 milyon TL değerle,
+Ziraat Bankası tarafından ayni sermaye olarak Ziraat GYO'ya
+devredilmiştir. Gayrimenkulün toplam kiralanabilir alanı 32.188
+m2dir. Kiralama dâhil her türlü işlemlerinin yönetiminin Şirket'in
+İşletme Yönetimi tarafından
+bağlı
+ortaklığı Ziraat
+gerçekleştirilmesi hususunda sözleşme imzalanmıştır. Anılan
+sözleşme kapsamında, Ziraat işletme Yönetimi; alt kiracılardan
+elde ettiği kiralama gelirlerinden, AVM için yapılan ortak giderler
+ile kendi genel yönetim giderlerini düşerek AVM'nin net gelirini
+hesaplamakta ve net gelir üzerinden kira bedelini yıllık olarak Şirket'e ödemektedir.
+AVM'de 2020 yılsonu itibariyle, 117 adet mağaza alanı bulunmakta olup 85 adet mağaza faaliyet
+göstermektedir. Sözleşme ve görüşme aşamasındaki 11 mağaza ile mağaza bazlı doluluk oranının %83
+seviyesine ulaşması öngörülmektedir. Next Level AVM'de hizmet veren mağazalarla ciro kirası ve asgari
+kira yöntemine göre kiralama sözleşmeleri yapılabilmektedir. Ciro kirası yöntemi ile sözleşme yapılan
+kiracılar, faaliyetlerinden elde ettikleri cironun belirlenen bir oranı esas alınarak kira öderken asgari kira
+yöntemi ile sözleşme yapılan kiracılar sözleşmesinde kararlaştırılan sabit bir tutar üzerinden kira bedeli
+ödemektedir. Pandemi nedeniyle ülke genelinde alınan kapama kararları çerçevesinde, 15 Mart - 31
+Mayıs 2020 döneminde sabit kira bedeli belirlenen kiracılar için kira ödemesiz dönem belirlenmiş; sabit
+kirası olmakla birlikte, mağaza faaliyetine devam eden kiracıların kira bedelleri bu dönem için ciro
+kirasına dönüştürülmüştür. Bu dönemde kiralarda yapılan indirimler ve sabit kira uygulamasından ciro
+kirası uygulamasına geçiş sonucunda Ziraat işletme Yönetimi'nin kira gelirlerinde yaklaşık %40
+seviyelerinde düşüş yaşanmıştır. Pandemi şartlarının normalleşmesi ile birlikte geçici kira değişiklikleri
+sonlandırılarak ana sözleşmelerinde belirtilen kira tutarlarına dönülmesi hedeflenmektedir. Net gelir
+üzerinden kira alınan AVM'nin güncel ekspertiz değeri 433,66 milyon TL'dir.
+Sarajevo Binası
+Bosna Hersek'te Ziraat GYO'nun %100 bağlı ortaklığı olan Ziraat
+GYO d.o.o Sarajevo tarafından 22.06.2020 tarihinde 117,8 milyon
+TL (34 milyon Bosna Hersek Markı) bedelle satın alınan binanın
+toplam kiralanabilir alanı 9.009 m2dir. 14 katlı binanın 7 katı
+ZiraatBank Bosna'ya kiralanmış olup kalan 7 ofis katının da
+kiralama işlemleri ise devam etmektedir. 2020 yılında 1,6 milyon
+BAM (Bosna Hersek Markı) yıllık kira bedeli ZiraatBank Bosna'dan
+peşin olarak tahsil edilmiştir. 2020 yılsonu itibariyle güncel
+ekspertiz değeri 161 milyon TL (35,17 milyon BAM)'dir.
+Maslak Binaları
+Ayazağa/lstanbul'da bulunan Maslak Binaları, 9 Kasım 2016
+tarihinde 126,3 milyon TL değerle, Ziraat Bankası tarafından ayni
+sermaye olarak Ziraat GYO'ya devredilmiştir. Ofis kullanımının
+yoğunlaştığı bir bölge olması sebebiyle ticari potansiyeli yüksek
+olan ve 2 bloktan oluşan gayrimenkulün toplam kiralanabilir alanı
+15.027 m2dir. Gayrimenkul Ziraat Bankası'na kiraya verilmiş olup
+2020'de 14,8 milyon TL kira geliri elde edilmiştir. Güncel ekspertiz
+değeri 152,2 milyon TL'dir.
+19
+iği
+YATIRIM
+FİNANSMAN
+===== PAGE 20 =====
+Ziraat GYO
+Fiyat Tespit Raporu
+Frankfurt Binası
+Almanya'nın ekonomik anlamda güçlü merkezlerinden biri olan
+Frankfurt'un şehir merkezinde yer alan ofis binası Ziraat G YO
+tarafından 23 Nisan 2018 tarihinde 47,6 milyon TL (10,2 milyon
+Avro) bedel ile satın alınmıştır. Binanın toplam kiralanabilir alanı
+2.353 m2dir. Ziraat Bank International A.G. ve yerel avukatlık
+bürosu ve noterlik yapan kuruma kiraya verilen gayrimenkulden
+2020 yılında 6 milyon TL kira geliri elde edilmiştir. Güncel
+ekspertiz değeri 131 milyon TL (13,9 milyon Avro)'dir.
+İstanbul Beyoğlu Binası
+İstiklal Caddesi (Beyoğlu/lstanbul) üzerinde bulunan iki
+mağaza ve bir apartman nitelikli gayrimenkulün yakın
+çevresinde Taksim meydanı, Gezi Parkı, Galatasaray Lisesi
+gibi önemli alanlar yer almaktadır.
+9 Kasım 2016
+tarihinde Ziraat Bankası tarafından ayni sermaye olarak
+devredilen bina toplam 4.304 m2 kiralanabilir alana sahiptir.
+Ziraat Bankası'na kiraya verilen binadan 2020 yılında 5,7
+milyon TL kira geliri elde edilmiştir. Güncel ekspertiz değeri
+116,7 milyon TL'dir.
+İstanbul Bahçekapı Binası
+Fatih/lstanbul'da iki mağaza ve bir banka binasından oluşan
+gayrimenkul Ziraat Bankası tarafından ayni sermaye olarak 13
+Temmuz 2020 tarihinde portföye eklenmiştir. Eminönü'nün
+merkezi konumuna oldukça yakm olan ve çeşitli ulaşım
+ağlarına da birkaç dakika uzaklıkta bulunan ve toplam 3.170
+m2 kiralanabilir alana sahip olan gayrimenkul Ziraat Katılım
+Bankası'na kiraya verilmiştir. 2020 yılında 1 milyon TL kira
+geliri elde edilmiştir. Güncel ekspertiz değeri 68,5 milyon
+TL'dir.
+İstanbul Beyazıt Binası
+Fatih/lstanbul'da bulunan apartman nitelikli bina, sosyo-
+ekonomik yönden, üst düzey gelir grubunun genellikle iş
+merkezi ve ofis olarak tercih ettikleri alanları kapsamaktadır ve
+Beyazıt çarşı, Sultanahmet Camii, Laleli, İstanbul Üniversitesi,
+Gülhane parkı vb. birçok tarihi eserlerin olduğu, turistik ve
+ticaret yönünden son derece hareketli bir bölgede yer
+almaktadır. 10 Kasım 2016 tarihinde Ziraat Bankası tarafından
+ayni sermaye olarak devredilen bina toplam 1.926 m2
+kiralanabilir alana sahiptir. Ziraat Bankası ve Demsa Holding
+A.Ş.'ye kiraya verilen binadan 2020 yılında 4,3 milyon TL kira
+geliri edilmiştir. Güncel ekspertiz değeri 55,8 milyon TL'dir.
+20
+YATIRIM
+FİNANSMAN

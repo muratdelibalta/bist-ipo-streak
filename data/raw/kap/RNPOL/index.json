@@ -1,0 +1,95 @@
+{
+ "code": "RNPOL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 979932,
+   "publishDate": "26.11.2021 20:21:40",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Rainbow Polikarbonat Sanayi Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_979932_1.pdf",
+     "name": "Rainbow Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7d3c2e71017d5d3c93767ff1",
+     "bytes": 231132
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 979947,
+   "publishDate": "26.11.2021 21:05:51",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Rainbow Polikarbonat Sanayi Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_979947_1.pdf",
+     "name": "Rainbow Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7d3c2e72017d5cb11d847a25",
+     "bytes": 4863321
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 979933,
+   "publishDate": "26.11.2021 20:23:31",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Rainbow Polikarbonat Sanayi Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_979933_1.pdf",
+     "name": "Rainbow İzahname 1.Bölüm.pdf",
+     "id": "4028328c7d3c2e71017d5d3854467fb8",
+     "bytes": 4559372
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 979900,
+   "publishDate": "26.11.2021 18:13:00",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 980635,
+   "publishDate": "02.12.2021 11:57:33",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "RNPOL Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_980635_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d7d3c303f017d7a5a6e1445fe",
+     "bytes": 217024
+    },
+    {
+     "n": 2,
+     "file": "sonuc_980635_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d7d3c303f017d7a5a6e1d45ff",
+     "bytes": 123307
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

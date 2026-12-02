@@ -1,0 +1,78 @@
+{
+ "code": "MAKIM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1034724,
+   "publishDate": "03.06.2022 20:50:59",
+   "kapTitle": "MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "MAKIM",
+   "summary": "MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1034724_1.pdf",
+     "name": "Makim Makina Teknolojileri A Ş  Tasarruf Sahiplerine Satış Duyurusu-Onaylı.pdf",
+     "id": "4028328d80e9179201812ab0870d3dcf",
+     "bytes": 188398
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1034725,
+   "publishDate": "03.06.2022 20:53:31",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Makim Makine Teknolojileri Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1034725_1.pdf",
+     "name": "Makim_Makina_Fiyat_Tespit_Raporu.pdf",
+     "id": "4028328d80e9179201812a2e73c43961",
+     "bytes": 2320175
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1034691,
+   "publishDate": "03.06.2022 19:10:40",
+   "kapTitle": "MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "MAKIM",
+   "summary": "MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.PAYLARININ HALKA ARZINA İLİŞKİN İZAHNAME",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1034691_1.pdf",
+     "name": "Makim_İzahname_SPK_Onaylı-1-56.pdf",
+     "id": "4028328c80e9179001812a530f8414ff",
+     "bytes": 4119114
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1036836,
+   "publishDate": "13.06.2022 09:11:08",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Makim Makina Teknolojileri Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1036836_1.pdf",
+     "name": "Makim Makina Teknolojileri Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları.pdf",
+     "id": "4028328c812b714b01815b98815135a1",
+     "bytes": 390970
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

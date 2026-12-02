@@ -1,0 +1,49 @@
+code,field,verifier_value,pipeline_value,equal,verdict,explanation
+UNLU,x_existing_shares (verifier: offered_base - new_shares),8263851,8263851,yes,,
+SELVA,x_existing_shares (verifier: offered_base - new_shares),13000000,13000000,yes,,
+ESCAR,x_existing_shares (verifier: offered_base - new_shares),2180000,2180000,yes,,
+KIMMR,x_existing_shares (verifier: offered_base - new_shares),0,65000000,no,pipeline_wrong,"All 65,000,000 offered shares are newly issued (capital 175,000,000 -> 240,000,000, result announcement). Pipeline says existing_shares=65000000, i.e. o_share_existing_pct=100 in the final data set; correct is 0."
+IHAAS,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+MIATK,x_existing_shares (verifier: offered_base - new_shares),4500000,4500000,yes,,
+DAPGM,x_existing_shares (verifier: offered_base - new_shares),30020000,30020000,yes,,
+YYLGD,x_existing_shares (verifier: offered_base - new_shares),28400000,28400000,yes,,
+KLRHO,x_existing_shares (verifier: offered_base - new_shares),97500000,97500000,yes,,
+OBASE,x_existing_shares (verifier: offered_base - new_shares),3500000,3500000,yes,,
+AZTEK,x_existing_shares (verifier: offered_base - new_shares),5000000,5000000,yes,,
+HKTM,x_existing_shares (verifier: offered_base - new_shares),2000000,2000000,yes,,
+EUPWR,x_existing_shares (verifier: offered_base - new_shares),5000000,5000000,yes,,
+FORTE,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+ENERY,x_existing_shares (verifier: offered_base - new_shares),14000000,14000000,yes,,
+TARKM,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+MEKAG,x_existing_shares (verifier: offered_base - new_shares),4400000,4400000,yes,,
+BEGYO,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+PATEK,x_existing_shares (verifier: offered_base - new_shares),13000000,13000000,yes,,
+BORSK,x_existing_shares (verifier: offered_base - new_shares),30000000,30000000,yes,,
+ODINE,x_existing_shares (verifier: offered_base - new_shares),22100000,22100000,yes,,
+DCTTR,x_existing_shares (verifier: offered_base - new_shares),7500000,7500000,yes,,
+GUNDG,x_existing_shares (verifier: offered_base - new_shares),1000000,1000000,yes,,
+CGCAM,x_existing_shares (verifier: offered_base - new_shares),11000000,11000000,yes,,
+MOPAS,x_existing_shares (verifier: offered_base - new_shares),14330000,14330000,yes,,
+VSNMD,x_existing_shares (verifier: offered_base - new_shares),7000000,7000000,yes,,
+KLYPV,x_existing_shares (verifier: offered_base - new_shares),10193621,10193621,yes,,
+ENDAE,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+BULGS,x_existing_shares (verifier: offered_base - new_shares),4500000,4500000,yes,,
+ECOGR,x_existing_shares (verifier: offered_base - new_shares),0,110000000,no,pipeline_wrong,"All 110,000,000 offered shares are newly issued (capital 430,000,000 -> 540,000,000, sale announcement p1). Pipeline says existing_shares=110000000, i.e. o_share_existing_pct=100 in the final data set; correct is 0."
+FRMPL,x_existing_shares (verifier: offered_base - new_shares),10000000,10000000,yes,,
+SOHOE,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+ALBTN,x_existing_shares (verifier: offered_base - new_shares),21000000,21000000,yes,,
+KARCL,x_existing_shares (verifier: offered_base - new_shares),18000000,18000000,yes,,
+QUICK,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+BKRGY,x_existing_shares (verifier: offered_base - new_shares),0,0,yes,,
+SELVA,x_nom_dist_inst_dom,6616000,4301000,no,pipeline_wrong,"Value of the uncorrected announcement 943300; the correction SELVA/sonuc_943588_1.pdf (22.06.2021 17:20:22), table row for this group, gives 6616000."
+SELVA,x_nom_dist_inst_for,11064000,13379000,no,pipeline_wrong,"Value of the uncorrected announcement 943300; the correction SELVA/sonuc_943588_1.pdf (22.06.2021 17:20:22), table row for this group, gives 11064000."
+KIMMR,dataset_v4.o_share_existing_pct,0,100,no,pipeline_wrong,see x_existing_shares
+KIMMR,dataset_v4.o_free_float_pct,27.0833,,no,pipeline_wrong,"empty in the data set; 65,000,000 / 240,000,000 (primary-market page: 27,08)"
+KIMMR,dataset_v4.c_mcap_tl,612500000,,no,pipeline_wrong,"empty in the data set; 175,000,000 x 3,50"
+ECOGR,dataset_v4.o_share_existing_pct,0,100,no,pipeline_wrong,see x_existing_shares
+ECOGR,dataset_v4.o_free_float_pct,20.3704,,no,pipeline_wrong,"empty in the data set; 110,000,000 / 540,000,000"
+ECOGR,dataset_v4.c_mcap_tl,4472000000,,no,pipeline_wrong,"empty in the data set; 430,000,000 x 10,40"
+CGCAM,dataset_v4.o_free_float_pct,25,,no,pipeline_wrong,"empty in the data set because capital_after was not read; 42,000,000 / 168,000,000 (primary-market page: 25)"
+CGCAM,dataset_v4.c_mcap_tl,2740000000,,no,pipeline_wrong,"empty in the data set because capital_before was not read; 137,000,000 x 20,00"
+KLRHO,dataset_v4.o_has_additional_sale,1,0,no,pipeline_wrong,"sale announcement p2 provides for 19,500,000 additional shares"
+ESCAR,dataset_v4.d_alloc_retail_pct,79.39,,no,pipeline_wrong,"empty in the data set; result table row Yurtiçi Bireysel Yatırımcılar 79,39"

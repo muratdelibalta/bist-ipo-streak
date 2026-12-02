@@ -1,0 +1,70 @@
+{
+ "code": "MAREN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 964372,
+   "publishDate": "17.09.2021 18:25:54",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Margün Enerji Üretim Sanayi ve Ticaret A.Ş Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_964372_1.pdf",
+     "name": "Margün - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7b64858a017bf44a36ad642f",
+     "bytes": 184501
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 964370,
+   "publishDate": "17.09.2021 18:25:25",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Margün Enerji Üretim Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_964370_1.pdf",
+     "name": "Margün Fiyat Tespit Raporu ve Ekinde Sorumluluk Beyanları.pdf",
+     "id": "4028328d7b64858a017bf44611b163e3",
+     "bytes": 2486600
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 964580,
+   "publishDate": "20.09.2021 18:10:32",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 965209,
+   "publishDate": "24.09.2021 18:01:45",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Margün Enerji Üretim Sanayi ve Ticaret A.Ş.  nin Halka arzına ilişkin sonuçlar ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_965209_1.pdf",
+     "name": "Margün Enerji - Satış Sonuç KAP Duyurusu..pdf",
+     "id": "4028328c7bf4b5e4017c184a71f164c2",
+     "bytes": 217328
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

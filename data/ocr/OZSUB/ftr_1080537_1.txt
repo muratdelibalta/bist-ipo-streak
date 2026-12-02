@@ -1,0 +1,2325 @@
+===== PAGE 1 =====
+GedikYatırıhı
+BALIK
+.j. 2.11*
+8.13
+özsu Balık Üretim AŞ.
+Halka Arz Fiyat Tespit Raporu
+16.09.2022
+4440425,
+===== PAGE 2 =====
+.ğ.iŞ.•-
+İçindekiler
+1. Yönetici Özeti...
+2. Şirket ve Faaliyetleri Hakkında Bilgiler
+2M Şirkefin Genel Bilgileri ..
+22 Şirketlin Faaliyetleri
+2.3 Özsu'nun Satrşları Hakkında Genel Bilgi.....
+2.4 Finansal Bilgiler...
+2.41 Gelir Tablosu........ .. .. .. .. .. .. .. .. .. .. .. .. - ... ... ... ..
+2.4.2 Bilanço
+3. Sektör Hakkında Bilgi ..
+3.1 Dünyada Su Ürünleri Sektörü
+3.2 Türkiye'de Su Urünleri Sektörü
+3.3 Özsu'nun Faaliyet Gösterdiği Sektör ve Pazarlardaki Avantajları
+3.4 Özsu'nun Faafiyet Gösterdiği Sektör ve Pazarlardaki Dezavantajları
+4. Değerleme Çalışması
+4.1. Değerleme Çalışmasına İlişkin Beyan.
+4.2. Değerlemeye ilişkin Veri Kaynakları, Genel Varsayımlar ve Sınırlayıcı Şartlar
+4.3. Değerleme Proje Ekibi
+5. Değerleme Analizi.-..
+5.1 Değerlemede Kullanılan Yöntemler
+5.2 Pazar Yaklaşmı (Çarpan Analizi) ...
+5.2.1 Yurt Dış Benzer Şirketler Çarpan Değerleri...
+5.22 Yurt İçi Gıda Endeksi Şirketleri Çarpan Değerleri
+5.2.3 Çarpan Analizine Göre Değerleme Sonuçları
+5.3 indirgenmiş Nakit Akımları Analizi
+5.3.1 Varsayımlar...........
+5.3.2 Getir Tablosu
+5.3.3 işletme Senayesi ihtiyacı ..
+5.3.4 Yatırm Harcamaları ve Amortisman
+5.3.5 Net Finansal Borç veya Net Nakit
+5.3.6 Ağrrhkh Ortalama Sermaye Maliyeti (AOSM)
+5.3.7 İndirgenmiş Nakit Akımları .
+5.4 .. .. ,
+ZMO 435
+11
+15
+23
+.-24
+..24
+..24
+...25
+25
+..26
+..27
+..27
+28
+29
+.30
+.30
+.30
+31
+.32
+...32
+..32
+.33
+===== PAGE 3 =====
+GedjkYatırım
+1. Yönetici özeti
+16.09.2022 tarihli ve 2022/02 sayılı bu rapor, 17.09.2021 ve 01.07.2022 tarihlerinde Özsu Balık Uretim Anonim Şirketi
+("ÖzsU", 'Cihraçq” veya "Şirket") ile Gedik Yatınm Menkul Değerler A.Ş. CGedik Yatırım") arasında imzalanmış olan
+Halka Arz Aracılık Sözleşmesi ile ek protokol kapsamında Şirket'in özsermaye değeri ve beher pay değerinin Sermaye
+Piyasast Kurulu'nun 111.62-1 sayıl! "Sermaye Piyasasında Değerleme Standartlan Hakkında Tebliğ"i gereği
+Uluslararası Değerfeme Standartları'na uygun olarak tespiti amacıyla ve Sermaye Piyasası Kurulu Karar Organı'nm
+11.04.2019 tarih ve 21/500 sayılı kararı çerçevesinde hazırlanmıştır.
+Proje Ekibi: Konusunda uzman çalışma ekibi, Gedik Yatırım Kurumsal Finansman departmanı müdürleri tarafından
+yönetilmiştir. Ekipt SPK mevzuatlan uyarınca hazırlanan bu raporu hazırlayabilmek için gerekli kalite, ehliyet ve
+toplamda 26 "Ilık tecrübeye sahiptir.
+Seda Demirelli Küçükmeral, Gedik Yatırım Kurumsal Finansman Müdürü, aracr kurumların ve bankalann kurumsal
+finansman ekiplerindeki 8 yıllık deneyiminde, yerli ve yabancı çok sayrda şirketin halka ara, borçlanma araçları
+ihraçlan ve birleşme ve devralma projelerinde finansal danışmanhk vermiştir. Gedik Yatırım'daki görevi esnasında 3
+halka arzm başarıyla tamamlanmasında görev atmıştır. Seda Demirelli Küçükmeral, Koç Üniversitesi Ekonomi ve
+İşletme Lisansları ile aynı okulda işletme Yüksek Lisans mezunudur (SPL Düzey 3 lisans, sicil no.207205),
+Recep Bozkurt, Gedik Yatırım Kurumsal Finansman Müdürü, aracı kurumların ve bankaların kurumsal finansman
+ekiplerindeki 11 yıllık deneyiminde, yerli ve yabancı çok sawda şirketin halka arzı, borçlanma araçları ihraçlan ve
+birleşme ve devralma projelerinde finansal danışmanlık vermiştir. Recep Bozkurt, Erciyes Üniversitesi İktisadi ve İdari
+Bölümler Fakültesi İşletme Lisansları ile New York Institute of Technology (NYIT) işletme Yüksek Lisans mezunudur
+(SPL Düzey 3 lisans, sicil no.206166).
+İsmail AY, Gedik Yatınm Kurumsal Finansman Müdürü, kurumsal finansman ekiplerindeki 1 yıllık deneyimi ile
+Senaye Piyasası Kurulu Uzmanlığı'ndaki 6 yıllık deneyimi ile, çok sayıda şirketin halka arzt, borçlanma araçları
+ihraçlan ve birleşme ve devralma projelerini sonuçlandı rmışttr. İsmail AY) Ankara Üniversitesi Siyasal Bilgiler Fakültesi
+Siyaset Bifimi ve Kamu Yönetimi Mezunudur. (SPL Düzey 3 lisans, sicil no. 917085).
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasınını SPK'nm Sermaye Piyasasında Değerleme
+Standartları Hakkında Tebliğ (111-621) ve Uluslararası Değerleme Standartları dikkate alınarak 4.1 no.lu başlıkta yer
+alan etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+Değerlendirmemizde kullanılan veriler, Şirket adına Eren Bağımsız Denetim A.Ş. tarafından 31.12.2019 31.122020,
+31.12.2021 ve 30.06.2022 için hazırlanan özel amaçlı bağımsız denetim raporları, kamuya açık olan kaynaklardan
+edinilen bilgiler, Şirket yönetiminin 2022-2026 yıllan pro forma finansal tahminleri ve Gedik Yatırım'ın bulguları ve
+tahminlerine dayanmaktadır.
+Gedik Yatırım, değerleme çalışmasındaki anafizlerin kendi bilgisi dahilinde doğru ve güvenilir olduğunu beyan
+etmektedir.
+Gedik Yatırım, değerleme çalışması kapsamında Şirketin aktiflerinin fizikj mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır. Gedik Yatırım,
+değerleme çalışmasındaki analizlerine esas verilerinin doğru ve güvenilir olduğunu özen ve dikkatle sorgulamakta ve
+araştırmaktadır, Bilgi ve belgeler makul öfçüde değerfendirildiğinde bariz şekilde gerçeğe aykırı olduğuna ilişkin bir
+şüpheye ulaşılmamıştır. Kuflanılan geçmiş yıllara ait finansal bifgiler (özel bağımsız denetimden geçmiş finansal
+tablofar ve dipnotları) Şirket yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak
+olduğu varsayılmıştır. Ayrıca, Şirket tarafindan sağlanan veya Gedik Yatırım tarafından geçmiş yıllarm finansal
+performansına ilişkin Şirket yönetimi ile görüşülerek yapılan analizler neticesindeki tüm tahminler (projeksiyon verileri)
+Gedik Yatırım değerleme ekibinin sorgusundan geçmiştir. Bu sorgulama neticesinde en iyi gayret ile oluşturulan tahmin
+ve projeksiyonların makul olduğu değerlendirilmektedir. Şirket'in rekabet ettiği spesifik pazar ve ürüne ilişkin bağtmsız
+bir kuruluş tarafından gerçekleştirilmiş bir ticari inceleme raporu bulunmamaktadır. Dolaycsıyla, verilen tahminleri
+bağımsız bir rapor ile kıyaslamak mümkün değildir. Gedik Yatırtm olarak* Şjrkefin geçmiş finansal performansı da
+dikkate alınarak projeksiyonlarda kullanılan varsayımlar
+değerIendirilmiştir.
+Ö 435
+mümkün olduğunca muhafazakâr bir bakrş açısıyla
+===== PAGE 4 =====
+GedikYatırm
+Şirket'in halka arz edilecek pay başına değerinin tespitinde aşağıdaki iki temel yöntem kullanılmıştır.
+1. Pazar Yaklaşımr. Çarpan Analizi
+2. Gelir Yaklaşımı: İndirgenmiş Nakit Akımları ("İNA") Analizi
+Değerleme metodolojileri sektörün ve Şirket'in spesifik özelliklerine uygun olarak seçilmiştir. Uluslararası kabul görmüş
+olan bu iki yöntemin Şirket'in değerinin belirlenmesinde uygun olduğu kanaatindeyiz.
+Şjrket'in değerlemesinde İNA ve Çarpan Anafizferi eşit ağırlıklandırılmış olup, 384.422.049 TL özsermaye değerine
+ulaşılmıştır. Buna göre, çıkarılmış sermayesi 40.000.000 TL otan Şirket'in halka arz pay başına değeri 9,61 TL olarak
+hesaplanmıştır. %20 halka arz iskontosu sonrasında ise özsermaye değeri 307.537.639 TL, pay başına değer ise
+virgülden sonra ikinci basamağa yuvarlanarak 7,69 TL olarak hesaplanmıştır. Tamamı sermaye artırımı yoluyla halka
+arz edilecek nominal payların toplamı 20.000.000 TL'dir. Buna göre, halka arzın büyüklüğü 153.800.000 TL olup, halka
+açıklık oranı %33,3 olarak hesaplanmtşttr. Şirket'in halka arz sonrası çıkarılmış sermayesi 60.000.000 TL, özsermaye
+değeri ise 461.400.000 TL'ye tekabül etmektedir.
+SQ nüğ'u':
+İndirgenmiş Nakit Akışlan
+Piyasa Yaklaşımı - Yurt içi Benzer Şirket Çarpanları
+Piyasa Yaklaşımı - Yurt dış Benzer Şirket Çarpanları
+Ağırlıklandtnlmış Özkaynak Değeri
+Pay Adedi
+Ağırlıklandınlmış Pay Değeri
+A ğ İtR
+500/0
+362.684.373
+488.461.124
+323.858.327
+384.422.049
+40.000.000
+9,61 TL
+Bil ğ i
+Halka Arz öncesi Özkaynak Değeri
+Halka Arz İskontosu
+Halka Arz Iskontolu Özkaynak Değeri
+Halka Arz Öncesi Ödenmiş Sermaye
+Halka Arz Pay Başma Değer
+Sermaye Arürjm Oranı
+Sermaye Artırımı (Pay Adedi)
+Sermaye Artırımı (TL Tutar)
+Halka Arz Edilecek Pay Adedi
+Halka Arz Büyüklüğü
+Halka Arz Sonrası Piyasa Değeri
+Halka Arz Sonrası Ödenmiş Sermaye
+Halka Açıklık Oranı
+30.06.2022
+son 12 AY?
+384.422.049
+307.537.639
+40.000.000
+7,69
+50,000/0
+20.000.000
+153.800.000
+20.000.000
+153.800.000
+461.400.ooo
+60.000.000
+33t33%
+* Halka Arz Pay Başına Değer virgülden sonm ikinci basamağa yuvarlanmıştır.
+2, Şirket ve Faaliyetleri Hakkında Bilgiler
+21 Şirket'in Genel Bilgileri
+Özsu halihazırda sahip olduğu Tarım ve Orman Bakanlığı'ndan alınmış olan 4 adet su ürünleri yetiştiriciliği belgesi ile
+tedarik ettjği yavru balıkların üretimi ve satışı faafiyetinde bulunmaktadır. Şirket, "Demircili Köyü Sığacık Körfezi Urla,
+İzmii' adresinde deniz üzerinde kurduğu ağ kafeslerde çipura ve levrek batığı yetiştiriciliği faaliyetinin yanısıra balık
+yemi yapımında kullanılan balık unu ve balık yağı ile balık yemi katkı maddesi (balık yemferine karıştırılan tavuk unu,
+çinko, magnezyum gibi mineraller) ticareti de yapmaktadır-
+A44494ğ5
+Nenküj D
+www.'ğğd
+===== PAGE 5 =====
+GedikYatrım
+Semaye ve Ortakfrk Yapısı
+Şemsettin Kavalar
+Hasan Taygan
+Halka az edilecek paylar
+Toplam
+Kaynak: Bağımsız Denetim Raporu
+2,2 Şirket'in Faaliyetleri
+•AâİkaiâÜSontâğlXğ
+36.000.000
+4.000.000
+40.000.000
+Pay. Otati»iK
+10,0096
+36.000.000
+4.000.000
+20.000.000
+60.000.000
+33,330/0
+Şirket 1995 yılında yıllık 200 ton balık üretim kapasitesi ite iki ortaklı bir limitet şjrket ofarak izmiflde kurulmuştur.
+Şirket 1998'de yeni ruhsatlar alarak üretim kapasitesini arttırmış ve 2004 yılında mevcut ortakların Şirket'i satın
+atmasıyla yeniden yapılanmaya başlanmıştır.
+Özsu halihaztrda sahip olduğu Tarım ve Orman Bakanlığı'ndan alınmış olan 5.900 ton/yıl kapasiteli 4 adet su
+ürünleri yetiştiriciliği belgesj ile tedarik ettiği yavru balıkların üretimi ve satış faaliyetinde bulunmaktadır, Şirket,
+"Demircili Köyü Sığacık Körfezi Urla, İzmir' adresinde deniz üzerinde kurduğu ağ kafeslerde (mevcut durumda 102
+adet) çipura ve levrek batığı yetiştiriciliği faafiyetinin yanısıra balık yemi yapımında kullanılan balık unu, balık yağı ile
+balık yemi katkı maddesi (balık yemlerine karıştırılan tavuk unu, çinko, magnezyum gibi mineraller) ticareti de
+yapmaktadır. Aynca Şirket, üretim kapasitesinin yeterli olmadığı durumlarda sınırlı da orsa balık alım-satım faaliyetinde
+de bulunmaktadır- Öte yandan, Şirket'in yatırımını 2017 yılında tamamladığı kuluçkahane (yavru balık üretim) tesisi ve
+Tarım ve Orman Bakanlığı'ndan arınmış olan su ürünleri kuluçkahane belgesi de bulunmakla birlikte, kendisi yavru
+balık üretmemektedir. Bu tesis sahip olunan su ürünleri kuluçkahane belgesinin devri ile birlikte aynı sektörde faaliyette
+bulunan ilişkili taraf olmayan İknak Su Ürünleri Sanayi ve Ticaret Anonim Şirketi'ne (İknak) yavru balık üretiminde
+bulunmak üzere kiraya verilmiş olup söz konusu kiralamanın bitiş tarihi 30.09.2035'tir,
+Şirket'in açık denizlerde bulunan ağ kafeslerde yetiştirdiği çipura ve levrekler 2-3 gram iken yavru olarak büyük
+oranda Şirket'in sahip olduğu kuluçkahaneyi işleten ilknak'tan alınmakta ve büyütülmek üzere ağ kafeslere
+yerleştirilmektedir. Yavru balıkların 10 gün olarak kabul edilen adaptasyon süresinde %3-5 oranında kayıplar
+yaşanabilmektedir. Yavru halde alınan çipuranın nihai ürün haline gelmesi için 15 ay, levrek için ise 18 ay beklenmesi
+gerekmektedir. Adaptasyon süresi sonrasındaki tüm yetiştirme sürecinde ise levrekte %15-20; çipurada ise %12-17
+oranında kayıplar yaşanabilmektedir. Deniz yüzeyindeki ağ kafeslerde yetiştirilen balıklar piyasada oluşan talebe göre
+100 — 200 gr, 300 — 400 gr, 400 — 600 gr, 600 — 800 gr ve üstü büyüklüklere ulaştıklannda bütün ya da fileto halinde
+satılmakta olup satışlar ağırlıklı olarak 400 — 600 gr balıklardan olmaktadır. o.
+İçinde yetiştirilen balıkların bulunduğu ağ kafesler, denizlere halatlar, çapalar ve yüzdürücü şamandıralarla
+kurulmakta ve kullanılan teknoloji ile bu kafeslerin denizlerde dengeli ve sağlam durması sağlanmaya çatışılmaktadır.
+Bu kafesler kurulurken son 30 yıllık hava durumu verileri incelenerek yaşanabilecek en sert hava koşullarına karşı en
+doğru ve dayanıklı malzemeler seçilerek kurulmuştur. Bununla birlikte, Şirket son 15 yıldır üretim tesislerinde yetiştirdiği
+balıklara ilişkin doğar afet ve sert hava koşullarından doiayr büyük bir kayıp yaşamamıştır.
+Şirket'in balık üretiminde kullandığı en temel maliyet kalemlerinden olan ve yurtiçindeki üreticilerden temin
+edilebilen balık yeminin ana hammaddesi olan balık unu ve balık yağı genelde besleyicilik değeri çok yüksek olan
+hamsi balığından elde edilmektedir. Şirket balık yemi yaprmmda kullanılan balık yağı ve balık ununu büyük oranda
+yurtdışından Karadeniz'e kıyısı olan ülkelerden, yurtiçinde kurulu firmalar aracılığı ile, tedarik etmekte ve bu
+hammaddeleri anlaşmalı olduğu yem üreticisi firmalara vererek şirket tarafından belirlenen reçeteye (rasyon-yem
+içerisinde hangi besin maddelerinin olması gerektiği ile bunların oranı) uygun balEk yemi üretimi yaptırtmaktadır. Diğer
+taraftan, Şirket kendi ihtiyacı için kullanmadığı bahk unu ve bahk yağını ağırlıkfı olarak yurtiçinde balck yemi üreten
+firmalara satmaktadır.
+Canlı balık yetiştiriciliğinde, yavru balık alıms dışında, yetiştirilme sürecinde balıklar için yaprlan harcamaların
+büyük bölümünü yem harcamalan oluşturmaktadır. Şirket esas itibarıyla canlı balık üretimi faaliyetiyle iştigal ettiği için
+üretim sürecinde hastalık, parazit veya farklı sebeplerden balık üretimini etkileyen ve kaytplara yol açan durumlar
+yaşanmakla beraber, bunların asgariye indirilmesi amacıyla günlük olarak dalgıçlar ve balık sağlığı ekibi tarafından
+balıkların sağlık durumlart kontrat edilmekte, bir sorun olması durumunda ise veteriner danışmanların önerileri
+doğruFtusunda ivedi müdahaleler yapılmaktadır. Özellikle levrek balıkları 20 gr'dan itibaren satışa hazır hale gelene
+kadar olan dönemde hastalıklara karşı aşılanmakta olup hastalık yaşama
+getirilmektedirler.
+'2440435.
+ihtimallerin arşı dir çli hale
+la yırn
+===== PAGE 6 =====
+GedikYatıtim
+Diğer taraftan, yürürlükte olan mevzuat düzenlemelerine göre su ürünlerinin 0 —4 derecede depolanması ve nihai
+kullanıcıya bu şekilde ulaştırsjması gerekmekte olup, Özsu tedarik zinciri boyuncakajite standartlannı uygulamaktadır.
+Bu süreç, hammaddelerin temin edildikleri andan itibaren tesislere teslimat süreci, üretim aşaması, ürünün
+ambalajlanmasıt sıcaklık kontrollü alanlannda depolanmay ve son olarak müşterilerine teslimatı ile
+tamamlanmaktadır. Bu kapsamda Şirket'in ayrıca balık işleme ve paketlemesinde kullandığı 2.000 m2'lik kapalı alana
+kurufu soğuk zincir paketleme tesisi de bulunmaktadır. Söz konuşu tesisin bulunduğu bina Şirket ortağı Şemsettin
+Kavalar'a ait olup, anılan kişiden 01.07.2022 tarihinde yapılan kira sözleşmesi ile 1 yıllığına toplam 360.000 TL
+karşlığında kiralanmıştır.
+Şirket 2021 yılını yaklaşık 6.500 ton balık satışıyla kapatmış olup, Şirket bünyesinde 2021 yıl sonu itibanyla 109
+kişi istihdam edilmektedir. 2022 yılı Haziran sonu itibarıyla çalışan sayısı 110'dur.
+23 Özsu'nun Satışlan Hakkmda Genel Bilgi
+Balık satışları
+Balık unu
+Kuluçkahane kira
+gelirleri*
+Batik yağl
+Yem katkı maddeleri
+Diğer
+Yurt içi Satışlar
+Yurt dışı Satışlar
+Diğer Satışlar
+•şööf:afrlş
+291.006.147
+49.714.315
+22.938.778
+11.210.176
+5.754.478
+72,759
+135.153.707
+245.539.946
+76,44
+13,06
+8,03
+2,94
+1,51
+0,02
+35,50
+64,50
+0,00
+118.624,284
+39.239.132
+9.319.901
+10.283.038
+7.752.690
+105.110
+335.3047551
+98.743.082
+86.517,684
+43.389
+21,18
+6,03
+554
+4,18
+0,06
+53,29
+46.69
+0.02
+287.000.282
+92.214,318
+16,925219
+23.627.528
+18.647437
+159,498
+211.190.913
+227.383.369
+65,44
+21
+3,86
+539
+4125
+0,04
+-tod.%
+48,15
+51,85
+0,00
+144.719.240
+60.861 ,423
+11.794.363
+15,278-442
+10.133.574
+186.069
+.ş5:İî22û2b,
+157.898.342
+84.968.874
+105.895
+59,56
+25.05
+4,85
+6.29
+4,17
+0,08
+.löo.
+84 b 99
+34,97
+0,04
+176.734.314
+59.368.837
+7.398.410
+10,157776
+6,932248
+1.439.110
+174.411,393
+86.203.778
+1.415.524
+67,45
+22,66
+2,82
+3t88
+2,65
+0,55
+y7:ööş
+66,56
+32,90
+0.54
+Kaynak: Bağımsız Denetim Raporu
+* ilhak ile yapılan sözleşme süresince, flknak Özsu'ya kira ödemesinl yıllık üretilen toplam yavru balığınn %257 tutannda 2 gr balık olarak
+yapmaktadır ve Şirkete söz konusu kiralama işlemi kapsamında herhangi bir parasal giyiş olmamaktadır.
+Şirket'in izahnamede yer alan finansal tablo dönemleri itibarıyla satış hasılatmın ortalama olarak %65'inden fazlası
+büyük bir kısmını balık satışından oluşmaktadır. Diğer taraftan, toplam satışlar içindeki yurtdışı satışların payının artış
+eğiliminde olduğu görülmekte olup, 2021 yılında yaklaşk %51 olan bu oran 2022 "II 6 aylık dönemde %64,50
+bandına kadar yükselmiştir.
+Aşağıdaki tabloda Şirket tarafından sağlanan bilgiler çerçevesinde yapılan satışların yurtiçi (il bazında) ve yurtdışı (ülke
+bazında) kınlımı detaylı olarak verilmektedir.
+B Küritimi:
+FÇTÛ)'
+Yurt içi Satışlar
+İzmir
+İstanbul
+Muğla
+Bursa
+Aydın
+Trabzon
+Mersin
+Hatay
+Diğer
+'510622022
+135.156.707
+47.577.211
+12.637.075
+67.424.824
+ı *264.133
+10.080
+40.818
+6202566
+jö.06,2021
+98.743.082
+24.874.015
+10.565.624
+57.662.893
+872.583
+2.035.512
+81.541
+2.650.914
+2.20İİ
+211.190.913
+46.267.279
+21,083657
+135.711.763
+181.170
+ı *502.078
+4.439.990
+84511
+ı .920.465
+31.4220io
+157.898.342
+37.573.843
+17.950.095
+87.643221
+4.507.095
+2.494.718
+1.165445
+1.038.409
+913.698
+4611.
+jıeÂz2qt9:
+174.411.393
+51.878.483
+13.759.991
+85820,954
+ı ı .355.691
+232.482
+1,318745
+1.211.463
+4.120.254
+713.3 0
+Menkuğ O *
+===== PAGE 7 =====
+GedikYatjrim
+Yurt dışt Satışlar
+Birleşik Krallık
+Hollanda
+Almanya
+Diğer
+Kaynak: Şirket
+245.539.946
+114.207.565
+116.644.080
+14.381.678
+306.623
+86.517.684
+29.352.702
+35.452.677
+18.255.729
+3.456.576
+227.383.369
+84.890.781
+103,589.372
+34.649.693
+4.253.523
+84.968.874
+16.199.016
+61.719.761
+4.330.070
+2.720.027
+86.203.778
+42.466.612
+37.878.684
+5.858.482
+Şirket yurtdışı satışlarını ağırlıklı olarak İngiltere'deki ve Holfanda'daki bağlı ortaklıkları aracıyla
+gerçekleştirmektedir. Buna göre, 2019 yılında yurt dışı satışların %49,3'ü Birleşik Krallığa yapılırken, 30 Haziran 2022
+itibarıyla bu oran %46,5'e gerifemiş ve Hollanda yurt dış satışlardan %4795'lik bir pay atmıştcr. Ek olarak özellikle 2021
+yılında Almanya pazan da Şirket'in doğrudan satış yaptığı pazarlara eklenmiş olup, Almanya satışları 30 Haziran 2022
+itibarıyla yurt drşı balık satışlarından %5,9'luk bir pay almaktadır. Yıllar itibarıyla bakıldığında, diğer kalemi altındaki
+Katar ve Amerika Birleşik Devletlerine Şirketin doğrudan yaptığı yurt dışı balık satışlarınm payı toptam yurt dışı satışları
+içinde 2019, 2020, 2021 ile 2021 yı[j ve 2022 yılı ilk altı aylık dönem itibarıyla sırasıyla %6,8, %3,2, %1,9 ve %4,0 ve
+%0,1 olarak gerçekleşmiştir. Görüldüğü üzere Şirketlin yurtdtşına kendisinin doğrudan yaptığı balık satışlarının oranı
+oldukça düşüktür.
+Şirket'in il bazında yurt içi satış kırılımına bakıldığında ise en fazla payı, sırasıyla Muğla (sözkonusu işe esas
+olarak balık yemi hammaddesinde kullanılan ürünlerin satışı yapılmaktadır), İzmir ve İstanbul almaktadır. 30.06.2022
+tarihi itibarıyla Muğla'nın payı %49,9, İzmir'in payı %35,2 ve İstanbullun payı Şirket, diğer illere de aktif balık
+satışı yapabilmekle beraber, bu illerdeki talep yoğunlukları doğrultusunda satışlannı artırıp azaltmaktadır.
+2.4 Finansal Bilgiler
+2.4.1 Gelir Tablosu
+Şirket'in 2019, 2020, 2021 ve 2022 yılı
+aşağıdadır.
+HasıJat
+Satşfann Maliyeti
+Ticari Faafiyetlerden Brüt Kar I (Zarar)
+Canlı Varlıklar Gerçeğe Uygun Değer Farkları
+Brüt Kar I (Zarar)
+Genel Yöneüm Giderleri
+Pazarlama Giderleri
+Esas Faaliyetlerden Diğer Gelirler
+Esas Faaliyetlerden Diğer Giderler
+Esas Faaliyet Kan I (Zaran)
+Özkaynak Yöntemiyle DeğerIenen Yatırımların
+Karlarından Zararlarından Paylar
+Yatrım Faaliyetlerinden Geljder
+Yatırım Faaliyetlerirden Giderler
+ilk 6 aylık dönemlerine ait özel bağımsız denetimden geçmiş geğr tablosu
+Finansman Geliri I (Gideri) Faaliyet Karı I
+(Zararı)
+Finansal Gelirler
+Finansal Giderler
+Vergi Öncesi Kar I (Zarar)
+Vergi Geliri I (Gideri)
+- Dönem Vergi (Gideri) Geliri
+- Ertelenmiş Vergi (Gideri) Geliri
+Dönem Net Kan I (Zararı)
+Kaynak: Bağımsız Denetim Rapom
+Satış Hasıqatı
+3ö.öğ:202i
+379.715.713
+-277.601.090
+102.114.623
+25.502.400
+127.617.023
+-9.111.428
+-22,241-010
+75.716.033
+-106.474.026
+65.506.592
+340.276
+67.989.179
+4.652.632
+-25.840.699
+46.801.112
+-10.826.462
+-2.841.984
+*7.984.478
+35.974.650
+185.275,725
+-139.300.771
+45.974.954
+660.837
+46.635.791
+-3.375.879
+-9.701256
+21.198.406
+-36.293.057
+18.464.005
+519.469
+18.983.474
+ı .930.746
+-12.577.944
+8.336.276
+4.987.904
+-1.573.936
+2.413.968
+4.348.372
+437.944.341
+-325.333.393
+112610.948
+10.230.648
+122.841.596
+-9.443.313
+-22.518.395
+50.429.704
+-%.069.046
+45.240.546
+528.769
+45.769.315
+5.250.831
+-32.032.669
+18.987.477
+-10.2%.500
+-7.204.685
+-3.091.815
+8.690.977
+242.587.050
+-192.024.409
+50.562.641
+1.475.765
+52.038.406
+-5.261.615
+-9.853.845
+29.869.495
+-36.931.616
+29.860.825
+312310
+30.173.135
+4.981.730
+-26.568.685
+8.586.180
+-1.143.787
+-1.303.307
+159.520
+7.442.393
+260.975.383
+-216.751786
+44.223.597
+6.769.079
+50.992.676
+-6.751.236
+-11330.824
+15.986.383
+-21.973.337
+26.923.662
+60.391
+-ı ı *997
+26.972.056
+1.683.259
+-18.994.247
+9.661.068
+-5.352.864
+-394.247
+-4.958.617
+4.308,204
+Şirket'in toplam brüt satışları 2019-2020-2021 "l sonu ile 30 Haziran 2021 ve 30 Haziran 2022 itibarıyla sırasıyla
+262.030.695, 242.973. ı ı ı , 438.574.282 ile 185.304.155 ve 380.696.653 TL olarak gerçekleşmiştir. Aşağıdaki tabloda
+Şirket'in ilgili dönemlerdeki yurt içi ve yurt dışı satfşları karşılaştrrrnalf olarak belirterek göste iştir.
+www-•gedjkyatr.amsçorrı.tt.e
+===== PAGE 8 =====
+GedikYat1çım
+'Ğİü:t.'SâfiŞGğİıTİ.6tİ•;
+Yurt içi satışlar
+Yurt dış satışlar
+Diğer satışlar
+Toplam
+135.156.707
+245.539.946
+380.696.653
+35,5
+64,5
+100
+98.743,082
+86.517.684
+43.389
+185.304.155
+53,3
+4617
+010
+100
+2,2921
+211.190.913
+227.383.369
+438.574.282
+48,2
+51
+100
+157.898.342
+84.968.874
+105.895
+242.973.111
+65,0
+35,0
+100
+âıÂiQÖî9i
+174.411.393
+86.203.778
+1.415.524
+262.030.695
+66,6
+329
+0,5
+Kaynak: Bağımsız Denetim Raporu
+Şirket'in toplam net satışları 2019-2020-2021 yılsonu ile 30 Haziran 2021 ve 30 Haziran 2022 itibarıyla sırasıyla
+260.975.383$ 242.587.050, 437.944.341 ile 185.275.725 ve 379715713 TL olarak gerçekleşmiştir. Aşağıdaki tabloda
+Şirket'in ilgili dönemlerdeki yurt içi ve yurt dışı satışları karşılaştırmalı olarak belirterek gösterilmiştir.
+• ' ' l”' ' Pâj;
+İbi0ğ.'İbİ2
+Yuıt iğ satrştar
+Yurt dış satışlar
+Diğer satrşlar
+Satıştan iadeler (-)
+Diğer indirimler (-)
+Toplam
+135.156.707
+245.539.946
+-23.073
+-957.867
+379.715.713
+35,6
+647
+0,0
+-0,3
+100
+3öQ6.2ö2âa
+98.743.082
+86.517.684
+43.389
+-28.430
+185.275.725
+53,3 211.190.913
+46,7 227.383.369
+-411.031
+-218.910
+100 437.944.341
+Pay
+51,9
+'31:-5120261
+157.898.342
+84.968.874
+105.895
+-374.708
+-11.353
+65,1
+174.411.393
+35,0
+OTO
+-0,2
+86.203.778
+1.415.524
+-293.128
+-762184
+100 242.587.050
+100 260.975.383
+pâ.İ
+66,8
+33,0
+-0,3
+100
+Kaynak: Bağımsız Denetim Raporu
+2019 yılında, toplam net satış içerisinde yurt içi satışların payı %66,8 iken, yıllar içinde bu pay azalarak 2021 yılında
+%53,3'e, 2022 yılı jik altı aylık dönemde ise %35,6'ya kadar düşmüştür. Bu durum Şirket'in hem yurt dışında aktif iki
+bağlı ortaklığının satışlarının artması hem de kendi ihracat kanallarmın da genişlemesinden kaynaklanmaktadır.
+Brüt Şatı*
+Yurt içi Satışlar
+Yurt dışı Satışlar
+Diğer Satışlar
+'ğö•.0620ğ2:
+135.156.707
+245.539.946
+38Ö.'59ş.ĞŞğş
+98.743.082
+86.517,684
+43389
+30106Y202i
+[do,.06.2ö21::::
+36,880/0
+18380%
+211, 190.913
+227.383.369
+4381574262
+157.898,342
+84.968.874
+105.895
+2021:12020
+33,7596
+167,61 %
+-100,0096
+174.411.393
+86.203.778
+1415.524
+-114396
+2şzğ3öG96,
+Böşoo/o
+Kaynak: Bağımsa Denetim Raporu
+Yıllar itibarıyla Şirket'in satışları önceki dönemlere göre karşılaştırıldığında artış eğiliminde olmakla beraber, 2020
+yılında Covid-19 pandemisinin başlaması ve kur dalgalanmaları sonucunda satışlarda önceki yıla göre bir
+düşüş gözlenmektedir. Şirket'in temel maliyet kaleminin yabancı para bazit olmasından kaynaktı 2019 yılındaki yüksek
+kur dalgalanmalart bir sonraki yıl, 2020 yılında, hasat edilmek üzere ağ kafeslere koyduğu balık miktarının da
+azalmasına neden olmuş, böylefikle 2020 yılında önceki yıla göre hem üretim hem satış hacimferi paralel olarak
+düşmüştür- Bu düşüş ağırlıklı olarak yurt içi pazardan gelmekle beraber Şirket özellikle bağlı ortaktıklart aracılığıyfa
+yurt dışı satışlarını önceki yıla benzer seviyelerde tutmayı başarmıştır. Covid-19 pandemisinin hem yurtiçindeki hem
+de yurt dışl pazarlardaki etkisinin azalmasıyla Şirket'in ürünlerine olan ilginin yükselmesi beklentisi doğrultusunda 2021
+yrltnda hasat edilmek üzere kafeslere konan balık miktannın artması ve balık fiyatlarında meydana gelen yükselişler,
+2021 yılında satışların 2020 yılına göre %80,5 artmasını sağlamıştır. 30.06.2022 tarihi itibarıyla ise bir önceki yılın 6
+aylık dönemine göre yurt dışı satışlar %183,8 yurt içi satrşlar %36,9 oranında artış göstermiş bu kapsamda toplam
+satışlar bir önceki yılın aynı dönemine göre %105,4 oranında artmıştır.
+Btüt(Sğü4İâr. ŞlŞğb:gi6.2D22x
+30.06.2021
+3248
+3.485
+716
+ı .228
+8.677
+37
+40,2
+1412
+100
+âli12.2021
+6.530
+6.882
+ı .382
+2771
+17.565
+pâyi
+Höâû12z202ö
+Balık satışları
+Balık unu
+Balık yağt
+Yem katkı maddeleri
+Diğer
+Toplam
+3.265
+ı .962
+338
+374
+5.939
+5510
+33,0
+6,3
+100
+372
+39,2
+7,9
+15,8
+100
+4,897
+6.935
+1.413
+2.148
+15.393
+31
+45, 1
+1410
+100
+8.136
+7.968
+ı .323
+1.734
+194161
+Pâüfi
+42,5
+41,6
+100
+Kaynak: Bağımsız Denetim Rapom
+*Â44Q435
+===== PAGE 9 =====
+GedikYatıçım
+Şirket'in 2020 yılında 2019 yılına kıyasla hasılatında meydana gelen düşüş ton cinsinden satışlarına da yansımış olup,
+2020 yılında toplam 15.393 ton satış gerçekleştirmiştir. Şirket'in ton cinsinden satışfannda en büyük ağırlık batık ununa
+ait olup, izahnamede yer alan finansal tablo dönemleri itibarıyla balık ununun ton cinsinden satışlara orant %33 ila
+%45 bandmda dalgalanma göstermiştir. Balık satışlarının ton cinsinden toplam satışlara oranı ise 30.06.2022 tarihi
+itibarıyla yaklayk %55'tir. Balık unu başta olmak üzere balık yemi yapımmda kullanılan hammaddelerin sadece
+yurtiçine satılması nedeniyle 2019 ve 2020 yıllarında satışların %65'inden fazlaşt yurtiçine yapılmış olup, 2021 yılı ile
+2022 yılı ilk altı aylık dönemde yurtdışı satışların artmasının etkisiyle söz konusu oran sırasıyla %53,3 ve %35,5ye
+düşmüştür.
+2021 yılında gerçekleşen toplam 438,6 milyon TL brüt satış hasılatının 287 milyon TL tutarındaki kısmı balık
+satışlarından olup bu tutarm 227,4 milyon TL'si yurt dışınadır. Balık yemi yapımında kullanılan balık unu, balık yağı ve
+yem katkı maddelerinin 2021 yılındaki satış tutarı ise 134,5 milyon TL olup tamamı yurt içine yapılmaktadır.
+2022 yılı ilk altı ayıtk dönemde gerçekleşen toplam 380,7 milyon TL brüt satış hasılatının 29170 milyon TL tutarındaki
+kısmı balık satrşlarından olup bu tutarın 245,5 milyon TL'si yurt dışınadır. Balık yemi yapımında kullanılan balık unu,
+balık yağı ve yem katkı maddelerinin ilgili dönemdeki satış tutarı ise 667 milyon TL olup tamamı yurt içine
+yapılmaktadır.
+30 Haziran 2022 itibarıyla brüt satışların mamul ürünler dışındaki kırı[ımına bakıldığında balık unut balık yağı ve yem
+katkı maddeleri toplam brüt satışlardan sırasıyla %13,1, %2,9, %1,5 pay almış olup, önceki yılın aynı döneminde bu
+kalemler sırasıyla %21 %5,5 ve %4,2 olarak gerçekleşmiştir. Şirket, asıl faaliyet konusu olan balık yetiştiriciliği ve
+ticareti dışında kalan diğer ürünlerin (balık unu, balık yağı ve yem katkı maddeleri) alım-sattmını esas itibarıyla kendi
+yem üretimine yönelik olarak yapmaktadır- Balık harici ürünlerdeki kar marjı hammadde bazında %1 ila %5 arasında
+değişkenlik göstermekle beraber ağırlık[andtrılmış kar marjı üretilen balıklara kıyasla oldukça düşük olup, %1'in
+attı ndadır.
+Satışlarm Maliyeti
+Şirket'in satışların maliyeti hesabı 2019-2020-2021 yılsonu ile 30 Haziran 2021 ve 30 Haziran 2022 itibarıyla sırasıyla
+216,751 192.024.409, 325.333.393 ile 139.300.771 ve 277.601*090 TL olarak gerçekleşmiştir. Aşağıdaki tabloda
+pğ2vR
+Şirket'in ilgili dönemlerdeki maliyet kalemleri satışlar içindeki payı da gösterilmek suretiyle karşılaştırmalı
+belirterek gösterilmiştir.
+SâtiŞİâ+İn.*Mâtj.p.ştı?.,
+Satılan mamuller
+maliyeti
+Satılan ücari mallar
+maliyeti
+Satılan hizmet maliyeti
+184.318.984
+88.782.868
+4,499, 238
+48,5
+72.571.810
+23,4
+64.757.931
+1,2
+ı .971.030
+îo•öe
+392
+35,0
+III
+7:52
+:.l.oo,
+42023
+164.242.010
+156.532.903
+4.558.480
+37,5
+35,7
+.ıoÛ
+100.521.492
+87.469.343
+4.033.574
+:ğgizb24.Âojv
+245:587.060
+41,4
+36, 1
+S31*Z2QIS:
+127.352.9$6
+85.857.495
+3.541.335
+olarak
+48,8
+32,9
+3371-
+Kaynak: Bağymsız Denetim Raporu
+Satılan mamuller maltyetj9 satılan mamul balıkların maliyetini yansıtmakta olup, toplam maliyet içindeki payı %50 ifa
+%66 arasındadır. Toplam maliyetin satışlara oranı ise yıllar içinde benzer seviyelerde kalmış olup, 2021 yılında %74,3,
+2022 yılı ilk altı aylık dönemde ise %73,1 olarak gerçekleşmiştir.
+Satılan mamuller
+184.318.984
+maliyeti (-)
+Sat;lan ticari matar
+88.782.868
+maliyeti (-)
+Satılan hizmet
+4,499.238
+mal' eti -
+'277:604090
+Kaynak: Bağımsız Denetim Raporu
+-ğo.öÂ.2021.*
+72.571 El o
+64.757.931
+ı .971.030
+ğ13QiÖG1202T.
+153.98%
+37110%
+128,396
+164.242.010
+156.532.903
+4.558.480
+100.521.492
+87.469,343
+4.033.574
+2â2k8İ-QĞo•
+2021:/20'0
+63,3996
+78596
+1310196
+127.352.956
+85.857.495
+3.541.335
+ZlĞXı
+260.97553âŞ:
+ibzoj2Q49î
+-21
+1319096
+Genel olarak bakıldığında, ciro artışı ile doğru orantılı olarak satışların maliyetlerinde de a
+4â4,bj4ğ5Â
+meydana ermektedir.
+De
+===== PAGE 10 =====
+GedikYatirım
+x . 44
+Ancak, 2020 yılında 2019 yılına göre cirodaki düşüş ile orantılı olarak toplam maliyetler de %11,4 oranında azalmıştır.
+Azalış balık üretimindeki düşüşten kaynaklı satılan mamul maliyeti kaleminin %21 , 1 oranında azalması olarak finansal
+tabloya yansımaktadır. Aynı dönemde esas olarak Ozsu Fish EU B,V.'nin balık harici palet, balık kutusu satışlarından
+kaynaklanan diğer satılan hizmet maliyeti kalemi ise yaklaşık %13,9 artmıştır. 2021 yılı ile 2022 yılc jik attı aylık
+dönemde ise önceki yılların aynı dönemlerine göre satrşların maliyetindeki aytış, ilgili dönemlerdekj ciro artışıyla doğru
+orantılıdır.
+Faaliyet Giderleri
+Pazarlama giderleri kaleminde meydana gelen önemli değişikliklere ilişkin açıklama:
+Şirket'in pazarlama giderleri 2019-2020-2021 yıl sonu ile 30 Haziran 2021 ve 30 Haziran 2022 itibarıyla strasıyla
+11.330.8249 9.853.845, 22.518.395 ile 9.701.256 ve 22.241 .oıo TL olarak gerçekleşmiştir, Finansal tablo dönemleri
+itibarıyla bakıldığında pazarlama giderleri cironun %4-6'şl bandında gerçekleşmiştir. Pazarlama giderleri içindeki en
+büyük kalem ortalama pay ile gümrük ve navlun giderlerini kapsayan ihracat giderleri olmuştur.
+Personel giderleri
+Kira gideri
+Amortisman ve itfa payı gîdederi
+Konaklama/Seyahat Giderleri
+Kargo giderleri
+İhracat giderleri
+Vergi, resim ve harç giderleyi
+Sigorta giderleri
+Danışmanlık giderleri
+Otoyol, köprü otopark giderleri
+Akaryakıt giderleri
+Elektrik* su, telefon, internet giderleri
+Bakım onanm giderleri
+Diğer
+Kaynak: Bağımsız Denetim Raporu
+• 3166'.%2022
+ıso.659
+86.397
+2.698
+103.764
+3.169
+20.881.057
+70.037
+294.867
+83,832
+79.298
+96.598
+4,722
+13.061
+370.851
+İ2.ZıÂÎo»
+011
+op
+op
+op
+op
+op
+31i1i2020
+300,656
+136270
+2,694
+120
+34.822
+8.390.280
+159.401
+115.230
+84.977
+125.109
+184.251
+72.845
+27.128
+220.062
+0,0
+op
+op
+Îİ3î2ö1ğ
+216.038
+534.941
+14,203
+97,421
+42.234
+9.211.168
+12.913
+144
+89.413
+133.397
+393362
+227.0$5
+160,821
+52 , 994
+010
+35
+011
+0,1
+101722
+60.520
+1 ,550
+10.169
+25.396
+8.819.522
+80.465
+149.596
+77,710
+66.610
+25.885
+2002
+6.460
+273,649
+234.372
+129.456
+19.175
+26.122
+20.676.084
+137.982
+266.636
+149,725
+156.032
+83
+4, 199
+47.702
+582.461
+otl
+oto
+op
+47
+op
+010
+oto
+Satış büyüklüğüyle doğru orantılt olarak değişen pazarlama giderleri, 2020 yılında satışların düşmesi ile beraber 2019
+yılına kıyasla %13,0 azalırken, 2021 yılı ile 30 Haziran 2022 itibanyla ise Şirket'in ivmeli artan satış hacmi ile bu artıştan
+yüksek pay alan ihracat faaliyetleri kaynaklı olarak bir önceki yıhn aynı dönemine göre sırasıyla %128,5 ve %129,3
+artış göstermiştir.
+Genel yönetim giderleri kaleminde meydana gelen önemli değişikliklere ilişkin açıklama:
+Şirket'in genel yönetim giderleri 2019-2020-2021 yıl sonu ile 30 Haziran 2021 ve 30 Haziran 2022 itibarıyla sırasıyla
+6.751.236, 5.261.615, 9.443.313 ile 3.375.879 ve 9.111.428 TL ofarak gerçekleşmiştir. ilgili izahname dönemleri
+itibarıyla bakıldığında genel yönetim giderleri stabil olarak cironun %2'si civarında gerçekleşmiştir.
+Personel giderleri
+Kıdem tazminatı gideri
+İzin karşılığı gideri
+Danışmanlık, müşavirlik giderleri
+Kira gideri
+Konaklama-seyahat giderleri
+Amortisman ve iffa payt giderleri
+Sigorta giderleri
+Kırtasiye giderleri
+Aidat giderleri
+30:öĞ.2b2â
+1.807.770
+218,492
+30.279
+3.031.158
+418
+105571
+460.533
+363.287
+23.073
+38.042
+ı: pay
+*31E M•22Q20
+015
+010
+018
+010
+010
+0,1
+010
+846.231
+140, 104
+1.035.377
+84.724
+24.354
+392.729
+140.640
+3.656
+50.382
+0,1
+0,2
+00
+1.884.323
+359.653
+183.282
+3.495.032
+138.171
+43.479
+613.934
+446.080
+22.591
+84.092
+0,1
+ı .482.518
+234.679
+177.380
+445.313
+218232
+40, 144
+730.031
+460.960
+20.858
+3Z827
+0,1
+0,2
+02
+ı .209.432
+186.652
+133.941
+804.694
+215.466
+11,009
+453.291
+728.768
+14.544
+7.131
+www-gedikyaÜçİm:dorh'4th' :
+===== PAGE 11 =====
+GğdjkYatırınT
+Akaıyalqt giderleri
+Otoyol, köprü, otopark giderleri
+Ulaşım giderleri
+Vergi, resim ve harç giderleri
+Bakım onarım giderleri
+Elektrik, su, telefon, internet
+giderleri
+Temsil ağırlama giderleri
+Diğer
+Kaynak: Bağımsız Denetim Raporu
+80.346
+25.671
+2.049.312
+05
+307.426
+78.990
+112.208
+95.504
+143.348
+'ğMğÂ..42&» %21404
+18.399
+16.035
+412.030
+83.597
+15.352
+17.391
+51.794
+43.084
+0,0
+0,0
+1182
+48.321
+39.709
+1.323.756
+196.692
+44.170
+88.013
+263.084
+168.926
+42.705
+8.715
+920.989
+74.813
+83.997
+93,985
+29.928
+158.541
+S. 264î6hS
+0,0
+0,1
+61.117
+27.448
+ı. 735.589
+189.224
+13.175
+16.457
+33.107
+910.191
+0.0
+oto
+Genel yönetim giderleri çok fazla küçük bakiyeli hesaptan oluşmakta olup, 30 Haziran 2022 itibarıyla en büyük payları
+danışmanlık, ulaşım, müşavirlik giderleri ile personel giderlerj almaktadır.
+Karlılık Oran Analizleri
+Karlılık oranlarını içeren tablo aşağıda paylaşılmıştır.
+Kafİİlik@Oran tan
+Brüt Kar Marjı
+Faaliyet Kar Mağı
+FAVÖK Marjı
+Net Kar Mağı
+Kaynak: Bağımsız Denetim Raporu
+2.4.2 Bilanço
+âlğıij2öı:q 3111212620
+16,90/0
+7,70/0
+11
+1796
+11,70/0
+3,10/0
+2570/0
+1 9120/0
+2,00/0
+24896
+9,60/0
+2,30/0
+26,90/0
+10,50/0
+192/0
+9,50/0
+SorjMT2Â'W;
+26796
+9,00/0
+19140,6
+2019 2020 ve 2021 yılsonları ile 2022 ilk 6 aylık dönemlerine ait özel bağımsız denetimden geçmiş bilanço aşağrdadır.
+Dönen Varlıklar
+Nakit ve Nakit Benzerleri
+Ticari Alacaklar
+- İlişkili Taraflardan Ticari Alacaklar
+- ilişkili Ofrnayan Taraflardan Ticari Alacaklar
+Diğer Alacaklar
+- İlişkili Taraflardan Diğer Alacaklar
+- ilişkili Olmayan Taraflardan Diğer Alacaklar
+Stoklar
+Canlı Varlıklar
+Peşin Ödenmiş Giderler
+Cari Dönem Vergisi ile İlgili Varlıklar
+Diğer Dönen Varlıklar
+Toplam Dönen Varlıklar
+Duran Varlıklar
+Can(t Varlıklar
+Özkaynak Yöntemiyle DeğerIenen Yatırımlar
+Kullanım Hakkt Varlıkları
+Maddi Duran Varlıktar
+Maddi Olmayan Duran Varlıklar
+Peşin ödenmiş Giderler
+Ertelenmiş Vergi Varlığı
+Toplam Duran Varlıklar
+4441425
+ğ2+.İ2.201ğ!"
+7.730.968
+24.998.412
+24.998.412
+17.522
+1.774
+15748
+2.777.577
+165.653.767
+369.472
+o
+135.714
+201.683.432
+36.292.207
+o
+20.566.618
+122.140
+759.078
+57.740.043
+*ğhÂ2i202ö
+3845,575
+23.556.273
+23.556.273
+1.150.979
+21.677
+ı. 129.302
+4.038.473
+185.671.735
+ı .074.704
+ı .303.307
+1.259.061
+221.900.107
+64.961.125
+833.032
+20.997.917
+111238
+1.317,625
+88.220.937
+6.641.762
+34.588.956
+300.216
+34.288.740
+1.616.215
+405.904
+1.210.311
+6.680.386
+336.877.072
+689,611
+7.149.038
+5.545.508
+398.788.548
+19.664.647
+678.704
+23.240.140
+184.126
+452.019
+2.893.788
+47.113,4
+22.210.016
+54.050,124
+4.033
+54046091
+4.152266
+2.613.185
+1.539.081
+21.631.756
+354297714
+1.990.743
+1 .247.404
+1.625.105
+461.205.128
+48.759.497
+390.276
+545.984
+38.564.820
+165834
+4.671298
+1.664.036
+94.762.345
+===== PAGE 12 =====
+GedikYaütım
+TOPLAM VARLIKLAR
+KÂYWAKL-A-R
+Kısa Vadeli Yükümlülükler
+Kısa Vadeli Borçlanmalar
+Uzun Vadeli Borçlanmaların Kısa Vadeli Kısımları
+Kısa Vadeli Operasyonel Kiralama işlemlerinden Borçlar
+Ticari Borğar
+- ilişkili Taraflara T7cari Borçlar
+- İlişkili Olmayan Taraflara Ticari Borçlar
+Çalışanlara Sağlanan Faydalar Kapsamında Borçlar
+Diğer Borçlar
+- ilişkili Taraflara Diğer Borçlar
+- ilişkili Olmayan Taraflara Diğer Borçlar
+Gelirler
+Türev Araçlar
+Dönem Kan Vergi Yükümlülüğü
+Kısa Vadeli Karşılıklar
+- Çalışanlara sağlanan faydalan ilişkin kışa vadeli kaşlljklar
+- Diğer kısa vadeli karşılıklar
+Diğer Kışa Vadeli Yükümlülükler
+TOPLAM KISA VADELİ YÜKÜMLÜLÜKLER
+Uzun Vadelî Yükümlülükler
+Uzun Vadeli Borçlanmalar
+Uzun Vadeli Operasyonel Kiralama İşlemlerinden Borçlar
+Diğer Borçlar
+- Ilişkili taraflara diğer borçlar
+- ilişkili dmayan taraflara diğer borçlar
+Türev Araçlar
+Uzun Vadeli Karşılıklar
+- Çalışanlara sağlanan faydalara ilişkin uzun vadelj karşılıklar
+Ellelenmiş Vergi Yükümlülüğü
+Toplam Uzun Vadeli Yükümlülükler
+Toplam Yükümlülükler
+Özkaynaklar
+Ana Ortaklığa Ait Özkaynaklar
+ödenmiş Sermaye
+Kar veya Zararda Yeniden Sınıflandırılmayacak Birikmiş Diğer
+Kapsamlı Gelirler (Giderler)
+- Aktüeryal kayıp / kazanç
+Kar veya Zararda Yeniden SEnıflanduttacak Birikmiş Diğer Kapsamlı
+Gelirler (Giderler)
+- Yabamı para çevrim farkları
+- Riskten korunma kazançlan / (kayıpları)
+Kardan Aynian Kısıtlanmış Yedekler
+Geçmiş Yıllar Kadarı veya Zararları
+Net Dönem Karı I (Zararı)
+Kontrol Gücü Olmayan Paylar
+259.423.475
+56.776.703
+17
+83.986.531
+263.169
+83.723.362
+445.304
+1.981.332
+1.981.332
+2.724.225
+o
+472.711
+471.011
+ı. 700
+539.764
+163.976.054
+23.939.765
+o
+5.350.918
+905.347
+905.347
+14.904.470
+45.100.500
+15.000.000
+-822.531
+-822.531
+-4.748.365
+.467.631
+-4.280.734
+32.505
+36.577.108
+310.121.044
+31412.'zd2Ö:
+46.523.539
+29.037203
+182.586
+113.179.264
+1.035.375
+112.143.879
+529.869
+44.310
+o
+44.310
+487.464
+0
+1303,307
+652091
+648.391
+3.700
+1.091.527
+193.031.150
+34.904.126
+ı .594.298
+1.594.298
+6218.127
+1.166.289
+ı. 166.289
+15.121.476
+59.669.310
+252700.460
+20.000.000
+-774,949
+-774.949
+-5.164.677
+-190.175
+4974,502
+0
+35.917.817
+7.442.393
+o
+445.901.972
+63.307.617
+24.057.621
+236.247
+226.271.304
+226.271.304
+818.701
+6.066.123
+5.940,281
+125.842
+492.520
+3.235.190
+7.204.687
+835.373
+831.673
+3.700
+4.058.095
+336.583.478
+14.832,754
+566.146
+1.853.912
+1.853.912
+20.481.600
+37.734.412
+374.317.890
+20.000.000
+-ı .252.743
+-1.252.743
+1.377.711
+3965.863
+-2588.152
+737.840
+45.107.091
+8.400.651
+-2786.468
+555.967.473
+âoiö6hoi2
+81.940.588
+31.918.990
+228.347
+257.814.764
+25Z 814.764
+918.872
+ı -647.977
+1.482.376
+165.601
+509.928
+2841.984
+875.643
+861.952
+13691
+251.983
+378.949.076
+28.064.922
+459.741
+2.403.692
+2,403692
+27.982.096
+58.910.451
+437.859.527
+40.000.000
+-1.746.402
+-1.746,402
+7.059.630
+7059.630
+1,789783
+38.157.064
+35.411.310
+-2.563.439
+Menkuğ Değ
+===== PAGE 13 =====
+GedikYatırım
+Toplam Özkaynaklar
+TOPLAM KAYNAKLAR
+Kaynak: Bağımsız Denetim Raporu
+Bilanço Oran Analizleri
+50.346.921
+259.423.475
+57.420.584
+310.121.044
+71.584.082
+445.901-972
+118.107.946
+555.967.473
+Likidite Oranlan: Şirket'in likiditesi açışından dönen varltkların ne oranda güvenli olduğunu gösteren oranlardır.
+İşletmenin likidite durumunu, vadesi gelen borçları ödeme gücünü, beklenmedik piyasa şartlarında ve ekonomik
+durumlarda işletmenin faaliyetlerini sürdürebilme yetisinin de göstergeleridir.
+Mali Yapı Oranlan: Şirket'in kaynak yapısını gösteren ve Şirket'in varlıklarının hangi kaynaklarla ne oranlarda
+karşılandığını gösteren oranlardır. Bu oranlar ile bir ölçüde Şirket'in uzun vadeli borçlarını ödeme gücü gibi mali yapı
+durumu analiz edilebilir.
+Şirket'in likidite oranlan ve mali yapı oranları aşağıdaki tabloda gösterilmektedir;
+Likjd:ite
+Cari Oran
+Likidite Oranı
+Nakit Oran
+MaÜŞYâpiİPrahıar.6
+Kald ıraç Oranı
+Kısa Vadeli Yükümlülükler/Aküf Toplam
+Uzun Vadeli Yükümlülükfer/Aktif Toplam
+Özkaynaklar/Aktif Toplam
+Toplam Yükümlülükler/özkaynaklar
+Kaynak: Bağımsız Denetim Raporu
+1ü12.â02öR
+jı:lÂ2id19
+1123
+0120
+0,05
+810/0
+1796
+1996
+415%
+1,15
+0,17
+0,02
+31112.2ğ20
+190/0
+4400/0
+1118
+0,16
+0,02
+840/0
+7596
+160/0
+52326
+122
+0,23
+0,06
+30.03.2922
+2196
+371 %
+Net Finansal Borç veya Net Nakit Pozisyonu
+Şirket'in 30.06.2022 tarihi itibarıyla kısa vadeli finansal borcu 113.859.578 TL ve uzun vadeli finansal borcu 28.524.663
+TL olmak üzere toplam finansal borcu 141.924.500 TL'dir. Şirket'in nakit ve nakit benzerleri 22.210,016 TL olup kısa
+vadeli finansal yatırımları bulunmamaktadır. Buna göre, Şirket'in net finansal borcu 119.714484 TL'dir.
+Nakit ve Nam Benzerleri
+Toplam Thansal Borğar
+Net Borç veya (Net Nakit)
+Kaynak: Bağımsız Denetim Raporu
+Net İşletme Sermayesi
+âli12.201ğ
+7.730.968
+97.765.952
+90.034.984
+3.845.575
+110.464.868
+106.619.293
+iltiâ.202i,
+5.641.762
+102.197.992
+96.556.230
+3öüğĞi6ğî.
+22.210.016
+141.924.500
+119.714.484
+Şirket'in bağımsız denetimden geçmiş 2019, 2020, 2021 yılsonlarr ve 2022 ilk 6 aylık mali tablolarına göre hesaplanan
+net işletme sermayesi aşağıdaki tabloda yer almaktadır.
+Sermaygş.j( b İöS.ü
+Dönen VartckEar
+Kısa Vadeli Yükümlülükler
+Net işletme Sermayesi
+Kaynak: Bağımsız Denetim Raporu
+201.683.432
+163.976,054
+37.707.378
+3îş.Z2.i02ö
+221.900.107
+193.031.150
+28.868.957
+398.788.548
+336.583.478
+62.205,070
+461.205.128
+378.949.076
+82.256.052
+Şirket'in bağımsız denetimden geçmiş 2019, 2020, 2021 yılsonu ve 2022 yılı ilk 6 aylık mali tablolara göre hesaplanan
+ticari işletme sermayesi ise aşağıdaki tabloda yer almaktadır. Finansal tablolardaki dönen varlıklar altında yer alan
+stoklar ile canlr varlık kafemleri aşağıdaki tabloda "stoklar” satırında ticari işletme sermayesi hesaplamasına dahil
+edilmiştir.
+043ğ
+Dağ
+===== PAGE 14 =====
+GedikYat1rım
+Ticari Alacaklar
+Stoklar (Canlı Varlıklar Dahi)
+Ticari Bor*ar
+Net Ticari İşletme Sermayesi
+Kaynak: Bağımsız Denetim Raporu
+24.998.412
+168.431 ,344
+83.986.531
+109.443.225
+23.556.273
+189.710208
+113.179.254
+100.087.227
+34.588.956
+343.557.458
+226.271.304
+151.875.110
+9.06.2d2İ*
+54.050.124
+375.929.470
+257.814.764
+172.164.830
+Ticari alacaklar, 2019-2020-2021 yıl sonu ve 30 Haziran 2022 itibarıyla finansal tablolarda sırasıyla 24.998.412,
+23.556.273, 34.588.956 ve 54.050.124 TL tutarındadır. Ticari alacaklar kalemi, ilgili finansal dönemlerde büyük ölçüde,
+ilişkili olmayan taraflardan kısa vadeli ticari alacaklardan oluşmaktadır- ilgili dönemlerde 25-54 milyon TL bandındaki
+seviyesini koruyan ticari alacaklar, Covid-19 pandemisinin ağır etkilerinin görüldüğü 2020 yıl sonu itibarıyfa önceki
+sonuna göre satış hacmindeki daralmaya bağlı olarak %577 azalmış, 2021 yıl sonu ve 30 Haziran 2022 itibarıyla
+pandeminin etkisinin de azalması ve satışlann artmasıyla beraber ticari atacaklar kalemjnde önceki yıllara göre
+sırasıyla %46,84 ve %56,26 artış gerçekleşmiştir.
+Ticari alacaklar, Şirket'in önemli performans göstergelerinden olan işletme sermayesinin unsurlarından biridir. 2021
+yılında ortalama alacak tahsilat süresi 3 aydan kısa olarak gerçeklemiş ve ticari alacakların toplam satışlar içindeki
+payı yaklaşık %8 seviyesinde gerçekleşmiştir. 30 Haziran 2022 itibarıyla ise ticari alacakların satışlardaki payı %14'e
+yükselmiştir.
+Ticari borçlar, 2019-2020-2021 yıl sonu ve 30 Haziran 2022 itibarıyla finansal tablolarda sırasıyla 83.986.531,
+113.179.254, 226.271.304 ve 257.814.764 TL tutarındadrr. Şirket'in sadece 2019 ve 2020 yıllarmda sırasıyla 263.169
+ve 1.035.375 TL ilişkili taraflara ticari borcu olmuştur- Ticari borçlar hesabı, 2021 yıl sonu ve 30.06.2022 itibanyla
+ilişkili olmayan taraflara tjcari borçlardan (30.062022:%100, 31.122021:%100) oluşmaktadır. İlişkili olmayan taraflara
+ticari borçlar ise çek ve borç senetleri (30.06.2022: %79949 31M22021: %797), satıcılar cari hesabı ite ertelenmiş
+finansman giderlerinden oluşmaktadır.
+Ticari borçlardaki, 2021 yıl sonunda bir önceki yıla göre yaklaşık %100 artış, esas olarak çek ve borç senetlerindeki
+yaklaşık artştan kaynaklanmaktadr. 30 Haziran 2022 itibanyla ise 2021 yıl sonuna göre yine çek ve borç
+senetleri kaynaklı olarak %13,9'luk bir artış gerçekleşmiştir-
+Stoklar, 2019-2020-2021 sonu ve 30 Haziran 2022 itibarıyfa finansal tablolarda sırasıyla 2.777.577, 4.038.473,
+6.680.386 ve 21.631.756 TL tutarındadır. Stoklar hesabf) esas olarak ilk madde ve malzemeler, ticari mallar ve diğer
+stoklar kalemlerinden oluşmaktadır. Genel olarak bakıldığında, ilk madde ve malzemeler balık yemleri ve balık kasa
+ve kutularından oluşmakta olup, söz konusu hesap kalemi anılan tarihler itibarıyla sırastyla 2.427.635, 4.016.032,
+4.676245 ve 18.508.005 TL olarak gerçekleşmiştir.
+Stoklarda 30 Haziran 2022 itibarıyla 2021 yıl sonuna göre yaklaşık %223,8 oranrıda artış gerçekleşmiş olup, stoklar
+kalemi yıllar itibarıyla sürekfi bir artış eğilimde olmuştur.
+Canlı varlıklar hesabı tamamen Şirket'in ağ kafeslerde tuttuğu ve bir yıl içinde satılacak veya satılmaya hazır hale
+gelecek balık stoğundan oluşmaktadır. Canlı varlıklar TMS 41 "Tarımsal Faaliyetler" standardındaki esaslar dikkate
+alınarak finansal tablolara yansrtllmıştır.
+Canlı varlık stoğu dönem sonları itibarıyla gerçeğe uygun değerEeri hesaplanarak muhasebeleştirilmektedir. İlgili
+standarda göre canlı varlıklarm gerçeğe uygun değeri, satış sırasında oluşacak en iyi satış fiyatından, tahmini giderler
+düşülerek bulunan fiyatm net bugünkü değeri olarak ölçülmektedir. Söz konusu makul değerlerin belirlenmesinde
+benzer gramaj özelliklere sahip canlı varlıkların benzer piyasa fiyatları baz alınmıştır, Net bugünkü değer
+hesaplamalarında kullanılan iskonto oranı dönen varlıklar içerisindeki canlı varlıklar için 2019-2020-2021 yıl sonu ve
+30 Haziran 2022 itibarıyla sırasıyla %10,3, %14,6, %222 ve %22,3'dür. Buna göre, net canlı varlıklar kalemi ilgili
+dönemlerde finansal tablolarda sırasıyla 165.653.767, 185.671.735, 336.877.072 ve 354.297.714 TL tutarındadır.
+Maddi Duran Varlıklar
+İhraççı'nın mevcut önemli maddi duran varlrklarına ilişkin bilgifer aşağıda gösterilmektedir.
+Ajankuğ
+Aşa
+4440435
+14
+===== PAGE 15 =====
+GedikYatiiim
+Mâdd İ tjşkjiü B
+Özsu-5 Yemleme
+Ünitesi
+Özsu-7 Yemleme
+Ünitesi
+Paketlere Tesisindeki
+Makine ve Teğıizatlar
+Larva ve Canlı Yem
+Binası
+Kuluçkahane Filtrasyon
+Ünitesi
+Nursey Tankt
+Filtre Sistemi
+Hdpe Gövdeli Uv
+Sistemi Pel 10
+Urla-DemirciIi
+Mahallesi 144 ada 6
+parsel
+2015
+2018
+2019
+2017
+2020
+2017
+2019
+2017
+2010
+Urla /
+tzrnir
+Urla f
+izrnir
+Bornova
+/ İzmir
+Urla /
+ı .435
+İzmir
+Urla f
+İzmir
+Urla I
+İzmir
+Urla I
+İzmir
+Urla I
+İzmir
+urla I
+8.961
+İzmir
+ati,)
+1.680.799,19
+2.451.597,87
+2.114.414,71
+1.290.637,26
+2020.60972
+1.012.250,05
+666.241,16
+524.616,34
+159.597,50
+•ÂmâClz.
+Çiftlik
+Çiftlik
+Paketleme
+Kuluçkahane
+Kulu*aharp
+Kuluçkahane
+Kuluçkahane
+Kuluçkahane
+Kuluçkahane
+Kit.âjâğ
+kişi(Küiütn
+ilknak
+ilk nak
+ilknak
+llknak
+ilknak
+tlknak
+Kira
+Ağustos
+2035'e
+kadar
+Ağustos
+2035'e
+kadar
+Ağustos
+2035'e
+kadar
+Ağustos
+2035'e
+kadar
+Ağustos
+2035'e
+kadar
+Ağustos
+2035'e
+kadar
+Kaynak: Şirket, Bağımsız Denetim Raporu
+*liknak'a kjRlanan arsa, bina ve tesisler İçin parasal olarak herhangi bir kira ücreti alınmamakta olup, söz konusu maddj duran vadyklar Şjrket'e aft
+kuluçkahanenin işletilmesi kapsamında ffknak tamfindan kullanılmaktadır. ilknak jile Şirket arasmda yaprJan sözleşmelere izahnamenjn 7.1 noJU
+bölümünde yer verilmiştir. ilknakfan alınan kira tutan her ay kuluçkahanede üretilen yavru balıkların %257 üzerinden hesaplanmaktadır.
+3. Sektör Hakkında Bilgi
+3.1 Dünyada şu Ürünleri Sektörü
+Su ürünleri üretimi (iç sular, denizler ve kara sulan), avcılık (deniz ve iç su) ve su ürünleri yetiştiricilik (kültür balıkçılığı),
+olmak üzere 2 şekilde yapılmaktadır. Sektöre ilişkin global ve yerel verilerin yayınlanması gecikmelj olduğu için ağırlıklı
+olarak 2020 ve öncesine ilişkin verilerden faydalanarak küresel balık üretiminin 2020'de yaklaşık 177,8 milyon tona
+ulaştığı tahmin edilmektedir. Söz konusu yılda toplam satış tutarı 406 milyar dolar olarak tahmin edilirken bu tutarın
+%65'ini (yaklaşık 264 milyar dolar) 87,5 milyon ton satış hacmi ve %49'[uk pay ile küftür balıkçılığı oluşturmaktadır.
+2020 "II itibarıyla toplam satış miktarının 157,4 milyon tonluk kısmını insan tüketimi oluşturmakta olup yıllık bazda kişi
+başına düşen balık tüketimi miktarı 2092 kg seviyesine denk gelmektedir. Kültür balıkçıfığç bu kısmın %52'sini
+karşılamaktadır. Kalan yaklaşık 20,4 milyon tonluk baltk stoğu gıda dışı alanlarda, özellikle yem üretiminde önemli yeri
+olan balık unu ve balck yağı üretimine yönelik olarak kullantlmaktadır.
+Dünya Balık ve Su Ürünleri Üretimi, Kullanımı ve Ticareti 1
+Y.ıi[zk OrtâTâr+axx
+Üretim (milyon ton, canlı ağırlık)
+Av (Baltkçııık)
+iç sular
+Deniz
+Toplam
+Su ürünleri yetiştiriciliği (Küttür balıkçılığı)
+ğ 990'lat
+81,9
+88,9
+15
+200ÖMer
+933
+81
+90,9
+20.1
+11,3
+79,8
+91
+2öâ8
+12
+845
+96,5
+O
+12,1
+80,1
+J,
+262d
+11.5
+78,8
+90,3
+===== PAGE 16 =====
+ĞedıkYatrÂm
+İç sutar
+Deniz
+Toplam kültür balıkçılığı
+Toplam dünya balıkçtllk ve su ürünleri yeüştiriciliği
+Kullanım alanlarız
+insan tüketimi (milyon ton)
+Gıda dışı kullanımlar (rNIyon ton)
+Nüfus (mityar)3
+Kişi başma tüketim (kg)
+Ticaret
+Balık ihracatı (milyon ton)
+ihracatın üretim içindeki payı
+Balık ihracatı (milyar Amerikan Doları)
+Kaynak: FAO, 2022
+12,6
+21,8
+110,7
+81
+29,1
+14,3
+39,6
+35,800/0
+46,6
+25,6
+17,9
+43
+134,3
+109,3
+25
+16,8
+51
+38,5096
+76,4
+44,7
+26,8
+71,5
+162,6
+143,2
+19,3
+195
+6114
+141
+51,6
+3019
+82,5
+178,9
+156,8
+22,2
+7,6
+20,5
+66,8
+37,3096
+165,3
+53,3
+31,9
+85,2
+177,4
+158,1
+19,3
+77
+20,5
+66,6
+161,8
+54,4
+33, ı
+87,5
+177,8
+157,4
+20,2
+59,8
+33,7096
+150,5
+ISuda yaşayan memeliler, timsahgjller, deniz yosunları ve diğer su bitkileri hariçtir. Yuvarlama nedeniyle toplamlar eşleşmeyebilir,
+22018—2020 Çin kullanım ven7erj tahminlerdir.
+3Nüfus bilgisi için kaynak: Birleşmiş Milletler Ekonomik ve Sosyal işler Bölümü, 2019.22 Msan 2022 tarihli almtı.
+Toplam balıkçılık ve su ürünleri üretimi son 70 yılda önemli ölçüde genişlemiştir. 1950'de 19 milyon ton (canlı ağırlık)
+iken yaklaşık bir yıllık büyüme oranıyla 2018'de tüm zamanlarm rekoru olarak 179 milyon tona ulaşmıştır.
+Daha sonra üretim 2019 yırında marjinal bir düşüş yaşayıp (2018'e göre %1 düşüş) ve 2020'de yalnızca %0,2 artarak
+178 milyon tona ulaşmıştır. 2020 yılında toplam baltk ve su ürünleri üretiminin toplam ilk sattş değeri 406 milyar dolar
+olmuştur.
+Son 2 yılda yaşanan durgunluk, esas olarak, 2018'deki 96 milyon tonluk zirveye kıyasta 2019'da %4,5 ve ardından
+2020'de %211 oranında azalan avcılıktan kaynaklanmaktadır- Bu azalmanın nedeni bazı balıkfarın avlanma
+oranlarındaki dalgalanmalar, Çin'in avcılığındaki düşüş ve 2020'de COVID-19'un sektör üzerindeki etkileri de dahil
+olmak üzere çeşitli faktörlere bağlıdır. (FAO, 2022)
+Kültür Bafikçılığınm Toplam Balık Üretimindeki Payı, 2018
+%1710
+Afrika
+%157
+Anıerika
+Asya (Çin dışındaki
+ülkeler)
+Kaynak: FAO, 2020
+Avrupa
+Okyanusya
+Dünya ölçeğinde, küttür balıkqlığının toplam baltkçlllk ve su ürünleri üretimine katkısı istikrarlı bir şekilde artmıştır.
+1990'da sadece %13,4 olan orana kıyasla 2020'de %492'ye ulaşmıştır. Küresel en büyük balık üreticisi olan Çin
+dışındaki ülkelerde 2000 yılında %12,7 iken 2018'de %29,7 'ye ulaşmıştır. Bölgesel olarak küftür balEkçıIJğE ile yapılan
+toplam baltk üretiminin %17'si Afrika kıtasında, %17'si Avrupa kıtasında, Amerika kıtasında* ise
+Okyanusya kıtasmda yapılmaktadır. Asya kültür baltkçılığı ise (Çin dışında) 2000 yılında toplam Asya balık üretiminin
+%19,3'ünü oluştururken bu oran 2013de %42'ye çıkmıştır. 2020 yılında Çin dahil olmak üzere bu oran %6119'a
+ulaşmıştır. 2020'de su ürünleri yetiştiriciliğinde büyüme Afrika dışındaki tüm kıtalarda devam etmiştir. Afrika'nm iki
+büyük üretici ülkesi olan Mısır ve Nijerya'da kültür balıkçılığında düşüş yaşanırken, Afrika'nm geri kalanı 2019'a göre
+bir büyüme yaşamıştır.
+===== PAGE 17 =====
+GedikYatıtım
+Küttür balıkçılığı yetiştiriciliğinde Çin, 1991 'den bu yana dünyanın geri kalanının toplamından daha fazla ürün üretmiştir.
+Ancak, 2016'dan itibaren uygulamaya konulan hükümet politikaları nedeniyle, Çin'de balık yetiştiriciliği, 2017 ve
+2018'de sırasıyla yalnızca %2,2 ve %1 oranında büyümüştür, Çin'in dünya su ürünleri üretimindeki payı 1995'te
+%59,9 iken 2020'de %56,8 seviyesine gerilemiş olup ve bu oranın gelecek yıllarda daha da düşmesi beklenmektedir.
+FAO raporuna göre, toplam balıkçılık ve su ürünleri üretiminin daha da artması ve 2030tda 202 milyon tona ulaşması
+beklenmektedir. But 2020'ye göre %141ük bir artışı ve mutlak olarak ek 24 milyon tonluk bir artışı temsil etmektedir.
+Bununla birlikte, toplam üretim miktarı artmaya devam ederken, 2010 — 2020 dönemindeki %231ük büyümeye (33
+milyon ton) kıyasla hem hızın hem de mutlak büyüme seviyesinin düşmesi beklenmektedir.
+Dünya balıkçılık ve su ürünleri üretimindeki artışın çoğunun kültür balıkçılığından gelmesi ve küftür balıkçılığının
+2027de ilk kez 100 milyon ton eşiğini aşması beklenmektedir. Kültür balıkçılığının 2020'ye kıyasla %22 büyüme
+sergileyerek 2030tda 106 milyon tona ulaşması beklenmektedir (FAQ 2022).
+Kültür balıkçılığı üretiminin yıllık ortalama büyüme hızının 2010 2020'deki %40'tan 2020 — 2030'da %21 'e düşmesi
+beklenmektedir. Bu yavaşlamanın başlıca nedenleri: çevre düzenlemelerinin daha geniş çapta benimsenmesi ve
+uygulanması, uygun üretim alanlarının azalması, yoğun üretim uygulamalarına bağlı olarak artan hayvan hastalık
+salgınları ve kültür balıkçılığının veriminin azalması olarak sıralanabilir. Özellikle Çin politikalarının, küttür
+balıkçılığındaki yavaşlayan büyümeden önemli ölçüde sorumlu olması beklenmektedir- Çin, 2030 yılına kadar
+dünyanın lider üreticisi olmaya devam edecek olsa da kültür balıkçılığı üretiminin 2020 — 2030'da %21 artacağı ve
+2010 — 20201dekj %40'Irk artışın neredeyse yarısına geleceği tahmin edilmektedir. Çin, 2020'de küresel kültür
+balıkçılığınm yaklaşık %57 'sini oluşturmuştur. Çin'in üretiminde öngörülen yavaşlamanını diğer ülkelerdeki üretim
+artışıyla kısmen telafi edileceği tahmin edilmektedir. Kültür balfkçılığmın büyümesinin, ülkeler ve bölgeler arasında tür
+ve ürün yelpazesindeki farklılıklarla birlikte tüm kıtalarda devam etmesi beklenmektedir.
+Dünya Genelinde Avcılık ve Küttür Balıkçılığı Üretimi (Canlı Ağırlık, Milyon Ton)
+120
+100
+80
+60
+40
+20
+1980
+Toplam
+Kaynak: FAO, 2022
+Küresel Balık Tüketimi
+insan tüketimi için küftür balıkçılığı
+Kişi Başına Düşen Balık Tüketimi 1961-2019 (Kg)
+2030T
+insan tüketimi iğn av balıkçılığı
+Düşük Gelirli Ujkeler
+26,5
+17,4
+Gelişmiş Ülkeler
+Kaynak: FAO, 2022
+4440435!
+52
+Gelişmekte olan Ülkeler
+• 1961
+15,2
+Az Gelişmiş Ülkeler
+12019
+===== PAGE 18 =====
+GşğikYatırim
+Küresel balık tüketimi, 1961 ve 2019 yıllan arasında yıllık ortalama %3,0 oranında artmıştır. Bu oran aynı dönem için
+yıllık dünya nüfus artışının neredeyse iki katını oluştururken, yıtlrk %2,1 oramnda artış gösteren diğer proteinli
+gıdalardan (kırmızı et, beyaz et, süt ürünleri vb.) yüksektir (FAO, 2022). FAO'ya göre son 10 yırda dünya genelinde en
+fazla gelişim gösteren gıda sektörü su ürünleri sektörüdür.
+Dünyada yırırk kişi baş su ürünleri tüketimi, 1960'Iarda odalama 9,9 kg iken 1970'lerde 11 kg'a, 1980'lerde 12,5 kg'a,
+1990'Iarda 14,4 kg'a, 2000' lerde 17,0 kg'a ve 2010'larda 19,6 kg'a yükselmiş olup, 2019'da 20,5 kg ile rekor yüksekliğe
+ulaşmıştır. Kesin veri olmamakla birlikte, tahmini veriler talebin daralması nedeniyle 2020'de (202 kg) daha düşük
+tüketime ve ardından 2021 'de hafif bir artışa işaret etmektedir.
+Bölgeler ve ülkeler arasında balık tüketimi seviyeferindeki farklılıklara rağmen, tüketim ile ilgili çıkarımlar yapılabilmesi
+mümkündür. Gelişmiş ülkelerde kişi başına balık tüketimi 19619de 17A kg seviyesinde iken 20191da kişi başına 26,5
+kg seviyesine yükselmiştir. Gelişmekte olan ülkelerde ise kişi başına düşen balık tüketimi 1961 yılında 5,2 kg iken yıtlfk
+ortalama %2,9 artışfa 2019'da 28,1 kg seviyesine yükselmiştir. Az gelişmiş ülkelerde ise kişi başna düşen yıllık balık
+tüketimi 1961 yılında 6,1 kg iken 2019'da 15,2 kg seviyesine ulaşmfşttr. Az gelişmiş ülkelerde son 20 ytlda ise bahk
+üretimi ve ithalatın artmasıyla %1 ,3'lük ortalama artış oranı belirgin olarak artmış ve yılda %2,9 seviyelerine ulaşmıştır-
+Düşük gelirli ülkeferde ise 1961 yılında kişi başı yıllık 4,0 kg seviyelerinde olan tüketim 2019'da sadece 5,4 kg
+seviyesine ulaşmıştır (FAO, 2022).
+Ulusfararası Ticaret
+Balık ve diğer su ürünleri, dünyada en çok ticareti yapılan gıda ürünlerindendir. 2018)de toplam balıkçılık ve su ürünleri
+yetiştiriciliği üretiminin %38'ini oluşturan 67 milyon ton ürün, uluslararast ticarete konu olmuştur. 2015 yılındaki keskin
+düşüşün ardından batık ve diğer su ürünleri ticareti, satış tutarı bazında sırasıyla %7, %9 ve %5 yıllık büyüme
+oranfanyla 2016, 2017 ve 2018 yıllarında büyüme eğilimine girmiştir. Genel olarak, 1976'dan 2018'e, küresel balık
+ihracatının tutarı, nominal olarak %8 ve reel olarak %4 yıllfk bileşik büyüme oranıyla 7,8 milyar dolardan 164 milyar
+dolara yükselmiştir- Aym dönemde, küresel ihracat hacim bazında yıllık %3'Tük bir bileşik büyüme oranıyla gelişimini
+sürdürmüştür. 67,1 milyon ton olarak gerçekleşen batık ve baltk ürünleri ihracatı, 2018 yılında 164,1 milyar dolar ile
+tanm ürünlerine (orman ürünleri hariç) ilişkin toplam ihracat tutannın yaklaşık %11 'ini temsil etmektedir (FAO, 2020).
+2019 ve 2020'de ise azalarak 2020'de 151 milyar dolar olarak gerçekleşmiştir. 1976'dan 2020'ye kadar su ürünleri
+ticaretinin değeri yıllık ortalama nominal olarak %6,9 ve reel olarak %3,9 oranında artmıştır. Su ürünleri ihracatının
+nominat değeri, 2020'de 1976'ya kıyasla yaklaşık 20 kat daha yüksek olarak gerçekleşmiştir (FAQ 2022)-
+Çin, başlıca balık üreticisi olmasının yanı sıra (2002'den beri ana ihracatçı) 2011 'den beri tutar bazında üçüncü büyük
+ithalatçı ülkedir. Norveç, 2004'ten bu yana ikinci büyük ihracatçıdır, Norveç*i, Vietnam (2014'ten beri), Hindistan
+(2017 'den beri), Şili ve Tayland takip etmektedir. Gelişmekte olan üJkefer, uluslararası bafık ihracatındaki paylanm
+1976 ile 2018 yılları arasında tutar bazında %38'den %54'e, hacim bazında ise %34ten %60'a yüksetmjştir. 2020'de
+tutar bazında bakıldığında %34'lük pay ile Avrupa Birliği balık ithal eden en büyük pazardff. Avrupa Birliği'ni %15 ile
+Amerika Birleşik Devletleri, %10 ile Çin ve %9 ile Japonya izlemektedir.
+Balık ithalatında gelişmiş ülke pazarları hâlâ hâkim durumdayken, gelişmekte olan ülkelerin tüketici ihtiyaçlarının
+artmasıyla birlikte pazardaki önemi giderek artmaktadır. Daha gelişmiş ekonomjler, yüksek düzeyde harcanabilir gelir
+ve yetersiz iç arza sahiptir. Bu, tarihsel olarak, yüksek gelirli ülkelerin dünya su ürünleri ithalatının büyük bir bölümünü
+oluşturduğu anlamma gelmektedir, 1976'da yüksek gelirli ülkeler, su ürünleri ithalatının küresel değerinin 0/090'ını
+oluşturmuştur. Buna karşılık, 2020 yılında, yüksek gelirti ülkelerin su ürünleri ithalatının küresel değerindeki payı %75
+olmuştur. Yüksek gelirli olmayan ülkelerin payındaki bu artış, talebin bu ülkelerde yüksek geljrli ülkelere göre daha htzlı
+arttığını yansıtmaktadır. Bu, özellikle kentleşmiş orta smıfın hızla genişlediği Doğu ve Güneydoğu Asya ülkelerinde
+geçerlidir. 2020'de ithalatın kaynağına bakıldığında, yüksek gelirfi ülkelerin ithalat değerinin %56'sı diğer yüksek gelirli
+ülkelerden, yüksek gelirli olmayan ülkelerin ithalat değerinin %39'u yüksek gelirli ülkelerden gelmiştir (FAO, 2022).
+32 Türkiye'de Su Ürünleri Sektörü
+Türkiye'de su ürünleri sektörü ekonomik anlamda önemli bir yere sahiptir. Türkiye su ürünleri sektörü de dünyadaki
+gelişime paralel olarak avcılık ve yetiştiricilik sistemlerinde pozitif anlamda artrş eğilimindedir. Türkiye'nin 3 tarafının
+denizlerle çevrili olması ve denizlerin farklı özellikEerde olması hem avcılığa hem de bu denizlerde yetiştiricilik
+yapılmasma imkân tanımaktadır. Ancak Dünya'da olduğu gibi Türkiye'de de aşrı ve bilinçsiz avcılık, çevre kirliliği,
+küreser ısınma ve daha birçok faktör doğal yollarla su ürünlerinin üretimini/artl 1 olums z yönde etkilenmektedir.
+4440
+18
+===== PAGE 19 =====
+GedikYatırlm
+Türkiye'de özellikle 1990'[ardan sonra yetiştiricilikte önemli gelişmeler görülmeye başlanmşttr. Az miktarda yapılan su
+ürünleri yetiştiriciliği üretimi ilk kez 1986 yılında 3 bin tonla istatistiklere yansımış olup, artışını devam ettirerek 2000
+yılEnda 79 bin tona ulaşmıştır. Türkiye'de 2016 yılındaki su ürünleri üretimi 588 bin ton olarak gerçekleşmiş bunun 335
+bin tonu avcılıktan, 253 bin tonu ise yetiştiricilikten elde edilmiştir. 2016 yıhnda gerçekleşen su ürünleri parasal tutan
+1,3 milyar TL'si avcılıktan ve 3,2 milyar TL'si yetiştiricifikten olmak üzere topfam 45 milyar TL olarak gerçekleşmiştir
+(https:flwww.sbb.qov.tr/wp-contenffupIoads/2020/04/Tarim ve GidadaRekabetciUretimOzellhtisas
+KomisyonuRaporu.pdf
+Dünya'da olduğu gibi Türkiye'de de son yıllarda avcılık yolu ile elde edilebilecek ürün miktarınm daha fazla
+artırılamamasından ötürü toplam üretim içindeki payı azalırken, yetiştiricilik yoluyla yapılan üretim ise artış göstermiştir.
+(https://derqipark.ora.tr/en/downIoad/artjcIe-fi[e/1616202).
+Su Ürünleri Üretim Kınlımı (bin ton)
+500
+II II l/ II
+400
+300
+200
+0
+2012
+II II il II II II
+2013
+20i4
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+Avcılık Üretimi Yetiştiricilik Üretimi
+Kaynak: TÜR, 2022
+TÜİK verilerine göre; Türkiye'nin yıllık su ürünleri üretimi, avcılık üretimindeki dalgalanmanın etkisiyle yıllara göre
+değişmekte olup, dünya üretimine benzer şekilde; su ürünleri yetiştiricilik üretimi artmaya devam etmekte ve toplam
+üretim içerisinde yetiştiriciliğin payı yükselmektedir.
+Su ürünleri üretimi 2021 yılında bir önceki yıla göre %1 artarak 799 bin ton olarak gerçekleşmiştir. Üretimin
+avcılık yoluyla elde edilen deniz balıkları, %41 'ini avcılık yoluyla elde edilen diğer deniz ürünleri, 1 'ini avcılık yoluyla
+elde edilen iç su ürünleri ve %59'unu yetiştjrjcilik ürünleri oluşturmuştur.
+2021 yırında avcılıkla yapılan üretjm 328 bin ton (2020: 364 bin ton) olurken, yetiştiricilik üretimi ise 471 bin ton (2020:
+421 bin ton) olarak gerçekleşmiştir. Toplam şu ürünleri üretimi 2021 yılında bir önceki yıla göre %1 artmıştır. Buna
+göre 2020 yılında 785 bin ton oran su ürünleri üretim miktarı, 2021 yılında yaklaşık 799 bin ton olarak gerçekleşmiştir.
+Su ürünleri yetiştiriciliği 2021 yılında önceki yıla göre miktar bazında %11 artmıştır. 2021 yılında üretimde avcılığın
+payı %41 'e (2020: %46,4) düşerken, yetiştiriciliğin payt %59'a (2019: %53,6) yükselmiştir. Yetiştiricilik yoluyla yapılan
+üretimin 2021 yılında 335 bin tonu denizlerde, 136 bin tonu iç sularda gerçekleşmiştir. Yetiştirilen en önemli balık türü
+iç sularda 135 bin ton ile alabalık, denizterde ise 155 bin ton ile levrek ve 133 bin ton ile çipura olmuştur.
+(Kaynak: TUIK, https://data.tuik.gov.tr/BuIten/lndex?FSu-Urunleri-2021-45745).
+2020 — 2021 Su Ürünleri Üretim Miktarı (ton)
+Ton
+Avcılık
+Yeti tiricilik
+Toplam
+Kaynak: TÜR, Su Ürünleri, 2022
+2020
+364.399,8
+421.411 0
+785.810,8
+Pay (0/0)
+46,4
+536
+100,0
+2020 — 2021 Yetiştiricilik Üretim Kınlımı (ton)
+Balık türü
+İç su
+Alabalık (Gökkuşağı)
+Alabalık (Salmo sp.)
+Aynalı sazan
+2020
+128.236
+126.101
+1.804
+173
+Pay
+30,40/0
+29,90/0
+0,40/0
+otoyo
+49
+2021
+328.165,3
+471.686,0
+799.851*3
+2021
+136.042
+134.174
+1.558
+171
+Pay (Yo)
+41103
+58,97
+100,0
+Pay (%)
+28,896
+28,40/0
+0,30/0
+0,00
+Değişim
+-9,9
+11,9
+Değişim (%)
+6,40/0
+-1360/0
+at jzn
+===== PAGE 20 =====
+GedikYatırım
+Mersin balğı
+Tılapya
+Yayın
+Kurbağa
+Deniz
+Alabalık (Gökkuşağı)
+Alabalık (Sa[mo sp.)
+Çipura
+Levrek
+Fangri
+Minekop (Kötek)
+Sarıağız (Grenyüz)
+Trança
+Orkinos
+Midye
+Karides
+Toplam
+Kaynak: TÜiK. su Ürünleri, 2022
+14
+13
+92
+39
+293.175
+18.182
+507
+109749
+148.907
+1
+26
+7.428
+4.338
+4.037
+421.411
+0,00/0
+0,00/0
+0,00/0
+4,30/0
+0310/0
+26,00/0
+0,00/0
+0,00/0
+ı toyo
+ı toyc
+100,0
+6
+84
+49
+335.644
+31.509
+45
+133.476
+155.151
+4
+2
+5,913
+3
+4.952
+4585
+4
+471.686
+0,00/0
+0,00/0
+71,296
+28130/0
+32190/0
+0,00/0
+0,00/0
+1130/0
+0100/0
+1900/0
+1100/0
+0,00/0
+100,0
+-53,80/0
+25,60/0
+14
+73,30/0
+-91,10/0
+21
+4,20/0
+300,00/0
+-9230/0
+14,20/0
+11,90/0
+(0) Gerçek sıfır veya kullanılan birimin yarısından azdır.
+(-) Bilgi yoktur.
+Türkiye'de yıllık kişi başına düşen ortalama balık tüketimi 2000 — 2021 yılları arasında 5,4 — 8,6 kg arasmda değişmiştir
+ve 2021 yılında 615 kg olarak gerçekleşmiştir (TUIK, 2022). Balık tüketiminin arzu edilenden daha az olmasının
+nedenleri arastnda; ürün fiyatı, tüketim kültürü, işlenmiş ürünlere olan önyargı gibi çeşitli nedenler bulunmaktadır.
+özellikle yetiştiricilik üretiminin büyümesiyle su ürünleri üretim miktarınm artması karşısında tüketimin yeteri kadar
+artmaması iç talep açısından önemli bir sorun olarak görülmektedir-
+İç talep inşan tüketjmjne yönetik tüketimin yanı sıra, balık yemi, balık yağı vs. gıda dışı amaçlı kullanıma yönelik tüketimi
+de kapsamaktadır. BaJtk unu ve yağlı başta su ürünleri yetiştiriciliği olmak üzere, hayvan yemferinde hammadde olarak
+kullanıldığından ve üretimin artmasçyla doğru orantılı olarak bu ürünlere ofan talepte giderek anmaktadır- 2021 yılında
+iç tüketim toplam 664 bin ton olarak gerçekleşirken balık unu/yağt üretimi için de 110 bin ton tüketim gerçekleşmiştir
+(Tarım
+Orman
+Bakanlığı,
+2022),
+(https://www.tarimorman.qov.tr/BSGM
+ve
+istatistik.pdf), (https://derqipark.orQ.tr/tr/downIoad/artjcle-file/1421554).
+Yıllar
+2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+2015
+440435
+Toplam Tüketim (ton)
+Balık unu ve balık
+İç Tüketim
+538.764
+517.832
+466.289
+470.131
+555.859
+520.985
+597.738
+604.695
+555.275
+545.368
+505.059
+468.040
+532.346
+479.708
+420.361
+479.741
+71.000
+62.755
+156.000
+120.000
+105.000
+30.000
+60.000
+170.000
+95.742
+90.211
+168.073
+228.709
+94.201
+87.896
+73.667
+176.138
+20
+www;ğediky#jf.!

@@ -1,0 +1,85 @@
+{
+ "code": "EBEBK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1189803,
+   "publishDate": "25.08.2023 21:16:11",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "EBEBEK Mağazacılık A.Ş.Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1189803_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c89555baa018a2dabfc2677d3",
+     "bytes": 1379858
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1189804,
+   "publishDate": "25.08.2023 21:16:29",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "EBEBEK Mağazacılık A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1189804_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c89555baa018a2dda80ba2e4c",
+     "bytes": 4942498
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1189790,
+   "publishDate": "25.08.2023 21:11:23",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "EBebek Mağazacılık A.Ş. Halka Arzına İlişkin İzahname/1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1189790_1.pdf",
+     "name": "Ebebek İzahname 1.Kısım(1-75).pdf",
+     "id": "4028328d89555d7f018a2d72bc8e4f8f",
+     "bytes": 2660170
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1191151,
+   "publishDate": "04.09.2023 08:59:36",
+   "kapTitle": "ÜNLÜ MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "UNLUS, UNS",
+   "summary": "EBEBK, Ebebek Mağazacılık Anonim Şirketi Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1191151_1.pdf",
+     "name": "Ebebek Halka Arzına İlişkin Satış Sonuçları.pdf",
+     "id": "4028328c89555baa018a5eb7e5264abf",
+     "bytes": 127190
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1191151_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan ve İçsel Bilgiye Sahip Kişilerin Yaptıkları Pay Alımları.pdf",
+     "id": "4028328c89555baa018a5eb7e52c4ac0",
+     "bytes": 105195
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

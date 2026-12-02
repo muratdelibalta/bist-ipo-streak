@@ -1,0 +1,60 @@
+{
+ "code": "KCAER",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1038007,
+   "publishDate": "17.06.2022 17:01:41",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Kocaer Çelik Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1038007_1.pdf",
+     "name": "SPK Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d812b6d6b018171d95dcb3989",
+     "bytes": 602145
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1038002,
+   "publishDate": "17.06.2022 16:59:53",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Kocaer Çelik Sanayi ve Ticaret A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi - (01-50)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1038002_1.pdf",
+     "name": "1-SPK Onaylı İzahname 1-50.pdf",
+     "id": "4028328d812b6d6b018171e3ba2439ec",
+     "bytes": 4976162
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1039329,
+   "publishDate": "27.06.2022 09:53:00",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Kocaer Çelik Sanayi ve Ticaret A.Ş.Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1039329_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d819d4b9d0181a3cf6da31033",
+     "bytes": 143552
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

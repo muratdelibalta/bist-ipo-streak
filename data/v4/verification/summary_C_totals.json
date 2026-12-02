@@ -1,0 +1,163 @@
+{
+ "c2_frozen": {
+  "compared": 96,
+  "equal": 86,
+  "pipeline_wrong": 10,
+  "verifier_wrong": 0,
+  "definition": 0,
+  "missing": 78,
+  "unsupported": 0,
+  "by_status": {
+   "A": {
+    "compared": 28,
+    "pipeline_wrong": 0
+   },
+   "B": {
+    "compared": 66,
+    "pipeline_wrong": 10
+   },
+   "B+": {
+    "compared": 2,
+    "pipeline_wrong": 0
+   }
+  }
+ },
+ "c2_live": {
+  "compared": 130,
+  "equal": 130,
+  "pipeline_wrong": 0,
+  "verifier_wrong": 0,
+  "definition": 0,
+  "missing": 44,
+  "unsupported": 0,
+  "by_status": {
+   "A": {
+    "compared": 24,
+    "pipeline_wrong": 0
+   },
+   "B": {
+    "compared": 16,
+    "pipeline_wrong": 0
+   },
+   "B+": {
+    "compared": 90,
+    "pipeline_wrong": 0
+   }
+  }
+ },
+ "c3_frozen": {
+  "compared": 73,
+  "equal": 70,
+  "pipeline_wrong": 3,
+  "verifier_wrong": 0,
+  "definition": 0,
+  "missing": 40,
+  "unsupported": 0,
+  "by_status": {
+   "A": {
+    "compared": 20,
+    "pipeline_wrong": 1
+   },
+   "B": {
+    "compared": 47,
+    "pipeline_wrong": 2
+   },
+   "B+": {
+    "compared": 6,
+    "pipeline_wrong": 0
+   }
+  }
+ },
+ "c3_live": {
+  "compared": 80,
+  "equal": 80,
+  "pipeline_wrong": 0,
+  "verifier_wrong": 0,
+  "definition": 0,
+  "missing": 33,
+  "unsupported": 0,
+  "by_status": {
+   "A": {
+    "compared": 17,
+    "pipeline_wrong": 0
+   },
+   "B": {
+    "compared": 9,
+    "pipeline_wrong": 0
+   },
+   "B+": {
+    "compared": 54,
+    "pipeline_wrong": 0
+   }
+  }
+ },
+ "c5_frozen": {
+  "compared": 74,
+  "equal": 73,
+  "pipeline_wrong": 1,
+  "verifier_wrong": 0,
+  "definition": 0,
+  "missing": 29,
+  "unsupported": 0,
+  "by_status": {
+   "A": {
+    "compared": 19,
+    "pipeline_wrong": 0
+   },
+   "B": {
+    "compared": 3,
+    "pipeline_wrong": 0
+   },
+   "B+": {
+    "compared": 52,
+    "pipeline_wrong": 1
+   }
+  }
+ },
+ "c4_frozen": {
+  "compared": 83,
+  "equal": 83,
+  "pipeline_wrong": 0,
+  "verifier_wrong": 0,
+  "definition": 0,
+  "missing": 32,
+  "unsupported": 0,
+  "by_status": {
+   "A": {
+    "compared": 23,
+    "pipeline_wrong": 0
+   },
+   "B": {
+    "compared": 24,
+    "pipeline_wrong": 0
+   },
+   "B+": {
+    "compared": 36,
+    "pipeline_wrong": 0
+   }
+  }
+ },
+ "c1_regression": {
+  "compared": 173,
+  "equal": 173,
+  "pipeline_wrong": 0,
+  "verifier_wrong": 0,
+  "definition": 0,
+  "missing": 24,
+  "unsupported": 0,
+  "by_status": {
+   "A": {
+    "compared": 46,
+    "pipeline_wrong": 0
+   },
+   "B": {
+    "compared": 16,
+    "pipeline_wrong": 0
+   },
+   "B+": {
+    "compared": 111,
+    "pipeline_wrong": 0
+   }
+  }
+ }
+}

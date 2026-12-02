@@ -1,0 +1,56 @@
+code,invest_pct,debt_pct,wc_pct,other_pct,page,note
+AAGYO,67.5,17.5,12.5,,51,"28.2 (1577761): real estate/projects 65-70 = invest, debt 15-20, wc 10-15"
+ALBTN,70,10,20,,37,28.2: vehicles/machinery 10 + new investments and construction projects 60 = invest; wc 20; debt 10
+ARTMS,45,27.5,27.5,,58,"28.2 (1251630): capacity machinery + roof solar 40-50 (sub-split inside investment), debt 25-30, wc 25-30"
+ASGYO,80,,20,,61,"28.2: fixed 150m TL first repays related-party debt (no %); 60 projects + 20 land = invest, 20 operating expenses = wc are shares of the REMAINDER, not rescaled"
+AVPGY,100,,,,49,28.2 (1224108 pp49-50): investment financing 80 + Sisli project 20 (REIT projects); company has no financial debt
+BIGCH,55,25,25,,1,"28.2 (1143530): restaurant growth 50-60 (openings, buying franchise restaurants), wc 20-30, debt 20-30"
+BIGEN,52.5,40,7.5,,111,28.2 (1384313 pp111-113): debt 35-45; inorganic 20-25 + capacity 15-25 + renewal/R&D 5-15 = invest; wc 5-10
+BINBN,50,,20,,48,"28.2 (1338206 pp48-49): acquisitions/alt. investments 20 + machinery/vehicles 30 = invest; wc 20; 30 'trade payables and group company debts' (text: bank/financial-institution contracts + group cos.) left uncoded, category unclear"
+BIOEN,50,25,25,,65,"28.2 pp65-66: capacity/inorganic 40-60, wc 20-30, loan repayment 20-30"
+BMSCH,30,30,40,,16,"item 3.4 (only passage) pp16-17: wc 30-50, debt 25-35, investment 25-35"
+BMSTL,25,25,50,,94,"28.2: investment 20-30, debt 20-30, wc 45-55"
+BORLS,67.5,16.25,16.25,,71,28.2 (1201400): vehicles 65-70; 30-35 for net working capital and part of bank loans = split
+BRKVY,,25,75,,35,28.2: NPL portfolio purchases 75 coded wc (operating assets of an asset-management co.); financial debt (Takasbank loans) 25
+BRLSM,25,40,35,,25,"28.2 (955401 pp25-27): debt 40, inorganic growth (acquisitions) 20-30, wc 30-40"
+CATES,,100,,,53,28.2: all net proceeds (tamami) to reduce financial debt
+CEMZY,25,37.5,32.5,,22,"28.2 pp22-23 (image): working-capital loans repayment 35-40 = debt; existing investments 20-30 (printed total line; sub-items GES 5-10, Mut 10-15, modernisation 5-10); wc 30-35"
+CGCAM,61,,39,,34,"28.2 (1363766 pp34-35, image): building 30-35 + machinery 12-16 + GES 10-15 + digital transformation 1-3 = invest; wc 36-42"
+DAPGM,,,,,42,no new shares
+DCTTR,60,,40,,30,28.2 pp30-31: ginning plant/depot 40 + acquisitions 10 + subsidiary capacity/GES 10 = invest; wc 40
+DURKN,42.5,20,37.5,,77,"28.2 pp77-79: capacity/GES 40-45, wc 35-40, debt 15-25"
+EGEGY,95,,,5,45,28.2 (1369413): Modernyaka 45 + Kekliktepe 40 + other projects 10 (REIT projects) = invest; marketing and G&A 5 = other
+ELITE,45,46.5,,8.5,24,28.2 pp24-26: plantation 33-40 + solar 7-10 = invest; 'marketing activities: e-commerce investment/infrastructure' 7-10 = other; debt 40-53
+EMPAE,47.5,15,30,7.5,15,28.2 (1556689): technology/R&D investment 40 = invest; 'regional sales-marketing network and logistics investment' 15 split invest/other; wc 30; debt 15
+ENTRA,99,,,,58,"28.2 pp58-59 (image): Bagistas GES 8-15, Erzin-2 GES 25-55, storage RES/GES 10-20, new plants/acquisitions 25-40; all invest; midpoints sum 99"
+FORTE,20,35,35,10,61,28.2 pp61-62: R&D investment 20; debt 35; wc 35; other = 5 foreign offices/project development/operations + 5 reorganisation/process improvement
+FRMPL,75,,25,,111,"28.2: investments (land, plant, machinery) 75; wc 25"
+GLRMK,47.5,22.5,32.5,,22,28.2 pp22-24: machinery (TBM) 45-50; KOI project working capital 30-35 coded wc as labelled; debt 20-25
+GOKNR,65,20,15,,34,28.2 (1109596): investment 65 (orchards 35 + solar 15 + machinery 15); wc 15; debt 20
+GRSEL,70,20,10,,47,"vehicles/plates/software/service investment 70, debt 20, wc 10"
+GRTRK,42.5,,57.5,,44,"28.2 pp44-45: wc 55-60, green energy investment 40-45"
+GZNMI,50,,52.5,,71,"28.2 (1004825 pp71-72, image): wc 50-55; IT investment 25-30 + planned acquisitions 20-25 = invest"
+HKTM,40,22.5,37.5,,26,"summary E.2 (1052596 pp26-27, image; no 28.2 passage): new plant 20-25 + acquisitions 15-20 = invest; wc 35-40; debt 20-25"
+HTTBT,100,,,,55,"28.2 (1002974 pp55-57, image): software/infrastructure dev 35 + cloud 30 + new business lines 25 + foreign offices/investments 10, all coded invest"
+IMASM,20,20,60,,21,"summary E.2 (1021330 pp21-23, image); 28.2 in 1021333 p40 stops after item 1 (p41 starts item 29). capacity/technology 20; bank debt 20; supplier payments 30 + raw materials 30 = wc"
+IZENR,77.5,,22.5,,42,"28.2: GES investment 75-80, wc 20-25"
+KLRHO,,,,,42,no new shares
+KLSER,80,20,,,69,"28.2 (1172847 pp69-70, image): slab 50 + sustainability 15 + abroad 6 + bathroom 5 + frit 4 = invest; loan repayment 20"
+KMPUR,50,25,25,,23,28.2 (1021363): Duzce plant 50; remaining 50 for working capital and part of bank loans = split
+KRPLS,,100,,,58,28.2: all proceeds (tamami) to repay TSKB-Isbank loan
+LILAK,60,10,30,,42,"28.2 (1277994, table p45): Erzurum 30 + Ergene 15 + renewable 15 = invest; wc 30; debt 10"
+MARBL,32.5,37.5,32.5,,32,"28.2: debt 35-40, machinery/energy investment 30-35, wc 30-35"
+MEGMT,60,10,30,,90,"28.2 (1222127 pp90-91, image): acquisitions 30 + plant/machinery 20 + renewable 10 = invest; wc 30; debt 10"
+MERCN,30,30,40,,37,"28.2 (935374 pp37-38): wc 40, depot/logistics investment 30, debt 30"
+OZYSR,30,40,30,,116,"28.2 pp116-117: wc 30, debt 40, investment/machinery 30"
+PAHOL,80,10,10,,76,"28.2: investment 80, debt 10, wc 10"
+PLTUR,25,25,50,,85,"28.2 pp85-86: debt 20-30, vehicles 20-30, wc 40-60"
+PRDGS,95,,,,72,"28.2 (1035013 pp72-73): ~40 pays deferred price of 25% Erham Enerji stake (acquisition payable, not financial debt) + ~55 solar investment via Erham; coded invest"
+RGYAS,17.5,62.5,12.5,7.5,52,28.2 (1268737 pp52-54): financial debt 60-65; related-party non-trade debt 5-10 coded other; Maltepe housing 15-20; wc 10-15
+SKYMD,,,100,,22,"28.2 pp22-23: whole net proceeds to working capital for investment services; no % printed, single use coded 100"
+SMRVA,,50,50,,39,28.2 pp39-40: NPL portfolio purchases 50 coded wc (as BRKVY); financial debt 50
+SVGYO,100,,7.5,,65,28.2 pp65-66: Kandilli project 25-40 + new real estate 60-75 = invest; wc/operating expenses 0-15; midpoints sum 107.5
+TARKM,50,25,25,,40,"28.2 (image): plant 50, short-term debt 25, wc 25 (each +/-10 ignored)"
+TCKRC,45,15,40,,82,"28.2 (1323571 pp82-83): plant/machinery 45, wc 40, debt 15"
+TRILC,15,35,50,,13,"only passage (board report in prospectus item 24, 911218 pp13-14, image): capacity 15; raw materials 30 + wc 20 = wc; financial debt and cheques 35; leftover to product/market research (no %)"
+VAKFA,,,100,,23,28.2 (1513677): 100 factoring financing = financing of receivables

@@ -1,0 +1,96 @@
+{
+ "code": "BVSAN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1103959,
+   "publishDate": "23.01.2023 19:34:48",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bülbüloğlu Vinç San. ve Tic.A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1103959_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8588f3010185df7a8b6d1f66",
+     "bytes": 694269
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1103956,
+   "publishDate": "23.01.2023 19:31:14",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bülbüloğlu Vinç San.ve Tic.A.Ş.'nin, Tera Yatırım Menkul Değerler A.Ş. Tarafından Hazırlanan Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1103956_1.pdf",
+     "name": "Tera Yatırım Tarafından Hazırlanan Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8588f3010185df776b111f0c",
+     "bytes": 3665232
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1103935,
+   "publishDate": "23.01.2023 18:40:02",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bülbüloğlu Vinç Sanayi ve Ticaret A.Ş. SPK Onaylı İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1103935_1.pdf",
+     "name": "Bülbüloğlu Vinç İzahname_1.Kısım ( 1-75 Sayfalar).pdf",
+     "id": "4028328d8588f3010185df48da811737",
+     "bytes": 4082734
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1108008,
+   "publishDate": "01.02.2023 15:27:15",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bülbüloğlu Vinç Sanayi ve Tic.A.Ş. \"BVSAN\" Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1108008_1.pdf",
+     "name": "Bülbüloğlu_Halka Arzına İlişkin Satış Sonuçları.pdf",
+     "id": "4028328c8588f30101860cf04509705e",
+     "bytes": 226488
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1108806,
+   "publishDate": "02.02.2023 12:32:31",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Bülbüloğlu Vinç Sanayi ve Tic.A.Ş. \"BVSAN\" Halka Arz Sonuçları _Güncelleme",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1108806_1.pdf",
+     "name": "Bülbüloğlu_Halka Arzına İlişkin Satış Sonuçları.pdf",
+     "id": "4028328d8588f30101861175dd9a030b",
+     "bytes": 225946
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

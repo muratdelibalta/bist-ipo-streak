@@ -1,0 +1,85 @@
+{
+ "code": "ONCSM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1089312,
+   "publishDate": "22.12.2022 20:37:59",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Oncosem Onkolojik Sistemler Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1089312_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c84686b4001853a438e6728cc",
+     "bytes": 187902
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1089313,
+   "publishDate": "22.12.2022 20:38:15",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Oncosem Onkolojik Sistemler Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1089313_1.pdf",
+     "name": "Oncosem Fiyat Tespit Raporu.pdf",
+     "id": "4028328d84686d1001853ae5e9424e08",
+     "bytes": 4273213
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1089305,
+   "publishDate": "22.12.2022 20:36:05",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Oncosem Onkolojik Sistemler Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1089305_1.pdf",
+     "name": "İzahname 1.Bölüm.pdf",
+     "id": "4028328d84686d1001853a4040ef453c",
+     "bytes": 5032050
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1092046,
+   "publishDate": "02.01.2023 12:44:42",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "ONCSM Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1092046_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c8563fcce018571dc6f182fd2",
+     "bytes": 119042
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1092046_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c8563fcce018571dc6f1d2fd3",
+     "bytes": 129162
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,88 @@
+{
+ "code": "OBASE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1047475,
+   "publishDate": "22.07.2022 23:16:05",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1047475_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d81fdc61c0182275f357c2e71",
+     "bytes": 252876
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1047476,
+   "publishDate": "22.07.2022 23:16:57",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1047476_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d81fdc61c0182274f9ca42db4",
+     "bytes": 3294277
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1047462,
+   "publishDate": "22.07.2022 23:06:13",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş. Paylarının Halka Arzına İlişkin İzahname-1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1047462_1.pdf",
+     "name": "İzahname 1.pdf",
+     "id": "4028328d81fdc61c01822762a3982e9e",
+     "bytes": 4162317
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1047821,
+   "publishDate": "26.07.2022 18:01:38",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1050170,
+   "publishDate": "01.08.2022 11:13:09",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Obase Bilgisayar ve Danışmanlık Hizmetleri Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1050170_1.pdf",
+     "name": "OBASE_Halka Arz Sonuçları.pdf",
+     "id": "4028328d81fdc61d0182587495a9229d",
+     "bytes": 144845
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

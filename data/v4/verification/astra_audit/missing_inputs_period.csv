@@ -1,0 +1,184 @@
+code,item,audit,period,our_fy,our_bs,match,doc,page,reader
+ADGYO,debt_long,0.0,30.06.2023,2022-12,2023-06,True,izahname_1193996_1.pdf,9,fork3
+ADGYO,debt_short_ltpart,0.0,30.06.2023,2022-12,2023-06,True,izahname_1193996_1.pdf,9,fork3
+ADGYO,depreciation,83317.0,FY2022,2022-12,2023-06,True,izahname_1193997_1.pdf,12,fork3
+AHGAZ,depreciation,91011727.0,FY2021,,2022-09,False,izahname_1086495_1.pdf,12,fork2
+AHGAZ,net_profit,154769296.0,FY2021,,2022-09,False,izahname_1086495_1.pdf,9,fork2
+AHGAZ,net_profit_prev,39850871.0,FY2020,,2022-09,False,izahname_1086495_1.pdf,9,fork2
+AHGAZ,operating_profit,395344724.0,FY2021,,2022-09,False,izahname_1086495_1.pdf,9,fork2
+AHGAZ,revenue,3700025016.0,FY2021,,2022-09,False,izahname_1086495_1.pdf,9,fork2
+AHGAZ,revenue_prev,2689962540.0,FY2020,,2022-09,False,izahname_1086495_1.pdf,9,fork2
+ARASE,cash,286850989.0,30.06.2021,2020-12,2021-06,True,ftr_973285_1.pdf,42,fork3
+ARASE,debt_long,130447870.0,30.06.2021,2020-12,2021-06,True,ftr_973286_1.pdf,10,fork3
+ARASE,debt_short,0.0,30.06.2021,2020-12,2021-06,True,ftr_973286_1.pdf,10,fork3
+ARASE,debt_short_ltpart,54855574.0,30.06.2021,2020-12,2021-06,True,ftr_973286_1.pdf,10,fork3
+ARASE,depreciation,46137677.0,FY2020,2020-12,2021-06,True,ftr_973286_1.pdf,29,fork3
+ARASE,ebitda,636360436.0,FY2020,2020-12,2021-06,True,ftr_973286_1.pdf,29,fork3
+ARMGD,cash,696465574.0,30.09.2024,2023-12,2024-09,True,izahname_1367584_1.pdf,8,fork3
+ARMGD,depreciation,66225901.0,FY2023,2023-12,2024-09,True,izahname_1367584_1.pdf,13,fork3
+ASTOR,depreciation,67565004.0,FY2021,2021-12,2022-09,True,izahname_1091101_1.pdf,3,fork3
+ASTOR,ebitda,843018329.0,FY2021,2021-12,2022-09,True,izahname_1091101_1.pdf,5,fork3
+AYDEM,net_profit,-557431333.0,FY2020,2020-12,2020-12,True,izahname_926406_1.pdf (held),11,main
+AYDEM,net_profit_prev,-571112310.0,FY2019,2020-12,2020-12,True,izahname_926406_1.pdf (held),11,main
+BESTE,depreciation,237253802.0,FY2024,2024-12,2025-09,True,izahname_1550722_1.pdf,11,fork3
+BETAE,cash,293388053.0,31.03.2026,2025-12,2026-03,True,ftr_1616583_1.pdf,37,fork3
+BETAE,debt_short_ltpart,1047429957.0,31.03.2026,2025-12,2026-03,True,ftr_1616583_1.pdf,37,fork3
+BETAE,depreciation,152265064.0,FY2025,2025-12,2026-03,True,izahname_1616577_3.pdf,14,fork3
+BIENY,cash,325765498.0,31.12.2022,,,False,izahname_1148351_1.pdf,8,fork1
+BIENY,debt_long,282705196.0,31.12.2022,,,False,izahname_1148351_1.pdf,9,fork1
+BIENY,debt_short,1317658738.0,31.12.2022,,,False,izahname_1148351_1.pdf,9,fork1
+BIENY,debt_short_ltpart,76312794.0,31.12.2022,,,False,izahname_1148351_1.pdf,9,fork1
+BIENY,depreciation,78171501.0,FY2022,,,False,izahname_1148351_1.pdf,12,fork1
+BIENY,equity,1904603485.0,31.12.2022,,,False,izahname_1148351_1.pdf,9,fork1
+BIENY,net_profit,874236540.0,FY2022,,,False,izahname_1148351_1.pdf,10,fork1
+BIENY,net_profit_prev,579909221.0,FY2021,,,False,izahname_1148351_1.pdf,10,fork1
+BIENY,operating_profit,1092149865.0,FY2022,,,False,izahname_1148351_1.pdf,10,fork1
+BIENY,revenue,5274441207.0,FY2022,,,False,izahname_1148351_1.pdf,10,fork1
+BIENY,revenue_prev,2331124708.0,FY2021,,,False,izahname_1148351_1.pdf,10,fork1
+BIENY,total_assets,5067493472.0,31.12.2022,,,False,izahname_1148351_1.pdf,8,fork1
+BINHO,debt_long,0.0,30.06.2023,,2023-06,True,izahname_1217193_1.pdf,43,fork1
+BINHO,debt_short,0.0,30.06.2023,,2023-06,True,izahname_1217193_1.pdf,43,fork1
+BINHO,debt_short_ltpart,0.0,30.06.2023,,2023-06,True,izahname_1217193_1.pdf,43,fork1
+BINHO,net_profit,3828062746.0,28.03-31.12.2022,,2023-06,False,izahname_1217193_1.pdf,44,fork1
+BINHO,operating_profit,4972555631.0,28.03-31.12.2022,,2023-06,False,izahname_1217193_1.pdf,44,fork1
+BINHO,revenue,4976468165.0,28.03-31.12.2022,,2023-06,False,izahname_1217193_1.pdf,44,fork1
+BRKVY,equity,340164000.0,30.09.2022,,,False,izahname_1084545_1.pdf,15,fork3
+BRKVY,net_profit,161493000.0,FY2021,,,False,izahname_1084543_1.pdf,17,fork3
+BRKVY,net_profit_prev,5731000.0,FY2020,,,False,izahname_1084543_1.pdf,17,fork3
+BRKVY,total_assets,627835000.0,30.09.2022,,,False,izahname_1084545_1.pdf,14,fork3
+DOFER,depreciation,17457806.0,FY2022,2022-12,2023-06,True,izahname_1201470_1.pdf,24,fork2
+DOFER,net_profit,38259969.0,FY2022,2022-12,2023-06,True,izahname_1201470_1.pdf,23,fork2
+DOFER,net_profit_prev,6325803.0,FY2021,2022-12,2023-06,True,izahname_1201470_1.pdf,23,fork2
+DOFER,operating_profit,70199493.0,FY2022,2022-12,2023-06,True,izahname_1201470_1.pdf,23,fork2
+DOFRB,ebitda,270634934.0,FY2024,2024-12,2025-06,True,audit_1484032_1.pdf,"9,11",main
+DSTKF,equity,3997227000.0,30.09.2024,,,False,izahname_1383339_1.pdf,8,fork3
+DSTKF,net_profit,1608215000.0,FY2023,,,False,izahname_1383335_1.pdf,10,fork3
+DSTKF,net_profit_prev,282192000.0,FY2022,,,False,izahname_1383335_1.pdf,10,fork3
+DSTKF,total_assets,18983655000.0,30.09.2024,,,False,izahname_1383339_1.pdf,7,fork3
+EBEBK,cash,127990892.0,2023-06-30,2022-12,,False,izahname_1189795_1.pdf,7,fork2
+EBEBK,debt_long,0.0,2023-06-30,2022-12,,False,izahname_1189795_1.pdf,8,fork2
+EBEBK,debt_short,353709851.0,2023-06-30,2022-12,,False,izahname_1189795_1.pdf,8,fork2
+EBEBK,equity,320010208.0,2023-06-30,2022-12,,False,izahname_1189795_1.pdf,8,fork2
+EBEBK,net_profit,192001368.0,FY2022,2022-12,,True,izahname_1189794_2.pdf,9,fork2
+EBEBK,net_profit_prev,-2557819.0,FY2021,2022-12,,True,izahname_1189794_2.pdf,9,fork2
+EBEBK,total_assets,3271175742.0,2023-06-30,2022-12,,False,izahname_1189795_1.pdf,7,fork2
+ECOGR,ebitda,1042808790.0,FY2024,2024-12,2025-06,True,ftr_1505592_1.pdf,23,fork3
+ENSRI,ebitda,37572768.0,FY2021,2021-12,2021-12,True,ftr_1009714_1.pdf,13,fork3
+ENSRI,depreciation,2291585.0,FY2021,2021-12,2021-12,True,audit_1009700_2.pdf,11,main
+EYGYO,depreciation,72241.0,15.09-31.12.2021,2021-12,2022-09,True,izahname_1088196_1.pdf,11 (printed 5),fork2
+EYGYO,net_profit,8968758.0,15.09-31.12.2021,2021-12,2022-09,True,izahname_1088196_1.pdf,9 (printed 3),fork2
+EYGYO,operating_profit,-3022598.0,15.09-31.12.2021,2021-12,2022-09,True,izahname_1088196_1.pdf,9 (printed 3),fork2
+FZLGY,net_profit,621684959.0,FY2022,,2023-03,False,izahname_1172790_1.pdf,12,fork1
+FZLGY,net_profit_prev,340934677.0,FY2021,,2023-03,False,izahname_1172790_1.pdf,12,fork1
+FZLGY,operating_profit,71207953.0,FY2022,,2023-03,False,izahname_1172790_1.pdf,12,fork1
+FZLGY,revenue,129715564.0,FY2022,,2023-03,False,izahname_1172790_1.pdf,12,fork1
+FZLGY,revenue_prev,570351827.0,FY2021,,2023-03,False,izahname_1172790_1.pdf,12,fork1
+GESAN,cash,137605275.0,31.03.2021,2020-12,,False,izahname_954435_1.pdf,9,fork1
+GESAN,debt_long,150603466.0,31.03.2021,2020-12,,False,izahname_954435_1.pdf,10,fork1
+GESAN,debt_short,12423717.0,31.03.2021,2020-12,,False,izahname_954435_1.pdf,10,fork1
+GESAN,debt_short_ltpart,174308692.0,31.03.2021,2020-12,,False,izahname_954435_1.pdf,10,fork1
+GESAN,depreciation,8738325.0,FY2020,2020-12,,True,izahname_954434_1.pdf,81,fork1
+GESAN,net_profit,217042913.0,FY2020,2020-12,,True,izahname_954434_1.pdf,79,fork1
+GESAN,net_profit_prev,23475898.0,FY2019,2020-12,,True,izahname_954434_1.pdf,79,fork1
+GLCVY,net_profit,102276000.0,FY2020,,2021-06,False,izahname_969612_1.pdf,16 (printed 8),fork2
+GLCVY,net_profit_prev,104871000.0,FY2019,,2021-06,False,izahname_969612_1.pdf,16 (printed 8),fork2
+GLRMK,cash,7918181426.0,30.09.2024,2023-12,2024-12,False,izahname_1370121_1.pdf,38,fork1
+GLRMK,debt_short_ltpart,0.0,30.09.2024,2023-12,2024-12,False,izahname_1370121_1.pdf,39,fork1
+GUNDG,cash,45206432.0,31.03.2024,,,False,ftr_1324186_1.pdf,37 (also audit annex p9),main
+GUNDG,debt_long,693508.0,31.03.2024,,,False,izahname_1324023_1.pdf,10,main
+GUNDG,debt_short_ltpart,2577973.0,31.03.2024,,,False,izahname_1324023_1.pdf,10,main
+GUNDG,depreciation,10967077.0,FY2023 (31.03.2024 TL),,,False,ftr_1324186_1.pdf,36,main
+GUNDG,ebitda,103967267.0,FY2023,,,False,ftr_1324186_1.pdf,"22,36",main
+GUNDG,equity,292148890.0,31.03.2024,,,False,ftr_1324186_1.pdf,22 (also 20; audit annex p10),main
+GUNDG,net_profit,21072975.0,FY2023 (31.03.2024 TL),,,False,ftr_1324186_1.pdf,22 (also 20),main
+GUNDG,net_profit_prev,26094506.0,FY2022 (31.03.2024 TL),,,False,ftr_1324186_1.pdf,22,main
+GUNDG,operating_profit,93000190.0,FY2023 (31.03.2024 TL),,,False,ftr_1324186_1.pdf,22,main
+GUNDG,revenue,1924279545.0,FY2023 (31.03.2024 TL),,,False,ftr_1324186_1.pdf,"22 (also 23, 36)",main
+GUNDG,revenue_prev,1806968409.0,FY2022 (31.03.2024 TL),,,False,ftr_1324186_1.pdf,22,main
+GUNDG,total_assets,786526809.0,31.03.2024,,,False,ftr_1324186_1.pdf,20 (also audit annex izahname_1324023_1 p9),main
+HEDEF,debt_short,0.0,30.06.2021,2020-12,2021-06,True,izahname_969099_1.pdf,8,fork3
+HEDEF,debt_short_ltpart,191637.0,30.06.2021,2020-12,2021-06,True,izahname_969099_1.pdf,8,fork3
+HEDEF,depreciation,63806.0,FY2020,2020-12,2021-06,True,izahname_969101_1.pdf,11,fork3
+HRKET,depreciation,286178363.0,FY2023,2023-12,2023-12,True,izahname_1285232_3.pdf,13,fork3
+HTTBT,debt_long,0.0,30.09.2021,2020-12,2021-09,True,izahname_1002970_1.pdf,45,fork1
+HTTBT,debt_short_ltpart,0.0,30.09.2021,2020-12,2021-09,True,izahname_1002970_1.pdf,45,fork1
+IZENR,net_profit,1135586647.0,FY2022,,2023-03,False,izahname_1180917_1.pdf,43,fork1
+IZENR,net_profit_prev,-319200731.0,FY2021,,2023-03,False,izahname_1180917_1.pdf,43,fork1
+IZENR,operating_profit,1846757652.0,FY2022,,2023-03,False,izahname_1180917_1.pdf,43,fork1
+IZENR,revenue,6759743051.0,FY2022,,2023-03,False,izahname_1180917_1.pdf,43,fork1
+IZENR,revenue_prev,1368437026.0,FY2021,,2023-03,False,izahname_1180917_1.pdf,43,fork1
+IZENR,depreciation,71148917.0,FY2022,,2023-03,False,audit_1181040_1.pdf,13,main
+IZENR,operating_profit,1846757652.0,FY2022,,2023-03,False,audit_1181040_1.pdf,9,main
+KBORU,operating_profit,138307776.0,FY2022,2022-12,2023-09,True,audit_1222078_1.pdf,10,main
+KLRHO,debt_long,3373000.0,31.12.2021,2021-12,2021-12,True,izahname_1039552_1.pdf,9,fork3
+KLRHO,debt_short,0.0,31.12.2021,2021-12,2021-12,True,izahname_1039552_1.pdf,9,fork3
+KLRHO,debt_short_ltpart,17204000.0,31.12.2021,2021-12,2021-12,True,izahname_1039552_1.pdf,9,fork3
+KLRHO,net_profit,1515447000.0,FY2021,2021-12,2021-12,True,izahname_1039552_1.pdf,"10-11, 15",fork3
+KLRHO,net_profit_prev,331542000.0,FY2020,2021-12,2021-12,True,izahname_1039552_1.pdf,"10-11, 15",fork3
+KLRHO,operating_profit,240205000.0,FY2021,2021-12,2021-12,True,izahname_1039552_1.pdf,10,fork3
+KLSER,cash,583294462.0,31.03.2023,,2023-03,True,izahname_1172844_1.pdf,42,fork1
+KLSER,debt_short,1922047187.0,31.03.2023,,2023-03,True,izahname_1172844_1.pdf,43,fork1
+KLSER,debt_short_ltpart,139469075.0,31.03.2023,,2023-03,True,izahname_1172844_1.pdf,43,fork1
+KLSER,depreciation,86619257.0,FY2022,,2023-03,False,ftr_1172861_1.pdf,22,fork1
+KLSER,net_profit,1385057646.0,FY2022,,2023-03,False,izahname_1172844_1.pdf,44,fork1
+KLSER,net_profit_prev,294679248.0,FY2021,,2023-03,False,izahname_1172844_1.pdf,44,fork1
+KLSER,operating_profit,1040764420.0,FY2022,,2023-03,False,izahname_1172844_1.pdf,44,fork1
+KLSER,revenue,6042040253.0,FY2022,,2023-03,False,izahname_1172844_1.pdf,44,fork1
+KLSER,revenue_prev,2618760968.0,FY2021,,2023-03,False,izahname_1172844_1.pdf,44,fork1
+KTLEV,equity,281222370.0,31.12.2022,,,False,izahname_1155783_3.pdf,8,fork3
+KTLEV,net_profit,115525669.0,FY2022,,,False,izahname_1155783_3.pdf,10,fork3
+KTLEV,net_profit_prev,27196453.0,FY2021,,,False,izahname_1155783_3.pdf,10,fork3
+KTLEV,total_assets,1001244418.0,31.12.2022,,,False,izahname_1155783_3.pdf,7,fork3
+LIDER,ebitda,191144944.0,FY2020,2021-12,2021-12,False,ftr_1013201_1.pdf,39,fork1
+LIDER,operating_profit,190329892.0,FY2020,2021-12,2021-12,False,ftr_1013201_1.pdf,34,fork1
+LXGYO,cash,86292759.0,2025-12-31,,2025-12,True,izahname_1560469_1.pdf,8,fork2
+LXGYO,debt_short,316642671.0,2025-12-31,,2025-12,True,izahname_1560469_1.pdf,9,fork2
+LXGYO,depreciation,12439431.0,FY2025,,2025-12,False,izahname_1560469_1.pdf,12,fork2
+LXGYO,net_profit,-144601182.0,FY2025,,2025-12,False,izahname_1560469_1.pdf,10,fork2
+LXGYO,net_profit_prev,-233766878.0,FY2024,,2025-12,False,izahname_1560469_1.pdf,10,fork2
+LXGYO,operating_profit,-55010804.0,FY2025,,2025-12,False,izahname_1560469_1.pdf,10,fork2
+LXGYO,revenue,802616258.0,FY2025,,2025-12,False,izahname_1560469_1.pdf,10,fork2
+LXGYO,revenue_prev,2012548518.0,FY2024,,2025-12,False,izahname_1560469_1.pdf,10,fork2
+MARBL,ebitda,210035059.0,FY2022,2022-12,2023-06,True,audit_1211565_1.pdf,"10,13",main
+MOGAN,debt_short,0.0,30.09.2023,2022-12,2023-09,True,ftr_1251707_1.pdf,40,fork3
+MOGAN,net_profit,-950266301.0,FY2022,2022-12,2023-09,True,ftr_1251707_1.pdf,37,fork3
+MOGAN,net_profit_prev,1703579788.0,FY2021,2022-12,2023-09,True,ftr_1251707_1.pdf,37,fork3
+PRDGS,net_profit,177164249.0,FY2021 (short),,2022-03,False,ftr_1035001_1.pdf,13,fork2
+QUICK,equity,27947178234.0,31.03.2026,,,False,izahname_1636677_1.pdf,12,fork3
+QUICK,net_profit,10713882798.0,FY2025,,,False,izahname_1636679_1.pdf,15,fork3
+QUICK,net_profit_prev,6087497539.0,FY2024,,,False,izahname_1636679_1.pdf,15,fork3
+QUICK,total_assets,101494441019.0,31.03.2026,,,False,izahname_1636677_1.pdf,9,fork3
+SMRVA,net_profit,497321000.0,FY2023,,2024-09,False,izahname_1364414_1.pdf,17 (printed 121),fork2
+SMRVA,net_profit_prev,188139000.0,FY2022,,2024-09,False,izahname_1364414_1.pdf,17 (printed 121),fork2
+SOHOE,depreciation,118583765.0,FY2025,,2026-03,False,izahname_1620778_1.pdf,14,fork2
+SOHOE,net_profit,49364211.0,FY2025,,2026-03,False,izahname_1620778_1.pdf,11,fork2
+SOHOE,net_profit_prev,84231664.0,FY2024,,2026-03,False,izahname_1620778_1.pdf,11,fork2
+SOHOE,operating_profit,904035962.0,FY2025,,2026-03,False,izahname_1620778_1.pdf,11,fork2
+SOHOE,revenue,3010469819.0,FY2025,,2026-03,False,izahname_1620778_1.pdf,11,fork2
+SOHOE,revenue_prev,2653335646.0,FY2024,,2026-03,False,izahname_1620778_1.pdf,11,fork2
+SURGY,debt_long,0.0,2023-06-30,,2023-06,True,ftr_1222172_1.pdf,20 (printed 19),fork2
+SURGY,debt_short,0.0,2023-06-30,,2023-06,True,ftr_1222172_1.pdf,20 (printed 19),fork2
+SURGY,depreciation,21539.0,24.03-31.12.2022,,2023-06,False,izahname_1222163_1.pdf,12,fork2
+SURGY,net_profit,510556635.0,24.03-31.12.2022,,2023-06,False,ftr_1222172_1.pdf,20 (printed 19),fork2
+SURGY,operating_profit,638828602.0,24.03-31.12.2022,,2023-06,False,ftr_1222172_1.pdf,20 (printed 19),fork2
+SURGY,revenue,0.0,24.03-31.12.2022,,2023-06,False,ftr_1222172_1.pdf,20 (printed 19),fork2
+TERA,net_profit,32710401.0,FY2021,,2022-09,False,izahname_1086739_1.pdf,41,fork2
+TERA,net_profit_prev,8548722.0,FY2020,,2022-09,False,izahname_1086739_1.pdf,41,fork2
+TNZTP,debt_long,14875259.0,30.09.2022,,2022-09,True,izahname_1092419_1.pdf,8,fork1
+TNZTP,debt_short,2802587.0,30.09.2022,,2022-09,True,izahname_1092419_1.pdf,8,fork1
+TNZTP,debt_short_ltpart,17332480.0,30.09.2022,,2022-09,True,izahname_1092419_1.pdf,8,fork1
+TNZTP,equity,674650034.0,30.09.2022,,2022-09,True,izahname_1092419_1.pdf,8,fork1
+TNZTP,net_profit,65843490.0,FY2021,,2022-09,False,izahname_1092418_1.pdf,10,fork1
+TNZTP,net_profit_prev,37158266.0,FY2020,,2022-09,False,izahname_1092418_1.pdf,10,fork1
+TNZTP,operating_profit,37673090.0,FY2021,,2022-09,False,izahname_1092418_1.pdf,10,fork1
+TNZTP,revenue,309559506.0,FY2021,,2022-09,False,izahname_1092418_1.pdf,10,fork1
+TNZTP,revenue_prev,202038615.0,FY2020,,2022-09,False,izahname_1092418_1.pdf,10,fork1
+ULUFA,equity,177693000.0,30.06.2021,,,False,izahname_972173_3.pdf,8,fork3
+ULUFA,net_profit,2577000.0,FY2020,,,False,izahname_972173_1.pdf,10,fork3
+ULUFA,net_profit_prev,18807000.0,FY2019,,,False,izahname_972173_1.pdf,10,fork3
+ULUFA,total_assets,1338455000.0,30.06.2021,,,False,izahname_972173_3.pdf,7,fork3
+VAKFA,net_profit,1707179000.0,FY2024,,2025-06,False,izahname_1513680_1.pdf,10,fork2
+VAKFA,net_profit_prev,1504736000.0,FY2023,,2025-06,False,izahname_1513680_1.pdf,10,fork2
+VBTYZ,debt_short,0.0,31.12.2020,2020-12,2020-12,True,ftr_944259_1.pdf,11,fork3
+VBTYZ,ebitda,19317616.0,FY2020,2020-12,2020-12,True,ftr_944259_1.pdf,16,fork3
+YIGIT,depreciation,72957811.0,FY2023,2023-12,2024-03,True,izahname_1290960_1.pdf,13,fork3

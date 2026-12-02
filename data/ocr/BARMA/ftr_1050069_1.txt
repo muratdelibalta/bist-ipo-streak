@@ -1,0 +1,2094 @@
+===== PAGE 1 =====
+NFO YATIRIM MENKUL DE
+ERLER AS.
+Barem Ambalaj Sanayi ve Ticaret AŞ.
+Ftyat Tespit Raporu
+28 Temmuz 2022
+ötL*aş
+Türü
+gereceğ, iş,n
+Kargo
+poşetleri
+kutuya,
+ço•cukiar
+ökulğ!
+ufQ
+P. siti)
+191
+DEĞ
+YATIRIM
+diy köy Y t'
+Kuştapo M a
+. 26 00 ay.
+R A.ş.
+===== PAGE 2 =====
+Ö;ğasrem'
+İçindekiler
+•
+O
+Kısaltmalar
+Raporun Anacı & Etik ilkeler
+Yönetici özeti
+Şirket Profili
+Satışlar
+Finansal Analiz
+Değerleme Yöntemleri
+İndirgenmiş Nakit Akışı
+Piyasa Çarpanları
+Nihai Değer
+Termel Yatırım Unsurları
+Riskler
+Sektör
+2
+Info Yatırım Kurumsal Finansman
+Sayfa
+3
+4
+6
+9
+13
+15
+24
+25
+36
+40
+44
+47
+49
+===== PAGE 3 =====
+barem
+KISALTMALAR
+Kl*lüna
+ASD
+A.ş.
+A.B.D.
+ABD Dolan, USD
+A0şM
+AR-GE
+BİST
+BDDK
+CRR
+EBITDA
+YBB(
+EVA
+FVFM
+A.D.
+İNA
+Info Yatırım
+İSO
+Kurul, SPK
+KKO
+KDV
+M.D.
+ROA
+ROIC
+ROE
+SGK
+SMM
+TCMB
+TL
+TUIK
+YBBO
+İnfo Yatırım Kurumsal Finansman
+Ambalaj Sanayiciler Demeği
+Anonim Şirket
+Amerika Birleşik Deüetleri
+Amerika Birleşik Deüetlerilnin resmi para birimi
+Ağırlıklı ortalama semaye maliyeti
+Araştırma geliştirme
+Borsa İstanbul
+Bankacılık Düzenleme ive Denetleme Kurumu
+Semaye Yeterlilik Oranı (Toplam Yatınm/Satış)
+FAVÖK-Faiz Vergi Amortisman öncesi Kar
+Esas Faaliyet Kan
+Firma
+Ekonomik Katma Değer
+Finansal Varlıklan Fiyatlama Modeli
+Anlamlı Değil
+İndirgenmiş nakim akımlan
+Info Yatınm Menkul Değerler A.Ş.
+İstanbul Sanayi Odası
+Sernaye Piyasası Kurulu
+Kapasite Kullanım Oranı
+Katma Değer Vergisi
+Mevcut Değil
+Aktif Kadılık
+Yatırımın Getirisi
+Özkaynak Getirisi
+Sosyal Güvenlik Kurumu
+Satılan Malın Maliyeti
+Türkiye Cumhuriyeti Merkez Banksı
+Türk Lirası
+Türkiye İstatistik Kurumu
+Yönetim Kurulu
+Yıllık Bileşik Büyüme Oranı
+3
+YATIRIM
+===== PAGE 4 =====
+k J ğasrem
+RAPOR ÖZETİ
+Raporun Amacı
+Info Yatınm Kurumsal Finansman
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Barem Ambalaj Sanayi ve Ticaret A.Ş.(Şirket) açsında 15 Mart 2022
+tarihinde imzalanmış olan halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil
+değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ'i gereği
+Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+işbu Fiyat Tespit Raporu'nda yer alan değerleme Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ"i uyarınca Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler
+çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+önceden belirlenmiş fikirleri ve sonuçlan içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli bir şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir,
+Görevle ilgili ücretlere değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan diğer bağımsız ve objektif
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Aday Bağımsız Denetim ve S.M.M.M. A.Ş. tarafından 2019-2020, 2021 ve 2022/03
+dönemleri için hazırlanan bağımsız denetim raporuna: kamuya açık olan kaynaklardan elde edilen bilgilere. Bloomberg-Finnet-
+Rasyonet veri tabamna, talebimiz üzerine Şirket tarafından sağlanmış bilgilere ve diğer veriiere dayanmaktadır.
+Info Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir
+araştırma yapmamıştır.
+Değerleme çalışmasına esas teşkil etmek üzere Info Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli
+ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullanılan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıklandırmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca Şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak I TL nominal değerli payın değeri hesaplanmıştır.
+"EĞE
+No:14
+4
+===== PAGE 5 =====
+k 3' başr„emo
+Değerleme Tarihi
+Değerleme tarihi aynı zamanda rapor tarihi olan 28 Temmuz 2022dir.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak Türk Lirası kullanılmıştır.
+Değer Esası
+Info Yatırım Kurumsal Finansman
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda
+istekli bir satıcı ve istekli bir alıcı arasında, taranann bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibarıyla el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyannca Senaye Piyasası Kurulu'nun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"GayrimenkuFDışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+oldu" muzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin sahip
+oldu muz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksikük bulunmaması
+için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Değerleme Uzmanına İlişkin Bilgiler
+Hüseyin GÜLER, Genel Müdür Yardımcısı
+Hüseyin Güler, 2006 yılında Marmara Üniversitesi Sermaye Piyasası ve Borsa Bölümünden mezun olup, 2010 yılında Mamara
+Üniversitesi'nde Sermaye Piyasası alanında yüksek lisans derecesine sahip olmuştur. 2005 — 2013 yılları arasında Turkish Yatırım
+Menkul Değerler A.Ş.'de Kurumsal Finansman ve Araştırma departmanlarında görevler üstlenmiştir. 2005 yılından itibaren yapılan
+gerek lider olarak gerekse de konsorsiyum üyesi olarak girilen halka arzlarda aktif rol almış, şirket değerlemesi, halka arz, sermaye
+artırımına aracılık, pay alım teklifi projelerinde pşitli görevler üstlenmiştir. Araştırma bölümünde günlük raporlamalara ek olarak
+dayanıklı tüketim, enerji, çimento, hava-ulaşım, gayrimenkul sektörlerine yönelik şirket değerleme ve sektör raporları da
+hazırlamıştır. Mart 2013 — Nisan 2019 dönemleri arasında AI Capital Yatırım Menkul Değerler A.Ş.'de kurumsal finansman müdürü
+olarak görev yapmış olan Hüseyin GÜLER, 9 şirketin halka arz projesi, 2 şirketin de özel sektör bono ihracı projelerinde görev
+almıştır. Bununla birlikte halka arz konsorsiyum üyelikleri, sermaye artırımı, pay alım teklifi ve ayrılma hakkı işlemlerine aracılıkt
+marka ve şirket değeriemesi projelerini aktif olarak yürüünüştür. 2019 yılı Nisan ayından itibaren Info Yatırım'da kurumsal
+finansmandan sorumlu genel müdür yardımcısı olarak görev yapan Hüseyin Güler, Info Yatırım bünyesinde 9 şirketin halka arz
+projesi, 4 şirketin özel sektör bono ihracı, çeşitli şirketlerin sermaye artırımı, pay alım teklifi & ayrılma hakkı ve değerleme projelerini
+yürütmüş olup, Sermaye Piyasası Faaliyetleri Düzey 3, Türev Araçlar ve Kurumsal Yönetim Derecelendirme Lisansı'na sahiptir.
+i
+YATIRIM
+5
+===== PAGE 6 =====
+NFO YATIRIM MENKUL DEĞERLERA
+BAREM AMBALAJ FİYAT TESPİT RAPORU
+2022 Yılında Yüksek Büyüme Beklenti Yaraünakta
+1993 yılında kuruldu. Şirket, 1993 yılında kurulmuş olup 2012'de
+A.Ş.'ye dönüşmüştür. Şirket, İzmir, Gaziantep ve Karaman'da
+kurulu olan 3 farklı tesisinde toplamda yıllık 113,1 bin ton üretim
+teknik kapasitesi ile ambalaj sektöründe yüksek kabına değere sahip
+ürün grubu olan ofset baskılı ambalaj üretmekte olup üretilen ürünler
+kendi içinde ofset baskılı sıvamalı kutu ve ofset baskılı karton kutu
+olmak üzere ikiye ayrılmaktadır. GES yatırımlan, pandemi sonrası
+artan ambalajlı ürün talebi ve Konya OSB'de kurulması planlanan
+kağıt fabrikası Şirket için önemli bir büyüme hikayesi oluştururken
+Şirket, 2020 yılı itibari ile İstanbul Sanayi Odası (ISO) tarafından
+açıklanan Türkiye'nin ilk 1000 Büyük Sanayi Kuruluşu içerisinde yer
+alan ambalaj sektörü firmaları arasında 41. sırada yer alırken ISO.2
+500'de 173. sırada yer almıştır.. (Kaynak: 2020 ISO Birinci 5004/kincj
+500 (İlk 1000) Büyük Sanayi Kuruluşu İçerisindeki Ambalaj Sektörü
+Firmaları Raporu) Şirketin ödenmiş sermayesi 45.000.000 TL olup söz
+konusu semaye Recep Taşyanar ve Şenferiye Taşyanar arasında
+eşit olarak dağılmaktadır.
+2022 yılında GES yatırımı. Şirket üretim maliyetleri arasında önemli yer
+tutan enerji giderlerini minimize edebilmek adına İzmir, Gaziantep ve
+Karaman'daki tesislerinde toplam kurulu gücü 3,6 MWh olan GES
+yatırımını cari yılın ilk çeyreği itibarıyla tamamlamış ve Nisan 2022 sonu
+itibarıyla tüm tesislerde elektrik üretimine başlanmıştır. Enerji
+maliyetlerinin oldukça yükseldiği bir dönemde Şirket çatı GES
+yatırımı ile ortalamada %16'lık tasarruf sağlamayı hedeflemektedir.
+GES yatırımına ek olarak Şirket ambalaj üretiminde ana hammadde
+olan kağıdı satın almak yerine karlılığı artırmak amacıyla bünyesinde
+üretmeyi planlamaktadır. Bu amaçla Konya OSB'de 100.000
+metrekare arazi tahsisi gerçekleşmiş olup ilerleyen dönemlerde
+kağıt üretim fabrikasının kurulması ve Şirket'in entegre bir ambalaj
+üretim tesisine kavuşturulması amaçlanmaktadır. Bununla birlikte
+kağıt fabrikasına yönelik herhangi bir projeksiyon tarafımızla
+paylaşılmadığı için ilgili yatırım değerlemede dikkate alınmazken
+Şirket'in bu minvaldeki niyetinin güçlü olduğu görülmüştür.
+Fabrikalann stratejik lokasyonu ve önemi artan sektör. Şirket'in
+İzmir'deki fabrikasının İzmir limanına yakın olması MENA ve
+Avrupa ihracatı için maliyet avantajı sağlamaktdır. Antep'teki
+fabrika Kuzey Irak ve Ortadoğu ihracatı için elverişli konumdadır,
+Bisküvi pazarında güçlü olan İç Anadolu'da ise Karaman tesisi
+bulunmaktadır. Pandemi sonrası oluşan tedarik zinciri sorunları
+Türkiye'deki ambalaj üreticileri için önemli bir büyüme hikayesi
+oluşturmaktadır. Artan şehirleşme ve refah düzeyi ambalaj talebini
+artırırken Türkiye'de kişi baş' ambalaj tüketiminin Avrupa'nın
+altında olması potansiyel olarak görülmektedir. Ek olarak 2021'in
+son çeyreğinde artan kur 2022 yılı için satışlar ve EBITDA büyümesi
+anlamında önemli bir baz etkisi oluşturmaktadır.
+Değerleme. Şirket değerlemesi için İNA ve piyasa çarpanları
+yaklaşımları kullanılmış ve halka arz iskontosu sonrası 1.620 mn TL
+halka arz değeri tespit edilmiştir. Belirlenen değer 2022/03-4Ç ve
+2022T EBITDA beklentilerine göre sırasıyla 7,4x ve 5,5x EV/EBITDA
+çarpanlarına işaret etmektedir. 2021 yılının son çeyreğinde anan kur
+ve cari dönemde gerçekleşen çatı GES yatınmları nedeniyle
+2022/03-4Ç EBITDA rakamı yerine yeni normali yansıtan 2022
+EBlTDA'sının değerleme çarpanlarını yorumlamada baz
+alınmasının daha adil olacağı kanaatindeyiz.
+Değer
+Değeri
+Net Borç
+Firma Değeri
+Bilanço (mTL)
+Dönen Varlıklar
+Duran Varlıklar
+Aküfler
+KM Vadeli Borçlar
+Uzun Vadeli Borçlar
+Özkaynak
+Finan*l Borç
+Değer Çarpanları
+EV/EBITDA 2022/03 4Ç
+EV/EBITDA 22T
+FIK 2022/03 4Ç
+PD/DD 2022103
+EV/Saüş 2022/03
+Net Borç/EBlTDA
+Piyasa Çarpanları 4Ç
+Yuftdışı Çarpanlar
+BİST Sınai
+BİST Kağıt, Basm
+mTL
+1.620
+290
+1.910
+2022/03
+561
+271
+831
+332
+95
+404
+310
+7,4x
+5,5x
+8,8x
+ı,9x
+1, IX
+EV/EBITDA
+BAKAB
+DURDO
+Recep Taşpnar
+Ort. Yapısı
+Şenferiye Taş pnar
+Gelir Tablosu (mTL)
+Net Satışlar
+EBITDA
+EBITDA Marjı
+Net Kar
+2020
+412,1
+72,4
+180/0
+46.8
+2021
+771,1
+179,8
+122,2
+2022T
+1.517,8
+348,3
+YATIRIM
+9,9x
+9,2x
+8,4x
+9,4x
+7,9x
+_ıuı-
+1-7'. 021
+===== PAGE 7 =====
+4 başrem
+Yatırım Tezi
+Grafik:1 2022'de öngörülen EBITDA nurjının sonraki
+yıllarda yatırımların etkisi %23-24 bandına oturnusı beklenrnekte...
+Info Yatırım Kurumsal Finansman
+Grafik:2 2019-2022/03 döneminde güçlü mali veriler...
+EBffDA & EBTDA
+1200
+1000
+800
+400
+200
+23.5%
+2025T
+6,0
+5,0
+15, I %
+46
+2019
+2020
+23,40/0
+2024T
+H Skor & Z Skor (Firwısal Güç Ölçüsü)
+2021
+2022T
+2023T
+5,0
+8,4
+2019
+4,6
+1,2
+2020
+——Z Skor
+2,2
+2021
+——H Skor
+2,5
+2022103
+.ııııııı•ııı•• EBITDA (mTL)
+—EBITDA Mail
+Kaynak: Şii*ef Tahminleri
+Grafik:3 2022 yılında yapılan GES yatırımının ile yatırırnlsatış
+rasyosunun %3-4 seviyesine sonrasında ise kapasite
+korurna yatırımları nedeniyle yatırmsatlş rasyosunun %1,8 bandına
+Not: H skcrO seviyesini; Zskor I seviyesini aşınca güçiü fnmsd başar; işareö verir.
+Kaynak: Taş ve Toprağa Dayalı Sektöde FaafMGösteren Şirkekrin FinansalBaşanszhk Riskk'üyh Tahmh
+edilm«!, llBFDergisg, 20W, F8tna Akyüz
+Grafik:4 2021 yılında
+maliyetleri nedeniyle
+etkisinin 2022 yılında
+oturması öngörülmekte...
+YATIRIM ORMU
+2026T
+4.6
+2025T
+25 %
+50/0
+8,wc
+6,00/0
+gerek kur artış gerekse döve bazlı hammadde
+birim satış fiyatları önemli oranda artarkan baz
+kendisini göstomosi beklenmekte....
+Satşlu (mn TL & Bin Ton)
+80,0
+70,0
+60,0
+7.9
+50,0
+40,0
+30,0
+20,0
+10,0
+2019
+Kam: Şi.'*d
+900
+700
+600
+5Cö
+400
+200
+Z99
+16
+14
+12
+10
+8
+6
+4
+2
+2020
+070
+2021
+Yatınm (mTL)
+72:
+2022T
+2023T
+2024T
+45
+5379
+Satışlar (mn TL)
+412
+2020
+53
+Yatınmış atış
+Satışlar (Bin ton)
+2021
+Birim Fiyat (mn TLJBin ton:
+Grafik 5: Yurtiçi şirketlerin EV/EBITDA çarpam yurtdışı şirket çarpanlanna yakın
+işlem gömEktedir...
+Yurtiçi & Yurtdş: EV/EBFDA
+Birim fraf hesaptamrken diğer satışlar göz önünde bulundurulmamıştır
+Grafik: 6 Ulaşılan halka arz değeri nwıcut karlılık semesinde referans
+değerlerin altındadır...
+Medyan:
+Referans EV/EBTDA
+13,00
+31.03.2017
+16
+14
+12
+10
+8
+6
+4
+2
+31.03.2018
+31.03.2019
+31.03.2020
+Yurtiçi
+31.03.2021
+Kaymak: E4xmberg 8 Finrzt
+Kaynak: Blxmberg 3 Finnet
+7
+YATIRIM M.
+Kuştepg
+L EĞE
+===== PAGE 8 =====
+Ö harem
+Değerleme
+Halka arz iskontosu öncesi 2.044
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+sonrası 1.620 mn TL değere
+ulaşılmıştır
+Yılın son çeyreğinde başlayan
+enflasyonist ortam ve kur şoku
+nedeniyle son 4 çeyrek EBITDA
+verileri yerine 2022 yılında
+beklenen EBITDA tahmini
+değerlemede daha fazla önem arz
+etmektedir
+Halka arz fiyat ile belirlenen
+şirket değeri, 2022/03 ve 2022'de
+beklenen EBITDA verilerine göre
+sırasıyla 7,4x ve 5,5x EV/EBITDA
+çarpanlarına işaret etmektedir
+Duyarlılık analizinde Şirket değer
+aralığı 1.135 mn TL ve 2.928 mn
+TL bandında hareket etmektedir
+Grafik: 9 Duyarlılık Analizi
+Firma Değeri Kınlımı
+Info Yatırım Kurumsal Finansman
+Değerleme Özeti
+%21 halka arz iskontosu. İNA yöntemine %50 ağırlık verilirken mevcut piyasa
+algısını da yansıbnak adına piyasa çarpanlarına %50 ağırlık verilerek şirket değeri
+tespit edilmiştir. Geleneksel değerleme metodolojilerine göre halka arz fiyatı
+belirlenirken tespit edilen değere %20 halka arz iskontosu uygulanmıştır. Baz değere
+ek oiarak iyimser ve kötümser nakit akış modellemesi ve piyasa çarpanlarına göre
+duyarlılık yapılmış, baz değer için değer aralığı belirlenmiştir.
+Değerlenp Özeti
+Metodolojiler
+Bist Kağıt-Basım Endeksi
+Yurtdışı Beruerler
+Halka An Piyasa Değeri ı
+Halka Arz Iskontosu
+Nihai Değer
+Değer Çarpanları
+EV/EBTDA
+FIK
+EV/Net satış
+PD/DD
+İNA Duyarlılık Analizi
+Değer (mTL)
+2.284
+1.640
+2.458
+2044
+-21%
+1.620
+Mırlık Pay Başı Değer (TL)
+100/0
+100%
+2022-03
+7,4
+1,9
+50,8
+36,5
+546
+45,4
+36,0
+2022T
+55
+m.d.
+m.d.
+Piyasa çarpanları ve İNA yaklaşımı için iyimser ve kötümser senaryolar simüle
+edilmeye çalışılmış: değerin oynaklığı ortaya konulmuştur. Baz senaryoda İNA
+değerinin yaklaşık %56'sı projeksiyon dönemindeki beklentilerden kaynaklanırken.
+İNA modeli iyimser ve kötümser senaryolarda 1.586-1.931 mn TL bandında hareket
+etmektedir. Tüm değer senaryoları ise 1.135 mn TL ve 2.928 mn TL bandında hareket
+etmektedir.
+(1) BET Kağt-Basm
+(2) Yurtdışı Benzerler
+(3) BİST snai
+(4) İNA
+8
+1.620 mTL
+Dev am Eden
+Değer 44,00/0
+Projeksiyon
+Dönemi
+56,00/0
+1.135 mTL
+1.462 mTL
+1.496 mTL
+1.586 mTL
+YATIRIM
+2.928 mTL
+2.629 mTL
+1.832 m TL
+1 1.931 mTL
+O
+I.” 11
+A.ş.
+No:14
+28
+===== PAGE 9 =====
+44 barem
+Şirket Profili
+2017 yılında İSO ikinci 500
+Listesi'ne 360. sıradan giriş
+yapan Şirket, 2018'de 246.
+sıraya, 2020'de ise 173. sıraya
+yükselmiştir
+Şirket, Sanayi ve Teknoloji
+Bakanlığı tarafından verilen
+yatınm teşvikleri kapsamında
+2021 yılı içerisinde 27 mn TL,
+2022'nin ilk çeyreğinde 9,1 mn
+TL tutarında kurumlar vergisi
+istisnasından yararlanmaktadır
+info Yatırım Kurumsal Finansman
+Sektörde önemli tecrübe. 1993'te kurulan Şirket, 04.01.2013 tarihinde Barem Oluklu
+Mukavva Kutu Ambalaj Sanayi ve Tic. Ltd. Şti.'nden nevi değişikliğine giderek anonim
+şirkete dönüşmüş olup şirket merkezi Tire!lzmir'dir. Şirket'in faaliyet alanı oluklu
+mukavva, safiha, kutu kağıt ofset baskılı kutu ve her türlü ambalaj ve kutu imal etmek
+veya bunları dışarıda fason olarak yaptırmak olup konusu ile ilgili ürünlerin dahili
+ticaretini ve ihracatını yapmaktır. şirket, ambalaj sektöründe yüksek kamıa değere
+sahip ürün grubu olan ofset baskılı ambalaj üretmekte olup, Şirketin ürettiği ürünler
+kendi içinde, ofset baskılı sıvamalı kutu ve ofset baskılı karton kutu olmak üzere ikiye
+ayrılmaktadır. şirket üretim faaliyetleri kapsamında; ISO 9001 :2015 (Kalite Yönetim
+Sistemi Sertifikası), ISO 22000:2018 (Gıda Güvenliği Yönetim Sistemi Sertifikası) ve
+dünya çapındaki prestijli g;da güvenliği standartlarından olan BRCGS Küresel
+Ambalaj Malzemeleri Standardı Onay Sertifikasına sahiptir. Aynı zamanda Şirket,
+sahip olduğu FSC belgesi (Kağıtların Bağımsız Bir Şekilde Sürdürülebilir ve Çevre
+Dostu Olarak DeğerIendirildiğine İlişkin Sertifika) ile üreülen ürünlerin yaşanılabilir bir
+geleceğe katkı sunması, geri dönüşüm gereklilikleri ve sürdürülebilir orman varlığını
+koruyup desteklemesi adına güvence vermektedir.
+Ana ortaklar. Recep Taşyanar ve Şenferiye Taşyanar, Barem Ambalaj'ın 45.000.000
+TL tutarındaki mevcut sermayesinde eşit ortaklığa sahiptir. 4.000.000 adet A grubu
+imtiyazlı payların 2.000.000 adedi Recep Taşyanada, kalan 2.000.000 adedi ise
+Şenferiye Taşyanar:a aittir. B grubu payların herhangi bir imtiyazı bulunmamaktadır.
+Gaziantep'te 5.000
+m2'Iik kapalı
+atanda kurulan
+yeni fabrikasını
+devreye aldı.
+'Altı renkti baskı makinesi
+1.Emn Euro yatırımla İzmir
+Tesisi'nde bünyeye dahil
+edildi.
+•ülker, Eti, Şölen, Dr
+Oetker. Schneider Elektrik
+gibi kurumsl firmalarla
+çalışmaya başlandı.
+•İzmir Tesisi'nin kapalı
+asanı 8.000 ml'den 11.000
+ml'ye çıkarıldı.
+2011
+İzmir Tesisi için
+yapılan altı renkli
+baskı makines
+yatırımı Gaziantep
+Tesisi için de hayata
+geçirildi.
+201
+Gaziantep Fabrikası.
+OSB'ye. 22.249 melik
+arsa içerisinde 13.826
+m• k3P3tl alanda
+kurutu yeni fabrikaya
+taşnmıştır,
+İSO ikinci 500
+Listesi'nde 173. sıraya
+Yılın ilk çeyreğinde 3,6
+MVI 'Irk, 2 mn S büyüklüğünde
+çatı GES yatınmı ve 1,75 mn
+büyüklüğünde makine
+kesim yatırımı tamamlandı-
+2022
+2015
+Şirket, unvanını
+Barem Oluklu
+Mukavva Kutu
+Ambalaj Sanayi
+ve Tic. Ltd. Şti.
+olarak değiştirdi.
+'Barem Ticari
+Danışmanlık ve
+Pa zartama Ltd. Şti.”
+unvanıyla İzmir
+Tire'de kuruldu.
+1.000 m2 kapalı
+alanda bir adet çift
+renk baskı
+makinesi ile üretim
+faaliyetlerine
+başlamıştır.
+Ortaklık Yapısı
+Ortaklar
+Recep Taşyanar
+Şenferiye Taşyanar
+Toplam
+Kaynak: Şirket
+Tire Organize Sanayi
+Bölgeğnde 20.000 ml'si
+aç!k. 5.000 ml'si kapalı
+alan olmak üzere
+mevcut lokasyonundaki
+tesisine taşnnıış 5
+renkli crset baskı
+makinesi ile kapasite
+artış sağlamıştır.
+Grubu
+İzmir Tesisi'nin
+ka palı alanının 5.000
+m2'den 8.000 m2'ye
+çıkarılmas ile birlikte
+kapaşte iki katına
+yük*lmiştir.
+Mm inal, TL
+2.000.000
+20.500.000
+2.000.000
+20.500.000
+45.000.000
+Şirket'in unvanı
+Barem Ambalaj
+san. Tic. Aş
+oyarak
+de ğiştjrildi,
+Oran
+4,40/0
+4:40/0
+45 696
+10095
+2018
+Karaman Organize
+Sana yi Bölgesi'nde
+41.951 mı alan
+içerisinde 13.712 m:
+kapalı alana sahip
+fabrika yatırırnr
+gerçekleşirjldi,
+Şenferiye
+Taşyanar
+500/0
+2020
+3 fabrikada da
+m öde mizasyon
+nmış Olup
+Karaman fabrikasnın
+kapa siteş
+a Aşrıymışır.
+Ortaklık Yapısı
+VAY
+YATIR'"
+Recep
+Taşyanar
+50910
+===== PAGE 10 =====
+barem
+Şirket Profili
+31.03.2022 itjbanyla toplam
+personelin %19'u katlama
+bölümünde, %12'si kesim
+bölümünde, laminasyon
+bölümünde çalışmaktadır
+44 bin m2'si açık, 40 bin m2'si
+kapalı alan olmak üzere
+toplamda 84 bin m2'lik kurulu
+alan
+Stratejik konumda 3 üreüm tesisi
+ve 100 bin ton fiili kapasite
+Personel Sayısı
+YBBO
+Info Yatırım Kurumsal Finansman
+Personel. Şirket'in 2019 yılsonu itibarıyla personel sayısı 751 iken 2020 ve 2021 'de
+sırasjyla 843 ve 839 olarak gerçekleşmiştir. 2022'nin ilk çeyreğinde ise personel
+sayısı 837'ye gerilemiş olup 2019-2022 Mart arası personel sayişı yıllık bileşik
+büyüme oranı %5,1 oranında gerçekleşmiştir. 31.03.2022 itibarıyla toplam personelin
+%37'si İzmirmre'deki tesislerde, %30'u Gaziantep'teki tesislerde, %33'ü
+Karaman'daki tesislerde yerleşiktir.
+Üretim süreci. Şirket, ambalaj sektöründe yüksek katma değere sahip ürün grubu
+olan ofset baskılı ambalaj üretmekte olup, Şirke?in ürettiği ürünler, kendi içinde, ofset
+baskılı sıvamalı kutu ve ofset baskılı karton kutu olmak üzere ikiye ayrılmaktadır.
+Barem Ambalaj bünyesinde oluklu kutu üretimi birkaç farklı aşamadan oluşmaktadır.
+Oluklu kutu üretimi prosesinde levha üretimi, kağıt üzerine E ya da B dalga tipine
+uygun valsler ile dalga biçimi verilmiş kağıdın nişasta kullanılarak yapıştırılması ve
+uygun ebata getirilmesiyle elde edilmektedir. Üretilen bu tabakalara ondüla levha
+denilmektedir. Üzerine ofset baskı yapılacak kartonlar, karton ebatlama prosesinde
+uygun ebata getirilmesinin ardından ofset baskı prosesine geçilmektedir. Elde edilen
+ondüla levhalar ile ofset baskılı tabakalar, laminasyon (tutkal yardımı ile baskılı tabaka
+ve ondüla levhanın birbirine lamine işlemi) prosesinde bir araya getirilmekte olup,
+ondüla levhaların tepelerine sürülen hidrolize nişastadan üretilen dekstrin tutkalı ile
+bir araya getirilmektedir. Laminasyonun ardından ayıklama ve katlama süreci
+gerçekleştirilmektedir. Tüm bunlara ek olarak müşteri isteklerine göre baskıdan sonra
+ekstra parlaklık, PVC pencere ve yaldız gibi vb. işlemler uygulanabilmektedir.
+3 farklı bölgede üretim tesisi. Şirket, üretim faaliyetlerini Türkiye'nin 3 farklı
+bölgesinde bulunan, 44 bin m2'si açık alan olmakla birlikte toplamda 84 bin m2 kurulu
+alanda 3 farklı tesiste yürütmektedir. Şirket'in kendi mülkiyeöne ait olan söz konusu
+tesisler, İzmir/Tire, Gaziantep ve Karaman'da yer almaktadır. Şirket'in kapasite
+raporları çerçevesindeki teknik kapasitesi yıllık 113.189 ton olmakla birlikte fiili üretim
+kapasitesi yıllık yaklaşık 100.000 tondur. 2018-2020 yılları arasında 3 fabrikada da
+yapılan son teknolojik ofset baskı, laminasyon ve kesim makine yatırımlar; ile toplam
+Kâülö kapasitesine ek olarak üretim verimliliği ve niteliği de artırılmıştır.
+Tesis Bilgilorj
+İzmir I Tire Tesis
+Gaziantep Tesis
+Fabrika ve Yönetim Fahrile ve Yönetim
+i751
+2019
+i837
+Mar.2D22
+Tesis Türü
+Büyüklüğü
+Açık Alan
+Kapak Alan
+Kapasite
+KKO
+Kullanım Aıucı
+Mülktyet Durunu
+Kaynak: Şirket
+Binasş
+20.000 m2
+7.318,30 ma
+12681,70m2
+21244728 Kg
+Binası
+22.249,35 rn2
+8423,85 mı
+13.825,50 ma
+36.918.334 Kg
+4696
+Karanun Tesis
+Fabrika ve Yöretjnı
+Binası
+41.951,20 ml
+28.239.20
+13.712 ma
+Kg
+2020
+i839j
+2021
+şirket faaliyetlerini
+Şirkete Ait
+Mavi Yakalı 1 Beyaz Yakalı ATopIam
+Fiyat Tespit Raporunda yılsonu personel sayısı, Bağımsız Denetim Rapomnda yıllık ortalama personej
+sayısı verilmjştjr. Bu nedenle Fiyat Tespit Rapoıu ve Bağımsız Denetim Raporundaki personel sayılan
+farklılık gösterebilir.
+Gaziante p
+579'
+2020
+2021 2021,03 202213
+İzmir / Tire
+2020 2721 2C21M3 202203
+YBBO
+31.12MB
+36.918
+15.&3
+4596
+2C.777
+17.323
+17.143
+25.622
+11.759
+ı t .926
+10196
+83.317
+45.585
+44761
+31.12.2020
+36.918
+23.097
+21.391
+6396
+20.777
+18.301
++8.393
+10796
+8896
+22.419
+12.792
+13.337
+10496
+5796
+80.115
+54190
+53.122
+31.1220211 31.03.2021
+5
+Kapasite, Ton
+ÜMim,
+Salış, Ton
+Üretim/Satş
+KKO
+Kapasite, Ton
+Üretim, Ton
+Satış, Ton
+KKC
+Kapasite, Ton
+Üretim, Ton
+Satış, Ton
+ÜreömBatş
+KKO
+Üretim Ton
+Sabş, Ton
+Üretim,6at4
+KKO
+36.918
+20.868 '
+20.737 •
+53.851 1
+17.%6
+17.4561
+22.419 •
+15.402 •
+15.728 .
+102% .
+113.189 •
+54.237 •
+53.921 •
+36.918
+5679
+5.471
+9696
+6296
+20777
+4.193
+22.419
+3.732
+109%
+6726
+80.115/
+13.603
+13.527
+31.03.2022
+36,91
+427
+4.283
+100%
+4696
+53.851
+4.493
+12.774
+12.922
+101%
+49
+201 e
+2019
+2019
+Kapasite (Ton)
+ÜtHim (Ton)
+33
+2020 2021 2021:03 2022K)3
+2020
+2021 2021/03 2022,03
+Kapasite Kullanım Oranı
+Kaynak: Şirket
+NOT: Kapasite Kullamm Oranı hesaplanırken Teorik / Teknik kapasite baz alınmıştır.
+Kaynak: Şirket
+10
+===== PAGE 11 =====
+barem
+AMBALAJ ş". TİC. A
+Recep
+Taşyanar
+YK Başkam
+Sertaç
+Taşyanar
+YK Başkan
+Yardımcısı
+Şenferiye
+Taşyanar
+YK Üyesi
+Serap
+Taşyanar
+YK Üyesi
+Cemal
+Güreşçi
+Bağımsız
+YK Üyesi
+Ahmet
+Tümer
+Bağımsız
+YK Üyesi
+İnfo Yatınm Kurumsal Finansman
+Yönetim Kurulu
+1959 yılında Iznir, Tire'de doğan Taşyana, Öğetnpn Lisesi nEmnudur. Ambalaj seMünde 40 yıldan fazla deneyirrp sahip olup. Barem
+Ambalajda Yönetim Kurulu Başkanı ve Pay Sahibi olarak görevine dewrn etnpktedir. Ayrca Kartm Anba2aj Sanayicileri Dernşrnde (KASAD)
+Yönetim Kurulu Üyesidir.
+1982 yılında Imir, Bomova'da doğan Sertaç Taşyaar, Dokuz Eylül Üniversitesi İşletme Bölünü meunudur. Arnbalaj *Köründe 20 yıldan fala
+deneyinp sahip olup, Barem Antalaj'da Yönetim Kurulu Başkan Yardımısı olarak görevine devam evrenedir.
+1960 yılında Denizl?de doğan Şerefiye Taşyanar, Ticaet Lisesi memnudur. Barem Arthalajda Yönetim Kurulu Üyesi ve Pay Sahibi olarak
+devam etnEkted ir.
+1986 yılında İzmir'de doğan Serap Taşyan«, Mannara Üniversitesi Bölümü LoMon %troplttan thiverswde Uuslararası
+ve Pazarlan•z alanında yüksek lisans yapmıştr. Antataj sehöründe 10 yıldan füa deneyinp sahip olup, Barem Arnba'ajda Yönetim Kurulu Üyesi
+olarak görevine devam
+1954 yılında İzmir, Tire'de doğan Cerm Güreşçi, yıllan arasnda kağd ve ambalaj seMöNndeki faaliyet gösteren Tire Kutsan AŞ.'de
+Finansman yürütnüş olup, 1990 yılrıdan itibaren de hnir, TYe'de Sigarla Aceneliği faaliyet göstmpaedir. Ege
+Üniversitesi İktisadi ve Eari Biliriler Faküttesi olan Cemi Güreşçi. Barem Antalaj'da Bağ ENE Yönetyn Kurulu Üyesi olarak görevine devam
+etREktedir.
+1958 yılında jurir. Tire'de doğan Ahmet Türer, 198&19S4 yıllan arasında antalaj sektöründe faaliyet »stera•ı Süperpak Ambalaj A.Ş.'de Hari ve
+Mali İşler Wdürlüğü görevi Yürütmüş olup, 1994 yılmdan tibaren Enir. Tire'de Bağynsız Serbest Whasebeci Mali Müşavir unvanı ile özel
+bürosunda hiTTEt vermektedh Islanbul Üniversitesi İktisadi ve Eari Bilir* Fakültesi npagnu olan TütTEr, Barem Antalafda Bağnwz
+Yönetim Kurulu Üyesi olarak görevine devam et"Ektedir.
+Ürünler
+Ofset Baskılı Karton Kutu
+Ortaklar & Kıruluv
+Ortaklar
+Ofset Baskılı Sıvamalı Kutu
+$ğlen
+İhracat & Günler
+İhracat
+Şenferiye Taşyanz
+Recep Taşyana•
+1993 ythnda hıruwu
+Nükyeü Şrk*e at 3 fabrika
+84.201 ma toplam fabrika alanı
+Merkez: İzmir I The
+Çalışan Sayısı: 837
+26 ükeye, toplarda 13,9 mn LED hracat
+Ürünler
+Basm Srvarmlı Kutu
+Baskil Karton Kulu
+Mali veriler
+Fkt Satışlar
+&mnak
+Ahtffer
+pet Kar
+2022103 - 4Ç
+ı.OWmTL
+258,5 n•ıTL
+403,7
+831,4
+183,4 mTL
+YATIRIM
+2022T
+1.517,8 mn
+348,3 mTL
+m.d.
+FAALİYET ÖZETİ
+Yatrxnlar & Ro-rcrans Müşteriler
+Önemli Yatırımlar
+- 2018-2021 arasnda 19,1 TL fabr;.ie yatrm
+- İleride yapdaböecek kağt fabrikas; yatırım içh Konya
+OSB'de rm TL ıoo.ox n2 arsa yatmı
+- 2C2Zde 36 güce saıc,
+tutamda 3 çatı GS yat;rm
+- 2022de 1,75 rm aro kesim yatrm
+Bazı Referans Müşteriler
+- Schneider aektrik
+- Şökn
+Aş.
+No:1 4
+11
+Sektör
+ambalaj sektörünün büYüMüğü üretim niMarı o;arak 2020'de
+yük büyüyerek 10,3 miyon tona Yükselniştir. 2020 yiındak
+Yetirin %36's! plasğk antag grubundan: %28i oluldu mukavva
+grubundan, %18'i cam grubundan Dş
+daha yahn bir tarih aralğndan tlenebihwsi nedeniyle Türkye Afrba;aj
+Sektör Xyüküğünün 2021 sonunaa %12 artışla 28 dolan
+buşacağnı öngörüneide-dr. 2020 yılnda 2.%5.657 ton, 5,1 mar LED
+dan anba;aj hracatr. riktaş bazh yılk %4, bazlı art*
+ml'de 3.CB3.C96 ton, riya: ağarak gerçeideşmştir. 2020
+ytıMB 1.724.427 ton, 3,1 "n antag ithalatı, radar bazlı yük
+değer bazil %21.6 aftşa 2021'de 1.847.907 ton, 3,8
+aarak gerçekeşnişür. 2021 yinda Erton anbafağ ihünleri ihracat.' yd!ık
+%48,8 art* 40C (.SD c!zak gerçekeşriştir. hha!a: kznadnda ise
+yük BR bir artş yaşanm oüp 36.5 m tutamda tthaıat
+yaçirmtr.
+Kaynak: TÜR, Ambalaj Sanayicileri Demeği, Pira International Selüloz
+ve Kağ:t Sanayi Vakf:
+===== PAGE 12 =====
+barem
+71 % YBBO
+2019- 2022T
+304
+2019
+Info Yatırım Kurumsal Finansman
+YBBO
+3696
+Net %tş, mMpn TL
+YBB YBBO
+2019-2022T
+46
+EBİTDA nülyon TL
+Kaynak: Bağrmsız Denetim Raporu. Şirket
+İzrnirl Tire
+Büyüklük: 20.000
+Kapasite: 21.245 TonyYıI
+2020
+12
+870/0
+1480/0
+771
+barem
+2021
+440/0
+12
+Mrarnan
+Büyüklük: 41.951 m2
+Kapasite: 53.851 Tonm
+1.000
+barem
+2022/03-4Ç
+2022/03-4Ç
+YATiRiM
+Kliştapr_ş
+1.518
+barem
+2022T
+348
+2022T
+EĞER
+Kaynak: Şirxet
+Büyüklük: 22.249 rn2
+Kapasite: 36.918 TonMğ
+12
+===== PAGE 13 =====
+g barem"
+Satışlar
+2021 yılında konteyner krizi ve
+Irak'ta bölgesel yöneümin vergi
+uygulamalan ihracatta miktarsal
+gerilemeye sebep oldu
+2022/03 döneminde yapılan
+ihracatın toplamda %54'ü Irak,
+Hollanda ve İrlanda'ya
+2022 yılında fiyatlarda önemli
+artış devam ederken 31 Man
+2022 itibanyla Şirket gelirleri
+geçen yıla göre %162 artmış
+durumda
+İnfo Yatırım Kurumsal Finansman
+Güçlü büyüme 2022 yılında da devam etmekte. Şirket'in hasılatı temel olarak ofset
+baskılı kutu satışlarından oluşmakta olup, hurda kağıt ve karton gelirleri de
+bulunmaktadır. 2020 yılında yayılmaya başlayan Covid 19 salgını ile birlikte ambalajlı
+ürünlere olan talebin artrnası, iş hacmıini de artımş olup 2020 yılında önceki yıla göre
+%36 artışla 412,1 mn TL satış geliri elde edilmiştir. 2021 yılında ise yurt içinde
+miktarsal büyüme devam etmekle birlikte ihracatta konteyner merkezli problemler
+miktarsal olarak yurt dışı satışları aşağı çekmiştir. Bununla birlikte 2021 yılında küresel
+emtialarda görülen yüksek fiyat artışları ve dövizin yükselmesi, TL bazlı fiyatlarda
+önemli bir artışı beraberinde getimştir. 2021 yılında yapılan makine ve ekipman
+yatırımlarının devreye alınması kapsamında üretimi gerçekleştirilen ürünlerin katma
+değerindeki artış ile birlikte ürün satış fiyatlarındaki artış satışlara yansımıştır.
+31.03.2022 döneminde ise ürün satış fiyatlarındaki artış ile birlikte Şirketin hasılatı, bir
+önceki yılın aynı dönemine göre %162 artışla 370,5 mn TL olarak gerçekleşmiştir.
+2019 satışlarının %16'sı, 2020 satışlarının %20'si, 2021 satışlarının 0/016'sı, 2022'nin
+ilk çeyreğinin %18'i ihracat gelirinden oluşmaktadır. 2021 yılında toplamda 22 ülkeye,
+2022'nin ilk çeyreği 16 ülkeye (Türkiye'ye yapılan ihraç kayıtlı satışlar hariç), son üç
+yılda ise toplamda 26 ülkeye ihracat yapılmıştır. 2022'nin ilk çeyreğinde 4,9 mn USD
+tutarındaki ihracatın %25'i Irak'a, %18'i Hollanda'ya, %11'si İrlanda'ya yapılmıştır.
+Kutu satışları hasılatı domine ediyor. Şirket'in son üç yıl bağımsız denetimden
+geçmiş net satış verilerine göre net satışların ortalamada %94'ü kutu satışlarsndan,
+%4'ü hurda kâğıt & karton satışlarından, geri kalanı ise alüminyum baskı kalıp ve tahta
+palet satışları ile tedarikçilerden alınan ciro prim gelirlerinden oluşmaktadır.
+Birim fiyatlarda önemli yükseliş. 2019'da Şirketin yurt içi/yurt dışı ortalama birim
+satış fiyatı 6,6 TL iken 2020'deki talep artışı fiyatlara yansımış ve birim fiyatlar %12,4
+artış göstererek 7,4 TL'ye yükselmiştir. 2021 yılmda küresel bazda enerji krizi, emtia
+fiyatlarında yukarı yönlü harekeüer, tedarik zincirindeki aksaklıklar ve yükselen
+enflasyonun etkisiyle fiyatlarda sert artışlar yaşanmıştır. 2021'de yıllık %82,6 artışla
+13,5 TL'ye yükselen birim fiyatlar, 31 Mart 2022 itibarıyla bir önceki yılın aynı çeyreğine
+göre %1772 artışla ortalamada 27,9 TL seviyesindedir.
+Covid 19 pandemisinde satış gelirlerinde %36 oranında artış görülmekte olup
+pandemide ve devamında güçlü bir duruş sergilenmiştir...
+Net Satış Kırılymı, n-
+771,1
+t:
+6370,5
+2019-2022/03 dönemleri satış gelirlerindeki yıllık bileşik büyüme oranı %70 iken
+miktarsal bazlı YBBO %8 seviyesindedir.
+NBt Satışların Tesis Bazmda Mikta; Bazlı Kınlım I
+53,11
+1304.1
+287,0
+31.12.2019
+Kaynak: Şirket
+50 -
+40
+30
+20
+10 •
+31.12.2020
+711,2
+31.12.2021 j
+141,6
+31.03.2021
+b Toplam
+31.03.2022
+-13,5
+L . 31.03.2021
+12,9
+31.03.2022
+S Kutu • Hurda & S Dğer
+30 ğ
+20
+10
+31.12.2019
+Kaynak: Şirket
+Sabş Geliri. TL
+Satş Mktan, Kg
+Birim Fiyat, TL
+satış Geliri, TL
+Şatç Mkerı, Kg
+Birim Fiyat, n
+Diğer Satışlar, TL
+• Brik Satışlar, TL
+İade, İsk.. Ert FaizGel.
+Satış TL
+Değişim
+Satış Miktar, Kg
+Değişim
+Birim Fiyat, TL
+31.12.2020
+31.12.2021
+III Kara nun İzmir
+• Gaziantep
+31,122018
+246.625.140
+Küresel hammadde ve enflasyon krizi nihai ürün fiyaöarına da yansımış durumda.
+31.03.2022 itibanyla birim ürün fiyatlan yıllık %177, 2021 yılsonuna kıyasla %106
+artış göstermiştir.
+Satış Tutarı & Satış Miktarı & Ortalama Birim Fiyat
+294,3
+44,8
+31.12.2CIG
+392,7
+53,1
+31.12.2020
+727,7
+13.5
+53,9
+31.122021
+%177
+10,
+135,9
+13,5
+31.03.2021
+27,9
+359,9
+12,9
+31.03.2022
+38.343.551
+6,43
+47.640.373
+6.417.573
+742
+15.899.926
+310.166.045
+(6.107.885)
+304.058.160
+44.761.124
+6,57
+31,112020
+309.335.087
+43.111;655
+7,18
+83.338.077
+ıc.oıo,034
+8,33
+27248.339
+419.921.503
+.790.582)
+412.130.921
+355%
+53.121.689
+18.7%
+7,39
+31.12.2021 31432022
+600.341.598,112.399932 297.780.074,
+44.517,9961 11.054.990
+10.657.492.
+13,49 ,
+10,16
+27,94
+127.365.545• 23.616.874
+62.142.981 1
+3.403,038! 2.47-1.650
+2264.469 '
+13,551
+9,56
+27,44 •
+58.C54,C53İ
+9.757.895
+19.571.722
+785.761.196-145.675.701
+379/94.777 |
+14 668.903) 1 (4.081.555
+9.006.972) •
+771.092.2931141.594.146 370487.805.
+53.921.034. 13.526.640
+12.921.9611
+13,601
+1005
+27,85 •
+177.2%
+— Salış Geliri. TL Satış Miktar:, Kg
+Kaynak: Şirket, Bağımsız Denetim, Info Yatırım
+Kaynak: Ş;rke!, Bağ!msız Denetim, info Yatınm
+Birim Fiyat hesapiamasına Diğer Satışlar dâhil edilmemiştir.
+13
+===== PAGE 14 =====
+ibarem
+SAN. ve R. ş.
+31.12.2019
+İzmir
+11.925.541
+270/0
+t5SOZKS3
+31.12.2019
+Kaynak: *ket
+Fabrika Bazında Satış Miktarı Kırılmı
+31.12.2020
+İzmir
+'3.337
+2536
+Gaziantep
+21.391186
+Fabrika Bazında Satış Tutan Kınlımı
+31.12.2020
+31.12.2021
+İzmir
+15.728.349
+G3Ziantep
+20.736.544
+3900
+31.12.2021
+İnfo Yatırım Kurumsal Finansman
+31.03.2022
+İ2mir
+4283.463
+15 %
+31.03.2022
+Yurt aşı Satışların üke &zlı Kırılan 1; İBD
+üke
+Irak
+hlanda
+İrlanda
+israii
+Witanya
+Senegal
+İngiltere
+Surye
+Romenya
+ABD
+ispanya
+Türk?ye (ihraç Kayrtlı)
+Toplam
+Kaynak: Şirket
+2019
+2.870.082
+130.122
+724053
+827.965
+125.638
+789.031
+483.574
+4.680
+35.801
+1.013.567
+597.360
+7.601.873
+Pay
+380/6
+100/0
+20/0
+60/0
+oyc
+130/c
+2020
+4.753.649
+422.554
+2 402.858
+923.395
+107.012
+616.443
+399.780
+12.185
+42.044
+1.217.083
+332.305
+100% 11.229.308
+Pay
+oyc
+50/c
+49'a
+00/3
+100%
+2021
+4.063.178
+961.369
+2.389.760
+910.828
+1.809.090
+829.972
+732.503
+615.067
+574.988
+248.336
+189.671
+ı .483.859
+881.902
+13.881.433
+14
+Pay
+290/01
+130/0
+60/0
+50/01
+40/0
+40/0
+20/01
+60/01
+1000/0
+31.03.2021
+1.218.849
+212304
+501.411
+251.132
+18.411
+129.700
+121.444
+74.049
+11.407
+561.416
+196.738
+3.296.861
+60/c
+150/0
+10/0
+00/0
+40/0
+20/0
+00/0
+170/0
+60/0
+1000/0
+31.03.2022
+1.237.726
+876.419
+539.538
+431.537
+345.138
+272.380
+170.032
+236.575
+56.861
+27.168
+455.044
+265.655
+4.914.073
+i
+Pay
+25%1
+1896
+30/0
+50/01
+90/01
+1000/0
+===== PAGE 15 =====
+barem
+Finansal Analiz
+Geçmiş yıllarda olmamakla birlikte
+artan nakit pozisyonunun yönetimi
+amaçlı 2021 yılı ortasında nakdin bir
+kısmı ile borsadan hisse senedi
+alınmış ve finansal yatınm hesabı
+ortaya çıkmıştır.
+2022/03'te aktifin %3'ü finansal
+yatırımlar dahil nakit ve
+benzerlerinden oluşmakta
+Enflasyonist ortam ve satış
+büyümesini destekleyebilmek adına
+açılan alacak vadeleri ticari
+alacaklarda önemli bir yükselişi
+beraberinde getirmiştir.
+Kurumsal müşteri porfföyü şüpheli
+alacak karşılığı oranım aşağıya
+çekmektedir.
+Çin'den sağlanan tedarikin düşmesi,
+AB'de yaşanan çevrecilik baskısı ve
+yükselen talep kağıt tarafında
+hammadde sıkıntısını beraberinde
+getirmiştir.
+2021 yılında hammadde stokundaki
+artış işletme sermayesi kaynaklı
+finansman gideri yaratırken brüt kar
+marjındaki artışta etkili olmuştur.
+Yönetime göre Şirket, Kartonsan'ın
+en büyük müşterileri arasında yer
+almaktadır
+Info Yatırım Kurumsal Finansman
+2022/03'te 560,7 mn TL dönen varlıklar. 31 Aralık 2021 tarihi itibarıyla Şirket'in nakit
+pozisyonu dolar, Euro ve TL vadeli ve vadesiz mevduatta yer alırken, 2020 yılına göre
+nakit/aktif oranı yükselmiş ve %3 olarak gerçekleşmiştir. 2021 yılında artan işletme
+sermayesi yatırımı ve kısmi maddi duran varlık yatarımı finansal borç artışı ve yüksek
+karlılık ile finanse edilirken vadeli mevduat üzerinde herhangi bir blokaj görülmemiştir.
+2022/03 itibarıyla nakit ve benzerleri ve finansal yatırımlar sırasıyla 24,3 mn TL ve 1,8
+mn TL'ye yükselmiştir. 2021 yılında ticari alacaklarda %128'Iik artış yaşanmış ve 268,7
+mn TL seviyesinde yıl kapatılmıştır. Ticari alacaklardaki hızlı artışın ilk nedeni 2021 'de
+önemli bir yükseliş sergileyen satış tutarıdır. Bununla birlikte 2020 yılında ortalamada
+85 gün olan ticari alacak vadesi 2021'de 91 güne yükselmiştir. 2019 yılında ülkede
+yaşanan ekonomik kriz nedeniyle Şirketi vadeleri 2020 yılında aşağı çekerken bu
+durum satış büyümesini aynı yılda sınırlamıştır- 2021 'de ise satış büyümesini
+destekleyebilmek adına vadeler tekrar açılmış ve 2019 seviyesine getirilerek yüksek
+satış büyümesine ulaşılmıştır- Ticari alacak artışındaki bir diğer önemli ethen ise
+Türkiye'de 2021 yılının son çeyreğinde yaşanmaya başlanan enflasyonist ortamdır.
+Satış hacminde önemli bir değişiklik olmasa bile yükselen fiyatlar alacaklan artmıştır.
+2021 yılında aktiflerin %41 ,9'u ticari alacaklardan oluşmasına rağmen birikimli yazılan
+şüpheli alacak tutarının oldukça düşük olması dikkat çekmektedir. Brüt ticari
+alacakların yaklaşık %1 ,4'ü bilançoda birikimli olarak şüpheli alacağa tabi olmuştur.
+ilgili oran makul bir seviyede yer almakta olup, Yönetim bu durumu güçlü tahsilat
+politikası, müşteri portföyünün kurumsal müşteri ağırlıklı olması ve 300'e yakın müşteri
+ile önemli bir dağılım olmasına bağlamaktadır. ilk 10 müşteri ise oldukça kurumsal bir
+yapıda olup, alacak riskinin düşük olduğu müşteriler olarak Yönetim tarafından
+tanımlanmıştır. Bununla birlikte alacaklar için herhangi bir teminat alınmadığı;
+alacaklar içerisinde senetli alacakların yüksek olduğu beyan edilmiştir. Ticari
+büyük bir kısmı 3 aya kadar vadeli olup, toplam alacakların sadece
+%6,2'sinde vade 3 ayı aşmaktadır. 2022/03 döneminde ise enflasyonist ortamında
+ticari alacaklara etkisi daha net görülmektedir. 2021 sonuna göre ticari alacaklar cari
+dönemde %42 artarak 381,5 mn TL'ye yükselmiştir.
+Stok artışı
+destekleyecek. Şirket stoklarının önemli bir kısmı karton ve esmer
+kağıt olarak sınıflanan hammaddelerden oluşmaktadır. Ürünlerde müşteri talebine
+göre ebatlar standart olamadığı için Şirket düşük mamul stoku tutmakta; hammadde
+stokuna yönelmektedir. Esmer kağıt için Türkiye'de yeterli yatınm ve tedarikçi
+bulunurken karton tarafinda Şirket, Kartonsan başta olmak üzere birçok tedarikçiden
+ürün almaktadır. Bununla birlikte karton tarafında talebe göre yeterli kapasitenin
+Türkiye ve dünyada sınırlı olduğu Yönetim tarafindan beyan edilmiştir. Bu duruma ek
+olarak sanayide yaşanan doğalgaz kesintileri Kartonsan gibi firmaların kapasitesinde
+önemli düşüşe sebep olmaktadır. Pandemide tedarik zincirinin sekteye uğraması ve
+Çin kaynaklı üretimin azalmasına ek olarak A3de hammadde üreticilerine olan
+çevresel baskılar girişimcileri daha karlı sektörlere miş ve hammadde tedarikçi
+sayısını azaltmıştır. 2021'de pandemi nedeniyle emtialara ulaşımda zorluk küresel
+anlamda yaşanmış ve bu durumun doğal bir sonucu olarak hammadde fiyatları
+yükselmiştir. Arzdaki sıkıntı ve fiyatların yükseliyor olması Şirket'i 2021 yılında yüksek
+stok tuünaya itmiş ve 2020 yılına göre %198'lik yükseliş ile 117,9 mn TL stok değerine
+ulaşılmıştır. 2019 ve 2020'de sırasıyla 40 ve 38 gün olan stok gün süresi 2021 'de 51
+güne yükselmiştir. Son olarak yaşanan enflasyonist ortam da stok değerlerini önemli
+oranda artırmıştır. Bu durum stok maliyeti ve işletme sermayesi ihtiyacı odaya
+çıkarmakla birlikte yükselen stok fiyatları 2021 'de brüt kar marjını desteklemiştir. 2021
+sonu itibarıyla yüksek stok seviyesi düşünüldüğünde düşük maliyetten alınan stokların
+2022'de de brüt kar marjını destekleyeceği varsayılabilir. Şirket stokları moda-trend
+değişimi ve çürüme-bozulma gibi durumlara maruz kalabilecek bir sınıfta yer almadığı
+için yüksek stok seviyesine göre 2021 'de birikimli yazılan stok değer düşüklüğü %1
+gibi oldukça makul bir seviyededir. 2022/03 döneminde ise stoklar 2021 sonuna göre
+%16,3 oranında artarak 137,2 mn TL olarak kaydedilmiştir. Peşin ödenmiş giderlerin
+önemli bir kısmı stoklar için verilen avans olup, stok hacmindeki artışa bağlı olarak
+2021'de peşin ödenmiş giderlerde de kayda değer bir yükseliş yaşanmış ve yıl 16,3
+mn TL'den tamamlanmıştır. 2022/03 döneminde gerçekleşen peşin ödenmiş giderler
+tutarı ise 15,6 mn TL'dir. Dönen varlıklarda 2021'de yer alan 1,3 mn TL diğer
+alacakların tamamı vergi dairesinden alacak olup, KDV alacakları olarak sınıflanmıştır.
+Dönem içinde ödenen KDV tahsil edilenden fazla olduğu durumlarda Şirket KDV
+alacaklısı olmaktadır.
+15
+Aş.
+===== PAGE 16 =====
+bareme
+Finansal Analiz
+2020 yılında gerçekleştirilen 54,7
+mn TL'lik yatırımla 3 fabrikada da
+modemizasyon yapılırken
+Karaman fabrikada son teknoloji
+baskı makinesi ile kapasite artışı
+sağlanmıştır.
+Gaziantep, Karaman ve İzmir
+fabrikalannın yıllık teknik üreüm
+kapasitesi 113 bin ton olmasına
+karşılık fiili kapasite 100 bin
+tondur
+Kurdaki yükseliş ve artan işletme
+sermayesi finansal borç
+artışında temel parametreler
+Kredi kartı limitleri ile
+hammaddede peşin alım
+iskontosu avantajından
+yararlanılmakta ve karlılık
+artınlabilmektedir.
+Ürünlerin fiyatlamasında
+Euro'nun etkili olması ve
+ihracatta Euro bazlı gelir
+nedeniyle Şirket Euro kredileri
+özellikle yatırım kredisi olarak
+kullanabilmektedir.
+2021 yılında TL kredilerde %5,89-
+%27,34 faiz aralığı bandı dikkat
+çekerken, Euro kredilerde %4,33-
+%8,51 faiz aralığı bağımsız
+denetimde raporlanmaktadır.
+İnfo Yatırım Kurumsal Finansman
+Yatınm amaçlı gayrimenkul elden çıkanldı. Şirket'in 2019 yılında yaklaşık 6 mn TL
+defter değerine sahip yatırım amaçlı gayrimenkulü bulunmaktadır. 2018 sonunda
+Gaziantep'te yeni fabrikanın tamamlanması ile Şirket eski fabrikayı 2019 yılında
+yatırım amaçlı gayrimenkul olarak sınıflamıştır. Bununla birlikte Gaziantep'te yatırım
+fırsatı olarak arsa yatırımı yapılmıştır. 2020'de Gaziantep'teki eski fabrika ve arsası
+satılırken, 2021 'de yatırım amacıyla alınan arsa da elden çıkarılmıştır. Böylece
+Şirket'in yatırım amaçlı gayrimenkulü 2021 itibarıyla bilançodan tamamen çıkmıştır.
+Ayrıca Gaziantep'teki eski fabrikaya ait bazı makineler da 2021 yılında elden
+çıkanlmıştır.
+Maddi duran varlık yatırımlan. 2018 yılında yatınmına başlanan Gaziantep'teki yeni
+tesis 2019 yılı Mart ayında devreye alınarak aktifleştirilmiş olup, 11,4 milyon TL
+tutarındaki yatırım gerçekleştirilmiştir. Şirket 2019 yılında 23,9 mn TL maddi duran
+varlık yatınmını realize etmiştir. 2019 yılında Gaziantep'teki yeni tesis kapsamında
+yapılan yeni yatırımlara ek olarak 2020 yılında her 3 yerleşkedeki fabrikalarda da
+modernizasyon yatırımları yapılmış olup, İzmir/Tire ve Karaman tesislerine ofset baskı
+makinesi, Karaman ve Gaziantep tesislerine ise kesim makinesi yatırımları yapılmıştır.
+Şirket'in maddi duran varlıkları 2019 yılında 91 mn TL seviyesindeyken, 2020 yılında
+54,7 mn TL'lik yatırım gerçekleştirilmiştir. Tire fabrikada makine revizyonu amaçlı
+yatırım yapılırken, Karaman fabrikada kapasite artışı gerçekleşmiştir. 2021 yılında ise
+Karaman fabrikası bünyesinde 1 milyon TL tutarında ek bina yatırımı yapılmış olup,
+yıllık toplam yatırım bedeli 15,8 mn TL olarak kaydedilmiştir. Ek olarak 2021 yılında
+her 3 fabrika bina ve arsalarına SPK tarafından yetkilendirilmiş gayrimenkul değerleme
+kuruluşu tarafından değerleme yapılmış ve toplamda 78,9 mn TL yeniden değerleme
+değer artışı ile maddi duran varlıklar 2021 yılında 217,8 mn TL'ye ulaşmıştır. 2021
+yılında maddi duran varlık artışında yeniden değerleme etkinken, 2020 yılında
+kapasite ve verimlilik artırıcı yatırım maddi duran varlık büyümesinin temel dinamiğini
+oluşturmuştur. 2021 yılında yeniden değerleme sadece fabrika bina ve arsasını
+kapsamakta olup, makine ve ekipman değerlemeye dahil edilmemiştir. 2022/03
+döneminde ise kesim makinesi ve çatı GES kaynaklı 56,3 mn TL yatınm yapılmış ve
+maddi duran varlıklar ayrılan amortisman sonrası 269,2 mn TL'ye ulaşmıştır.
+İşletme sermayesi finansal borcu artırdı. 2019 yılında 113,2 mn TL olan toplam
+finansal borçlar 2020'de 154,0 mn TL'ye yükselirken 2021 yılını 217,3 mn TL'den
+kapatmıştır. 2020 yılında gerçekleştirilen yatırımlar ve Euro'nun TL karşısında
+güçlenmesi ile Euro kredilerin TL bazlı değerinin yükselmesi borçluluk artışındaki
+temel etkenlerdir. 2021 yılındaki borçluluk artışında temel dinamik ise artan işletme
+sermayesi açığıdır. Enflasyonist ortamda yükselen stoklar ve ticari alacaklara ek
+olarak stok gün ve ticari alacak gün sürelerinin uzaması gelirlerin önemli arttığı 2021
+yılında yüksek oranda işletme semayesi açığı yaramş ve bu durum özellikle kısa
+vadeli borçluluğu artırmıştır. Ek olarak kredilerin bir kısmının Euro cinsinden olması da
+kurdaki artışla TL bazlı borçluluğu 2021 yılında yükseltmiştir. Kısa vadeli krediler içinde
+2021 yılında yaklaşık 30,2 mn TL'lik kredi kartı borcu dikkat çekmektedir. Şirket birden
+çok bankadan yüksek limitli kredi kartına sahiptir. Kredi kartı ödemelerinde vade aşımı
+gerçekleşmediği müddetçe herhangi bir faiz gideri oluşmamaktadtr. Başka bir deyişle
+Şirket, yüksek limitli kredi kartları ile 30 gün vadeli ve sıfır faizli işletme semayesi
+kredisi kullanmakta ve faiz maliyetlerini aşağı çekmektedir. Şirket'in yatırımlarını büyük
+oranda tamamlaması ve işleüne sermayesi açığında olması finansal borçların daha
+çok kısa vadede bulunmasının temel nedenidir. 2022/03 döneminde ise hem
+enflasyon ve yüksek büyüme nedeniyle artan işletme sermayesi açığı hem de kesim
+makinesi ve çatı GES yatırımlarının doğurduğu finansman nedeniyle finansal borçlar
+310 mn TL'ye yükselmiştir. 2019 yılında 2119 mn TL olan ticari borçlar 2020 yılında
+41,8 mn TL'ye yükselmiştir. 2020 yılında satışlardaki büyüme daha sınırlı olmasına
+rağmen ticari borç ödeme gün süresi 32 günden 36 güne yükselmiş ve bu durum ticari
+borçlarda önemli bir artışı beraberinde getirmiştir. 2021 yılında ise küresel bazda
+emtiaların hammadde tedarikinde sorun yaşanması ticari borç ödeme vadesini 34
+güne indirmişür. Ayrıca 2020 yılında 4,2 mn TL olan kısa vadeli kredi kartı borçları
+2021 yılında 30,2 mn TL'ye yükselerek peşin iskontosunu artırmış ve ticari borç
+vadesini aşağı çekmiştir. Sonuç olarak 2021 yılında satışların maliyeti %75,5 oranında
+artarak ticari borçlarda %53'lük artışı tetiklemiş ve 64, 1 mn TL seviyesine ulaştırmıştır.
+2022/03 döneminde ise ticari borçlar 71 mn TL'ye yükselmiştir.
+. . I i- DEĞE
+YATIRIM
+16
+Mers,s
+R A.ş.
+14
+===== PAGE 17 =====
+Obasremc
+Bilanço
+31 Aralık,
+TL
+Barem Ambalaj
+Aktifler
+Nakit Benzerieri
+Finansal Yatırımlar
+Ticari Alacaklar
+Stoklar
+Diğer Alacaklar
+Peşin Ödenmiş Gid.
+Diğ. Dön. Var.
+Dönen Varlıklar
+Diğer Alacaklar
+Maddi Olmayan Duran Var.
+Yatınm Amaçlı Gayrimenkul
+Maddi Duran Var.
+Kullanım Hakki Var.
+Ertelenmiş Vergi Varlığı
+Duran Varlıklar
+Kaynak: Bağımsız Deneöm
+j,
+Sermaye %5
+İnfo Yatırım Kurumsal Finansman
+2019
+Gerçekleşmiş
+Denetimden Geçmiş
+229.247,417
+10.363.173
+74.761.559
+27.160.064
+2.260
+678.945
+170.432
+113.136.433
+4.332
+485.642
+6.031.989
+91.056.466
+18.532.555
+116.110.984
+2020
+Gerçekleşniş
+Denetimden Geçmiş
+337.800.830
+5.364.461
+117.721.956
+39.541.065
+2.634.010
+146.014
+165.407.506
+29.332
+399.165
+5.687.764
+137.807.828
+28.469.235
+172.393.324
+2021
+Gerçekleşmiş,
+Denetimden Geçmiş
+641.234.915
+16.494.019
+1.798.483
+268.712.492
+117.942.381
+1.344.055
+16.294.602
+422.586.032
+298.868
+320.801
+217.783.528
+245.686
+218.648.883
+2022103
+Gerçekleşnlş
+Deneümden Geçrniş
+831.362.314
+24.290.270
+1.838.559
+381.504.734
+137.225.110
+307.808
+15.593.278
+560.759.759
+292.302
+543.304
+269.175.068
+591.881
+270.602.555
+Kaynaklar
+2022/0Bilanço Dağılımı
+831 mTL
+Aktifler
+Aktifler
+Peş. Öd
+Gid
+DEĞE.
+YATIRIM M,
+Mail.
+0212
+26
+===== PAGE 18 =====
+k? J!barem
+Finansal Analiz
+Verimli sermaye yönetimi dikkat
+çekmekte
+2022/03'te 403,7 mn TL özkaynak
+büyüklüğü
+özkaynak karlılığı sermayenin verimli kullanıldığına işaret etmektedir.
+Kuştepe Malı. Y
+Info Yatınm Kurumsal Finansman
+%45,4 özkaynak karlılığı. Şirket'in 2019 yılında 1 mn TL olan kısa vadeli ertelenmiş
+gelirler hesabı 2021 yılında 7,8 mn TL'ye ulaşmıştır. Şirket bazı ürünlerde enflasyonist
+ortamda fiyatı sabitlemek isteyen müşteriler için önden avans almaktadır. Enflasyonist
+ortam ön ödemeli müşteri avanslarını artırabilmektedir. 2022/03 döneminde ise kısa
+vadeli ertelenmiş gelirler 7 mn TL olarak kaydedilmiştir. şirket 3 fabrika yatırımı için
+yatırım teşvik belgesi almış olup teşvik belgeleri büyük oranda tamamlanmıştır. Bu durum
+gegıişte vergi yükümlülüğünün az olmasının bir sebebiyken teşvik kapsamı bittiği için
+2021 yılında kısa vadeli yükümlülüklerde 15,4 m TL dönem karı vergi yükümlülüğü ortaya
+çıkmıştır. 2022/03 döneminde ise ilgili hesap 13:5 mn TL olarak kaydedilmiştir. 2021
+yılında kısa vadeli diğer borçlarda takip edilen 4,6 mn TL'lik yükümlülüğün 12 mn TL'lik
+kısmı ortağa borç olup kalan bakiye ödenecek KDV borçları ile ilgilidir. 2022/03'te ortağa
+borç 1 mn TL'nin altına gerilemesine rağmen ödenecek vergiler hesabındaki artışla cari
+dönemde kısa vadeli diğer borçlar 57 mn TL'ye yükselmiştir. Sonuç olarak 2019 yılında
+77,7 mn TL olan özkaynaklar 2020 ve 2021'de sırasıyla 124,3 mn TL ve 315,6 mn TL
+olarak kaydedilmiştir. 2022/03 döneminde karlılıktaki anışın etkisi ile özkaynaklar 403,7
+mn TL'ye ulaşmıştır. Son 3 yılda Şirket finansman ihtiyacı için bedelli semaye artışı
+yapmamış olup, 2019 yılında geçmiş yıl karlanndan bedelsiz sermaye artışı
+gerçekleştirilmiştir. Özkaynakların büyük oranda karlılıktan oluşması özkaynak verimliliği
+açısından önem arz etmektedir. Mevduat faizleri ve 10 yıllık devlet tahvilinin sırasıyla
+ortalamada %17 ve %23 seviyesinde olduğu dikkate alınırsa 2022/03'te üretilen %45'Iik
+Bilanço
+31 Aralık,
+TL
+Barem Ambalaj
+Özkaynak ve Yükümlülükle
+Kısa Vad. Borç.
+Uz. Vad. Borç. Kısa Vad. Kıs
+Dönem Kân Vergi Yükümlülüğ
+Kiralama İşlemlerinden Borç.
+Ticari Borçlar
+çalış. Sağ. Fay. Kapı Borç.
+Diğer Borçlar
+Ertelenmiş Gelirler
+Diğ. Kısa Vad. Yüküm.
+Vad. Yükümlülükler
+Uzun Vad. Borç.
+Kiralama İşlemlerinden Borç.
+Diğer Borçlar
+Ertelenmiş Gelirler
+Ertelenmiş Vergi Yükümlülüğ
+Uzun Vadeli Karşılıklar
+Uzun Vad. Yükümlülükler
+Sermaye
+Diğ. Kap. Gelirler I (Giderler)
+Kardan Ayn. Kısıt. Yed.
+Geçmiş Yıl Kadarı
+Net Kar
+Özkaynaklar
+2019
+Gerçekleşmiş
+Denetimden Geçmiş
+229.247.417
+27.833.761
+29.220.233
+21.892.925
+4.945.183
+3.105.492
+1.000.639
+902.234
+88.900.467
+56.108.541
+4.407.211
+2.139.455
+62.655.207
+45.000.000
+477.326
+2.129.854
+5.110.555
+24.974.008
+77.691.743
+Kaynak: Bağımsız Denetim Repom
+2020
+Gerçekleşniş
+Denetimden Geçmiş
+337.800.830
+13.327.875
+60.294.758
+28.058
+41.807.062
+3.490.796
+5.909.890
+4.174. 1
+1.884.
+130.917.130
+80.377.024
+2.239.240
+82.616.264
+45.000.000
+360.466
+2.129.854
+29.930.205
+46.846.911
+124.267.436
+18
+2021
+Gerçekleşniş
+Geçmiş
+641.234.915
+115.303.994
+51.772.318
+15.450.379
+134.787
+64.088.406
+5.263.275
+4.665.504
+7.813.241
+2.997.623
+267.489.527
+49.994.212
+130.684
+706.086
+4.474.569
+2.820.172
+58.126.723
+45.000.000
+69.554.013
+2.129.854
+76.777.116
+122.158.682
+316.619.665
+YATIRIM
+2022103
+Gerçekleşniş
+Geçmiş
+831.362.314
+167.139.586
+56.189.189
+13.495.791
+388.560
+71.869.059
+7.129.830
+5.682.373
+7.044.220
+3.347.497
+332.286.105
+86.130.567
+224.975
+567,032
+5.259.447
+3.213.265
+96.395.286
+45.000.000
+69.842.364
+5.840.442
+195.529.278
+87.468.839
+403.680.923
+0
+EĞE
+2"; t)fl
+R A.ş.
+26
+t; 76 1
+===== PAGE 19 =====
+'99 basrem'
+Finansal Analiz
+2019 yılında Gaziantep'te yeni
+fabrika devreye alınmış ve
+kapasite önemli oranda
+artırılmıştır. Aym şekilde 2020
+yılında Karaman fabrikada
+modemizasyon ve kapasite
+anırıcı yatırım gerçekleşmiştir.
+İlgili yatırımlar 2019 ve 2020
+gelirlerini etkilemiştir.
+SMM'de %84'Iük paya sahip
+hammaddede 2021 yılında
+yaşanan döviz bazlı yükseliş net
+satışlardaki büyümenin
+dinamosu olmuştur.
+Diğer gelirler hurda kağıt ve
+karton, alüminyum baskı kalıp,
+tahta palet satışlan ve
+tedarikçilerden alınan ciro
+primlerinden oluşmaktadır.
+2021 'de artan navlun maliyetleri
+ve Irak'ta gümrük vergilerinin
+konulması ihracatı olumsuz
+etkilemişür.
+Çin kaynaklı tedarik zincirinin
+aksaması, AB'de çevresel
+endişeler nedeniyle hammadde
+üreticilerinin kapasitelerini
+azaltması arz talep dengesizliği
+ile hammadde fiyatlannı döviz
+bazlı amrmıştır.
+Kurlardaki artış, ölçek
+ekonomisi, modemizasyon
+yatırımlan ve enflasyonist
+ortamda yüksek stok tutulması
+brüt kar marjını yükseltmiştir
+İnfo Yatınm Kurumsal Finansman
+2022/03'te net satışlarda güçlü büyüme devam etti. 2020 yılında yurt içi satış ton
+bazlı %12 artarken ihracat miktarsal olarak %56 büyümüştür. Yurt içi ve yurt dışı
+satışlarda birim fiyatlarda %12'lik artış gerçekleşmiş ve %129'luk iade/iskonto sonrası
+nominal satışlar 2020 yılında %35'Iik büyüme sergilemiştir. 2020 yılında pandemi
+nedeniyle ambalaj kullanımının artması miktarsal büyümenin temel nedeni olarak
+açıklanmaktadır. Kurdaki önemli artışa karşın ihracat pazarlarını elde etmek adına
+2020 yılında yurt dışı birim fiyatındaki sınırlı artış dikkat çekmektedir. 2019 yılında
+%15 satış payına sahip yurt dışı nominal satışlar 2020'de %20'ye yükselmiştir.
+Şirketin 2019'da %5,4 satış payına sahip diğer gelirleri ise 2020 yılında %6.9'a
+çıkarak net satışları desteklemiştir. 2021 yılında ise yurt içinde miktarsal büyüme %3
+olarak gerçekleşirken ihracatta reel olarak %6 küçülme yaşanmıştır. 2021 yılında
+ihracatta konteynir krizi yaşanması miktarsal büyümeye ket vururken, Gaziantep
+fabrikanın önemli bir müşterisi olan Irak'ta gümrük vergilerinin artırılması talebi aşağı
+çekmiştir. Irak'ta yükselen enflasyon da satın alma gücünü aşağı çekerek talebi
+düşürmüştür. Tüm bu etkiler sonucu Şirket'in ihracatının satış payı 2021'de %16'ya
+gerilemiş ve 127,4 mn TL yurt dışı satış elde edilmiştir. Gaziantep ve Karaman
+fabrikanın yerli müşterileri Afrika ve Ortadoğu'ya ihracat yapan firmalardan
+oluşmaktadır. 2021 yılında ilgili bölgelerde talebin düşmesi ve artan navlun maliyetleri
+2 fabrikanın müşterilerinde miktarsal talebi düşünüş ve bu durum Şirket'in yurt içi
+reel satışlarını baskılamıştır. Toplamda miktarsal satışlar 2021'de %1,5 artmasına
+karşılık ilgili yıldaki net satış gelirindeki güçlü büyüme fiyat bazlı gerçekleşmiştir. 2021
+yılında hammadde fiyatları Çin merkezli arzın azalmasına ek olarak AB'de çevre
+endişeleri nedeniyle düşen üretici kapasiteleri arz-talep dengesini bozmuş ve
+hammadde fiyatlarını yükseltmiştir. Yükselen navlun ve enerji fiyatları da hurda kağıtt
+esmer kağıt ve karton hammaddesinde döviz bazlı önemli artışları beraberinde
+getirmiştir. Bu durum ürün fiyatlarına da yansımıştır. Yurt dışı fiyatın navlun etkisiyle
+2019 ve 202Ude yurt içi fiyatın üstünde olduğu dikkat çekerken 2021 'de makas
+önemli oranda kapanmıştır. Ek olarak 2021 yılında Şirketin diğer gelirlerinde de
+kayda değer bir büyüme gerçekleşmiş ve yurt içi ve yurt dışı satış toplamının %8'ine
+ulaşmıştır. Hurda kağıt fiyatlarındaki artış ve Euro bazlı anlaşılan tedarikçi başarı
+priminde artan kurun da ethisiyle diğer gelirlerdeki güçlü büyüme net satışları
+etkilemiştir. Sonuç olarak net satışlar 2021 yılında 'lik büyüme ile 771,1 mn TL
+olarak gerçekleşirken ihracatın toplam gelirden aldığı pay %16 olarak kaydedilmiştir.
+2022/03 döneminde ise fiyat artışlarının domine etmesi sonrası net satışlar %1617
+oranında artarak 370,5 mn TL'ye ulaşmıştır. Cari dönemde ihracatın 2021/03
+döneminin 3 katına ulaşması dikkat çekmektedir. 2022/03'te miktarsal satışlar ise yurt
+içi ve yurt dışında sırasıyla 10,7 ve 2,3 bin ton olarak kaydedilmiştir. ilgili dönemde
+ÜFE'nin %112'ye ulaşması da dikkate alınmalıdır.
+Brüt kar marjı yıllara sari artmakta. 2019-2020-2021 yıllarında Şirket'in brüt kar
+marjı sırasıyla %19,0, %21,7 ve %26,5 olarak gerçekleşmiş ve yükseliş trendinin
+korunduğu gözlemlenmiştir. 2019 yılında Gaziantep tesisi eski fabrikadan yeni
+fabrikaya geçmiş ve artan kapasiteye ek olarak makinelerde revizyon yapılmıştır.
+2020 yılında ise Tire ve Karaman fabrika için modemizasyon yatırımı yapılmış, son
+teknoloji baskı makineleri bünyeye dahil edilmiştir. 2019 ve 2020'de brüt kar marjı
+artışında ilgili modemizasyon yatırımları düşen hata payı-fire oranı ve artan işçi başı
+üretim adetleri ile brüt kar marjını yukarı yönlü etkilemiştir. Benzer etki tam yıl olarak
+2021 'de de brüt kar marjını yukarı çekmiştir. 3 yıllık dönemde brüt kar marjını artıran
+bir diğer etken ise Euro/TL paritesinin yükselmesidir. Artan kurtar doğrudan geliri
+etkilerken, giderlerde hammadde dışı birçok maliyet TL bazlı olduğu ve kur
+geçişkenliği işletme giderlerinde azaldığı için kurların yükseldiği bir dönemde brüt kar
+marjı arfrnaktadır. Ek olarak 2019 yılında 304,1 mn TL olan net satışlar 2021 yılında
+771,1 mn TL'ye yükselmiş ve artan ölFğin etkisiyle enerji, bakım onarım ve genel
+üretim giderlerinin net satış payı her geçen yıl azalarak brüt kar mağını yükseltmiştir.
+Ayrıca mavi yaka işçi sayısında az da olsa gerilemenin olması ve modemizasyon
+yatırımı ile işçilik maliyetlerinin satış payı 2021 'de %7,5'ten %5,6'ya gerileyerek kar
+marjını yukarı çekmiştir. Kar marjı düşük ticari mal maliyetinin 202ffde son 3 yılın
+dibini görmesi de brüt kar marjını olumlu etkilemiştir. Son olarak 202 " yılında Şiçket
+2019 ve 2020 ortalamalarının üzerinde stoklama yapmış ve il
+i hammadde
+fiyatlarında özellikle yılın son çeyreğinde önemli yaşanan sıçramalar düşük stok
+maliyeti etkisiyle brüt kar marjını 2021 'de kayda değer bir oranda yükseltmiştir.
+2022/03 döneninde ise benzer etkiler sonrası brüt kar marjı %30,5 seviyesine
+ulaşmış ve brüt kar 113 mn TL ile önceki döneme göre 3 katlık büyüme sergilemiştir.
+YATIRIM
+Ki işi opo F" Eh,
+R A.ş.
+19
+===== PAGE 20 =====
+barem
+Finansal Analiz
+Genel yönetim giderlerinde
+personel maliyetleri ve huzur
+hakkı giderlerinde güçlü büyüme
+dikkat çekiyor
+2021 yılındaki konteyner sıkıntısı
+pazarlama giderlerindeki gümrük
+giderlerinde miktarsal olarak
+ihracatın daraldığı bir yılda
+dramatik bir sıçramayı
+beraberinde getirdi.
+EBITDA'da 2019-2021
+döneminde yıllık bileşik büyüme
+%98, 1 olarak gerçekleşti.
+Şirket'in othlama finansman
+maliyetinin borcuna göre düşük
+olduğu dikkat çekmektedir. Bu
+durumda 30 gün vadeli sıfır faizli
+kredi kartı finansmam etkili
+olmakla birlikte 3 yıl vadeli
+düşük maliyetli kullanılan
+KGF'Ier de finansman
+maliyetlerini aşağı çekmektedir.
+2021 yılında kredi kartları ile
+satın alınan hammaddelerde
+peşin iskontosu uygulanmış ve
+bu durum ticari borç vadesini
+aşağı çekmiştir. Düşen ticari
+borç vadeleri gelir tablosunu
+olumlu etkilemekte ve brüt kar
+marjını artırmaktadır.
+Info Yatırım Kurumsal Finansman
+Faaliyet giderlerinin satış payı geriledi. 2020'de genel yönetim giderleri %35,5
+oranında artış sergilerken 2021'de yükselişle yılı 137 mn TL'den
+kapatmıştır. Şirket pandemide kısa çalışma ödeneğinden faydalanmamış ve 2021 'de
+genel yönetim giderlerinde yer alan personel maliyetlerinde önemli bir artış
+yaşanmıştır. Buna ek olarak daha önce ortaklardan alacak hesabı yüksek seyrederken
+Şirket'in torba yasadan faydalanması ile ortaklardan alacak hesabı kapatılmış ve ana
+ortaklara huzur hakkı genel kurul kararı ile tanınmıştır. Bu durum genel yönetim
+giderlerinde 2021'de önemli bir artışı beraberinde getirmiştir. Ek olarak bağımsız
+denetim, hukuk ve halka arz danışmanlığı nedeniyle 2021'de müşavirlik giderlerinde
+kayda değer bir artış yaşanmıştır. Amortisman süresi biten varlıkların etkisiyle genel
+yönetim giderlerindeki amortismanlarda ciddi bir gerileme yaşanmış ve bu durum
+genel yönetim giderlerinde 2021 yılındaki büyümeyi sınırlamıştır. 2022/03 döneminde
+ise genel yönetim giderleri artan huzur hakkı ve personel maliyetlerinin eö(isi ile önceki
+dönem göre %10917'lik artışla 5 mn TL olarak kaydedilmişür. 2020 yılında pazarlama
+giderleri artış sergilerken 2021'de net satış büyümesinin altında %61 A
+artarak yılı 25,7 mn TL'den kapatmıştır. 2020 yılında pazarlama giderlerinin net satış
+yükselişinin üzerinde büyümesi 2021 yılında baz etkisini beraberinde getirmiş ve
+pazarlama gideri satış payını 2020'de %3,9 olan seviyeden 2021'de
+düşürmüştür. 2019 yılında ise ilgili oran %3,6 olarak gerçekleşmiştir- 2021 yılında
+konteyner sıkıntısı ve artan nominal ihracat nedeniyle yurt dışı nakliye ücretinin de
+içerisinde olduğu gümrük masraf giderlerinde kayda değer bir yükseliş görülürken,
+personel ve yurt içi nakliye giderlerindeki artış satış büyümesinin altında
+gerçekleşmiştir. Komisyoncu üzerinden gerçekleşen ihracatta 2021 yılında önemli bir
+artış olmaması komisyon giderlerinin yatay seyretmesine neden olurken, fuar
+katılımlarındaki artış reklam giderlerinde önemli bir yükselişi beraberinde getirmiştir.
+İhracatın reel olarak azaldığı bir yılda yükselen konteyner giderleri gümrük
+giderlerindeki dramatik yükselişle pazarlama giderlerini artırmasına rağmen
+komisyonculara görece daha az ücret ödenmesi, beyaz yaka personel sayısında
+önemli bir değişiklik olmaması, personel zamlarının yıllık satış büyümesi olan %87'inin
+altında kalması pazarlama giderlerindeki satış payı azalışının temel dayanaklarını
+oluşturmuştur. 2022/03 döneminde ise nakliye ve gümrük giderlerinin etkisiyle
+pazarlama giderleri %98, 1 İlik artışla 9,6 mn TL olarak kaydedilmiştir.
+Güçlü EBITDA büyümesi. Esas faaliyetlerden diğer gelirler ve giderleri ticari alacak
+ve ticari borç kaynaklı kur farkı domine etmektedir. 2019 ve 2020'de ilgili kur farkı nette
+zarar yazarken 2021 'de şirket lehine pozitife dönmüş ve esas faaliyetlerden diğer
+gelirlerden kar elde edilmiştir. Geçmiş yıllarda döviz bazlı ticari borcun daha yüksek
+olduğu dikkat çekerken 2021 'de döviz bazlı ticari borçlar azalmış; döviz bazlı ticari
+alacaklarda önemli bir artış yaşanmıştır. İhracatta alacak vadelerinin uzamasına ek
+olarak ithalatın azalması ya da ithalatta vadenin peşine yakınsaması 2021 yılında
+böyle bir sonucun ortaya çıkmasını beraberinde getirmiştir. 2021 'de nominal olarak
+ihracattaki yükseliş ve vadelerin açıiması ile döviz bazlı ticari alacak artışına ek olarak
+kurlardaki sıçrama esas faaliyetlerden diğer gelirlerdeki kur farkını önemli oranda
+yükseltmiştir. Şirketin torba yasadan faydalanması ile ortaklardan olan alacaklar
+oluştukları ilgili yılda gidedeştirilmiş ve esas faaliyetlerden diğer giderlerde
+gösterilmiştir. Söz konusu düzelYne için ödenen vergiler de esas faaliyetlerden diğer
+giderlerde 2021 yılında 0,4 mn TL olarak kaydedilmiştir. 2022/03 döneminde ise kur
+farkı gelirlerinin domine etmesi sonrası esas faaliyetlerden diğer gelirlerden nette 10,8
+mn TL gelir yazılmış ve 2021/03 dönemine göre 'lik büyüme gerçekleşmiştir.
+Şirket 2020 ve 2021 'de porfföyündeki yatırım amaçlı gayrimenkulleri satmış ve yatırım
+faaliyetlerinden önemli tutarda kar elde etmiştir. 2020'de eski Gaziantep fabrika binası
+ve arsası satılırken, 2021'de Gaziantep'teki yatırım amacı ile satın alınan arsa elden
+çıkarılmıştır. Ayrıca 2021 yılında Gaziantep'teki eski fabrikaya ait bazı makine
+ekipmanlar da elden çıkarılmış ve yatırım faaliyetlerden diğer gelirlerde
+muhasebeleşmiştir. 2021 yılında Şirket'in finansman giderleri %497 oranında artarak
+27,4 mn TL olarak kaydedilmiştir. 2021 yılında artan finansal borçlar finansman
+giderindeki yükselişin ilk nedenidir. Euro bazlı kredilerde kurun yükselmesi ile oluşan
+kur farkı giderleri de finansal giderleri yükseltmiştir. 2022/03'te ise yükselen borçluluk
+ve faizlere ek olarak kurdaki artış finansman giderlerinin %98 artırmış ve 9,4 mn TL
+seviyesine çıkamıştır. Sonuç olarak Şirket 2019, 2020, 2021 ve 2022/03
+dönemlerinde sırasıyla 45,8 mn TL, 72,4 mn TL, 179.8 mn TL ve 103,4 mn TL EBITDA
+üretirken, ilgili dönemlerde sırasıyla 25,0 mn TL, 46,8 mn TL, 122,2 mn TL ve 87,5 mn
+TL net dönem karı açıklam;ş ve ilgili kalemlerde 2019-2022 döneminde önemli bir
+büyüme yakalamıştır.
+20
+•EĞER
+Kuştepe M t:h.

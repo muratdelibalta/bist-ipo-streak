@@ -1,0 +1,73 @@
+{
+ "underwriting": {
+  "tssd": 0,
+  "ftr": 43,
+  "bdr": 2,
+  "any": 44
+ },
+ "stabilisation": {
+  "tssd": 0,
+  "ftr": 20,
+  "bdr": 2,
+  "any": 22
+ },
+ "lockup": {
+  "tssd": 0,
+  "ftr": 7,
+  "bdr": 0,
+  "any": 7
+ },
+ "use_of_proceeds": {
+  "tssd": 0,
+  "ftr": 27,
+  "bdr": 0,
+  "any": 27
+ },
+ "founded": {
+  "tssd": 0,
+  "ftr": 196,
+  "bdr": 47,
+  "any": 204
+ },
+ "employees": {
+  "tssd": 0,
+  "ftr": 120,
+  "bdr": 40,
+  "any": 140
+ },
+ "auditor": {
+  "tssd": 2,
+  "ftr": 126,
+  "bdr": 50,
+  "any": 152
+ },
+ "lead_manager": {
+  "tssd": 10,
+  "ftr": 90,
+  "bdr": 5,
+  "any": 93
+ },
+ "planned_allocation": {
+  "tssd": 1,
+  "ftr": 19,
+  "bdr": 5,
+  "any": 25
+ },
+ "dividend_policy": {
+  "tssd": 0,
+  "ftr": 6,
+  "bdr": 2,
+  "any": 8
+ },
+ "activity": {
+  "tssd": 0,
+  "ftr": 182,
+  "bdr": 49,
+  "any": 197
+ },
+ "_documents_read": {
+  "tssd": 225,
+  "ftr": 207,
+  "bdr": 55
+ }
+}

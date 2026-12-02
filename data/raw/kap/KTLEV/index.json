@@ -1,0 +1,95 @@
+{
+ "code": "KTLEV",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1155790,
+   "publishDate": "02.06.2023 18:16:39",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Katılımevim Tasarruf Finansman A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1155790_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d86d233bd01887ca5f9ba5bbd",
+     "bytes": 170979
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1155791,
+   "publishDate": "02.06.2023 18:16:51",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Katılımevim Tasarruf Finansman A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1155791_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d86d233bd01887c788b6a584b",
+     "bytes": 4293954
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1155778,
+   "publishDate": "02.06.2023 18:14:31",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Katılımevim Tasarruf Finansman A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1155778_1.pdf",
+     "name": "İzahname 1.Bölüm.pdf",
+     "id": "4028328d86d233bd01887ca33e305add",
+     "bytes": 3845955
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1155798,
+   "publishDate": "02.06.2023 18:25:13",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1157126,
+   "publishDate": "08.06.2023 12:25:11",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "KTLEV Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1157126_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c887d111a01889a4e8bb2030b",
+     "bytes": 211410
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1157126_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c887d111a01889a4e8bb8030c",
+     "bytes": 130657
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

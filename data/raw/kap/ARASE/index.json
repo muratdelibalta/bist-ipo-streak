@@ -1,0 +1,78 @@
+{
+ "code": "ARASE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 973272,
+   "publishDate": "30.10.2021 12:41:34",
+   "kapTitle": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.",
+   "stockCodes": "ARASE",
+   "summary": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_973272_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyusu.pdf",
+     "id": "4028328d7bf4b81c017cd05ce16217a8",
+     "bytes": 2552248
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 973285,
+   "publishDate": "30.10.2021 13:20:07",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş. FİYAT TESPİT RAPORU EK - 1",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_973285_1.pdf",
+     "name": "DoguAras_FiyatTespitRaporu_st_Parça1.pdf",
+     "id": "4028328d7bf4b81c017cd0952e214d53",
+     "bytes": 4684336
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 973269,
+   "publishDate": "30.10.2021 12:31:55",
+   "kapTitle": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.",
+   "stockCodes": "ARASE",
+   "summary": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN İZAHNAME",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_973269_1.pdf",
+     "name": "D.Aras İzahname 1 (1-110 Sayfalar).pdf",
+     "id": "4028328c7bf4b5e3017cd048a58b0ef3",
+     "bytes": 3954208
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 975485,
+   "publishDate": "08.11.2021 09:06:22",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Doğu Aras Enerji Yatırımları A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_975485_1.pdf",
+     "name": "Doğu Aras Enerji Yatırımları A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328d7bf4b81c017cfc0876900bde",
+     "bytes": 215422
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

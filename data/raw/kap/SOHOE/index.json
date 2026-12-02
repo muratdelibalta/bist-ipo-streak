@@ -1,0 +1,124 @@
+{
+ "code": "SOHOE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1620800,
+   "publishDate": "25.06.2026 20:28:11",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Soho Giyim ve Enerji A.Ş.?nin paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu hk",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1620800_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c9ec11d3d019eff9ef97a43a6",
+     "bytes": 147606
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1620801,
+   "publishDate": "25.06.2026 20:28:31",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Soho Giyim ve Enerji A.Ş.?nin paylarının halka arzına ilişkin Fiyat Tespit Raporu hk.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1620801_1.pdf",
+     "name": "Soho Giyim ve Enerji A.Ş._Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9ec11d42019efedc570f4c40",
+     "bytes": 3016083
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1620774,
+   "publishDate": "25.06.2026 20:15:50",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Soho Giyim ve Enerji A.Ş.?nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1620774_1.pdf",
+     "name": "Soho İzahname 1-112.pdf",
+     "id": "4028328c9ec11d3d019effa7ae064402",
+     "bytes": 3783406
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1621219,
+   "publishDate": "26.06.2026 18:46:27",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1622950,
+   "publishDate": "02.07.2026 14:19:39",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Soho Giyim ve Enerji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1622950_1.pdf",
+     "name": "SOHO Giyim Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328d9f0a0a59019f2280b18c15a9",
+     "bytes": 149882
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1623636,
+   "publishDate": "03.07.2026 13:54:40",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Soho Giyim ve Enerji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1623636_1.pdf",
+     "name": "SOHO Giyim Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328d9f0a0a59019f279bb9ec4c4a",
+     "bytes": 149882
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1623764,
+   "publishDate": "03.07.2026 15:08:28",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Soho Giyim ve Enerji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1623764_1.pdf",
+     "name": "SOHO Giyim Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c9f0a085b019f27dfef746051",
+     "bytes": 149882
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

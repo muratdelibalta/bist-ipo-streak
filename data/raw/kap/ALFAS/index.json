@@ -1,0 +1,78 @@
+{
+ "code": "ALFAS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1076881,
+   "publishDate": "04.11.2022 18:08:04",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Alfa Solar Enerji Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin Sermaye Piyasası Kurulu tarafından onaylanan Tasarruf Sahiplerine satış duyurusudur.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1076881_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d843998cf0184432c3c9344ee",
+     "bytes": 147482
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1076893,
+   "publishDate": "04.11.2022 18:14:50",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Alfa Solar Enerji Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin Sermaye Piyasası Kurulu tarafından onaylanan Fiyat Tespit Raporu - 1",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1076893_1.pdf",
+     "name": "Alfa Solar Fiyat Tespit Raporu_1.pdf",
+     "id": "4028328d843998cf01844330a58445f2",
+     "bytes": 5083405
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1076861,
+   "publishDate": "04.11.2022 17:56:19",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Alfa Solar Enerji Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin Sermaye Piyasası Kurulu tarafından onaylanan izahnamedir.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1076861_1.pdf",
+     "name": "İzahname_1.pdf",
+     "id": "4028328d84399770018442b5c0594a82",
+     "bytes": 4492598
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1079684,
+   "publishDate": "14.11.2022 09:18:03",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Alfa Solar Enerji Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1079684_1.pdf",
+     "name": "KAP ALFAS Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c84686b40018474455c670a6e",
+     "bytes": 218268
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

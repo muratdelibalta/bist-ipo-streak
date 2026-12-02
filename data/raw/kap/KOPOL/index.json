@@ -1,0 +1,96 @@
+{
+ "code": "KOPOL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1130712,
+   "publishDate": "31.03.2023 21:35:54",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Koza Polyester Sanayi ve Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1130712_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d86d233be0187389c0f841e94",
+     "bytes": 1115191
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1130713,
+   "publishDate": "31.03.2023 21:36:05",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Koza Polyester Sanayi ve Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin Hazırlanan Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1130713_1.pdf",
+     "name": "Koza Polyester Fiyat Tespit Raporu.pdf",
+     "id": "4028328d86d233be01873891f6dd1e2b",
+     "bytes": 3489064
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1137531,
+   "publishDate": "13.04.2023 14:57:34",
+   "kapTitle": "KOZA POLYESTER SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "KOPOL",
+   "summary": "İzahname Setinin Yayımlandığı Yerlerin Yönetim Kurulu Kararının Tescili",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1137531_1.pdf",
+     "name": "Ticaret Sicil Gazetesi.pdf",
+     "id": "4028328d86d233be01877a70b5db2519",
+     "bytes": 40457
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1134913,
+   "publishDate": "10.04.2023 13:20:46",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Koza Polyester Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1134913_1.pdf",
+     "name": "KOPOL Halka Arz Sonucu.pdf",
+     "id": "4028328d86d233bf01876aa63c013c6e",
+     "bytes": 460187
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1135485,
+   "publishDate": "10.04.2023 16:33:01",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Koza Polyester Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1135485_1.pdf",
+     "name": "KOPOL Halka Arz Sonucu_v2.pdf",
+     "id": "4028328c86d231ff01876b4aafa85cba",
+     "bytes": 460228
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

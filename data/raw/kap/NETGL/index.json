@@ -1,0 +1,85 @@
+{
+ "code": "NETGL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1659237,
+   "publishDate": "04.09.2026 20:06:19",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Net Global Endüstriyel Yatırımlar A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1659237_1.pdf",
+     "name": "Net Global Onaylı TSSD_.pdf",
+     "id": "4028328d9f52dddc01a06d16f5885572",
+     "bytes": 2927407
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1659234,
+   "publishDate": "04.09.2026 20:04:59",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Net Global Endüstriyel Yatırımlar A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1659234_1.pdf",
+     "name": "NETGL_FTR_Tum_Parça1.pdf",
+     "id": "4028328c9f52dc3f01a06c76b3e06ecd",
+     "bytes": 6226445
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1659203,
+   "publishDate": "04.09.2026 19:51:20",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Net Global Endüstriyel Yatırımlar A.Ş nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1659203_1.pdf",
+     "name": "Net Global Onaylı İzahname_Parça1.pdf",
+     "id": "4028328d9f52dddd01a06d13ee1218a0",
+     "bytes": 7285584
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1662138,
+   "publishDate": "13.09.2026 17:30:32",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Net Global Endüstriyel Yatırımlar Halka Arzı Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1662138_1.pdf",
+     "name": "NET GLOBAL Halka Arz Sonuçları.pdf",
+     "id": "4028328c9f52dc4001a09b1d12ec0574",
+     "bytes": 115103
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1662138_2.pdf",
+     "name": "NETGL_IdariSorumlulukBulunan_ve_IcselBilgiyeSahip_Aciklama.pdf",
+     "id": "4028328c9f52dc4001a09b1d12f40575",
+     "bytes": 101919
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

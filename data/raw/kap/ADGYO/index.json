@@ -1,0 +1,88 @@
+{
+ "code": "ADGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1194022,
+   "publishDate": "11.09.2023 21:05:42",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Adra Gayrimenkul Yatırım Ortaklığı Anonim Şirketi Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1194022_1.pdf",
+     "name": "Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f018a8550e58a4db1",
+     "bytes": 630008
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1194029,
+   "publishDate": "11.09.2023 22:31:05",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Adra Gayrimenkul Yatırım Ortaklığı Anonim Şirketi Paylarının Halka Arzına İlişkin Hazırlanan Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1194029_1.pdf",
+     "name": "Adra GYO Fiyat Tespit Raporu.pdf",
+     "id": "4028328c89555baa018a85b30a4500f6",
+     "bytes": 5031193
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1193991,
+   "publishDate": "11.09.2023 20:50:27",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Adra Gayrimenkul Yatırım Ortaklığı Anonim Şirketi Paylarının Halka Arzına İlişkin İzahname - 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1193991_1.pdf",
+     "name": "İzahname 1.Kısım.pdf",
+     "id": "4028328c89555ba9018a854bcb5471b5",
+     "bytes": 5064595
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1193927,
+   "publishDate": "11.09.2023 18:10:43",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1196004,
+   "publishDate": "18.09.2023 18:43:05",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Adra Gayrimenkul Yatırım Ortaklığı Anonim Şirketi Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1196004_1.pdf",
+     "name": "ADGYO Halka Arz Sonuçları.pdf",
+     "id": "4028328c8a99cab8018aa8e9c9422918",
+     "bytes": 134990
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

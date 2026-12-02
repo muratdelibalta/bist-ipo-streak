@@ -1,0 +1,1430 @@
+===== PAGE 1 =====
+Maldm Maldna Teknolojileri Sanayi ve Ticaret A.Ş.
+Fiyat Tespit Raporu
+12.05.2022
+İNTEGRAL
+YATIRIM
+MFNKUI DEĞERLER AŞ,
+INTEGRAL
+ENKULDE
+Cad.59
+BUL
+Mas
+1842T
+===== PAGE 2 =====
+İÇİNDEKİLER
+MSALTMALAR
+I. Rapor
+1.1. Raporun Tarihi
+1.2. Raporun Sayısı
+13. Raporun Türü
+1.4. Değerlemeyi Yapan Şirketin Unvanı
+1.5. Değerlemeyi Yapan Şirketin Yetw Belgesi
+1.6. Değerlemeyi Yapan Şirketin Adresi
+1.7. Müşterinin Unvanı
+1.8. Değerleme Yapılacak Varlık
+19. Müşterinin Adresi
+1.10.
+Değerleme Tarihi
+Değerleme Para Birimi
+1.11.
+Dayanak Sözleşmenin Tarihi
+1.12.
+Müşteri ve Diğer Tüm Kullanıcılar
+1.13.
+Müşteri ile Olan İlişkinin Niteliği
+1.14.
+Değerlemeyi Gerçekleştiren ve Varsa Değerlemeyi Gözden Geçirenlerin
+1.15.
+İsim/Unvan ve Sicil/Lisans Bllğleri•
+2. Yönedci Özed
+2.1. Değerleme Çalışmasmm Amacı Konusu ve Dayanağ
+2.2. Çalışmanın Kapsamı ve Kısıtlamalar
+2.3. Uygunluk Beyanı
+2.4. Kullanım Dağıtım ve Yayıma İlişkin Kısıtlamalar
+2.5. Değerleme Çalışmasında Kullamlan Verilere İlişkin DeğerIendirme ve Beyan...... 6
+2.6. Değerleme Çalışmasında Kullanılan Değer Esası ve Beyan
+2.7. Değerleme Çalışmasında Uyulan hkeler
+2.8. Değerleme Sonucu
+3. Şirket Hakkmda Bilgiler
+3.1. Halka Amn Gerekçesi
+32. Şirket Hakkında Genel Bilgiler
+32.1. Ortaklık Yapısı
+3.22. Şirket Faaliyetlerini Tanıtıcı W
+ENKUL DE
+re Csd.59
+051842
+===== PAGE 3 =====
+10
+3.23. Tarihçe
+11
+3.3. Sektörü Tanıöcı Bilgiler ve Şirket'in Sektördeki Yeri
+13
+3.4. Şirket Hakkmda Finansal Bilgiler
+13
+3.4.1. Finansal Durum Tablosu
+15
+3.42. Gelir Tablosu
+16
+3.43. Nakit Akışları
+16
+3.5. Şirket'in Stratejisi
+19
+4. Değerleme
+4.1. Değerlemeye İlişkin Varsayımlar ile Özel ve Olağandışı Şartlar
+19
+19
+42. Değerlemede Kullanılan Yaklaşım ve Yöntemler
+21
+4.2.10 Pazar Yaklaşımı (Piyasa Çarpanları Analizi)
+30
+4.22. Gelir Yaklaşımı
+41
+5. Değerleme Sonucunun Analizi
+41
+6. Sonuç
+41
+6.1. Değerleme Sonucu
+tNTEGRAL
+NKUL DEĞ
+Boyokdere d.59% CET
+K-.2 MadaWiS
+1842
+ii
+===== PAGE 4 =====
+KISALTMALAR
+AOSM
+Avro veya Euro
+Bağımsız Denetim Raporu
+B STBorsa stanbul
+Covid-19
+DefterD e DD
+Esas Sözleşme
+Fabrika
+FAVOK
+FVOK
+GKS
+Halka An Edilen Paylar
+Halka Arz Eden Pa Sahibi
+ISO
+, şletme Değeri, Firma
+Değeri, FD, şirket Değeri, şD
+/SatışIar, FD/SatışIar
+raççı/Şirket/Maklm/Makim
+Maldna
+: A lıklandınlm.ı Ortalama Sema e Mali eü
+: Anonim irkeü
+• Avnıpa Birliği'nin, Avrupa Ekonomik ve Parasal Birliği'ne
+ilişkin mevzuatı kapsamında, "Euro”yu resmi para birimi
+olarak kabul eden Avrupa Birliği üyesi devletlerin resmi para
+birimi
+: Vezin Bağımsız Deneüm A.Ş. tarafindan hamrlanan
+31.12.2019, 31.12.2020 ve 31.12.2021 tarihli özel bağmsız
+daıeüm ru
+: Borsa İstanbul A. .
+: SARS-Cov-2 virüsünün neden oldu Covid-19 sal
+: Finansal tablolarda er alanto lam zka De eri
+• Mah.m Mahna Teknolojileri Sanayi ve Ticaret A.Ş.'nin esas
+sözle esi
+• Şirket merkez adresi olan Sincan O.S.B. Erkunt Cad. No:20
+Sincan/Ankara'da bulunan fabrikası
+; Faiz Amorüsman V Oncesi Kar
+: Faiz Va Oncesi Kar
+i kontrol sistemleri
+: Ankara Uza ve Havacılık Or anize Sana Böl esi
+• Şirket'in çıkarılmış semayesinin 18.000.000 TL'lik hsmım
+temsil eden Şirket ortağı KOBİ Girişim Semayesi Yatınm
+Ortaklığı A.Ş.'nin beheri 1,00 Türk Lirası değerinde olan
+18.000.000 adet a
+: KOBİ Giri im Sema esi Yaünm Ortaklı A. .
+: Uluslararası Standardizasyon Kuruluşu (Internaüonal
+Or ation for Standardizaüon
+: Tanımı UDS 200 İşletneler ve İşletmedeki Paylar madde
+20.3.a'da verilen bir işletmedeki toplam özsennaye değerine
+finansal borç ve borç benzeri yükümlülüklerin değerine
+eklenmesi ile bulunan değerden, bu yükümlülükleri
+karşılamak için bulundurulan tüm nakit veya nkit
+benzerlerinin ıka.rülması ile elde edilen de erdir
+: İşleüne Değeri 'nin net saüşlara Mlünmesiyle bulunan benzer
+irket anı
+• Mah.m Mahna Teknolojilai Sanayi ve Ticaret Anonim
+irked
+dirgenmiş Nakit Akışları, İndirgenmiş Naht Akışları
+A,
+te
+KOB
+KOB
+Ltd.
+Mah.
+A Yöntemi
+I Yatırı nte ral
+ti..
+Yöntemi
+• İnte YatırımMenkul De erler A. .
+: Kamu A dınlatma Plaformu
+• Katma De er Ver 'si
+: Kü " ve Orta Bü ükteKİ lemeler
+: KOBİ Giri im Serma esi Yatrı.m Ortaklı
+: Limited irket
+: Mahalle
+MENKUL DE
+kdors Cad.59 S
+Masla
+BUL
+3184
+1
+===== PAGE 5 =====
+NS, Net Satışlar, Satışlar
+OSB
+Pay
+Sermaye Piyasası Mevzuatı
+SGK
+SNA
+SPWKuruı
+SPKn
+T.C.
+TMS/TFRS
+TTK
+TTSG
+UDS
+USD, $ v
+YBBO
+a ABD Dolan
+: Şirket'in indirim ve iskontolar düşüldüktaı sonra ulaşılan net
+hasılat tutarı
+: Or 'ze Sana Böl esi
+: Sermaye Piyasası Kurulu tarafindan 22.06.2013 tarih ve
+28685 sayılı Resmi Gazete'de yayımlanan VII-128.1 sayılı
+Pa Tebli •
+: Pi asa De eri
+: 6362 sayılı Semaye Piyasası Kanunu ve ikincil mevzuatı ile
+il 'li düzenlanela
+: T.C. Sos Güvenlik Kurumu
+: Serbest Nakit Akı ı
+: Sema e Pi ası Kurulu
+: 30 Aralık 2012 tarih ve 28513 sayılı Resmi Guetede
+a anan 6362 sa Serma e Pi asası Kanunu
+: Türh Cumhuri
+: Türki e Cumhuri et Merkez Bankası
+: Türk Lirası
+: Türkiye Muhasebe Standartları ve Türkiye Finansal
+Ra orlama Standartları
+• 14 Şubat 2011 tarihli ve 27846 sayılı Resmi Gazete'de
+anan 6102 sa ı Türk Ticaret Kanunu
+: Türki Ticaret Sicil Gazetesi
+: Türkiye Değerleme Umanları Birliği ve Türhye Sermaye
+Piyasalan Birliği tarafindan yayımlanan Uluslararası
+De erleme Standartları
+: Amerika Birle ik Devletleri'nin arabirimi
+: Yıllık Bile ikBü e Oram
+RLER .
+s
+ı-
+518427
+2
+BOY
+PÂâN•kV. 8
+===== PAGE 6 =====
+ı. Rapor Bilgileri
+1.1. Raporun Tarihi
+1.2. Raporun Sayısı
+1.3. Raporun Türü
+1.4. Değerlemeyi Yapan Şirketin
+Unvanı
+1.5. Değerlemeyi Yapan Şirkedn
+Yetki Belgesi
+1.6. Değerlemeyi Yapan Şirketin
+Adresi
+1.7. Müşterinin Unvanı
+1.8. Değerleme Yapılacak Varlık
+19. Müşterinin Adresi
+1.10. Değerleme Tarihi
+1.11. Değerleme Para Birimi
+1.12. Dayanak Sözleşmenin Tarihi
+1.13. Müşteri ve Diğer Tüm
+Kullanıcılar
+1.14. Müşteri ile Olan hişkinin
+Niteliği
+. 12.05.2022
+: 2022/01
+Fiyat Raporu
+İntegal Yaünm Menkul Değerler A.Ş.
+işbu Fiyat Tespit Raporu, 15.01.2016 tarih ve G-
+027 (387) sayılı yetki belgesine sahip geniş
+yetkili aracı kurum statüsünde olan İntegal
+Yatırım taraûndan hazırlanmıştır.
+Büyükdere Caddesi 59. Sokak Spine Towa Kat:2
+Maslak-şanyernstanbul
+KOBİ Girişim Sermayesi Yahnm Ortaklığı A.Ş.
+Mahm Makina Teknolojileri Sanayi Ticaret A.Ş.
+paylarının tamamının değeri bulunarak halka arz
+edilecek 1 TL nominal değerli payın fiyaü
+hesaplanmıştır.
+: Sincan Orgnize Sanayi Bölgesi, Erkunt Caddesi
+No:20 06930 Sincan / Ankara
+16.03.2022
+Türk Lirası
+. 01.03.2022
+işbu rapor KOBİ A.Ş., Mahm Makina ve integal
+Yaürım arasında 01.03.2022 ürihinde
+imzalanmış olan "Şirket Değerinin Tespiüne
+Yönelik Değerleme Çalışmasına ilişkin Himet
+Sözleşmesi” kapsamında hamrlanmıştır.
+İşbu rapor ve içinde yer alan verila VII-128.1
+sayılı Pay Tebliği 'nin hükümleri uyarınca KAP'ta
+açıklanacakür. Ancak, işbu raporun muhatabı
+KOBİ A.Ş. ve Mahm Makina olarak kalacaktır.
+İntegal Yatırım'ın Ol Mart 2022 tarihinde
+imzalanan "Şirket Değerinin Tespitine Yönelik
+Değerleme Çalışmasına İlişkin Himnet
+Sözleşmesi” dışında değerleme konusu Şirket ile
+önemli bir ilişkisi veya • bağlanası
+bulunmamaktadır. Şirket ile İntegal Yatırım
+hfTEGRA
+MENKUL DE
+Cad.59S
+K•2Masıakft
+Aş. 3
+===== PAGE 7 =====
+arasında çıkar çaüşması veya herhangi bir
+menfaat çatışması bulunmamaktadır. Şirket ile
+integal Yadrım arasında herhanğ bir samaye
+ilişkisi yoktur. integal Yaünm'ın işbu rapor
+nedeniyle elde edeceğ ücret haricinde herhanğ
+bir ekonomik çıkarı bulunmamaktadır.
+1.15. Değerlemeyi Gerçekleştiren ve Varsa Değerlemeyi Gözden Geçirenlerin
+İsim/Unvan ve SicWLlsans Bilğleri:
+İşbu fiyat tespit raporunu hamrlayan ekip, 20 yılın üzerinde sermaye piyasası
+sahip ve Serm.aye Piyasası Faaliyetleri Düzey 3 Lisansı @elge No:205910) belgesi sahibi
+İntegal Yaünm Kurumsal Finanman Birimi Genel Müdür Yardımcısı olarak görev yapan
+Osman İlker Savuran tarafindan yöneülmiş olup, ekip lideri Sermaye Piyasası Mevzuatı
+uyarınca hamrlanan bu raporu hamrlayabilmek için gerekli kalite, ehliyet ve 7 yıllık tecrübeye
+sahiptir.
+Osman İlker Savuran, 1996 yılında Orta Doğu Tehik Üniversitesi Ekonomi bölümünden
+lisans derecesi ile memın olmuştur. 2008 yılında İstanbul Teknik Üniversitesi Gayrimenkul
+Geliştirme progamından Yüksek Lisans derecesini almıştır.
+Alünbaş Ünivasitesi Hukuk bölümünde 2016 yılında ihnci lisans egtimini tamamlayan
+Savuran halen İstanbul Ticaret Üniversitesi'nde Özel Hukuk alanında doktora çalışmalarına
+devam Savuran, iş hayaüna 1997 yılında Hazine Müsteşarlığı'nda başlamıştır.
+1999 yılında Semaye Piyasası Kurulu'na geçerek 2006 yılına kadar söz konusu kurumda
+görev yapmıştır.
+2006 yılında Türkiye Sermaye Piyasalan Birliği'nde Genel Seheter Yardımcısı olarak
+göreve başlamış, 2015 yılma kadar inceleme, hukuk, eğiüm ve idari mali işler bölümlerindaı
+sorumlu olarak; 2015 yılından itibaren araşürma ve istatistik bölümü, uluslararası ilişkiler
+bölümü, eğitim ve kurumsal iletişim bölümünden sorumlu olarak görev yapmıştır. Mart 2021
+ürihinden İntegal Yaürım'da Kurumsal Finansmandan Sorumlu Genel Müdür
+Yardımcısı olarak görev yapmaktadır.
+Ekip Lideri değerlemeyi tarafsız, yansız ve profesyonelce gerçekleşürmek için gerekli
+niteliklere, kabiliyete ve deneyime sahiptir, ek olarak tarafsız ve önyargsız bir değerleme
+yapabilmesini sınırlayabilecek herhangi bir etnen bulunmamaküdır.
+2. Yönelici Özed
+2.1. Değerleme Çalışmasının Amacı Konusu ve Dayanağı
+SPK'nın VII-1281 sayılı Pay Tebliği'nin 29'uncu maddesi uyarınca, halka arz edilecek payların
+saüş fiyaümn fiyatından farklı veya nominal değainden yüksek olması durumunda, söz
+konusu saüş fiyatı ve bu fiyaün hesaplanmasında kullanılan yöntemlere ilişkin olarak "Fiyat
+Tespit Raporu” hamrlanması gerehnektedir.
+12.05.2022 trih ve 2022/01 sayılı işbu "Fiyat Tespit Raporu”, Ol .03.2021 tarihinde KOBİ A.Ş.
+ve Makim Mahna ile İntegal Yaünm arasında imzalanmış olan "Şirket Değerinin Tespiüne
+Yönelik Değerlane Çalışmasına İlişkin Himet Sözleşmesi” gereğ Mah.m Makina'mn halka
+az planlanan beher pay fiyaümn belir esi amacıyla hazırlanmıştır.
+tNTEGRA
+M MENKUL D
+Cad.59
+K•2Mas
+4
+===== PAGE 8 =====
+işbu rapor halka arz edilmesi planlanan Makim Makina paylarının satış fiyaümn, payların
+nominal değerinden yüksek olması n«leniyle hamlanmış olup, söz konusu saüş fiyaü ve bu
+fiyaün hesaplanmasında kullanılan yöntemlere ilişkin olarak görüş bildirmek dışında hiçbir
+amaca himıet
+22. Çalışmanın Kapsamı ve Kısıtlamalar
+Bu çalışma, Makim Makina tarafindan sağlanan bilgiler kullanılarak hazırlanmış olup, Makim
+Makina'mn mevcut yapısı ve geleceğe ilişkin &klenüleri de çalışmada göz önünde
+bulundurulmuştur. Bununla birlikte, Türkiye ekonomisinin gösterdiği ve göstereceğ tahmin
+edilen da dikkate alınmışür.
+İşbu rapor, değerleme ile ilğli olarak aşağıda belirülen sınırlayıcı koşullan bünyesinde
+barındırmaktadır.
+İntegal Yatırım değerleme çalışmasındaki analize esas verilerin doğu ve güvenilir
+olduğunu özen ve dikkatle sorgulamakta ve araştımaktadır. Büğ ve belgeler makul
+ölçüde değerlendirildiğinde bariz şekilde gerçeğe aykırı olduğuna ilişkin bir şüpheye
+ulaşılmamışür. Bununla birlikte, İntegal Yaünm elde bilgi ve belgelerin doğu
+olduğunu ve ücari ve hukuK olarak ğzli beklaımedik hahanğ bir durum veya engeli
+olmadığım taaahhüt edememektedir.
+Şirket'in rekabet etüği puar ve ürünla•e ilişkin bağmsız bir kuruluş tarafindan
+gerçekleştirilmiş bir ticari inceleme raponı bulunmanıaktadır. Dolayısıyla, Maldm
+Makina'mn sektördeki konumunu bağımsız bir kuruluşun raporuna dayandırarak
+belirlemek mümkün olmadığndan, verilen tahminla•in bağmsız bir 14)r ile
+kıyaslanması mümkün değildir.
+Tarafim.ızca Mahrn Makina ile ilğli hahangi bir hukuki veya vağsel durum
+yapılmamıştır. İntegal Yaünm, değerleme çalışması kapsamında, Şirket'in aktiflerinin
+fiiki mevcudiyeti ve kanuni mülkiyetine ilişkin herhanğ bir araşörma yapmadığ ğbi;
+bu konularda integal Yaünm'ın herhangi bir sorumluluğu da bulunnıamaktadır.
+Muhataplarca değerlendinne yapılırken, raporda ihde edilen değerin hukuki ve verğ
+durum tespitleri haricinde &lirlendiği göz ardı edilmemelidir.
+Değerleme çalışması sırasında, Makim Makina'mn faaliyetlerinin yürütülmesi için
+gerekli olan tüm yasal koşullan haiz olduğu kabul edilmiş ve bu husus aynca
+incelenmemiştir.
+Yapılan değerleme çalışması kapsamında integal Yatırım tarafindan genel kabul
+görmüş denetim sündardına göre tam kapsamlı veya sınırlı bir deneüm çalışması
+yapılmamıştır. Değerleme kapsamında kullanılan geçmiş yıllara ait finansal bilgiler
+(özel bağımsız geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve
+bağımsız deneüm firmasımn görüşünden geçmiş olup, bu bilgilerin güvenilir bir kaynak
+olduğu varsayılmışür.
+Elde edilen bilğlerin objeküf ve bağmsız bir şehide sorgulanması sonucunda
+oluşturulan ve makul oldukları düşünülen verilere göre hamrlanan işbu raporda,
+vailerin kullanılmasında gösterilen özene *en, şartlar ve olaylann beklenildiği ğbi
+gelişmemesi ve gelecekte yaşanabilecek olumsuz gelişmeler dolayısıyla Şirket
+değerinin öngörülen şekilde oluşmaması mümkündür.
+Şirket hakhnda analiz yapmak ve yatınm karan oluşturmak isteyen yatınmcılann, Şirket'e ait
+olan KAP ve diğer kamuya açık kaynaklarda ilan edilmiş bulunan tüm finansal tabloları,
+IXTEGRAL
+MENKUL DEĞE RA.ş
+5
+re Cad.5SSokS T
+12
+===== PAGE 9 =====
+finansal tabloların dipnotlarım ve bağımsız denetçi raporlarım ve Şirket'in ile
+finansal durumu hakhnda hakkmda kapsamlı bilgi ve görüş izahnameyi ayrıntılı bir
+şekilde incelemeleri
+23. Uygunluk Beyam
+İşbu rapor, SPK'nın IH.62-I sayılı Sermaye Piyasasında Standartlan Hakkında
+Tebliği gereği Uluslararası Değerleme Standartları ve Sermaye Piyasası Kurulu Karar
+Organı'n.ın 11.04.2019 tarih ve 21/500 sayılı karanna uygun olarak hamrlanmış olup, söz
+konusu değerleme çalışmasını yürüten ekibin ve İntegal Yaünm'ın Sermaye Piyasası Kurulu
+Karar Organı'mn 11.04.2019 tarih ve 21/500 sayılı kararında yer verilen şartlan haiz olduğu
+beyan edilmektedir.
+2.4. Kullanım Dağıtım ve Yayıma İlişkin Kısıtlamalar
+işbu rapor muhatabı olan KOBİ A.Ş. ve MaKm Makina'mn dahili kullanımı ve halka arz
+işlemiyle ilğli olabilecek kamu kurumlarının kullanımı ile sınırlıdır. VII-128.1 sayılı Pay
+Tebliğ hükümleri gereğince KAP'ta yayımlanacak olan bu rapor İntegal Yaünm'm yanlı imi
+olmadan, kısmen veya tamemen yayımlanamaz, çoğaltılamu veya dağıülamaz.
+2,5. Değerleme Çalışmasında Kullanılan Verilere İlişkin DeğerIendirme ve Beyan
+İşbu raporda yer verilen değerlendirmelere esas teşkil eden veriler, Vezin Bağımsız Denetim
+A.Ş. tarafindan bağmsız denetimden geçirilen ve Şirket'in Kamuyu Aydınlatna Plafomu
+sayfasından yayımlanan 2021, 2020 ve 2019 yıllarına ait finansal tablolar ile özel bağmsız
+deneüm raporuna, kamuya açık olan kaynaklardan edinilen bilgilere, Şirket yönetiminin 2022-
+2026 yıllarına ilişkin tahminlerine, Şirket'tm talep diğer büğ ve belgelae ve Finnet ile
+Bloombag Terminal veri übanlanndan edinilen veriler ile İntegral Yaünm'm bulgu ve
+tahminlerine dayanmaktadır.
+İntegal Yatırım olarak işbu raporda yer alan bilğlerin anlamını değiştirecek nitelikte bir
+eksiklik bulunmaması için her türlü özenin gösterilmiş olduğunu emıekle birlikte,
+tara.fimızla paylaşılan bilğlerin doğu olmadıklarının ortaya çıkması halinde İntegral Yaünm
+ve çalışanlarınca herhanğ bir sorumluluk kabul edilmeyecekür.
+2.6. Değerleme Çalışmasmda Kullamlan Değer Esası ve Beyan
+Değerleme, görevin koşullan ve amacına uygun şekilde Pazar Değeri 'nin tespiü amacıyla, Gelir
+Yaklaşımı ile Pazar Yaklaşımı kapsamında ele alınan İndirgenmiş Naht Akışları Analizi ve
+Piyasa Çarpanları Analizi metodlanmn kullanılması ile yürütülmüş olup, uluslararası kabul
+görmüş olan bu iki yöntemin Şirket'in değerinin Wirlenmesinde uygun olduğu kanaaündeyiz.
+2.7. Değerleme Çalışmasında Uyulan tikeler
+İşbu raporda yer alan değerleme çalışmasının, SPK'nın m-62.1 sayılı Sermaye Piyasasında
+Değerleme Standartları Hakhnda Tebliğ ve Uluslararası Değerleme Standartlan dikkate
+alınarak, aşağıda belirtilen eük ilkeler çerçevesinde hazırlandığm beyan ederiz.
+o Yapılan değerleme çalışması sırasında dürüst ve doğru davaranılmış ve çalışmalar
+Şirket ve Şirket hissedarlarına zarar biçimde yürütülmüştür.
+• Değerleme işini alabilmek için yanlış, yanılücı ve abarüh beyanlarda
+bulunulmamış ve bu şekilde Nklam yapılmamışür.
+RİM MENKULDEĞ ER
+y0kdero Cad.5B 'n
+WilâWl
+puakVü4 842?
+6
+===== PAGE 10 =====
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve
+bildirilmemişür.
+İntegal Yaünm, önceden belirlenmiş fikirleri ve sonuçlan içeren bir görevi kabul
+etmemiştir. Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Değerleme çalışmaları yürütülürken bağmsız ve tarafsız olunmuştur. Bağmsızhğa ve
+ürafsızlığa güçlüğe teklif veya taleplerde bulunulmamıştır ve bu
+yöndeki teklif veya talepler kabul edilmemişür, İşbu rapor kişisel çıkar gözetmeksizin
+yerine getirilmiştir.
+Görevle ilgili ücretler, değerlemenin önceden &lirlenmiş sonuçlarına yahut değerleme
+raporunda yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Değerleme kapsamında kurulan ilişkilade ve gerçekleşürilen çalışmalarda doğru
+beyana dayalı, meslek kurallarına uygun, zamanında ve eksiksiz hareket edilaek güveni
+zedeleyici hareketlerden özenle kaçınılmışür.
+Değerleme görevinin planlaması, yürütülüp sonuçlandırılması ve değerleme raporunun
+hazırlanması safralarında gerekli mesleki özen ve üüzlik gösterilmişür.
+Değerleme kapsamında sahip olunan maddi, teknolojik ve beşeri kaynaklar etkin ve
+verimli şekilde kullanılmışür.
+Değerleme çalışması yürütülürken mesleki faaliyetler haksız rekabete yol açmayacak
+şekilde meslek adabım dikkate almıştır. Ticari amaçlarla birlikte toplumsal yarar ve
+çevreye saygı da gözeülmişür.
+Değerleme çalışmasında kullanılan yaklaşım ve yöntemler değerlemenin amacına
+uygun şekilde değerIendirilmiş ve belirlenmiştir.
+2.8. Değerleme Sonucu
+Şirket'in halka arz pay başına değerinin tespiünde aşağıdaki İK yöntem
+kullanılmışür.
+a) Pazar Yaklaşımı: Borsadah Kılavuz Emsaller Yöntemi
+b) Gelir Yaklaşımı: indirgenmiş Nakit Akışı Yöntemi
+Şirket'in değerlemesinde NA ve Borsadaki Kılavuz Emsaller Yöntemine verilen ağırlıklar
+aşağdaki übloda yer almakta olup, % 22,61 oranında halka arz iskontosunun da uygulanması
+neücesinde 492.800.000 TL şirket değerine ulaşılmıştır. Buna göre, sermayesi
+56.000.000 TL olan Şirket'in halka am pay başına değeri 8,80 Th olarak hesaplanmıştır. Ortak
+saüşı yoluyla halka arz edilecek nominal payların toplamı 18.000.000 TL olup, halka açıklık
+oranı %32,14 olarak hesaplanmıştır.
+Değerleme
+in enmi Nakit Akı I
+Pa B maDe er
+BİST - Ana Pam mları
+Pa B ınaDea
+Yırt i i Bmzer irket anlan
+ma.De er
+Yun D irket
+P B maDeer
+Ağırltk İ Ağırllklnndinlnuş Şirket Değeri (T Lj
+50,00
+12,50
+12,50
+25,00
+643.837.176
+11 497
+621.337.451
+11 095
+651.224.106
+11 629
+623.093.637
+11,127
+MEGRAL
+7
+IM MENKUL DEĞE
+A.
+Bğyûkdere Cad.5ğ
+===== PAGE 11 =====
+A lıklandırılmı irket De eri
+1000/0
+A rlıklandırılm Pa Ba ınaD er
+ilkel De' m İL'
+Halka Arz İskontosu %
+Halka Arz İskontolu irketDe
+enmi Serma
+Halka ArzPa B ınaDe er
+Halka Arz Adedi
+Halka ArzBU OklO
+Halka A ıklık Oranı %
+llalkşi Arza ilişkin Bilgiler
+eri
+636.762.192
+11 71
+ö3ö.7ö2.i92
+22,61
+492.800.000
+56.000.000
+880
+18.000.000
+158.400.000
+32 14
+3. Şirket Hakkında Bilgiler
+3.1. Halka Amın Gerekçesi
+Şirket ortaklarından KOBİ A.Ş., SPK'nın 111-48.3 "Girişim Semayesi Yatınm Ortaklıklarına
+ilişkin Esaslar” tebliğine tabi bir girişim sermayesi şirkeüdir. Kuruluş misyonu gelecek
+vadeden yenilikçi KOBİ'lere belirli bir süreliğine yatırım yaparak hedefe ulaşıldıktan sonra
+ortaklıktan aynımaktır. Bu misyon çerçevesinde şirket ile ortaklığının 14. yılım dolduran KOBİ
+A.Ş., Şirket'e yatınm yaparkaı belirlemiş olduğu hedef ve büyüklüğe ulaşılmış olması
+nedeniyle, paylanm halka arz ederek yatınmdan çıkmayı
+Bu suretle gerçekleşürilecek olan halka arz işlemi çerçevesinde, KOBİ A.Ş.'nin sahip olduğu
+%32,14'lük ortaklık payına karşılık gelen 18.000.000 adet payın halka uz dilmesi
+öngörülmektedir. Söz konusu halka am neticesinde Şirket'e herhangi bir nakit İrişi
+olmayacakür. Halka arzdan elde edilecek gelir KOBİ A.Ş. 'nin tasarrufunda bulunacaktır.
+32. şirket Hakkında Genel
+Şirket hakkındaki özet bilgilere aşağıdaki tabloda yer verilmektedir.
+HukuM statüsü:
+Tabi olduğu mevzuat:
+İhraççınm kuruldu ülke:
+Ka ıtlı merkednin adresi:
+ternet adresi:
+Telefon:
+Rab:
+Kaynak: Şirket izahnamesi
+Şirket kkında Özel Bile ilet
+Anonim Şirket
+T.C. Kammlm
+Türkiye Cumhuriyeti
+Erhmt Cd. No:20, 06935 Sincan OSB/Sincan/Anhra
+://www.makim.com.ü/
+0312 267 56 87
+0312 267 56 99
+Şirket'in kuruluş esas sözleşmesi Ankara Ticaret Sicili'ne 14 Haziran 1993 tarihinde tescil
+edilmişür. Şirket Esas Sözleşmesi'nin 5'inci maddesi uyannca Şirket'in süresi sınırsızdır.
+3.201. Ortaklık Yapısı
+İşbu rapor tarihi itibarıyla Mah.m Makina'mn ortaklık yapısına aşağıdaki tabloda yer
+vailmektedir.
+Pay Sg11İhi;1j11 Adı
+ÜBi Aş.
+Bir Payın
+011ii11Ml
+Değeri 4TL)
+1,00
+Toplam 4TL)
+21.28Ü.ÜÜÜ
+Pay
+38,Üthj
+8
+MENKUL DEĞ ER .
+Maslak/1S
+===== PAGE 12 =====
+et Gönüllü
+İleri
+OFLAM
+Kaynak: Şirket izahnmıesi
+Nama
+Nama
+Nama
+ı oo
+ı oo
+1 00
+17.344.444
+17.344.444
+31.112
+56.ow.ooo
+30,972
+30 972
+0 056
+100
+Şirket'in dolaylı otaklık yapısına Şirket izahnamesinden ulaşılması mümkündür.
+3.22. Şirket Faaliyetlerini Tamtıcı Bilgiler
+Makim Makina Teknolojileri San. ve Tic A.Ş., ISO 9001 Kalite &lgesi sahibi olarak 2007
+yılından bu yana faaliyetlerine 3 ana konuda devam
+• ElekfromekanikCihazlar (Geçiş Kontrol Sistemleri)
+Hassas Döküm
+• Döner Sektörü Ürünla•i
+Blekü•omekanik cihazlar konusunda en önemli çalışma alanı, geçiş kontol sistemleri
+ekipmanları tasarımı, imalat ve ihracaü ve bu alanda kullanılan birçok ürünün ücareüdir.
+Hassas Döküm ile üretim Türkiye'de halen yeni olan ve gün geçtikçe büyüyen bir üreüm
+yöntemidir. Dünya'da da büyümesini devam etürmektedir. En çok himnet verdiği alanlar;
+havacılık, savunma sanayi, otomotiv, kimya endüstrisi, medikal, mekanik, otomasyon, gda ve
+elekfrik endüsfrileridir.
+Şirket'in, diğer faaliyet konusu olan döna sektörü ürünleri imalatı ve ihracaünın Avrupa
+pazarında küçük ama uzun dönemli ve istiharlı bir faaliyeti vardır.
+Ürünlerin kullanım amacına göre dağılımı aşağdaki tabloda verilmiştir.
+Kullanım Güre Ürün Dağılımı
+TİCARİ MALLAR
+GKS
+ürünler
+Hassas Döküm
+Fii.KGüvenlikÜrünlai 3 Kollu Tumikela Sana Ürünlai
+X Cihum Dedehörlm
+Şerit Bariyrler, Ateş
+Öl erler
+Yardımcı EK
+Spiral Borular, Kablo Grubu
+(DM, Network CCZVvs.),
+Kablo Bağlan ve
+Kmıallm,Kolo alc
+Pradoks, Tehim Hrsız
+Alamı, Yan
+Erler
+Kamemlar, Harddiskler,
+Monitörler, Swicthler, Rack
+Kabına ve Ahesumlm
+Ge i Komrol Sistemleri
+Kart Ohqucular, Barkod
+Validatör, Pomak İzi
+Ohqucular, Yüz Tamma
+Sbtanlerğ B j Tür
+Hızlı Geçiş
+B Tumikeler
+Bari ler
+Savunma ve Silah Sanayi
+Ürünl«i
+Otomoüv Sana
+Tekstil, Vana ve Pompa
+Sana Ü:ünlai
+MaKne ve Yedek parça
+Ürünleri
+Döner Oca
+Döner O
+Döng Oca ı Aksesuarları
+Motorlu Döner
+Mahnası
+Tost Ma.kinalm
+MENKULDE şR
+üyğkdere Cad.*
+1842?
+9
+===== PAGE 13 =====
+Sistmleri, Kontml Panelleri,
+Buton Gnbu Mlit Gmbu
+Bari ler
+Kollu Bariyerler, UHF
+Ststmi, Hidrolik Mantar
+Bariyerler, Kapan ve Yok
+Blokları
+Ana faaliyet alanları bamnda brüt saüşlar ve brüt satışların hasılat içerisindeh payı aşağıda.ki
+tabloda sunulmuştur.
+SATIŞLAR (TL)
+Ürünler
+Kontol Sistemleri
+Hassas Döküm Satışım
+Servis, Bakım ve Ticui Mal
+Satı İm
+Döner O ve Aksamım
+Di Gelirler
+TOPLAM
+3.23. Tarihçe
+Ürün Salış Gelirleri
+31.12.2021
+18.837.921
+56.862.080
+61.143.387
+8.833.943
+324.881
+146.002.212
+130/0
+390/0
+420/0
+60/0
+020/0
+1000/0
+31.12.2020
+17.738.193
+32.756.269
+27.430.516
+5.756.224
+228.143,71
+83.909346
+2196
+390/0
+330/0
+796
+0,30/0
+1000/0
+31.12.2019
+14.571.213,37
+28.387.097
+21.528.635
+4.336.704
+32.284,74
+68.855.935
+210/0
+4196
+3196
+60/0
+0,050/0
+1000/0
+Aşağıdaki tabloda, Şirket'in kuruluşundan itibaren gösterdiği gelişmeler kronolojik sıralı olarak
+va•ilmektedir.
+Tınri/l
+1993
+1995
+1996
+1998
+2000
+2004
+2005
+2006
+2007
+2007
+2007
+Gelişme
+üsüm Sanayi içerısinde Ahmet Demirer, Salim Diiekcan ve Necmi Karaman ortakiığnda
+MaKm Mahna Sanayi ve Ticuet Ltd. Şü unvanı ile eleKromekanik imalatlar yapılmak
+üzere kurulm tır.
+1994 yılı ekonomik krizinin ardından çeşitli projelerin Kayışına ğilmiş ve tanbul Akbil
+imalat ayağ olmuştur. Halen devam eden ihraç kalemi döner kesme el aleü bu dönemin
+'elerindendir.
+Yapılan samaye atınmı ile 120 TL* olan şirket samayesi, 5.000 TL*'ye yükselmiştir. şirket
+ortaklarından Salim Dilekcan ve Necati Karaman hisselerini Tacetün ileri, Ahmet Gönüllü, Suat
+T ve İbrahim Kıh
+'a ortaklıkün a
+Yapılan sermaye aranmı ile 5.000 TL* olan Şirket sermayesi 40.000 TL*'ye yükselmiştir. Aynı
+yıl içerisinde Şirket orüklarmdan Ahmet Demhel ve Suat Toprak hisselerini Ahmet Gönüllü'ye
+devrederek ortaklıktan a Imı 181dr.
+Akbü projesinin tamamlanmasıyla, ilk dıran son açılm yünm malı sektörü olm geçiş kontrol
+si"mleri sektörünün dışında hassas döküm teknolojisine yeni bir konu olarak adım atma kararı
+ve lanmı
+Yapılan semaye artınmı ile 40.000 TL* olan şirket sermayesi 350.000 TL*'ye yükselmiştir.
+Yapılan sermaye arürımı ile 350.0W YTL olm Şirket sermayesi 750.000 YTL'ye yükselmişdr.
+26 Temmuz 2006 ürihli yönetim kumlu karm ile Şi*et'in ilk şubesi olan Ostim Kuluçka Makezi
+idari Binası l. Bodrum kat No:B-1 Osd.m Yenimahalle / Anhra aĞesinde Şirket'in Ostim
+Tehokent ubesi ı
+28 Haziran 2007 tarihli yöneüm kurulu kararı ile Yerü 03tim Sanayi Sitesi, 41/A Sk. No:3840
+Ostim Yenimahalle / Ankara adresinde irket'inOstim
+Orüklardan İbrahim Kılıçaslan hisselerini Ahmet Gönüllü'ye devrederek ortaklıkm ayrılmıştır.
+Tacettin leri ve Ahmet Gönüllü'ye ait olm Furkan Mühendislik San. Tic. Ltd. Şti. Ve Makim
+Hassas Döküm ve MaKne San. Tic. Ltd. Şti. tam varlıkları ile Mahm Makine imalat
+Sanayi ve Ticaret Ltd. Şü.'ne devrolmuştur. 750.000 YTL olan şirket samayesi bu birleşme ile
+1.004.728 95 YTL' e
+ı MENKUL DEĞ
+BğyQkd•m Cad.59S
+10
+842
+===== PAGE 14 =====
+2007
+2W7
+2007
+2008
+2008
+2010
+2013
+2017
+2018
+2018
+2021
+2021
+2021
+2022
+2022
+Müm Makine İmalat Smayi ve Ticaret Ltd. Şti., Furkm Mühendislik San. Tic. Ltd. Şti. Ve
+Mahm Hassas Döküm ve Makine San. Tic. Ltd. Şti. 'nin birleşmesi üe bhlike 4 ana haliyet konusu
+olan geçiş konfol sistemleri, elektro a•ozyon tezgahı ve döner kesme ekipmanlan imalatı ile hassas
+döküm bir atı altında birle
+Sanayi ve Ticaret Ltd. Şti. Olan Şirket, nev'i değişikliği
+Ticari unvanı Makim Mahne
+yaparak anonim şirkete dömnüş, Makim Makine Teknolojileri Sanayi ve Ticaret A.Ş. olarak
+haliyetlerine devam emiştir. Nev'i değişikliği ile birlikte yapılan ağrımda Şirket
+semayesi 1.850.000,W YTL'ye yükselmiş, Musab İleri, Muhammed Kasım Gönüllü,
+AMurrahman ileri ve Abdullah Faruk Gönüllü de ortaklar arasına külmı
+KOBİ A.Ş. ile ortaklık gerçekleştirilmiş, bu orüklık neticesinde Şirket semayesi 1.850.000
+YTL'den 3.600.000,00 YTL'ye çıkartılmış, şirket samayesinin 1.368.000,00 YTL'si KOBİ A.Ş.
+ürafindan Ti kalanı di er orüklartarafindannakdenöd tir.
+01.05.2007 tarihinde Şirket merkezi Sinca.n OSB Uygurlar Cad. No:2 adresindeh yeni
+*ika binasına
+tır.
+Faaliyet kollarından biri olan elekmxrozyon tezphı imam Çin rehbeüne dayanamayrak
+kapatılmıştır. Hassas döküm bölümünün büyütülmesi karan alınmıştır. Yeni yerinde
+asite arünmı ve modanins on ağrımı a
+ör.
+30.09.2008 tarihinde Şirket merkezi Sincan OSB Erkum Caddesi No:20 a&esindeki
+binasına ınm
+Geçiş konfol sistemlai imalaünm yanı sıra ümamlayıcı ürünlain de ücareü yapılmaya
+lanmı tır.
+Yeni TTK'ya uygun ana sözleşme tadili yapılmış, bu tadil ile yeni orükhk yapısı KOBİ
+A.Ş. %38, Tacetdn %31, Ahmet Gönüllü %31, Musab İleri %0,0002, AMurrahman İla•i
+%0 0002 ve Ömer EtkaHaü 90 0005 klinde ohn
+Ostim Kuluçka Ma•kezj'ndeki şube, Baa Sitesi Mah. Ga•san Smayi Sitesi Osüm adresine
+ü mmı tır.
+2005 senesinde Furkm Mühendislik tamfindan açılan sünbul Şube, Perpa Ticaret Şişli
+İstanbul mmı
+Yapılan sermaye artırımı neticesinde, 3.600.000,W TL olan Şirket semayesi 12.042.000,00 TL'ye
+tır.
+Abdırrahman leri ve Musab leri hisselerini Tacetün leri'ye devretmişladir. Bu hisse devri ile
+yeni orüklık yapısı; KOBİ A.Ş. %38, Tacetün ileri %30,97, Ahmet Gönüllü %30,97, Öma
+0/006 klindeolm ar.
+Geçmiş yıl karlarının sermayeye eklenmesiyle yapılan artınm sonucunda, 12.042.W0,W TL olan
+irketsmna esi 56.000.000,00 TL' e
+tır.
+Hasas döküm konusunda büyümeye bağlı yeni yatınm kuan alınmışür. Yeni yaünm için HAB'da
+ka th 64768 ada 3 arselnumaradaki 12.675m2arsa satın alınarakhbrikain adına I tır.
+9 Şubat 2002 ürihli yönetim kurulu kararı ile Şirket'in ilk şubesi olan Osüm Kuluçka Merkezi idari
+Binası I. Bodrum kat No:B-I Ostim Yenimahalle / Ankara adresinde bulunm Şirket'in Osüm
+Tehokent Şubesi ve Yaı.i Ostim Sanayi Sitesi, 41/A Sk. No:3840 Osdm Yaıimahalle / Ankara
+adresinde bulunan irket'in Osdm a
+tır.
+21 Şubat 2022 tarihinde yapılan Genel Kımıl ile KOB A.Ş.'nin Yönetim Kurulu yeliği sona
+enniş, yerine KOBİ A.Ş. Genel Müdürü Süleymm Yılmaz gerçek kişi Yönetim Kımılu Üyesi
+olarak s ilmi dr.
+* Bu tabloda 2004 yılı öncesindeE sermaye tumlm 31 Ocak 2004 tarih ve 25363 sayılı Resmt Guae'de
+y"rlûğe giren TWMye Cumhuriyeti Devletinin Para Bhimi Hakkmda Kanun toparınca Türk
+lirasından alt sfırın atılması kapsmıında güncellerwekyuılmıştır.
+3.3. Sektörü Tanıtıcı Bilgiler ve Şirket'in Sektördeki Yeri
+Şirket; gelişen sektörlerde faaliyet gösteriyor olması, isükrarlı kalitesi, zamanında teslimat
+yapabilme gücü, belli bir ekonomik ölçeğe ulaşmış olması, özsemaye yeterliliği, sektördeki
+iübm, kurumsallamış organizasyon yapısı ve personelin şirkete olan aidiyet duygusu ğbi
+birçok yönden rakiplerine göre avantajlı durumdadır.
+Geçiş Kontrol Sistemleri
+Sektöre İlişkin Bilgiler
+MENKUL DEĞ
+Cad.59 sok
+MaslakJiST
+V.ğ.4
+11
+===== PAGE 15 =====
+Gşş kontol çözümleri sektörü, teknolojik gelişmelerden doğudan etKlenen ve sürekli Tün
+ihüyaç ve yeni ürü.nlerle gelişen dünyada "Ilık yaklaşık 100 milyar USD büyüklüğe ulaşmış
+bir sektördür. Özellikle kolay gşşlerin ve sürdürülebilir bina performanslarına vurgu yapılarak
+daha güvenli ve yaratıcı geçiş kontrol çözümlerinin sunuluyor olması sektörün tarihsel olarak
+isüharlı büyüme göstermesine sebep olmaktadır.
+Yerel ihtiyaç sahiplainin taleplerine paralel olarak sektör sürekli evrim geçirerek yerel kalite
+standartlarm yaratılmasına sebep olmuştur. Bunların sonucunda, özellikle gelişmekte olan
+piyasalarda sektör son derece parçalıdır. Sektörün bu kadar bölünmüş olması, sektöründe
+başarılı olan finnaların büyümesine ve piyasadan daha fazla pay almasına imkRn
+yaratabilmektdir.
+Geçiş konü•ol sistemleri, güvenlik sektöründe kullanılan ürünlerden oluşmaktadır. Günümüz
+dünyasında güvenlik sektörü, ihüyacm artmasıyla beraber sürekli Teknolojik
+gelişmelerden doğrudan etkilenen ve sürekli artan ihüyaç ve yeni ürünlerle gelişen bir
+sektördür.
+Şirket'in Sektördeki Yeri
+Şirket, Türkiye'de çok rastlanan imalatta fiyat rekabeünden kurtulmak, karsız bölgeye
+düşmemek için, imalaün yanında özellikle ümamlayıcı ürünlerle portföyünü güçlaıdimiş,
+rakiplerinden farklılaşarak uygulamacıların ihüyacı olan geniş yelpazeyi sunan bir güvenlik
+markeü haline dönüşmüştür. Konumunu son kullanıcıya himnet vermeden, bütün
+uygulamacıları, onlarla rekabet müşteri olarak kabul eden bir yer olarak belirlemiştir.
+Bu uygulama ile istiharlı bir şekilde sürekli büyümeye devam
+Şirket mevcutta geçiş konüol sistemleri sektöründe, kamu ve özel sektör firmalarına, geçiş
+konüol ve kamera sistemleri satış, hinnet ve kurulumu sağlayan fi.malara, üretici, ithalatçı, ve
+dağıücı kimliğiyle ürün sağlayan bir toptancı market pozisyonunda faaliyetlerini
+Hassas Döküm
+- Sehöre İlişkin Bilgiler
+Hassas Döküm teknolojisinin gelişiminde savunma sanayisinin önemi büyüktür. II. Dünya
+Savaşndan sonra sürekli gelişen savunma sektörlerinin geometrisi daha karmaşık, dayanımı
+daha yüksek hassas döküm parçalarına olan ihtiyacı diğer üreüm yöntemleriyle karşılanamaz
+hale gelmiş veya bu yöntemlerin üretim maliyetleri çök yüksek kaldığı için hassas döküme
+yönelim artmışür.
+Günümüzde de tetik, übanca ve tüfek gövdelai ğbi silah parçalan, mrhlı araç, uçak, helikopter
+parçalan ve uçak motor parçalan, dürbün ve ekipman üreüminde hassas döküm yoğun
+olarak kullanılmaktadır.
+Ancak üretim sektörleri bununla sınırlı değildir. Bugün metal parça üreüminin olması geıektiği
+hemen her endüsüi alanında hassas döküm yönteminden yararlanılmaktadır. Savunmanın yanı
+sıra Havacılık, Enerji, Petol ve Gaz, Güç Ekipmanları, Otomotiv, Uzay, Tıp, Ortopedi, Vana-
+Pompa, Gıda, Kimya, Tekstil, Tanm Makineleri, Mücevher, Takımlar ve Tutucular ile Genel
+Makine Endüsü•ilaine hassas döküm yöntemiyle parça tlıeürni yapılmaktadır.
+Hassas döküm sektörünün üreüm yaptığ sektörler arasında yer alan savunma, havacılık, uzay
+gibi sanayi kollarındaveri paylaşımı çeşitli sıtlanalaratabi olmaktadır. Bunun yanında hassas
+MENKUL DEĞ ER .
+Büyükdere Cad.* % re
+Malawi
+V,D.47
+12
+===== PAGE 16 =====
+döküm tesislerinin sayısı diğer dökümhanelere göre çok daha az olduğundan ve pazann az
+sayıda hâkim oyuncu taraûndan yönlendirilmiyor ve dağıtık olmasındm dolayı bu alanda daha
+sert rekabet koşullan geçerli olmaktadır.
+Şirket'in Sektördeki Yeri
+Hassas döküm alanında küçük fimalarla birlikte 15'in üzerinde fima sektörde faaliyet
+göstemektedir ve sektörde artan üleple birlikte, şirketler kapasite sıkması çekmekte ve büyük
+oranda teslimat gecihneleri yaşanmaktadır. Bu da sektörün Türkiye'deki gelipıe potansiyelini
+göstennektdir.
+Dünyada da pazann gelişmesi ve büyümesi hız kesmeden devam Uluslararası
+pazarda Avrupa ana pazardır. Şirket, hassas döküm bölümünde mevcut üretim yerinin
+yetersizliğnden kaynaklı daha önce üreümi durdurulmuş olan alüminyum dökümleri de
+bünyesine kaünak ve üreüm kapasitesini artürabilmek adına H4B'da tahsis edilen 12.675m2
+arsası üzerine 12.500m2 kapalı alana sahip hbrika yaürımı yapmaktadır. Bu yatırımla beraber,
+bugün iübariyle Şirket'in söz konusu kapasiteye ilişkin olarak herhangi bir anlapası
+bulunmamakla birlikte, Avrupa'da faaliyet gösteren ve talebe rağnen kapasite yetersizliği
+şu an çalışamadığ firmalardan yeni teklifler alabileceği düşünmektedir. Özellikle,
+Çin'in ticari sınırlamalara übi olmasıyla Avrupa finnalarının Türkiye'den aramaları
+hızlanmıştır. Bu durum, pazarın artan kapasite ile büyümesi beklenüsini desteklemektedir.
+Döner Ocağı ve Aksamları
+Döner sektörü ürünleri imalatı, Almanya'da faaliyet gösteren tek bir distibütör firma için
+yapılmakta olup, oradan Avrupa'nın her tarafina dağıülma.ktadır. Bu Mlümde üretilen döner
+ocağ ve aksesuarları, motorlu döner kesme makinaları ve tost makinaları ürünlerin tasarımı
+şirkete aittir. Tek müşteriye bağımlı olmak bir risk ğbi gözükse de bu fimayla olan ücaret 25
+senedir istikrarlı bir şekilde devam
+3.4. Şirket Hakkında Finansal Bilgiler
+3.4.10 Finansal Durum Tablosu
+Aşağıda yer alan tablo, Şirket'in 31 Aralık 2019, 31 Aralık 2020 ve 31 Aralık 2021 dönemlerine
+ait özel bağmsız denetimden finansal bilğlerini içamektedir.
+Finansal Tablosu İTLİ
+VARLIM.AR
+NaKt ve nakit baızaleri
+Finansal varlıkla
+Ticari alacaklar
+-n mdmı
+Eli olm m tr mdanalacaklm•
+Di er alacaklar
+-n kili olm antar ardmıalacaklar
+Stoklar
+Pe ödenmi -derler
+'si leil 'li varlıklar
+Cari dönem
+er dönen varlıklar
+To lam dönen varlıklar
+Di er alacak.lar
+Eli olm ardmı alacaklm•
+2021
+30.003.925
+38.738.603
+5.807.898
+23.735.202
+8.358.931
+1.538.610
+30.003.925
+108.183.169
+102.383
+2020
+30.329.470
+520.111
+22.142.711
+2.224
+22.140.487
+109.105
+17.801.299
+1.726.195
+350.745
+72.979.636
+70.428
+İMTİGRAL.
+DEĞ ERA
+2019
+18.368.894
+743.239
+19.971.642
+2.224
+19.969.418
+73.517
+12.449.302
+1.223.683
+63.588
+52.893.865
+67.429
+13
+BayQk
+W'laW18
+===== PAGE 17 =====
+Yatınm 11
+Maddi duran
+Maddi o
+enkuller
+duran
+Pe in ödenmi 'derler
+Ertel
+v var
+To lam duran varlıklar
+TOPLAM VARLIKLAR
+KAYNAMAR
+Kısa vadeli kiralama • lemlerinden
+Di finansal
+Ticari lar
+ülükler
+'li olma an üraflara b
+- i • olma üraflarab
+alı anlm•a sa lananfa dalara •
+Ertelenmi elir
+Kısa vadeli ılıklar
+lar
+- Çalışanlara sağlanan hydalara
+bo lar
+ilişkn ksa
+vadeli ılıklar
+-Di erklşR vadeli
+Dönem kan ver
+D' kısa vadeli
+ılıklar
+ülü
+101ükler
+Kısa vadeli kümlülükler
+Uzun vadeli kiralama i lemlainden b 181
+Uzun vadeli ılıklar
+- Ça14anlara sağlanm faydalm•a ilişkin tuun
+vadeli km- ılıklm
+Uzun vadeli
+denmi sema
+ülükler
+- Tanımımmışfqdaplanlm•ımnyeniden ölçüm
+kuan
+Kardan a anhsıtlanmı
+el fonlar
+G
+lar hrlm/ mrarları
+388.935
+24.517.613
+306.071
+4.374.555
+1.343.827
+31.033384
+139.216.553
+2021
+216.996
+79.490
+14.865.501
+1.098.381
+974.754
+4.262.455
+621.480
+594.087
+274.076
+22.987.220
+522.790
+3.481.950
+4.004.740
+56.ow.ooo
+-2.084.016
+3.885.141
+45.268
+-2.764.044
+57.142.244
+112.224.593
+139.216553
+Net dönem kan / zarm
+z Ka aklar
+TOPLAM KAYNAMAR
+Uramar
+Cari Oran (Dönen Varlıklar/Ksa Vadeli
+Yükümlülükler
+Asit-Test Oranı ((Dönen Varlıkla-
+Stoklar
+a Vadeli YUMlmlülükler
+NaKt Oran (Nakit ve Nakit Benzerleri/KIM
+Vadeli
+üranhar
+Likidite Oranlurı
+2021
+4,71
+3,67
+1,31
+Mali Oranlar
+2021
+388.935
+5.467.354
+303.117
+2.942.032
+796.850
+9.968.716
+82.948352
+2020
+64.487
+11.351.583
+55.839
+736.867
+2.177.127
+195.544
+1.218.752
+360.665
+16.160.864
+1.610.587
+1.610.587
+12.042.000
+-1.104.674
+3.000.351
+45.268
+29.166.591
+22.027.365
+65.176.901
+82.948.352
+2Ü2Ü
+4 52
+3,41
+1,88
+2020
+MEGRAL
+ğyğkdare Cad.69 50
+51
+388.935
+4.502.520
+323.908
+1.260.182
+477.957
+7.020.931
+59.914.796
+2019
+95.415
+6.947.278
+54.213
+725.102
+2.095.099
+206.389
+1.229.129
+499.512
+11.852.137
+796.674
+796.674
+12.042.000
+-663.377
+2.009.987
+17.982.333
+15.895.042
+47.265.985
+59.914.796
+4,46
+3,41
+1,55
+2Ü19
+R.
+14
+===== PAGE 18 =====
+Kaldıraç Oram (Toplam Yükümlülükler/TopIam
+Vulıklar
+Kısa Vadeli Yükümlülüklerm lam Vulıklar
+Uzun Vadeli Yükümlülüklerm lam VTlıklar
+zka arn Varlıklar
+Alacak Devir Gün Sayısı (Ticari Alacaklar/Net
+Sağ IT*360 — Gün
+Stok Devir Gün Sayısı (Stoklar/Satışlmn
+'*360 - Gün
+Borç Devir .Gün Sayısı (Ticari BorçlE/Satışlarm
+'*360 - Gün
+3.42. Gelir Tablosu
+0,19
+0,17
+003
+076
+98
+99
+62
+0,21
+019
+002
+0,79
+98
+111
+84
+0,21
+oo
+0,01
+0 79
+106
+113
+51
+Aşağıda ya tablo, Şirket'in 2019, 2020 ve 2021 yıllarına ilişkin kar veya zarar ve diğer
+kapsarnlı gelir tablosunu göstamektdir.
+Gelir (TU
+Kar veya Zarar Tablosu (TL)
+Hasılat
+Sad larm mali
+Brüt kar/ zarar
+Gaıel neüm 'dala•i -
+Pazarlama satı ve da lüm *derleri -
+e 'derlai -
+ürma ve e
+Esas hali etlerdendi er elirler
+Esas hali erdendi er 'derler -
+Esas faali et kan/ zararı
+Yünm faali etlerinden
+Yatırım faali etlerinden iderler -
+Finansman gideri önc%i faaliyet kan/
+zararı
+Finansman
+Finansman -
+Ve öncesi knr / zarar
+Dönem v 'deri
+v • fri/ 'deri
+Ertel
+Dönem ları/ zamrı
+D ER KAPSAMLI GE
+Kar veya zararda yeniden
+sınmandırılma acaklar:
+G ER
+Tanımımmış üyda planlarının yeniden ölçüm
+İm/ ı ları
+lirV 'deri
+TOPLAM KAPSAMLI GE
+Hasıld
+Sad ların Mali
+Brüt Kar
+Brüt Kar 'ı h
+el Giderler
+Hasıl" Oram
+Â.Üi.2ÜZh-
+31.12.2021
+144.829.731
+-87.153.801
+57.675.930
+-3.463.448
+-7.515.972
+-1.039.943
+15.693.373
+-5.066.250
+56.283.690
+57.204
+—48 148
+56.292.746
+1.261.848
+*714.492
+56.840.102
+302.142
+57.142.244
+979.342
+-1.224.177
+244.835
+56.162.902
+Karlılık Orunları
+2021
+144.829.731
+-87.153.801
+57.675.930
+39 820/0
+12.019.363
+8 3096
+1.01.2ü20-
+31.12.2020
+82.296.üo-
+-49.541.W4
+32.755.456
+-2.472.599
+-5.434.560
+-1.082.698
+5.533.870
+-2.438.223
+26.861.246
+30.175
+26.891.421
+936.761
+-475.722
+27352.460
+-5.533.664
+208.569
+22.027.365
+-551.621
+110.324
+21.586.068
+2020
+82.296.460
+-49.541.004
+32.755.456
+39,800/0
+8.989.857
+10,920/0
+i.0i.2bi9-
+31.12.2019
+-67.742.815
+-39.899.840
+27.742.972
+-2.481.779
+-5.866.268
+-1.146.376
+2.591.004
+-1.161.247
+19.678.306
+64.494
+-14.548
+19.728.252
+837.172
+-156.820
+20.408.604
+-4.533.462
+19.900
+15.895.042
+-484.562
+121.141
+15.410.480
+2019
+67.642.812
+-39.899.840
+27.742.972
+41 010/0
+9.494.423
+IMTEGRAL
+MENKUL DE
+cad.59 S
+MaşakV.D,
+51 84
+14 0496
+,.ş. 15
+===== PAGE 19 =====
+FV K
+FV K Oranı%
+FAV K
+FAV KOramO/0
+VOK
+VÖK %
+3.43. Nakit Akışlan
+56.283.690
+38 860/0
+57.052.607
+39 390/0
+56.840.102
+39 250/0
+26.861.246
+32 640/0
+27.311.199
+33 190/0
+27.352.460
+33,240/0
+19.678.306
+29 090/0
+20.031.760
+29 610/0
+20.408.604
+30,1796
+Şirket'in 2019, 2020 ve 2021 yıllarına ilişkin naKt akışlarına aşağdaki tabloda yer
+vailmektedir.
+Nakil Akışım Tablosu (TL)
+A letme Faali etlerden Nakit Ah lan
+(B) Yaönm Faaliyetlerinden Kaynaklman
+Naht Ah lan
+C Finasman Faali etlerinden Nakit lan
+(D) Yabmcı Para Çevrim Farklarının NaHt ve
+Naht Benzzleri Üzerindeh EtKsi
+Naht ve Naht Benzerl*deh Safi Arüş
+A+B+C+D
+Dönem B ı Naht ve Nakit Benzerleri
+Dönem Som NaKt ve NaKt Baızerleri
+A+B+C+D+E
+27.344.961
+-28.425.295
+754.789
+-325.545
+30.329.470
+30.003.925
+16.837.371
+-5.170.715
+293.920
+11.960.576
+18.368.894
+30.329.470
+16.330.698
+-3.793.070
+-1.206.852
+11.330.776
+7.038.118
+18.368.894
+Şirket'in finansal performansına ilişkin detaylı bilgiye Şirket
+3.5. Şirket'in Stratejisi
+Şirket'in faaliyet gösterdiği sektörlere ilişkin beklentileri ve
+açıklanmaktadır.
+Hassas Döküm
+izahnamesinden ulaşılması
+öngördüğü süateji aşağıda
+Amerikan Birliği (AFS), Ocak 2021 tarihinde yayınladığ, 2019 yılım 54.
+Dünya Döküm Üreümi İstatisüklerine göre Türkiye, toplanı 2 milyon 314 bin 215 ton üreümle
+basamak yükselerek dünyada 9. büyük, Avrupa'da ise İtalya'yı geçerek 2. büyük döküm
+üreücisi konumuna gelmişür. 2019 yılında yurtiçinde yenilenebilir eneği, savunma sanayi ve
+makine sektörlerindeki ivme, Yerli ve Milli Ürün kullanımının her alanda teşvik edilmesi ve
+önemli destekler sağlanması metal döküm sektöre ciddi ivme kazandımışür. Dökümhaneler bu
+sayede üreümlerini arttırırken diğer yandan bütçelerinin önemli bölümlerini Ar&Ge projelerine
+ayırarak yerlilik oranı daha yüksek ve daha kama değerli paçaların üreüınine yoğunlaşma
+firsaü bulmuştur. Türkiye İhracatçılar Meclisi (TİM) "Türkiye'nin ilk 1000 ihracatçısı 2019”
+araşürmasında döküm sektöründen 26 kuruluşun; 2019 İSO 500 Büyük Sanayi Kuruluşu
+listesinde 6, 500 Büyük Sanayi K.ruluşu listesinde ise 13 döküm sektörü firması yer
+almışür. Aynca, bugün itibariyle döküm sektöründen toplam 24 kuruluş Ar&Ge merkezi
+belgesi almış durumdadır. Türkiye Metal Döküm Sanayi dolaylı olarak toplamda 50 bin Eşiye
+isühdam sağlamakta ve 5 milyar Euro'dan fazla ihracat gerçekleşürmektedir. (Türkiye Döküm
+Sanayicileri Demeği 30.03.2021 tarihli ara dönem faaliyet raporu)
+2020 yılında ise döküm üretimi beklentilere paralel şekilde ilk çeyrekte nomal seyrinde
+ilerlakm, Covid-19 pandemisinin etkisiyle •
+ciddi kayıplar yaşanmıştır. İlikle
+B
+16
+M MENKUL D
+re Cad.59
+K.•2Pvk
+ANBUL
+47 . QŞI 84
+===== PAGE 20 =====
+yurtiçinde ve Avrupa otomoüv sanayinde yaşanm duruşlar, üreümin büyük bir kısmım
+oluşturduğu düşünüldüğünde, sektörü ciddi seviyede etkilemişür. Döküm alıcısı sektörlerde
+üçüncü çeyrekte başlayan canlanma ise artarak devam emiştir. iç piyasadaki canlanma bir
+miktar daha fazla olsa da, salgının etkilerinin ağr şekilde görülmeye devam edildiğ Avrupa
+ülkelerinden gelm siparişlerde de yoğunluk sürmektedir. Üreüm mikünnda görülen
+değişikliklerin yanı sıra alınan verilerde 2020 yılında alman siparişlerin beklaa seviyden
+düşük olmasına rağmen devam ettiğ görülmüştür. 2020 içerisinde işletmelerin birçoğu yeni
+yaünm kararlan almış ve dünya çapında OEM'lerin ileriye dönük yenilenebilir eneji ve e-
+mobilite projelerinin çözüm ortağı olmayı başarmışür.
+2021 yılında Avrupa'da otomotiv ve makine imalat sanayilerinde yıllık bazda yaşman kayıplar
+sonrasında, üretim kapasitelerinin Covid-19 başü olmak üzere ticaret savaşlan ve teknolojik
+dönüşümlü sebebiyle yavaş bir şekilde toparlanmaya başlamıştır. Avrupa genelindeh
+talebinde, salgnm etkilerinin görece dahA az hissedildiği inşaat ve yenilenebilir enerji
+sektörlerinin belirleyici olmuştur. 2021 yıl sonuna kadar Baü Avrupa'da döküm üretiminin
+toparlanamayacağı öngörülürken Doğu Avrupa'daki yeni yaünmlarla birlikte Türkiye'nin de
+dâhil olduğu gupü demir dışı döküm talebinin de atmasıyla önemli bir ivme görülmesi
+beklenmektedir. Aynca, önümüzdeki yıllarda yenilenebilir enerji, savunma sanayi ve makine
+sektörlaindeki ivmenin, yerli ve milli ürün kullanımının ve sağlanan teşviklerin talebi
+sürdüreceği beklenmektedir. Büyük resme bakılacak olursa; sektörde ilaleyen dönemlerde
+farklı açılardan yapısal dönüşümlere uğratacak birçok konu gündemdedir. Bunlann başında
+Endüsti 4.0 ve üreüm teknolojilerinin dijitalleşmesi, 3D yancılar ve kaünanlı üreüm, nitelikli
+iş gücüne ve mesleki bir eğiüm sistemine duyulan ihüyaç, iklim h•ii ve döngüsel ekonomiye
+geçiş, AB Yeşil Mutabakaümn yansımaları ve ücaret savaşları gelmektedir. Aynca, Covid-19
+küresel tedarik zincirinin yeniden tasarlanması ve ürün ihraç edilen puarlann
+çeşitlendirilmesi gibi olguların kısa vadede yeniden ele alınmasını ve risklerin daha dikkatlice
+yönetilmesini gaekümektedir.
+Dünya genelinde 2016 yılında 1,8 milyon ton seviyesinde olan hassas döküm üredminin
+2023 'te 2,43 milyon tona ulaşacağı tahmin edilmektedir. Araşürma raporlanna göre, 2020
+yılında sektörün küresel ölçekte üretim kıymeti 22 - 24 milyar Dolar aralığında yer almaktadır.
+Önümüzdeki beş yıllık dönem için %3,6 ile %5,7 aralığında yıllık büyüme oranı tahminleri
+yapılmakü, sektörün 2026 yılındaki pazar büyüklüğünün 25 - 27 milyar Dolar'a ulaşacağı
+tahmin
+Diğer teknolojilerle karşılaşünldığnda daha az yaünm maliyetine ihtiyaç duyması sebebiyle,
+Hindistan, Çin, Brezilya, Mantin gibi gelişmekte olan ülkelerde hassas döküm tesislerinin
+yaygınlığı giderek artmaktadır.
+2020 yılı vasilerine göre Kuzey Amerika bölgesi hassas döküm pazarının lideri konumundadır
+ve bunu önümüzdeki yıllarda da sürdüreceği öngörülmektedir. İkinci sırada yer alan Asya-
+Pasifik bölgesini Avrupa takip Önümüzdeki beş yıllık dönemde ise en hızlı
+büyümenin Çin başta olmak üzere Asya-Pasifik bölgesinde geçekleşeceği tahınin
+edilmektedir. Önceh yıllarda Çin'deki hassas döküm tesislerinin teknoloji açısından yeterli
+olgunluğa erişmemiş olmaları, üretim miktarı ve kıymeti arasında büyük fark oluşmasına yol
+açmıştır. Fakat bu farkın önümüzdeki yıllarda giderek kapanacağ öngörülmektedir.
+Geçiş Kontrol Sistemleri
+MENKUL DEĞE
+A.
+BğyOkdere Cad.5S so
+17

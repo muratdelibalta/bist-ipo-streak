@@ -1,0 +1,78 @@
+{
+ "code": "KARCL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1634595,
+   "publishDate": "17.07.2026 18:14:23",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Kardemir Çelik Sanayi AŞ Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1634595_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c9f52dc3f019f709e5827107e",
+     "bytes": 1275211
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1634617,
+   "publishDate": "17.07.2026 18:21:47",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Kardemir Çelik Sanayi A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1634617_1.pdf",
+     "name": "KardemirÇelik_FTR_VKY.pdf",
+     "id": "4028328d9f52dddc019f707ce861309f",
+     "bytes": 8600145
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1634592,
+   "publishDate": "17.07.2026 18:13:48",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Kardemir Çelik Sanayi AŞ Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1634592_1.pdf",
+     "name": "Kardemir Çelik Onaylı İzahname-1.pdf",
+     "id": "4028328c9f52dc3f019f709b26390fb3",
+     "bytes": 5087522
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1636732,
+   "publishDate": "24.07.2026 23:43:19",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Kardemir Çelik Sanayi AŞ Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1636732_1.pdf",
+     "name": "KARCL Halka Arz Sonuçları.pdf",
+     "id": "4028328d9f52dddc019f95d717d57a34",
+     "bytes": 231935
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,85 @@
+{
+ "code": "UNLU",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 938532,
+   "publishDate": "27.05.2021 22:03:38",
+   "kapTitle": "ÜNLÜ YATIRIM HOLDİNG A.Ş.",
+   "stockCodes": "UNLU",
+   "summary": "ÜNLÜ YATIRIM HOLDİNG A.Ş. TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_938532_1.pdf",
+     "name": "Ünlü Yatırım Holding A.Ş. Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c794d2f890179af11154445b2",
+     "bytes": 1376257
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 938534,
+   "publishDate": "27.05.2021 22:09:01",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Ünlü Yatırım Holding Anonim Şirketi Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_938534_1.pdf",
+     "name": "Ünlü - Fiyat Tespit Raporu.pdf",
+     "id": "4028328d794d3bd70179aef82c6e0831",
+     "bytes": 1367810
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 938523,
+   "publishDate": "27.05.2021 21:59:10",
+   "kapTitle": "ÜNLÜ YATIRIM HOLDİNG A.Ş.",
+   "stockCodes": "UNLU",
+   "summary": "ÜNLÜ YATIRIM HOLDİNG A.Ş.'NİN SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN İZAHNAMESİ HK.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_938523_1.pdf",
+     "name": "Ünlü Yatırım Holding A.Ş. SPK Tarafından Onaylanan İzahname 1.Kısım (1-70 sayfa).pdf",
+     "id": "4028328c794d2f8a0179aeecbf9c1f99",
+     "bytes": 4359548
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 939485,
+   "publishDate": "02.06.2021 07:58:01",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "Ünlü Yatırım Holding A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_939485_1.pdf",
+     "name": "Ünlü Halka Arz Sonuçları.pdf",
+     "id": "4028328c794d2f880179cb0e1e215957",
+     "bytes": 231911
+    },
+    {
+     "n": 2,
+     "file": "sonuc_939485_2.pdf",
+     "name": "Ünlü İdari Sorumluluğu Bulunanların Pay Alımları.pdf",
+     "id": "4028328c794d2f880179cb0e1e295958",
+     "bytes": 175163
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,70 @@
+{
+ "code": "INVES",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1002786,
+   "publishDate": "18.02.2022 16:37:38",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "İnvestco Holding A.Ş. Tasarruf Sahiplerine Satış Duyurusu ektedir.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1002786_1.pdf",
+     "name": "Investco Holding - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7da7e73b017f0d00a09633d8",
+     "bytes": 187988
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1002785,
+   "publishDate": "18.02.2022 16:37:26",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "İnvestco Holding A.Ş Fiyat Tespit Raporu ektedir.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1002785_1.pdf",
+     "name": "Metro - Investco Holding Fiyat Tespit Raporu ve Ekleri.pdf",
+     "id": "4028328c7da7e73b017f0cff1238334c",
+     "bytes": 1522697
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1002823,
+   "publishDate": "18.02.2022 18:01:02",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1004143,
+   "publishDate": "24.02.2022 18:14:41",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "İnvestco Holding A.Ş.? nin Halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1004143_1.pdf",
+     "name": "İnvestco Holding A.Ş  nin Halka arzına ilişkin sonuçlar.pdf",
+     "id": "4028328c7da7e73c017f2c38f7500e17",
+     "bytes": 200559
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

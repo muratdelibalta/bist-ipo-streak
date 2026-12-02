@@ -1,0 +1,37 @@
+code,item,period_hint,start_document
+GZNMI,revenue,FY2021,izahname_1004827_1.pdf
+GZNMI,net_profit,FY2021,izahname_1004827_1.pdf
+GZNMI,operating_profit,FY2021,izahname_1004827_1.pdf
+GZNMI,depreciation,FY2021,izahname_1004827_1.pdf
+GZNMI,revenue_prev,FY2020,izahname_1004827_1.pdf
+GZNMI,net_profit_prev,FY2020,izahname_1004827_1.pdf
+GZNMI,equity,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1004827_1.pdf
+GZNMI,total_assets,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1004827_1.pdf
+GZNMI,cash,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1004827_1.pdf
+GZNMI,debt_short,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1004827_1.pdf
+GZNMI,debt_short_ltpart,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1004827_1.pdf
+GZNMI,debt_long,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1004827_1.pdf
+SMRTG,revenue,FY2021,izahname_1009936_1.pdf
+SMRTG,net_profit,FY2021,izahname_1009936_1.pdf
+SMRTG,operating_profit,FY2021,izahname_1009936_1.pdf
+SMRTG,depreciation,FY2021,izahname_1009936_1.pdf
+SMRTG,revenue_prev,FY2020,izahname_1009936_1.pdf
+SMRTG,net_profit_prev,FY2020,izahname_1009936_1.pdf
+SMRTG,equity,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1009936_1.pdf
+SMRTG,total_assets,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1009936_1.pdf
+SMRTG,cash,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1009936_1.pdf
+SMRTG,debt_short,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1009936_1.pdf
+SMRTG,debt_short_ltpart,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1009936_1.pdf
+SMRTG,debt_long,latest balance sheet in the t0 documents (at least 2021-12-31),izahname_1009936_1.pdf
+MCARD,revenue,FY2025,izahname_1562295_1.pdf
+MCARD,net_profit,FY2025,izahname_1562295_1.pdf
+MCARD,operating_profit,FY2025,izahname_1562295_1.pdf
+MCARD,depreciation,FY2025,izahname_1562295_1.pdf
+MCARD,revenue_prev,FY2024,izahname_1562295_1.pdf
+MCARD,net_profit_prev,FY2024,izahname_1562295_1.pdf
+MCARD,equity,latest balance sheet in the t0 documents (at least 2025-12-31),izahname_1562295_1.pdf
+MCARD,total_assets,latest balance sheet in the t0 documents (at least 2025-12-31),izahname_1562295_1.pdf
+MCARD,cash,latest balance sheet in the t0 documents (at least 2025-12-31),izahname_1562295_1.pdf
+MCARD,debt_short,latest balance sheet in the t0 documents (at least 2025-12-31),izahname_1562295_1.pdf
+MCARD,debt_short_ltpart,latest balance sheet in the t0 documents (at least 2025-12-31),izahname_1562295_1.pdf
+MCARD,debt_long,latest balance sheet in the t0 documents (at least 2025-12-31),izahname_1562295_1.pdf

@@ -1,0 +1,78 @@
+{
+ "code": "BIOEN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 928932,
+   "publishDate": "16.04.2021 18:22:21",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_928932_1.pdf",
+     "name": "Biotrend Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7850aacc0178db3a6ce91131",
+     "bytes": 445167
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 928964,
+   "publishDate": "16.04.2021 19:44:38",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_928964_1.pdf",
+     "name": "Biotrend Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7850aacc0178db9004600fed",
+     "bytes": 5195913
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 928928,
+   "publishDate": "16.04.2021 18:19:55",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş. paylarının halka arzına ilişkin izahname ekidir.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_928928_1.pdf",
+     "name": "EK 5 Teknik Güvence Raporu.pdf",
+     "id": "4028328d7850aacc0178d9f581577704",
+     "bytes": 3802959
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 930338,
+   "publishDate": "22.04.2021 09:58:16",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Biotrend Çevre ve Enerji Yatırımları A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_930338_1.pdf",
+     "name": "BIOEN Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c7850aacc0178f84ff3be0da8",
+     "bytes": 215460
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

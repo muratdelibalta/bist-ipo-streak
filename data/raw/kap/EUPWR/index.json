@@ -1,0 +1,85 @@
+{
+ "code": "EUPWR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1134139,
+   "publishDate": "07.04.2023 20:42:46",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Europower Enerji ve Otomasyon Teknolojileri Sanayi Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1134139_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328d86d233bd01875ca8affb3f7e",
+     "bytes": 817360
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1134138,
+   "publishDate": "07.04.2023 20:42:05",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Europower Enerji ve Otomasyon Teknolojileri Sanayi Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1134138_1.pdf",
+     "name": "Fiyat-Tespit-Raporu.pdf",
+     "id": "4028328c86d231ff01875ca5602c512c",
+     "bytes": 2807687
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1134100,
+   "publishDate": "07.04.2023 18:59:31",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Europower Enerji ve Otomasyon Teknolojileri Sanayi Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1134100_1.pdf",
+     "name": "Izahname-1-150.pdf",
+     "id": "4028328c86d231ff01875c668e891447",
+     "bytes": 3907787
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1139114,
+   "publishDate": "17.04.2023 09:15:16",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Europower Enerji ve Otomasyon Teknolojileri Sanayi Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1139114_1.pdf",
+     "name": "Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328d86d233bd01878dd5dc4b3189",
+     "bytes": 358284
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1139114_2.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d86d233bd01878dd5dcbc318a",
+     "bytes": 400147
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

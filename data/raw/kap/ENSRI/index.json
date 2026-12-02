@@ -1,0 +1,70 @@
+{
+ "code": "ENSRI",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1009713,
+   "publishDate": "11.03.2022 18:48:09",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Ensari Deri Gıda Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1009713_1.pdf",
+     "name": "Ensari Deri - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7da7e73b017f799fc13650e6",
+     "bytes": 74477
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1009714,
+   "publishDate": "11.03.2022 18:48:27",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Ensari Deri Gıda Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1009714_1.pdf",
+     "name": "Metro - Ensari Deri_FTR_03032022.pdf",
+     "id": "4028328c7da7e73b017f79983e524ea7",
+     "bytes": 1481164
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1009719,
+   "publishDate": "11.03.2022 18:52:16",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1011341,
+   "publishDate": "18.03.2022 12:37:01",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "\nEnsari Deri Gıda Sanayi ve Ticaret A.Ş.? nin Halka arzına ilişkin sonuçlar\n",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1011341_1.pdf",
+     "name": "Ensari Deri Gıda Sanayi ve Ticaret A.Ş. nin Halka arzına ilişkin sonuçlar..pdf",
+     "id": "4028328d7f7cbe32017f9c58ccc8092e",
+     "bytes": 203662
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

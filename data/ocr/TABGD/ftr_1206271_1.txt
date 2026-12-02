@@ -1,0 +1,1563 @@
+===== PAGE 1 =====
+iş YATIRIM
+TAB
+TAB Gıda Sanayi ve Ticaret AŞO
+Fiyat Tespit Raporu
+4 Eylül 2023
+===== PAGE 2 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İçindekiler
+Rapor Özeti
+İS YATIRIM
+1 Şirket Hakkında Özet Bilgi
+11
+1.1 Genel Bakış ve Tarihçe
+11
+1.2
+Şirket Restoran Faaliyetleri
+12
+1.21
+1.2.2
+1.2.3
+1.2.4
+1.2.5
+1.2.6
+1.2.7
+Burger King
+15
+Popeyes
+15
+Sbarro
+16
+Arby's
+16
+Usta Dönerci
+17
+Usta Pideci
+17
+Subway
+18
+1.3 Grup Hakkında Bilgiler
+18
+Şirketin Avantajları ve Dezavantajları
+19
+1.4.1
+1.4.2
+Şirketin Avantajları
+19
+Şirketin Dezavantajları
+26
+2
+3
+4
+Finansal Durum
+26
+Sektör Hakkında Bilgiler
+46
+Değerleme Yöntemleri
+53
+4.1
+4.2
+İndirgenmiş Nakit Akımları Analizi
+53
+Piyasa Çarpanları Analizi
+53
+5 Değerlemeye İlişkin Önemli Hususlar
+53
+Değerlemede Esas Alınan Finansal Veriler
+5.1
+53
+5.2
+Benzer Şirketler
+56
+6 TAB Gıda Değerlemesi
+58
+6.1
+Piyasa Çarpanları Analizi
+58
+6.1.1
+61.2
+Yabancı Benzer Şirketler Çarpanı Yöntemi
+58
+Yerli Benzer Şirketler Çarpanı Yöntemi
+60
+İndirgenmiş Nakit Akımları Analizi
+6.2
+62
+6.2.1
+6.2.2
+6.2.3
+6.2.4
+Makroekonomik Varsayımlar
+62
+Gelirlerin Projeksiyonu
+63
+Maliyetlerin ve Faaliyet Giderlerinin Projeksiyonu
+65
+İşletme Sermayesi
+68
+İş Yatırım [Vl(2nk111 Değerler A.Ş.
+2
+===== PAGE 3 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+6.2.5
+6.2.6
+6.2.7
+Yatırım Harcamaları ve Amortisman
+69
+Ağırlıklandırılmış Ortalama Sermaye Maliyeti (AOSM)
+70
+İndirgenmiş Nakit Akımları Hesabı
+70
+6.3
+Değerleme Sonucu
+72
+7 Ekler
+73
+İş Yalıtını Menkul Değerler AŞ.
+3
+===== PAGE 4 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Kısaltmalar ve Tanımlar
+Kısaltmalar
+A.ş.
+AB
+ABD
+ABD Doları
+Ana Franchise
+AVM
+Banko Satışları
+Cadde Restoranı
+Ciro
+COVlD-19
+Düzeltilmiş FAVÖK
+Düzeltilmiş FAVÖK marjı
+Ekosistem veya Ekosistem Şirketleri
+İş Yatırını Menkul Değerler A.Ş
+İS YATIRIM
+Tanımlar
+Anonim Şirketi
+Avrupa Birliği
+Amerika Birleşik Devletleri
+Amerika Birleşik Devletleri para birimi
+Marka
+Sahipleri'nin vermiş olduğu haklar
+doğrultusunda Marka Sahipleri'nden lisans hakkı alıp,
+Franchise'lara lisans hakkı veren ve/veya doğrudan
+kendisi restoranlarını işleten Şirket anlamına
+gelmektedir. İşbu izahnamede Şirket veya TAB Gıda,
+Burger King, Burger King Cafe, Popeyes, Sbarro,
+Arby's ve Subwayjin Ana Franchise'l konumundadır,
+Alışveriş Merkezi
+Müşterilerin sipariş ettikleri ürünleri kendisinin teslim
+almasıdır. Müşteri tarafından teslim alınan ürünler;
+restoran mahalinde veya AVM Yönetimleri tarafından
+tahsis edilen ortak alanda tüketilebileceği gibi, paket
+yaptırılarak farklı bir lokasyonda da tüketilebilir.
+AVM, havalimanı ve otoyollarda yer almayan
+restoranlardır.
+KDV dahil satış tutarım ifade etmektedir.
+2019 yeni koronavirüs
+Düzeltilmiş FAVÖK, brüt kardan pazarlama giderleri
+ve genel yönetim giderleri düşülüp amortisman ile kar
+veya zarar tablosunda yer alan diğer gelirlerin (atik
+yağ gelirleri ve maaş protokolü gelirleri) eklenmesi ile
+hesaplanır.
+Düzeltilmiş FAVÖK'ün toplam hasılata bölünmesi ile
+elde edilen orandır.
+TAB Gıda'nın %100 sahibi olan T Fl Tab Gıda ve
+tamamı Türk Ticaret Kanunu uyarınca kurulmuş
+anonim şirketler olan; Atakey Patates Gıda Sanayi ve
+Ticaret A.Ş., Fasdat Gıda Dağıtım Sanayi ve Ticaret
+A.Ş.j Fasdat Sebze Doğrama Paketleme Sanayi ve
+Ticaret A,Ş., Reklam Üssü Reklam Ajansı Prodüksiyon
+Danışmanlık Organizasyon Sanayi ve Diş Ticaret A.Ş.,
+Ekmek Unlu Gıda Sanayi ve Ticaret A,Ş., Ekur Et
+Entegre Sanayi ve Ticaret A.Ş., Mes Mutfak
+Ekipmanları Sanayi ve Servis Hizmetleri Ticaret A.Ş.,
+Ekur İnşaat Sanayi ve Ticaret A.Ş., Atp Ticari Bilgi, Elk.
+Güç Kaynakları A.Ş., Ata Express Elektronik İletişim
+Tanıtım, Pazarlama, Dağıtım Sanayi ve Ticaret A.Ş.
+===== PAGE 5 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Kısaltmalar
+Euromonitor
+Fasdat
+Fast Food
+Fiş Ortalaması
+Fiş Sayısı
+Franchise
+Franchise Sözleşmesi
+FSR
+GSYiı-l
+Grup
+HSR
+İlişkili Taraf
+KDV
+Karşılaştırılabilir restoran satışları
+Karşılaştırılabilir restoran satış büyümesi
+Karşılaştırılabilir fiş sayısı büyümesi
+Karşılaştırılabilir fiş tutarı büyümesi
+İş Yatırım IVIenk111 Değerler A.Ş.
+İŞ YATIRIM
+Tanımlar
+Euromonitor International Ltd. bağımsız uluslararası
+stratejik pazar araştırma şirketi
+Fasdat Gıda Dağıtım Sanayi ve Ticaret A.Ş.
+Hızlı servis edilen gıda grubu
+Satışların fiş sayısına bölünmesi yoluyla elde edilen
+tutar
+Müşterilerin alışverişleri neticesinde yazar kasadan
+çıkan belge sayısı.
+Ana Franchise'dan belirli süreli lisans hakkı alan
+gerçek veya tüzel kişilerdir,
+İşletme lisansı anlamına gelmektedir, Ana
+Franchise'ın
+alanlarla
+Franchise
+imzaladığı
+sözleşmesidir.
+Full Servis Restoran. Ev dışı yeme içme pazarındaki
+noktalarda, tam hizmet veren restoranları ifade
+etmektedir. Tam hizmet veren restoranlarda yiyecek,
+müşteri için ayrı ayrı hazırlanır ve daha sonra
+garsonlar tarafından müşterinin masasına servis edilir
+Gayri Safi Yurtiçi Hâsıla
+İşbu Fiyat Tespit Raporu'nun 1.3. sayılı bölümünde
+açıklanmaktadır.
+Hızlı Servis Restoranları
+Türkiye Muhasebe Standartlarında tanımlanan İlişkili
+Taraflardır.
+Katma Değer Vergisi
+İlgili dönemler itibarıyla en az 13 aydır açık olan
+sistem genelindeki aynı restoranların satışlarını temsil
+etmektedir.
+İlgili dönemler itibarıyla en az 13 aydır açık olan
+sistem genelindeki aynı restoranların satışlarında
+meydana gelen değişikliğin yüzde olarak ifadesidir.
+İlgili dönemler itibarıyla en az 13 aydır açık olan
+sistem genelindeki aynı restoranların satış karşılığı
+kestiği fiş adetlerinin yıllık büyümesini temsil
+etmektedir.
+İlgili dönemler itibarıyla en az 13 aydır açık olan
+sistem genelindeki aynı restoranların yaptığı satışlar
+sonucu oluşan satış tutarının, kesilen toplam fiş sayısı
+ile bölünerek elde edilen ortalama fiş tutarlarında
+meydana gelen değişikliğin yüzde olarak ifadesini
+temsil etmektedir. Toplam fiş ortalaması anlamına
+gelmektedir.
+5
+===== PAGE 6 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Kısaltmalar
+Kuzey Kıbrıs, KKTC
+Kuzey Makedonya
+Sınırlı Hizmet Zincir Restoran
+Marka Sahipleri
+Mes Mutfak
+Münhasırlık
+m/d
+RBI
+Restoran satışları
+Royalty Bedeli Geliri
+Sistem Geneli
+TAB Gıda, Şirket
+T.C.
+TFI Tab Gıda
+TFRS
+TL
+Turquality
+TÜFE
+YBBO
+İş Yatırım Menkul Değerler AŞ,
+İS YATIRIM
+Tanımlar
+Kuzey Kıbrıs Türk Cumhuriyeti
+Kuzey Makedonya Cumhuriyeti
+4
+Ev dışı yeme içme pazarındaki noktalarda, tam hizmet
+veren restoranlara göre daha sınırlı hizmet veren
+(tam hizmet veren restoranlarda yiyecek, müşteri için
+ayrı ayrı hazırlanır ve daha sonra garsonlar tarafından
+müşterinin masasına servis edilir), bir organizasyon
+ağının parçası olarak faaliyet gösteren restoranlardır.
+Restaurant Brands International (Burger King, Burger
+King Cafe, Popeyes) Sbarro LLC (Sbarro) Inspire
+Brands Inc. (Arbyis) Subway IP LLC (Subway) TAB Gıda
+(Usta Dönerci) TAB Gıda (Usta Pideci)
+Mes Mutfak Ekipmanları Sanayi ve Servis Hizmetleri
+Ticaret Aş.
+Marka hakkı sahiplerinin Ana Franchise'a ihtiyari
+olarak sözleşme ile verdiği bir hak olup, Ana
+Franchise'ın lisans hakkı sahibi olduğu markaları,
+Marka Sahipleri ile imzalamış olduğu sözleşmelerde
+belirtilen coğrafyalarda ve belirtilen süreler boyunca
+tek başına temsil etme hakkını tanımlar,
+Mevcut değil
+Burger King ve Popeyes markalarının sahibi, Kanada
+merkezli kurulmuş tüzel kişilik olan Restaurant Brands
+International Inc.
+şirket tarafından işletilen restoranların gelirlerini
+ifade etmektedir. Banko satışları ve paket servis
+satışlarını içermektedir.
+Şirket'in lisans hakkı verdiği Franchiselar'dan Marka
+kullandırım hakları sahipliği nedeniyle Franchiselar'ın
+KDV hariç satışlarından, iptal/iade düşülmüş tutar
+üzerinden tahsil ettiği tutardır.
+Şirket'in kendi işlettiği restoranlar ile Franchise'ların
+işlettiği restoranların tümünü ifade etmektedir,
+TAB Gıda Sanayi ve Ticaret A.Ş.
+Türkiye Cumhuriyeti
+TFI TAB Gıda Yatırımları A.ş.
+Türkiye Finansal Raporlama Standartları
+Türk Lirası
+Devlet destekli markalaşma programı
+Tüketici Fiyat Endeksi
+Yıllık Bileşik Büyüme Oranı
+6
+===== PAGE 7 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Tablolar
+Tablo 14: Subway
+Tablo 21: Brüt Kar
+İŞ YATIRIM
+Tablo ı:
+Tablo 2:
+Tablo 4:
+Tablo 7:
+Tablo 8:
+Tablo 9:
+Sistem Genelindeki Restoran Sayısı
+11
+Şirket'in Sahip Olduğu Markalar ve Faaliyetlerini Sürdürdüğü Ülkeler
+11
+Tablo 3: Doğrudan Pay Sahipliğine İlişkin Bilgi
+12
+Şirket Restoran Sayıları Kırıtımı
+12
+Tablo 5: Sistem Geneli Restoran Büyümeleri
+14
+Tablo 6: Karşılaştırılabilir Fiş Sayısı Büyümesi
+14
+Sistem Geneli Satış Kırıtımı
+15
+Burger King
+15
+Popeyes
+16
+Tablo 10:
+Sbarro
+16
+Tablo 11:
+Arbyjs
+17
+Tablo 12: Usta Dönerci
+17
+Tablo 13: Usta Pideci
+18
+18
+Tablo 15:
+TFI Tab Gıda Bağlı Ortaklıkları
+18
+Tablo 16:
+Grup Ekosistemi
+19
+Şirket'in Özet Bilançosu
+Tablo 17:
+26
+Şirket'in Gelir Tablosu
+Tablo 18:
+Tablo 19: Satışların Kırılımı
+28
+• Satışların Maliyeti
+Tablo 20.
+30
+32
+Tablo 22:
+Genel Yönetim Giderleri
+32
+Tablo 23:
+Pazarlama, Satış ve Dağıtım Giderleri
+34
+Esas Faaliyetlerden Diğer Gelirler
+Tablo 24:
+35
+Tablo 25:
+Esas Faaliyetlerden Diğer Giderler
+36
+Tablo 26:
+Yatırım Faaliyetlerinden Gelirler
+37
+Tablo 27:
+Yatırım Faaliyetlerinden Giderler
+38
+Tablo 28: Finansal Gelirler
+38
+Finansal Giderler
+Tablo 29:
+39
+Tablo 30.
+• TFRS Dişi Finansal ve Operasyonel Bilgiler
+41
+Tablo 31:
+Diğer Finansal ve Operasyonel Bilgiler
+42
+Tablo 32: Düzeltilmiş FAVÖK
+43
+Tablo 33:
+Net Restoran Büyümesi
+43
+Tablo 34: Karşılaştırılabilir Restoran Satış Büyümesi
+45
+Tablo 35:
+Sistem Geneli Satışları
+45
+Net Borçluluk Durumu
+Tablo 36:
+45
+Tablo 37:
+Sınırlı Hizmet, Zincir Restoran Sayıları
+51
+Tablo 38:
+Sınırlı Hizmet, Zincir Restoran Satışları (milyon TL)
+51
+Tablo 39:
+Sınırlı Hizmet, Zincir Restoran — Burger Kategorisi — Restoran Sayıları
+52
+Tablo 40: Sınırlı Hizmet, Zincir Restoran — Burger Kategorisi — Satış (milyon TL)
+52
+FAVÖK Hesaplaması
+Tablo 41:
+54
+Tablo 42: Net Kar Hesaplaması
+54
+Tablo 43:
+Net Finansal Borç Hesabı
+55
+• Yabancı Benzer Şirketler Açıklamaları
+Tablo 44.
+56
+Tablo 45.
+• Yerli Benzer Şirketler Açıklamaları
+57
+Yabancı Benzer Şirketler FD/FAVÖK ve F/K Çarpanları
+Tablo 46:
+59
+İş Yatırını Menkul Değerler A.Şj
+7
+===== PAGE 8 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Tablo 47.
+Tablo 48:
+Tablo 49:
+Tablo 50:
+Tablo 51:
+Tablo 52:
+Tablo 53:
+Tablo 54.
+Tablo 55:
+Tablo 58:
+Tablo 59:
+Tablo 60:
+Tablo 61:
+Tablo 62:
+Tablo 63:
+Tablo 64:
+Tablo 65,
+Tablo 66:
+Tablo 67:
+Tablo 69:
+Tablo 70:
+Tablo 71:
+İŞ YATIRIM
+• TL ve ABD Doları bazında Değerlemede Kullanılan Şirket Verileri ve Döviz Kurları
+Yabancı Benzer Şirketler FD/FAVÖK Çarpanına göre Özkaynak Değeri Hesabı
+Yabancı Benzer Şirketler F/K Çarpanına göre Özkaynak Değeri Hesabı
+Yabancı Benzer Şirketler Ağırlıklandırılmış Çarpanlarına göre Özkaynak Değeri Hesabı
+Yerli Benzer Şirketler FD/FAVÖK ve F/K Çarpanları
+Yerli Benzer Şirketler FD/FAVÖK Çarpanına göre Özkaynak Değeri Hesabı
+Yerli Benzer Şirketler F/K Çarpanına göre Özkaynak Değeri Hesabı
+• Yerli Benzer Şirketler Ağırlıklandırılmış Çarpanlarına göre Özkaynak Değeri Hesabı
+Piyasa Çarpanları Analiz Özeti
+Tablo 56: Makroekonomik Varsayımlar
+Tablo 57: Ağırlıklı Ortalama Restoran Sayısı Projeksiyonu
+Restoran Bazında Günlük Ortalama Kesilen Fiş Adeti Projeksiyonu
+Ortalama Fiş Fiyatı Projeksiyonu
+Hasılat Projeksiyonu
+Hasılat Projeksiyonu (Denetim Raporu)
+Satışların Maliyeti Projeksiyonu
+Faaliyet Giderleri Projeksiyonu
+FAVÖK Hesaplaması
+• İşletme Sermayesi Projeksiyonu
+Yatırım Harcamaları Projeksiyonu
+Amortisman Projeksiyonu
+Tablo 68: AOSM Hesabı
+İNA Hesabı
+Değerleme Yöntemleri Sonucu
+Halka Arz Fiyatı Hesabı
+iş Yatırım Menkul Değerler A.Ş.
+59
+59
+60
+60
+61
+61
+61
+62
+62
+62
+64
+64
+64
+65
+67
+67
+68
+69
+69
+69
+70
+71
+72
+72
+A.
+8
+===== PAGE 9 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Rapor Özeti
+Raporun Amacı
+İS YATIRIM
+Bu rapor, iş Yatırım Menkul Değerler Aş, ("iş Yatırım") ile TAB Gıda Sanayi ve Ticaret A.ş. ("Tab Gıda” veya
+"Şirket”) arasında 18.05.2023 tarihinde imzalanmış olan halka arza aracılık yetki sözleşmesi kapsamında
+Şirket paylarının halka arzında fiyata esas teşkil edecek değerin Sermaye Piyasası Kurulu'nun 111,62-1 sayılı
+"Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ”i gereği Uluslararası Değerleme
+Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111,62-1
+sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ"i ve Uluslararası Değerleme Standartları
+dikkate alınarak aşağıdaki etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket
+hissedarlarına zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu
+şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve bildirilmemiştir.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görevi kabul etmemiştir. Değerleme işi gizlilik
+içinde ve basiretli bir şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda
+yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine şirket tarafından sağlanmış bilgilerden oluşmaktadır,
+Sınırlayıcı Şartlar
+Değerlendirmemizde kullanılan veriler, Şirket adına Güney Bağımsız Denetim ve Serbest Muhasebeci Mali
+Müşavirlik A.Ş. tarafından 2020, 2021 ve 2022 yılları ile 30.06.2023 ara dönemi için hazırlanan bağımsız
+denetim raporları, kamuya açık olan kaynaklardan edinilen bilgiler, talebimiz üzerine Şirket tarafından
+sağlanmış bilgiler ve iş Yatırım'ın analizlerine dayanmaktadır.
+iş Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır.
+Değerleme çalışmasına esas teşkil etmek üzere İş Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve
+hukuki olarak gizli ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin
+güvenilirliği ve doğruluğu teyit edilmemiştir.
+şirket ortaklarının basiretli hareket ettiği, şirket yönetiminin konusunda uzman kişilerden oluştuğu
+varsayılmıştır.
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotları)
+Şirket yönetiminin onayı ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak olduğu
+varsayılmıştır.
+İş Yatırım Menkul Değerler A.Ş.
+9
+===== PAGE 10 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+4
+Farklı tarihlerdeki finansal veriler ile değerleme yöntemleri' ve ağırlıklandırmaların kullanılması durumunda
+farklı değerlere ulaşılabilir,
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye Piyasası Kurulu'nun
+11.04.2019 ve 2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+”Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak
+Esaslar başlığının F maddesinin 9. Maddesi” çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası
+Kurulu'nun kararında belirtilen niteliklere sahip olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket
+Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin, sahip olduğumuz tüm bilgiler
+çerçevesinde, gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik
+bulunmaması için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+İş Yillırım Menkul Değerler A.Ş.
+10
+===== PAGE 11 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+1 Şirket Hakkında Özet Bilgi
+1.1 Genel Bakış ve Tarihçe
+İŞ YATIRIM
+Tab Gıda, 29 Temmuz 1994 tarihinde kurulmuştur. Şirket ve bağlı ortaklıklarının ana faaliyet konusu, Burger
+King, Popeyes, Arby's, Sbarro, Usta Dönerci, Usta Pideci ve Subway markaları altında, Franchise lisans verme
+ve hamburger, tavuk, pizza, sandviç, döner ve pide restoranları işletmeciliğidir. Şirket, AVM'ler başta olmak
+üzere, cadde restoranları, havalimanları ve otoyollarda açılan restoranlar ile hizmet vermektedir,
+Şirket, hızlı servis sektöründeki faaliyetlerine, 1995 yılında Burger King'in Ana Franchise haklarını alarak
+Türkiye'ye getirmesiyle başlamıştır, Şirket, 2006 yılında, portföyüne Sbarro markasını ekleyerek İtalyan
+mutfağının lezzetlerini Türk tüketicilerle buluşturmuştur. 2007 yılında Popeyes markası ile, tavuk mutfağı
+ürünlerini müşterilerinin beğenisine sunmuş, 2010 yılında ise, Arby's markasının Ana Franchise haklarını
+alarak, HSR sektörüne yeni ve çeşitli lezzetler katmaya devam etmiştir. Tab Gıda, kendi markaları olan Usta
+Dönerci markasını 2013 yılında ve Usta Pideci markasını da 2019 yılında yaratarak Türk mutfağına özgü
+ürünleri portföyüne katmıştır. En son ise 2022 yılında Subway, Tab Gıda markalatı arasına eklenmiştir,
+Şirket, ürünlerinin satışını iki ana kanal üzerinden gerçekleştirmektedir. Şirket'in ana satış kanalı, kendi
+işlettiği restoranlarda yapılan banko satışları olup, hem kendi işlettiği restoranlar, hem de üçüncü taraf paket
+servis sağlayıcıları aracığıyla paket servis kanalından satış gerçekleştirmektedir. Şirket aynı
+Franchiseları aracılığıyla gerçekleşen satışlar üstünden gelir elde etmektedir,
+Şirket, 30.06.2023 tarihi itibarıyla Sistem Geneli'nde 1.534 adet restoran ile hizmet vermektedir.
+Tablo 1: Sistem Genelindeki Restoran Sayısı
+Burger
+Popeyes
+Arby's
+99
+4
+3
+106
+30.06.2023
+Usta
+Sbarro
+Dönerci
+Usta
+Subway
+Şirket Tarafında İşletilen
+Franchise I
+Franchise II
+Toplam
+Kaynak; Şirket
+King
+401
+325
+1
+727
+269
+37
+306
+43
+13
+59
+115
+89
+61
+150
+Pideci
+13
+6
+23
+4
+72
+12
+88
+zamanda
+Toplam
+918
+457
+159
+1.534
+Şirket, Türkiye, Kuzey Kıbrıs, Kuzey Makedonya ve Gürcistan coğrafyalarında hizmet vermektedir. Şirket'in
+isim haklarına sahip olduğu markalar ve faaliyetini sürdürdüğü ülkeler aşağıdaki tabloda özetlenmiştir:
+Tablo 2: Şirket'in Sahip Olduğu Markalar ve Faaliyetlerini Sürdürdüğü Ülkeler
+Burger King
+popeyes
+Sbarro
+Sbarro LLC
+Arbyjs
+Inspire
+Marka Sahibi
+Restoran
+Bulunan Ülkeler
+Münhasırlık
+Hakkı Bulunan
+Ülkeler
+RBI
+Türkiye,
+Kuzey
+Kıbrıs,
+Kuzey
+Makedonya,
+Gürcistan
+Türkiye,
+Kuzey Kıbrıs
+RBI
+Türkiye,
+Kuzey
+Kıbrıs
+Türkiye
+Brands Inc,
+Türkiye,
+Kuzey
+Türkiye
+Makedonya,
+Usta
+Dönerci
+TAB Gıda
+Türkiye,
+Kuzey
+Kıbrıs,
+Kuzey
+Makedonya,
+Gürcistan
+Usta
+Pideci
+TAB
+Gıda
+Türkiye
+Gürcistan
+Türkiye,
+Kuzey
+Makedonya,
+Gürcistan
+Türkiye
+İş Yatınını Menkul Değerler A.Ş.
+Subway
+Subway ıp
+LLC
+Türkiye
+Türkiye
+11
+===== PAGE 12 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Popeyes
+31.12.2026
+Türkiye -
+17.04.2007;
+Kuzey
+Kıbrıs -
+15.04.2008
+Sbarro
+31.12.2027
+25.07.2006
+Usta
+Dönerci
+Sözleşme Bitiş
+Tarihi
+Sözleşme
+Başlangıç Yılı
+Kaynak: Şirket
+Burger King
+1.12.2032
+Türkiye,
+Kuzey Kıbrıs
+20.09.1994;
+Kuzey
+Makedonya,
+Gürcistan -
+27.05.2013
+Arby's
+31.12.2027
+1.06.2010
+İŞ YATIRIM
+Usta
+Subway
+Pideci
+31.12.2029
+27.07.2022
+Tablo 3: Doğrudan Pay Sahipliğine İlişkin Bilgi
+Ortağın Ticaret Unvanı / Adı Soyadı
+%5 Üzerinde Pay Sahipliği Bulunanlar
+TFI Tab Gıda Yatırımları A.Ş.
+Toplam
+Kaynak: Şirket
+1.2 Şirket Restoran Faaliyetleri
+Sermaye Payı / Oy Hakkı
+Son Genel Kurul
+28.04.2023
+(TL)
+232.417.000
+232.417.000
+Son Durum İtibarıyla
+04.09.2023
+100
+100
+(TL)
+232.417.000
+232.417.000
+Şirket'in restoran sayılarının kırılımı aşağıdaki gibidir:
+Tablo 4: Şirket Restoran Sayıları Kırılımı
+Burger
+Restoran Sayıları - 30.06.2023
+Sbarro Arby's
+Usta
+Usta
+Subway
+Dönerci Pideci
+Türkiye
+Şirket Tarafından İşletilen
+Franchise I Sistemi
+Franchise II Sistemi
+Kuzey Kıbrıs
+Şirket Tarafından İşletilen
+Franchise I Sistemi
+Franchise II Sistemi
+Kuzey Makedonya
+Şirket Tarafından İşletilen
+Franchise I Sistemi
+Franchise II Sistemi
+İş Yatırım Menkul Değerler A.Ş.
+King
+705
+381
+323
+11
+10
+6
+Popeyes
+302
+265
+37
+4
+112
+40
+13
+59
+2
+iç
+106
+99
+4
+3
+144
+83
+61
+2
+42
+13
+6
+23
+88
+4
+72
+12
+100
+100
+Toplam
+1.499
+885
+455
+159
+16
+15
+1
+10
+10
+12
+===== PAGE 13 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Gürcistan
+Şirket Tarafından İşletilen
+Franchise I Sistemi
+Franchise II Sistemi
+Toplam
+Şirket Tarafından İşletilen
+Franchise I Sistemi
+Franchise II Sistemi
+Kaynak: Şirket
+İŞ YATIRIM
+4
+727
+401
+325
+306
+269
+37
+115
+43
+13
+59
+106
+99
+4
+3
+3
+150
+89
+61
+42
+13
+6
+23
+88
+4
+72
+12
+8
+1.534
+918
+457
+159
+Şirkett iki farklı iş modeli ile faaliyetlerini sürdürmektedir,
+1. Şirket tarafından işletilen restoranlar: Şirket'in yatırım yaparak açtığı ve kendisi tarafından işletilen
+restoranlardır.
+Şirket tarafından işletilen restoranlarda restoran ekipmanlarına ilişkin sermaye harcamaları Grup tarafindan
+üstlenilmektedir. Şirket, her ay Marka Sahipleritne KDV hariç satışlarından, iptal/iade düşülmüş tutar
+üzerinden Royalty Bedeli ödemektedir,
+2. Franchise tarafından işletilen restoranlar:
+Şirket, Franchise veren olarak, Franchise'larla iki farklı iş modeli ile çalışmaktadır.
+Franchise I modeli: Restoran yatırımlarının Franchise alan tarafından yapıldığı ve lisans hakkı boyunca
+Franchise tarafından işletilen modeldir. Restoran yatırımlarının Şirket tarafından yapıldığı durumlarda
+Franchise alan, Şirket tarafından yapılan restoran yatırım bedelini Şirket'e ödeyerek yine lisans hakkı boyunca
+restoranı işletir. Bu modelde Şirket Franchise'dan bir defaya mahsus "Franchise Açılış Bedeli", "Proje Onay
+Bedeli" ve her ay "Royalty Bedeli” tahsil eder,
+Franchise II modeli: Restoran yatırımlarının Şirket tarafından yapıldığı modeldir, Restoranlarda bulunan
+ekipman ve bilumum demirbaşın mülkiyetinin Şirket'e ait olduğu bu modelde, restoran kira sözleşmelerinin
+tarafı Şirket'tir, Franchise II modelinde bu modelden faydalanmak isteyen girişimcilerin, özellikle işletmeye
+aday olduğu marka ve/veya HSR sektöründe bulunan markalara ait restoranlarda "Restoran Yönetimi”
+tecrübesi aranmaktadır. Bu modelde tüm restoran yatırımı Şirket tarafından yapıldığından, bilumum ekipman
+ve demirbaş mülkiyeti Şirket'e ait olduğundan, Şirket Franchise'dan bir defaya mahsus "Sisteme Giriş Bedeli",
+her ay "Royalty Bedeli” ve yine her ay "Ekipman ve Demirbaş Kira Bedeli” tahsil edilmektedir, Şirket, Franchise
+II modelini 2022 yılında hayata geçirmiştir.
+Şirket, Franchise I ve Franchise II modellerinden, restoranın ticari şartlarına ve konumuna göre aylık olarak,
+satışları üzerinden %15-%35 aralığında Royalty Bedeli Geliri elde etmektedir.
+Sistem Geneli'inde restoran büyümeleri tablosu aşağıda verilmiştir:
+İş Yatırım Menkul Değerler A.Ş.
+13
+===== PAGE 14 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Tablo 5: Sistem Geneli Restoran Büyümeleri
+İŞ YATIRIM
+Sistem Genelindeki
+Restoranlar
+Dönem Başı
+Açılan Restoranlar
+Kapanan Restoranlar
+Dönem Sonu
+Net Restoran Büyümesi
+Kaynak; Şirket
+30.06.2023
+1.468
+82
+-16
+1.534
+66
+30.06.2022
+1.281
+74
+-23
+1.332
+51
+31.12.2022
+1,281
+225*
+-38
+1.468
+187
+31.12.2021
+1.220
+84
+-23
+1.281
+61
+31.12.2020
+1.186
+71
+-37
+1.220
+34
+( Ekim 2022'de yopjjon sözleşmeye iççjnodcn 76 odet Subway restoranı Franchise Ojorok Şirket bünyesine devrolmuştur.
+Şirket, Sistem Geneli restoranlarındaki fiş adetini 30.06.2023 ile biten altı aylık dönemde, ile biten
+altı aylık döneme göre %16 oranında artırarak 84,9 milyon adetten 98,6 milyon adete yükseltmiştir. Geçmiş
+yıllar fiş sayıları ve kırılımları aşağıda verilmiştir.
+Fiş Sayısı (milyon adet)
+103,2
+34,6
+68,6
+2020
+Kaynak: Şirket
+133,9
+43,5
+90,4
+2021
+Şirket tarafından işletilen
+183,1
+6110
+122,1
+2022
+84,9
+27,7
+57,2
+ıy 2022
+98,6
+34,9
+63,7
+1Y 2023
+11 Franchise tarafından işletilen
+31.12.2022 ile sona eren mali yılda, Şirket, Sistem Geneli 183,1 milyon adet fiş sayısı gerçekleştirmiştir,
+30.06.2023 ile son eren mali dönemde ise Şriket'in Sistem Geneli fiş sayısı 98,6 milyon adet olarak
+gerçekleşmiştir.
+Tablo 6: Karşılaştırılabilir Fiş Sayısı Büyümesi
+Şirket tarafından işletilen
+Franchise tarafından işletilen
+Sistem geneli
+Kaynak; Şirket
+30.06.2023
+13,10/0
+8,60/0
+11,696
+30.06.2022
+51,326
+34,596
+42,60/0
+31.12.2022
+23,696
+14,60/0
+20,70/0
+31.12.2021
+19,196
+16,596
+31.12.2020
+-29,50/0
+-30,696
+-29,926
+30.06.2023 ile sona eren altı aylık dönemde, karşılaştırılabilir fiş sayısı büyümesi, Şirket'in işlettiği
+restoranlarda %13,1 olarak gerçekleşirken, Franchise'lar tarafından işletilen restoranlarda ise %8,6 olarak ve
+Sistem Geneli'nde %11,6 olarak gerçekleşmiştir.
+31.12.2022 ile sonra eren mali yılda, karşılaştırılabilir fiş sayısı büyümesi, Şirket'in işlettiği restoranlarda %23,6
+olarak gerçekleşirken, Franchise'larda %14,6 ve Sistem Geneli'nde %20, 7 olarak olarak gerçekleşmiştir.
+İş Yatırım Menkul Değerler AŞ,
+14
+===== PAGE 15 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+31.12.2021 ile sonra eren mali yılda, karşılaştırılabilir fiş sayısı büyümesi, Şirket'in işlettiği restoranlarda %19,1
+olarak gerçekleşirken, Franchise'larda %11,1 ve Sistem Geneli'nde %16,5 olarak gerçekleşmiştir..
+31.12.2020 ile biten mali yılda, karşılaştırılabilir fiş sayısı büyümesi Sistem Geneli restoranlarda COVlD-19
+etkisi ile -%30 olarak gerçekleşmiştir. 31.12.2020 ile sonra eren mali yılda, karşılaştırılabilir fiş sayısı büyümesi,
+Şirket'in işlettiği restoranlarda -%29,5 olarak gerçekleşirken, Franchise'larda -%30,6 olarak gerçekleşmiştin
+31.12.2020 ile sona eren mali yılda, karşılaştırılabilir fiş sayısı büyümesinin negatif olmasının sebebi, 2020
+yılında başlayan COVlD-19 ve bununla birlikte pandeminin yaygınlaşmasını engellemeye yönelik tedbirlerle
+beraber restoranların kısmi süreli olarak hizmet vermesi, kısmi süreli olarak sadece paket servis hizmeti
+vermesi ve restoran trafiğinin azalmasıdır, COVID-19 pandemi kısıtlamalarının kalkması ile 31.12.2021 ve
+31.12.2022 ile sona eren mali yıllarda, karşılaştırılabilir fiş sayısı büyümesinde artış meydana gelmiştir ve
+Şirket'in Sistem Geneli satışlarının artışına da katkı sağlamıştır.
+Tablo 7; Sistem Geneli Satış Kınlımı
+milyon TL
+Restoran İçi
+Paket Servis
+Toplam
+Kaynak; Şirket
+1.01.2023
+30.06.2023
+7.823
+2.499
+10.322
+1.01.2022
+30.06.2022
+3.364
+1.221
+4.585
+1.01.2022
+31.12.2022
+9.224
+2.969
+12.193
+1.01.2021
+31.12.2021
+3.535
+1.706
+5.241
+1.01.2020
+31.12.2020
+2.204
+722
+2.926
+Restoran Markaları:
+1.2.1 Burger King
+1954'te kurulan Burger King dünya çapında 100 ülkede 18.000'den fazla restoranla temsil edilen bir markadır.
+Burger King restoranları restoran sektörünün Sınırlı Hizmet Zincir Restoran alt segmentinin bir parçasıdır.
+Burger King restoranları ateşte pişirilmiş Whopper, Big King ve King Chicken sandviçlerinin yanı sıra çeşitli
+hamburgerler ve diğer sandviçler, patates kızartmaları, salatalar, kahvaltılıklar ve diğer seçenekleri
+portföyünde bulundurmaktadır.
+30 Haziran 2023 itibarıyla Şirket'in portföyü, 401'i Şirket tarafından işletilen ve 326'sj Franchise tarafından
+işletilen olmak üzere toplamda 727 adet Burger King restoranından oluşmaktadır. 30 Haziran 2023'te sona
+eren 6 aylık dönemde Şirket'in portföyünde yer alan Sistem Geneli'ndeki Burger King restoranlarından elde
+edilen restoran satışları 6.788 milyon TL olarak gerçekleşmiştir. Şirket'in Sistem Geneli'nde Burger King
+operasyonlarından elde ettiği satışlar, 30 Haziran 2022'ye göre %114 oranında artmıştır.
+Tablo 8: Burger King
+Başlangıç
+1995
+Kaynak; Şirket
+1.2.2 Popeyes
+Restoran
+Sayısı
+30.06.2023
+727
+Restoran
+Sayısı
+31.12,2022
+718
+Satış 2022
+(milyon TL)
+8.269
+satış 2021
+(milyon TL)
+3.834
+2221
+Satış
+Büyüme
+(96)
+%116
+Satış IY
+2023
+(milyon TL)
+6.788
+satış ıy
+2022
+(milyon TL)
+3.165
+11' 22 satış
+Büyüme (%)
+%114
+Popeyes 1972'de New Orleans, Louisiana'da kurulmuştur ve dünya çapında 4.000 restorana sahip bir sınırlı
+hizmet zincir restoran tavuk markasıdır, Halihazırda Burger Kindin de ana şirketi olan RBl'nin pay sahipliği
+altındadır. Sınırlı Hizmet Zincir Restoran sektörü içerisinde, Popeyes, kendisini baharatlı tavuk, tavuk kanadı
+ve burger ürünlerini portföyünde bulundurmaktadır.
+iş Yatırım Menkul Değerler A.Ş.
+15
+===== PAGE 16 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+30 Haziran 2023 itibarıyla Şirket'in portföyü 269'u Şirket tarafından işletilen ve 37jsi Franchise tarafından
+işletilen toplamda 306 adet Popeyes restoranından oluşmaktadır. 30 Haziran 2023'te sona eren 6 aylık
+dönemde Şirket'in portföyündeki Popeyes restoranlarından edilen Sistem Geneli'ndeki restoran satışları
+2.064 milyon TL olarak gerçekleşmiştir. Şirket'in Popeyes operasyonlarından elde ettiği Sistem Geneli'ndeki
+satışlart 30 Haziran 2022'ye göre %141 oranında artmıştır.
+Tablo 9: Popeyes
+Restoran
+Başlangıç Sayısı
+30.06.2023
+Restoran
+2022
+Sayısi
+(Iltilyoıj TL)
+31, 12,2022
+282
+2.345
+2021
+(uıilyon TL)
+864
+Satış
+Büyüme
+(0,6)
+%171
+Satış IY
+2023
+(milyon TL)
+2.064
+satış ıy
+2022
+(milyon TL)
+sş6
+1Y 22 satış
+Büyüme (96)
+%141
+2007
+Kaynak: Şirket
+1.2.3 Sbarro
+306
+Sbarro markası dünya üzerinde 28 ülkede faaliyetlerini sürdürmekte ve İtalyan mutfağı ürünlerini sınırlı
+hizmet zincir restoran konseptinde tüketiciyle buluşturan bir markadır. Sbarro restoranları tüketicilerine
+pizza, makarna, salata, içecek ve tatlılardan oluşan bir menü sunmaktadır. Sbarro restoranları Türkiye'de
+alışveriş merkezi odaklı restoran markası anlayışıyla hizmet vermektedir.
+30 Haziran 2023 itibarıyla Şirket'in restoran bazında 43'ü Şirket tarafından işletilen ve 72'si Franchise
+tarafından işletilen toplam 115 adet Sbarro restoranı bulunmaktadır. 30 Haziran 2023'te sona eren 6 aylık
+dönemde Şirket'in portföyündeki Sbarro restoranlarından elde Sistem Geneli'ndeki restoran satışları 370
+milyon TL olarak gerçekleşmiştir. Şirket'in Sbarro operasyonlarından elde ettiği Sistem Geneli satışları, 30
+Haziran 2022'ye göre %142 oranında artmıştır.
+Tablo 10: Sbarro
+Restoran
+Satış 2022
+Saysj
+(milyon TL)
+satış 2021
+TL)
+136
+22121
+Satış
+Satış 1Y
+2023
+Başlangıç
+2007
+Kaynak: Şirket
+1.2.4 Arby's
+Restoran
+Say.sj
+30.06.2023
+115
+31.12.2022
+110
+Büyüme
+(jijilyoıı TL)
+439
+(96)
+%224
+370
+salış 1Y
+2022
+(milyon TL)
+153
+11' 23/
+1Y 22 satış
+Büyüme (%)
+%142
+Arbfs ilk restoranım 1964'te Boardman, Ohio'da açmıştır. Yavaş pişirilmiş roast beef sandviçler ve kıvırcık
+patates kızartması ile tüketicilerle buluşan Arby's aynı zamanda tavuk sandviçler, tatlı, yan ürünler (soğan
+halkası, tavuk parçaları,peynir çubukları) ve salatalardan oluşan kapsamlı bir menü sunmaktadır.
+30 Haziran 2023 itibarıyla Şirket'in portföyünde Franchise tarafından işletilen 7 restoran haricinde tümü Şirket
+tarafından işletilen 106 adet Arby's restoranı bulunmaktadır. Şirket'in 2022 yılında Arby's markasına yönelik
+yaşamış olduğu talep artışının yarattığı önemli bir büyüme potansiyeli doğrultusunda söz konusu markayı
+Türkiye'de geliştirme üzerinde odaklanmaya devam etmektedir. 30 Haziran 2023'te sona eren 6 aylık
+dönemde Şirket'in portföyündeki Arby's restoranlarından elde edilen Sistem Geneli'ndeki restoran satışları
+424 milyon TL olarak gerçekleşmiştir. Şirket'in Arby's operasyonlarından elde ettiği Sistem Geneli satışları, 30
+Haziran 2023 ile biten üç aylık dönemde, 30 Haziran 2022 ile biten 6 aylık döneme göre %120 oranında
+artmıştır.
+İş Yatırım Menkul Değerler A.Ş.
+16
+===== PAGE 17 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Tablo 11: Arby's
+İS YATIRIM
+Başlangıç
+Arbiz
+2010
+Kaynak; Şirket
+Restoran
+Sayısı
+30.06.2023
+106
+Restoran
+Satış 2022
+Sayısı
+(milyon TL)
+satış 2021
+(Illilyon TL)
+184
+Satış
+Satış 1Y
+2023
+Büyüme
+(milyon TL)
+94
+493
+(96)
+%169
+424
+Satış 1Y
+(milyon TL)
+193
+1Y 22 satış
+Büyüme
+%120
+1.2.5 Usta Dönerci
+Şirket, 2013 yılında kendi tedarik zincirinin güvenilirliği ile Türk klasik döner kebap ve sandviçleri ürünlerini
+sunan bir Sınırlı Hizmet Zincir Restoran markası olan Usta Dönerci'yi kurmuştur. Usta Dönerci markasının
+Şirket portföyüne ilavesi Şirket'in yerel tatları tercih eden müşterilerine ulaşabilmesine katkıda bulunmuştur,
+30 Haziran 2023 itibarıyla Şirket'in, portföyünde 89'u Şirket tarafından, 61 tanesi ise Franchise tarafından
+işletilen toplam 150 Usta Dönerci restoranı bulunmaktadır. 30 Haziran 2023'te sona eren 6 aylık dönemde
+Şirket'in portföyündeki Usta Dönerci restoranlarından edilen Sistem Geneli'ndeki restoran satışları 409
+milyon TL olarak gerçekleşmiştir. Şirket'in Usta Dönerci operasyonlarından elde ettiği Sistem Geneli satışlar
+30 Haziran 2022 ile biten 6 aylık döneme göre %115 oranında artmıştır. Aynı tarih itibarıyla Şirket'in Kuzey
+Makedonya, Gürcistan ve Kuzey Kıbrıs'ta 6 adet Usta Dönerci restoranı bulunmaktadır.
+Şirket, 31.01.2020 tarihi itibarıyla; Türk markalarının yurt dış pazarlardaki gelişim süreçlerini destekleyen
+Turquality Teşvik Programına kabul edilmiştir. Usta Dönerci markamızın belirlenen hedef pazarlardaki;
+pazarlama, tanıtım, kurumsal proje, lisans ve tescil, vb. harcamalarına yönelik teşvikler barındıran bu
+program; Usta Dönerci markasının farkındalığının ve bilinirliliğinin artmasına, operasyonel maliyetlerinin
+düşmesine katkı sağlayacaktır. Mevcut durumda, Gürcistan ve Kuzey Makedonya ülkelerinde Turquality
+programından yararlanılmaktadır.
+Tablo 12: Usta Dönerci
+Başlangıç
+8
+2013
+Kaynak; Şirket
+Restoran
+Sayısı
+30.06.2023
+150
+Restoran
+Sayısı
+31.12.2022
+150
+satış 2022
+(milyon TL)
+488
+satış 2021
+(milyon TL)
+189
+22/21
+Satış
+Büyüme
+%158
+satış 11'
+2023
+(milyon TL)
+409
+Satış IY
+2022
+(milyon TL)
+191
+1Y 22 satış
+Büyüme (%)
+1.2.6 Usta Pideci
+Şirket 2019 yılında, kendi tedarik zincirinin güvenilirliği ile Türk klasik pide ürünlerini sunan bir Sınırlı Hizmet
+Zincir Restoran markası olan Usta Pideci'yi kurmuştur. Usta Pideci markasının Şirket portföyüne eklenmesi
+Şirket'in geleneksel Türk mutfağına olan talebi karşılama konusunda mevcut fırsattan yararlanmaya devam
+edebilmesine katkı sağlamıştır.
+30 Haziran 2023 itibarıyla Şirket'in portföyünde 13'ü Şirket tarafından işletilen ve 29'u Franchise tarafından
+işletilen toplam 42 Usta Pideci restoranı bulunmaktadır, 30 Haziran 2023'te sona eren 6 aylık dönemde
+Şirket'in portföyündeki Usta Pideci restoranlarından elde edilen Sistem Geneli'ndeki restoran satışları 49
+milyon TL olarak gerçekleşmiştir. Şirket'in Usta Pideci operasyonlarından elde ettiği Sistem Geneli satışlar, 30
+Haziran 2022 ile biten 6 aylık döneme göre %71 oranında artmıştır.
+İş Yatırım Menkul Değerler AŞ,
+17
+===== PAGE 18 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Tablo 13: Usta Pideci
+İS YATIRIM
+Başlangıç
+2019
+Kaynak: Şirket
+1.2.7 Subway
+Restoran
+Sayv;j
+30.06.2023
+42
+Restoran
+2022
+Saysı
+(milyon TL)
+31.12.2022
+38
+68
+satış 2021
+11.)
+35
+22121
+Satış
+Büyüme
+(Q,Öj
+%94
+Satış IY
+2023
+(milyon TL)
+49
+satış IV
+2022
+(milyon TL)
+29
+1Y 22 satış
+(96)
+%71
+1965 yılında kurulan ve ilk olarak Bridgeport, Connecticut, ABD'de açılan Subway restoranları; 2022 yılında,
+110 ülkede toplam 44.105 şubeye sahiptir. İlk Franchise restoranı; Wallingford, Connecticut'ta açılmıştır.
+Şirket portföyünde 15 ve 30 cm'lik çeşitli sandviç ürünlerini ve kurabiye tarzı tatlı ürünlerini porföyünde
+barındırmaktadır.
+Ekim 2022'de yapılan sözleşmeye istinaden 76 adet Subway restoranı Franchise olarak Şirket bünyesine
+devrolmuştur. 30 Haziran 2023 itibarıyla Şirket'in portföyünde 4'ü Şirket tarafından işletilen ve 84'ü Franchise
+tarafından işletilen, toplam 88 adet Subway restoranı bulunmaktadır. 30 Haziran 2023'te sona eren 6 aylık
+dönemde Şirket'in portföyündeki Subway restoranlarından elde edilen Sistem Geneli'ndeki restoran satışları
+217 milyon TL olarak gerçekleşmiştir.
+Tablo 14: Subway
+Başlangıç
+11JRtr 10/2022
+Koynok: Şirket
+Restoran
+Sayısı
+30.06.2023
+88
+Restoran
+Satış 2022
+Sayısı
+31.12.2022
+76
+90
+satış 2021
+11)
+Mevcut
+Değd
+Satış
+Büyüme
+Mevcut
+Değü
+Satış IY
+2023
+(milyon TL)
+217
+Satış I Y'
+2022
+(milyon TL)
+Mevcut
+Değil
+1Y 23/
+1Y 22 satış
+Büyüme (96)
+Mevcut
+Değü
+1.3 Grup Hakkında Bilgiler
+Tab Gıda'nın işbu İzahname tarihi itibarıyla tek hissedarı olan TFI Tab Gıda'nın bağlı ortaklıkları ve kayıtlı
+olduğu ülkeler, faaliyet konuları hakkındaki bilgiler aşağıdaki tabloda yer almaktadır:
+Tablo 15: TFI Tab Gıda Bağlı ortaklıkları
+TFI Tab Gıda Bağlı Ortaklıkları
+TAB Gıda Sanayi ve Ticaret A.Ş.
+Fasdat Gıda Dağıtım Sanayi ve Ticaret AŞ.
+Reklam Üssü Reklam Ajansı Pro. A.ş.
+Ekmek Unlu Gıda San. ve Tic. A.Ş
+Ekur Et Entegre Sanayi ve Ticaret A.Ş.
+Atakey Patates Gıda San. ve Tic.A.Ş.
+Ata Express Elk.jlt.Tan.Paz.Dağ.San. ve Tic. A.Ş.
+Pangaea Foods (China) Holdings Ltd.
+İş Yatırım Menkull Değerler A.Ş,
+Faaliyet Yeri
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Türkiye
+Çin
+Faaliyet Kohüsu
+Hızlı tüketim servisleri
+Reklam prodüksyon
+Ekmek üretim ve ticaret
+Et üretim ve ticaret
+Patates üretim ve ticaret
+Paket servis
+Hızlı tüketim servisleri
+18
+===== PAGE 19 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Tablo 16: Grup Ekosistemi
+TAB
+TFI
+FOOD
+INVESTMENTS
+HSR
+Türkiy@
+TAB GIDA
+TAB
+Ekosistem
+EKMEK REKLAM
+ATA
+İŞ YATIRIM
+HSR
+Çin
+PANOAEA
+FOQD5
+ÇAEOAT
+Föidor
+AîAKEY
+AtaKey
+EKURET,
+EXPRE9S
+TFI Tab Gıda, 30 Haziran 2023 itibarıyla iştirak ettiği Türkiye'de 1.535 ve Çin'de 1,433 olmak üzere toplam
+2,968 restoranı, dünyaca bilinen markaları (Burger King, Popeyes, Sbarro, Arby's, Subway) ve yerli bilinen
+markaları (Usta Dönerci, Usta Pideci) ile hızlı servis restoran sektöründe Türkiye'nin öncü kuruluşlarındandır,
+TFI Tab Gıda'nın ana faaliyet konusu, sayılan markalar altında hamburger, tavuk, sandviç, pizza, pide ve döner
+hızlı servis restoranları ("HSR”) işletmeciliğidir. TFI Tab Gıda, Türkiye ve Çin'de işlettiği restoranlar ile önemli
+sektör oyuncularından birisidir. Restoran faaliyetlerine ek olarak TFI Tab Gıda, HSR işletmeleri bakımından
+uçtan uca tedarik zinciri yaratmak için kurmuş olduğu aşağıdaki tabloda yer alan işletmelerde de faaliyet
+göstermektedir.
+Şirket'in Ekosistem dışındaki üç önemli tedarikçisi olan Mes Mutfak Ekip. San. ve Serv, Hiz, Tic. A.Ş, ("Mes
+Mutfak"); Ekur İnşaat San. ve Tic. AŞ, ("Ekur İnşaat") ve ATP Ticari Bilgi Ağı ve Elek, Güç Kaynakları A.Ş. ("ATP
+Ticari") Kurdoğlu ailesinin üyeleri tarafından idare edilmektedir. Mes Mutfak, Şirket'in çeşitli restoranlarına
+restoran ekipmanlarıyla ilgili olarak sarf malzemesi, yedek parça, montaj, bakım ve tamir hizmetleri
+sunmaktadır. Ekur İnşaat, müstakil restoranların inşasıyla ilgili hizmetler sunmaktadır. ATP Ticari, Şirket'e
+çeşitli IT hizmetleri sunmakta ve Şirket'in IT altyapısını yönetmektedir, Şirket an itibarıyla söz konusu ilişkili
+taraflarla olan güçlü ilişkilerinden faydalanmaktadır. Gelecekte bu şirketlerin sahiplerinde veya Şirket'in
+onlarla olan ilişkilerinde bir değişiklik olması halinde, Şirket yeni tedarikçiler ve hizmet sağlayıcılar bulmakla
+bağlantılı masraflara maruz kalabilir ve bu da Şirket'in faaliyet sonuçlarını olumsuz yönde etkileyebilir,
+1,4 Şirketin Avantajları ve Dezavantajları
+1.4.1 Şirketin Avantajları
+Farklı ve Lider Markalardan Oluşan Şirket Portföyü
+Şirket halihazırda çeşitli HSR kategorilerine yönelik yedi farklı marka platformunda faaliyet göstermektedir.
+Şirket'in marka portföyünde Burger King, Popeyes, Arbfs, Sbarro ve Subway olmak üzere beş global marka;
+Usta Dönerci ve Usta Pideci olmak üzere iki yerel marka bulunmaktadır,
+Şirket bünyesinde bulunan markaları sayesinde, ürün portföyü ile oldukça geniş mutfak tercihlerine hitap
+edebilme yeteneğine sahiptir. Bu mutfaklar içerisinde burger ve sandviç ürünleri, tavuk ürünleri, İskender,
+pide, lahmacun gibi yerel lezzetler, pizza, makarna gibi İtalyan mutfağının lezzetleri, çıtır lezzetler, sebze
+proteini bazlı etsiz ürünler, tatlılar, dondurma ve sıcak/soğuk içecekler yer almaktadır. Bu ürünlere ek olarak,
+İş Yatırım Menkul Değerler A.Ş.
+til
+19
+===== PAGE 20 =====
+TAB GIDA SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+kahvaltı öğününde tüketilmek üzere tost ürünleri ve menüyü zenginleştirecek çorba, soslar gibi yan ürünler
+ile oldukça geniş bir mutfak tercihine hitap eden ürünler sunmaktadır.
+Şirket, ürün portföyü sayesinde, farklı ihtiyaçlara cevap verebilecek, dönemsel olarak kendi faaliyet alanları
+ve iştigal konusu İle alakalı mutfaklarda ön plana çıkarabilecek ve maliyetlerini de yönetilebilecek esnek ve
+hızlı yapıya sahiptir.
+Şirket'in pazarlama stratejisi, geleneksel ve yeni medya kanalları araçlarıyla yıl boyunca çevik ve tutarlı iletişim
+stratejileri izlemektir. HSR kapsamındaki Şirket bünyesinde bulunan Şirket'in sahibi olduğu yahut lisans
+hakkına sahip olduğu markalara ait pazarlama stratejileri, konularında ve markalarında ayrı ayrı uzmanlaşmış
+ekipleri ile yürütülüp yönetilmektedir. Bu profesyonel yapı sayesinde, çözüm odaklı, amaca hizmet eden,
+doğru ve hızlı stratejiler geliştirilerek yönetilmektedir.
+Wlıgppş!'
+XL
+İtalyan B.M,T
+g-
+Sebze Keyfi
+'tan*
+Golden gut
+Kova
+İtnlyan
+sazat SölBta
+Pçppetctli Pizza
+lxtıqltm
+İskender
+Konc
+Çıtır 1. oneljüf ve
+Patat(t5
+Kjzaflmagj
+çıtır peynır
+Soğan Haikagj
+Mısır
+çorba
+Soslar
+Kunele
+Çoo@ç
+tgno Etil
+TC1%t
+Bitoctte T05t
+Külah
+Çay
+8
+İçoç,9klCf
+Şirket bünyesinde farklı markalarının bulunması, her bir markanın stratejilerinin başarısını Şirket'in diğer grup
+markalarının da etkilenme seviyelerine bakarak hızla ölçümlemeye imkân tanımaktadır. Bu durum, kampanya
+verimliliğini artıran önemli unsurlardan biridir. Bu markalar arasında dijital kanallar aracılığıyla çapraz
+kampanyalar düzenlenerek, markalar arası trafik güçlendirilmekte ve daha fazla satışın gerçekleştirilmesi
+hedeflenmektedir, Aynı zamanda Şirket'in yönettiği markalar arasındaki rekabetten doğan bir sinerji de söz
+konusudur.
+Şirket portföyünde yer alan markaların; ürün gamı, rekabet avantajı ve planlanan büyüme stratejileri aşağıda
+belirtilmiştir.
+BURGER KİNG
+Burger King, tarihi itibarıyla toplam 727 restoranı ile hizmet
+vermektedir.
+Rekabet Avantajı: Burger King markası, dünya standartlarına uygun hazırlanan
+ürünleri ile Şirket'e pazarda rekabet avantajı sağlar ve marka değerini arttırır,
+Faaliyet gösterdiği coğrafyalarda, yüksek restoran sayısı ve ürün çeşitliliği ile hem
+satış hacmi hem de restoran sayısı açısından en yakın rakibinin yaklaşk üç katı
+büyüklüğe sahip olan Türkiye'nin lider HSR markasıdır (Kaynak: Euromonitor).
+İş Yaljrıım Menkul Değerler A.Ş.
+MMM*
+'WHOFPEW'IN
+4ADRESİ
+20

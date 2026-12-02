@@ -1,0 +1,740 @@
+===== PAGE 1 =====
+Robotics
+DOF ROBOTİK SANAYİ ANONİM ŞİRKETİ
+FİYAT TESPİT RAPORU
+28/08/2025
+YATIRIM FİNAN
+E
+ĞE RA.ş.
+===== PAGE 2 =====
+Yatırım
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Finansman
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+İçindekiler
+Kısaltmalar
+I. Yönetici Özeti
+2. Rapor Özeti
+2.1. Raporun Amacı
+2.2. Etik İlkeler
+2.3. Sınırlayıcı Şartlar
+3. Dof Robotik Sanayi A.Ş. Hakkında Genel Bilgi
+3.1. Şirket Faaliyetlerini Tanıtıcı Bilgiler
+3.2. Şirket'in Sermaye Yapısı
+25
+3.3. Şirket'in Tarihçesi
+25
+4. Sektörel Görünüm
+28
+4.1. Teknoloji ve Eğlence Sektörüne Genel Bakış
+28
+4.2. Türkiye'de Teknoloji ve Eğlence Sektörüne Genel Bakış
+36
+5. Finansal Bilgiler
+46
+5.1. Finansal Durum Tablosu
+46
+5.2. Özet Kâr veya Zarar Tablosu
+52
+6. Değerleme Analizi
+57
+6.1. İndirgenmiş Nakit Akımları Analizi
+57
+6.2 Benzer Şirket Çarpanı Analizi
+83
+6.2.1. Yurt İçi Benzer Şirketler
+83
+6.2.2. Yurt Dışı Benzer Şirketler
+87
+6.3 Değerleme ve Sonuç
+91
+7. Rapor Ekleri
+91
+YATIRIM FİNAN
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+===== PAGE 3 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Kısaltmalar
+ABD
+AOSM
+Arcade Makinesi
+AR-GE
+AVM
+BDDK
+BIST / Borsa morsa İstanbul
+/BiA
+Blooloop
+CES
+CGI
+Covid-19
+EIU
+EUR
+EXPO
+FAVÖK
+Fl in Theater
+HS
+IAAPA
+IMF
+Inc.
+İNA
+işBi
+KDV
+LBE
+LED
+Ltd. ti.
+Marvel
+Yatırım Finansman Menkul Değerler AŞ.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+Amerika Birle ik Devletleri
+Otomatik Mobil Robotu / Autonomous Mobile Robot
+A vırlıklı Ortalama Serma e Mali eti
+Artırılmı Ger eklik / Au mented Reali
+Restoran, Bar ve Atari Salonları Gibi Halka Açık
+İ letmelerde Kurulu Jetonla alı an
+n Makinesi
+Ara tırma ve Geli tirme
+Alı veri Merkezi
+Anonim irket
+Bankacılık Düzenleme ve Denetleme Kurumu
+Borsa İstanbul Anonim Şirketi
+Eğlence ve Tema Parkları Endüstrisinde Yenilikçiliği
+Te vik Eden Bir Or anizas on
+Tüketici Elektroni "i Fuarı / Consumer Electronics Show
+Bilgisayar Üretimli İmgeleme / Computer Generated
+İma
+Koronavirüs Hastalı ı
+Ekonomist İstihbarat Birimi / Economist Intelligence
+Unit
+Avro
+Dün a Fuarı / Ex osition
+Faiz, amortisman, ver i öncesi kar
+Firma De- eri
+ehir Üstünde U u Simülas onlu Turistik Dene im
+Harmonize Sistem / Harmonized S stem Code
+Uluslararası Eğlence Parkları ve Atraksiyonlar Birliği /
+Intemational Association of Amusement Parks and
+Attractions
+Uluslararası Para Fonu / International Moneta Fund
+Anonim irket / Inco orated
+Fikri Mülki üt/ mu
+İndir enmi Nakit Akımları
+İstanbul İhtisas Serbest Böl esi
+Katma De er Ver isi
+Lokas on Bazlı E lence / Location Based Entertainment
+I ıkYa an Di ot/ Li ht-Emittin Diode
+Limited irket
+Marvel Entertainment Limited Liabili Com an
+YATIRIM FİNANS
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+3
+===== PAGE 4 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit _Raporu
+4691 Sayılı Kanun
+5746 Sayılı Kanun
+SGK
+srvmmı
+SPK / Kurul
+UDS
+USD, ABD Dolan, Dolar
+şirket / ihraççı / DOF
+Robotics
+Tcrvm
+TL
+TMS/TFRS
+TÜBİTAK
+TÜiK
+YBBO
+Yatırım Finansman / Y F
+06.07.2001 tarihli ve 24454 sayılı Resmi Gazete'de
+yayımlanan 4691 sayılı Teknoloji Geliştirme Bölgeleri
+Kanunu
+12.03.2008 tarihli ve 26814 sayılı Resmi Gazete'de
+yayımlanan 5476 sayılı Araştırma Geliştirme ve Tasarım
+Faali etlerinin Desteklenmesi Hakkında Kanun
+Sos al Güvenlik Kurumu
+Serbest Muhasebeci Mali Mü avirlik
+Serma e Pi asası Kurulu
+Uluslararası De- erleme Standartları
+ABD Doları
+DofRobotik Sanayi Anonim Şirketi
+Türki e Cumhuri et Merkez Bankası
+Türk Lirası
+Türkiye Muhasebe Standartları ve Türkiye Finansal
+Ra orlama Standartları
+Türki e Bilimsel ve Teknolo'ikAra tırma Kurumu
+Türki e İstatistik Kurumu
+Sanal Ger eklik / Virtual Reali
+Yıllık Bile ik Bü "me Oranı
+Yatırım Finansman Menkul erler Anonim
+irketi
+Ü
+Bo utlu / Three-Dimensional
+YATIRIM FİNANS
+EĞE
+Yatınm Finansman Menkul Değerler AŞ.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+4
+===== PAGE 5 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+I. Yönetici Özeti
+İşbu rapor, Dof Robotik Sanayi A.Ş.'nin tarafımıza ilettiği bilgi ve belgeler doğrultusunda
+hazırlanmıştır. Yatırım Finansman Menkul Değerler A.Ş, elde edilmiş bilgi ve belgelerin
+doğru olduğunu ve hukuki & ticari gizli & beklenmedik durum veya engeli olmadığını taahhüt
+edememektedir. Bağımsız denetimden geçmiş finansal raporlarının güvenilir kaynak olduğu
+varsayılmıştır.
+Dof Robotik Sanayi A.Ş.'nin pay başına değeri tespit edilirken 'İndirgenmiş Nakit Akımları
+Analizi' ve 'Benzer Şirket Çarpanı' yöntemleri kullanılmıştır. Söz konusu yöntemler arasında
+İndirgenmiş Nakit Akımları Analizi'nin %35 ve Benzer Şirket Çarpanları analizinin %65
+oranında ağırlıklandırılması sonucu DOF Robotics için hesaplanan piyasa değeri 242 milyon
+USD olup, %25,09 halka arz iskontosu sonrası bulunan değer 184 milyon USD ve pay başı
+satış fiyatı da 45,00 TL olarak hesaplanmıştır.
+2. Rapor Özeti
+2.1. Raporun Amacı
+Bu rapor, Yatırım Finansman Menkul Değerler A.Ş. ("Yatırım Finansman") ile Dof Robotik
+Sanayi A.Ş. ("Şirket") arasında 22.05.2024 tarihinde imzalanmış olan Halka Arza Aracılık
+Sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil edecek değerin
+Sermaye Piyasası Kurulu'nun 111.62-1 sayılı Semaye Piyasasında Değerleme Standartları
+Hakkında Tebliğ hükümleri çerçevesinde Uluslararası Değerleme Standartları'na uygun
+olarak belirlenmesi amacıyla ve Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500
+sayılı Kurul kararı uyarınca Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı
+Kapsamındaki Değerlemelerinde Uyulacak Esaslar başlığının F maddesine uygun olarak
+belirlenmesi amacıyla 16.06.2015 tarih ve G-008 (336) sayılı Geniş Yetkili Aracı Kurum yetki
+belgesine sahip Yatırım Finansman tarafından hazırlanmıştır.
+Ayrıca Yatırım Finansman, rapor tarihi itibarıyla Sermaye Piyasası mevzuatı çerçevesinde
+Gayrimenkul Dışındaki Varlıkları Değerlemeye Yetkili Kuruluşlar Listesi'nde yer almaktadır.
+2.2. Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası
+Kurulu'nun 111.62-1 sayılı Sermaye Piyasasında Değerleme Standartları Hakkında Tebliği ve
+Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler çerçevesinde
+hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket
+ve Şirket'in pay sahiplerine zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme hizmeti, ilgili mevzuat hükümleri çerçevesinde gerekli lisans belgelerine
+sahip değerleme uzmanı tarafından Türkiye Değerleme Uzmanları Birliği Meslek
+Kurulları doğrultusunda yerine getirilmiştir.
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+5
+YATIRIM FİNANS
+ER
+===== PAGE 6 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda
+bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve
+bildirilmemiştir.
+Yatırım Finansman tarafından, önceden belirlenmiş fikirleri ve sonuçları içeren bir
+görev kabul edilmemiştir.
+Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Müşterinin talimatları yerine getirmek için zamanında ve verimli şekilde hareket
+edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine
+getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme
+raporunda yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Yatırım Finansman, değerlemede kullanılan analiz verilerinin doğru ve güvenilir
+olduğunu özen ve dikkatle sorgulamakta ve araştırmaktadır. Kullanılan geçmiş yıllara
+ait finansal bilgiler (Bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket
+yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir
+kaynak olduğu varsayılmıştır. Tarafımıza sunulan bilgi ve belgelerin doğru ve eksiksiz
+olduğu makul dikkat ve özen gösterilmiş ve bunun sonucunda, sunulan bilgi ve
+belgelerin doğru olduğu, ticari ve hukuki olarak gizli ve beklenmedik herhangi bir
+durum veya engelin olmadığı varsayılmış ve bu çerçevede bilgi ve belgelerin doğruluğu
+ayrıca denetlenmemiştir.
+2.3. Sınırlayıcı Şartlar
+Değerlendirmemizde kullanılan veriler, Şirket adına PKF Aday Bağımsız Denetim A.Ş.
+tarafından 01.01.2022-31.12.2022, 01.01.2023-31.12.2023, 01.01.2024-31.12.2024 ve
+Ol .01.2025-30.06.2025 raporlama dönemleri için hazırlanmış finansal tablolar, bağımsız
+denetçi raporu, kamuya açık olan kaynaklardan edinilen bilgiler, Şirket tarafından sağlanan
+geleceğe yönelik tahminler ve diğer bilgiler ve Yatırım Finansman'ın analizlerine
+dayanmaktadır.
+Yatırım Finansman değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti
+ve kanuni mülkiyetine ilişkin herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir
+sorumluluğu bulunmamaktadır.
+Değerleme çalışmasına esas teşkil etmek üzere Yatırım Finansman 'a sunulan bilgi ve belgelerin
+doğru ve eksiksiz olduğu konusunda makul dikkat ve özen gösterilmiş ve bunun sonunda
+sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli ve beklenmedik herhangi
+bir durum veya engelin olmadığı varsayılmış ve bu çerçevede bilgi ve belgelerin güvenilirliği
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+YATIRIM FİNANS
+U
+E
+6
+===== PAGE 7 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+ve doğruluğu ayrıca teyit edilmemiştir. Bu çerçevede Yatırım Finansman, elde edilmiş olan bilgi
+ve belgelerin doğru olduğunu taahhüt edememektedir.
+Elde edilen bilgilerin objektif ve bağımsız bir şekilde sorgulanması sonucunda oluşturulan ve
+makul oldukları düşünülen verilere göre hazırlanan bu raporda, verilerin benimsenmesinde
+gösterilen özene rağmen, şartlar ve olayların beklenildiği gibi gelişmemesi ve gelecekte
+yaşanabilecek olumsuz gelişmeler dolayısıyla Şirket değerinin öngörülen şekilde oluşmaması
+halinde Yatırım Finansman ve çalışanları hiçbir şekilde sorumlu olmayacaklardır. Şirket'in pay
+sahiplerinin basiretli hareket ettiği, Şirket yönetiminin konusunda uzman kişilerden oluştuğu
+varsayılmıştır. Ülkemiz ve dünya ekonomisinde yakın gelecekte gerçekleşen olayların bu
+rapordaki varsayımlar bölümündeki ekonomik verilerden ciddi sapma göstermeyeceği
+varsayılmıştır.
+Rapora konu olan değerleme çalışması, bilinen değerleme yöntemleri kullanılarak uzmanlık
+bilgisi ile hazırlanmıştır. Piyasa koşullarında meydana gelebilecek önemli değişimlerin
+Şirket'in değerini etkileyerek olumlu veya olumsuz yönde değişim yapabileceği bilinmelidir.
+Tarafımızca Şirket ile ilgili herhangi bir hukuki veya vergisel durum tespit çalışması
+yapılmamıştır.
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal
+tablolar ve dipnotları) Şirket yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş
+olup güvenilir bir kaynak olduğu varsayılmıştır.
+Bu raporda, çarpan analizleri için kullanılan halka açık şirketlerin mali yapılarına ve piyasa
+değerlerine ilişkin veriler için ilgili şirketlerin internet sayfaları, diğer kamuya açık ilgili
+kaynaklar ile Rasyonet ve Bloomberg veri platformları kullanılmıştır.
+Farklı tarihlerdeki finansal veriler ile değerleme yöntemleri ve ağırlıklandırmaların
+kullanılması durumunda farklı değerlere ulaşılabilir.
+Değerleme Çalışmasını Yöneten Uzmana İlişkin Bilgiler
+Fiyat tespit raporunun hazırlık sürecini farklı kurumlarda 12 yıl araştırma ve kurumsal
+finansman alanlarında tecrübesi olan Yatırım Finansman Menkul Değerler A.Ş. Kurumsal
+Finansman Müdürü Eda Önder Öztürk ve yaklaşık 4 yıl kurumsal finansman tecrübesi olan
+Özge Sayan yönetmiştir.
+Eda Önder Öztürk, Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı'na (Belge No: 207363), Özge
+Sayan, Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı 'na (Belge No: 922355) sahiptir.
+Değerlemede Esas Alınacak Finansal Veriler
+Şirket paylarının tamamının değeri bulunarak I TL nominal değerli payın değeri hesaplanmıştır.
+Şirket'in faaliyetine konu olan tüm işlemlerinde (satın alma ve satış fiyatları) ağırlıklı olarak
+ABD Doları kullanılması nedeniyle değerleme çalışmasında ABD Doları kullanılmıştır. Bu
+sebeple değerlemede projeksiyonlar ABD Doları para birimi cinsinden oluşturulmuş olup, nihai
+değer 21.08.2025 tarihli TCMB alış kuru üzerinden Türk Lirası'na çevrilmiştir. Çarpan
+analizinde kullanılan FAVÖK değeri 30.06.2025 tarihli finansal döneme ilişkin Özel Bağımsız
+Denetim Raporu kullanılmıştır.
+YATIRIM FİNANS
+EĞE
+K
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebuscn Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+Yf.com.tr
+7
+===== PAGE 8 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+3. Dof Robotik Sanayi A.Ş. Hakkında Genel Bilgi
+3.1. Şirket Faaliyetlerini Tanıtıcı Bilgiler
+Şirket 2014 yılında kurulmuş olup, Mustafa Mertcan şahıs firması ve Simülatör Makine
+Prodüksiyon Ltd. Şti.'nin sektördeki geçmişine (2006 yılına) dayanmaktadır. Firma ileri
+teknoloji, yapay zekâ, sanal ve artırılmış gerçeklik, hareket simülatörleri ve etkileşimli eğitim
+temelli eğlence oyunları gibi yüksek katma değerli robot ve yazılımlar ile temalı parklar ve
+endüstriyel sektörlere yönelik otonom teknolojiye sahip ürünler geliştiren, ürün yelpazesinin
+yaklaşık yüzde 90 oranına karşılık gelen kısmını "DOF Robotics” markasıyla dünyada 60'dan
+fazla ülkeye ihraç eden bir teknoloji firmasıdır. Her yıl ABD'de Orlando şehrinde düzenlenen
+eğlence fuarlarından olan IAAPA Expo'da 2016, 2022, 2023 ve 2024 yıllarında IAAPA Brass
+Ring Award ile Golden Pony ve Shining Stars ödüllerini kazanmıştır. Ayrıca Las Vegas'ta
+düzenlenen bir diğer eğlence fuarı olan CES'te Artırılmış Sanal Gerçeklik kategorisinde
+İnovasyon Ödülü'nün de sahibi olmuştur. 2024 yılında IAAPA Asya ve 2023 Thailand
+Fuarı'nda IAAPA Brass Ring Best Exhibit kategorisinde birincilik ödülünü almıştır. 2024
+yılında aynı şekilde Türkiye İhracatçılar Meclisi tarafından "Inovalig/inovasyon Stratejisi” ile
+Deloitte Technology Fast 50TM Türkiye 2024 ve Deloitte Technology Fast 50TM Türkiye 2024
+Technology Export ödüllerini kazanmıştır. 2025 yılında Mannara Üniversitesi İşletme
+Kulübü'nün düzenlediği Kristal Marmara Ödülleri'nde "Yılın En İyi Teknoloji Şirketi” ödülünü
+kazanmıştır. DofRobotik San. A.Ş., ABD ve Çin başta olmak üzere, Universal Studios, Marvel
+ve Wamer Broş gibi dünyanın ziyaret edilen tema parklarına ürünler geliştirmiştir. Angry Birds,
+Monster Jam, Transfonners ve Smurfs gibi bilinen markalarla ortak projeler
+gerçekleştirmektedir. Bu markalar için tamamıyla sıfırdan tematik ortam denilen; özel efektlerle
+güçlendirilmiş, sanal gerçekçi ortamlar oluşturulmaktadır. Ticaret Bakanlığı tarafindan
+yürütülen, devlet destekli ilk markalaşma programı olan Turquality desteği onaylanan Dof
+Robotik San. A.Ş., Sanayi ve Teknoloji Bakanlığı onaylı Ar-Ge merkezi ile TÜBİTAK onaylı 6
+adet Ar-Ge projesine sahiptir. Ar-Ge'den çıkan yeni projelerin üretilmesi ve gelecekteki üretim
+planlamalarının yapılabilmesi için 2026 yılından itibaren başlamak üzere İstanbul
+Hadımköy'de 3.000 m2 yeni üretim tesisi için kiralama yapılmıştır.
+DOF Robotik San. A.Ş., 8 Haziran 2020 tarihinde "İhtisas Serbest Bölgelerinde Sağlanacak
+Destekler” hakkındaki Cumhurbaşkanlığı kararına istinaden desteklerden faydalanmakta olup,
+ilki 19 Şubat 2020 tarihli Cumhurbaşkanlığı kararı ilç kurulan İstanbul Teknoloji İhtisas Serbest
+Bölgesi'nde yer alan teknoloji yatırımcılarından biridir.
+Üretim faaliyetleri İŞBİ Serbest Bölge'de bulunan 4.000 m2 kapalı alanda sürdürülmektedir.
+2021 'de işletmeye alınan üretim tesisin kira süresi 25 yıl olup, sonrası 25 yıl için de uzatma
+opsiyonuna sahiptir. DOF Robotics'in, Türkiye ve ABD'de 2 ofisi; Birleşik Krallık, Avustralya
+ve Suudi Arabistan'da satış temsilciliği bulunmaktadır.
+DOF Robotics'in ürün portföyü, tümü 35'ten fazla model tipi içeren "Eğlence Simülatörleri,
+Eğitim Simülatörleri, Çoklu Görev Yapabilen Sanayi Robotları, Video Oyunları ve Yazılımları”
+kırılımında 3 ana kategori altında yapılandırılmıştır.
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 00
+0212 28215 50 - 51
+yf.com.tr
+YATIRIM
+ĞER
+K
+8
+===== PAGE 9 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Eğlence Simülatörleri: Şirketin üretilen 13 farklı eğlence simülatör ürünü bulunmaktadır. Bu
+simülatörlerin satışları temapark, eğlence merkezleri ve bireysel müşterilere yapılmaktadır. Bu
+ürünlere ek olarak müşteri taleplerine göre yeni ürün konseptleri ve tasarımları geliştirmektedir.
+İçerik, CGI ve Oyunlar: Şirketin üretilen 21 'den fazla farklı VR film ürünü ve etkileşimli
+donanımsal yarış oyunları "Uzay Madenci, Meteor Vurma ve Angry Birds” oyunları,
+bulunmaktadır. Bu film ve oyunların kurulumu yapılan simülatörlere lisanslanarak müşterilere
+çeşitlilik sağlaması amaçlanmıştır. Bünyesinde Türkiye'nin ileri düzey CGI ekibini bulunduran
+DOF Robotics eğitim unsurları barındıran denizaltı, zamanda yolculuk ve uzay temalı ortam ve
+simülatörlere uyumlu özel içerikler geliştirmektedir. Söz konusu içerikler gerçek zamanlı
+tepkime ile yapay zeka ile uyumlu çalışmaya hazır bir şekilde geliştirilmektedir.
+Robotik Çözümler: Şirket, pandemi döneminde Ar-Ge çalışması yaparak tam otonom bir robot
+olan AMR (Otomatik Mobil Robotu) tasarlamıştır. Bu araç salgın esnasında hastane ve kapalı
+alanların sterilize edilmesi için kullanılmış olup şirkete ait yazılım ve mekanik tasarıma sahiptir.
+Günümüzde robotun geliştirilmesine devam edilerek yapay zeka entegreli çalışma prensibine
+dayandırılmıştır. Her alanda hizmet verebilecek olan bu robot bilgi toplamak, bilgi sağlamak,
+tavsiyelerde bulunmak, acil destek verebilmek ve bulunduğu ortamda programlanmış tüm
+ünitelere bağlanma özelliği ile insanların hayatlarını kolaylaştırmak ve iş dünyasında etkinlik
+kazandırmak için geliştirilmektedir.
+DOF Robotics müşteri segmentasyonu 7 ana kanaldan oluşmaktadır ve her müşteri kanalına
+spesifik karakter özellikleri tanımlanmıştır.
+Şirketin ofis ve üretim alanlarından görseller aşağıda paylaşılmaktadır.
+Yatırım Finansman Menkul Değerler A.Ş.
+Medis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 00
+0212 28215 50 - 51
+yf.com.tr
+YATIRIM FİNANS
+EĞE
+===== PAGE 10 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Kaynak: İ:ahname
+Ürünler:
+Eğlence Simülatörleri:
+Hurricane 360 VR
+Hurricane 360 VR bir roller coaster simülatörüdür. Ürün dört kişilik koltuk kapasitesinden
+oluşmaktadır ancak gerekli durumlarda üç kişilik de üretilebilir. 6 serbestlik derecesine sahiptir
+ancak 360 derece kendi etrafında dönme hareketi ile 7 serbestlik derecesine sahip olmuş olur.
+Özel olarak tasarlanmış koltuklar ve koruma kemerlerine sahiptir. Düz, kubbe ve VR ekranların
+hepsine uyumlu şekilde kullanılabilir. Rüzgar, su, ses gibi yan efektlere sahiptir. Saatte 40'tan
+fazla kişi ağırlama kapasitesine sahiptir. Şirketin en çok ödül aldığı üründür.
+2016 yılında Hurricane ürünü IAAPA Expo'da Brass Ring Award "Best New Product” ödülünü
+kazanmıştır. IAAPA'nın düzenlediği Brass Ring Award, eğlence endüstrisinin 'Oscar'ı olarak
+benimsenmiştir. 2018 ve 2019 yıllarında IAAPA tarafından verilen National Award of
+Excellence ödülünü almıştır. 2019 yılında, ATRAX Fuarı'nda Shining Star "Best Product”
+ödülünü kazanmıştır. Yine 2019 yılında, CES (Consumer Electronics Show) tarafından
+ödüllendirilmiştir. CES, dünyanın en büyük teknoloji fuarı olarak düşünülebilir.
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 00
+0212 28215 50 - 51
+yf.com.tr
+10
+YATIRIM FİNANS
+EĞE
+===== PAGE 11 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Monster Jam
+Bu ürün Feld Entertainment ile yapılan işbirliği sonucunda ortaya çıkmıştır. Gerçekte var olan
+Monster Jam canavar kamyonların bir simülatörü olup, şirketin IP'li ürünlerinden biridir. VR
+gözlükler ile kullanılan bu ürün, 6 serbestlik derecesine sahiptir. Şimdiye kadar iki farklı dizayn
+ile üretilmiştir. Saatte 60'tan fazla kişi ağırlama kapasitesine sahiptir.
+Supernova
+Bu ürün 4-8 koltuk kapasitesi ile üretilmektedir. Tek başına bir platform olarak kullanılabileceği
+gibi birden çok şekilde konumlandırılarak daha büyük bir atraksiyon oluşturmak için
+kullanılabilir. 6 serbestlik derecesine sahiptir. Düz, kubbe ve VR ekranların hepsine uyumlu
+şekilde kullanılabilir. Rüzgar, su, ses gibi yan efektlere sahiptir. Saatte 40'tan fazla kişi ağırlama
+kapasitesine sahiptir. 2012 yılında, İtalya merkezli Golden Pony Ödülü kazanılmıştır.
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıkil
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+11
+YATIRIM FİNANS
+KU EĞE
+===== PAGE 12 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Defender
+Bu ürün dört kişilik bir interaktif oyun simülatörüdür. Ürün kullanırken aktif bir oyun
+devam etmektedir, oyuncuların lazer silahları vardır. VR gözlük kullanımı ile
+oynanmaktadır. Rüzgar ve su efektlerine sahiptir. 6 serbestlik derecesine sahiptir. Saatte
+40'tan fazla kişi ağırlama kapasitesi bulunmaktadir. 2020 yılında, ATRAX Fuarı'nda
+"Fuarın Yıldız Ürünü” ödülünü kazanmıştır.
+Nauti/us
+Bu ürün bir su altı deneyim simülatörüdür, denizaltı simülasyon deneyimi sunmaktadır. 6
+serbestlik derecesine sahiptir. 270 derece ekranlara sahip olan bu ürün, 12 kişi kapasitelidir. Su
+ve baloncuk efektlerine de ayrıca sahiptir. Saatte 72 kişi ağırlama kapasitesine sahiptir.
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 00
+0212 282 15 50 - 51
+yf.com.tr
+YATIRIM FİNANS
+12
+===== PAGE 13 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+XI) Theater
+Bu ürün tek platform olarak kullanılabileceği gibi, çoklu halde kurularak 150'den fazla kişiyi
+aşan platform olarak da kullanılabilir. 2 serbestlik derecesi veya 6 serbestlik derecesi ile
+üretilebilir. İhtiyaca göre düz, kavisli ve kubbe ekranlar ile kullanılabilir. Saate 60'tan fazla kişi
+ağırlama kapasitesine sahiptir.
+Riot 360 VR
+Bu ürün 6, 8, 9 ya da 12 kişilik olarak üretilir. 2 serbestlik derecesi veya 6 serbestlik derecesi ile
+üretilebilir. 2013 yılında, ATRAX tarafından düzenlenen fuarda Shining Star Ödülü'nde "En İyi
+Ürün” kategorisinde ödül almıştır. Saatte en az 40 kişi ağırlama kapasitesine sahiptir.
+Yatınm Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğiu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.fr
+13
+YATIRIM FİNANS
+EĞE
+===== PAGE 14 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Dark Ride
+Bu ürün genellikle kapalı alanlarda gerçekleşen, tema parklarında popüler olan bir eğlence
+simülasyon aracıdır. Katılımcılar, belirli bir hikaye veya tema etrafında tasarlanmış bir yolculuk
+boyunca hareket eden bir taşıt üzerinde yer alırlar. Bu tür yolculuklar genellikle çeşitli özel
+efektler, animasyonlar, ses efektleri ve bazen üç boyutlu projeksiyonlar ile zenginleştirilmiştir.
+Immersive Tunnel
+Bu ürün 270 derece özel dev bir ekrana sahiptir. Bir tramvay simülatörü bulunur ve her iki
+yanında LED veya 3D ekran kullanılır. 6 serbestlik derecesine sahiptir. Rüzgar patlaması, su,
+koku, titreşim efekleri ve ses efektlerini bünyesinde bulunmaktadır. 90 kişilik kapasitesiye kadar
+çıkabilir.
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğiu/İSTANBUL
+• 0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+YATIRIM FİNANS
+14
+===== PAGE 15 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+_Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Pterosaur
+Bu ürün temel olarak bir uçuş simülatörüdür. Şirketin I serbestlik derecesine sahip ürünüdür.
+Diğer ürünlere göre daha küçük olup operasyonel süresi daha kısa ve kolaydır.
+Digital Park: Mission Space
+Bu ürün tek bir ürün değil, birden fazla simülatörü (ürünü) içinde bulunduran bir projedir.
+Kullanıcılara 30-40 dakikalık bir deneyim sunan bu proje, bir uzay deneyimi projesidir ve
+insanlara uzay deneyimi yaşatmayı hedeflemektedir. 8 farklı bölüme sahip olan proje, her
+bölümde farklı deneyimler sunmaktadır. Müşteri isteğine göre bu bölümlerin sayısı arttırabilir
+veya azaltılabilir. Proje; sahne, simülatör veya ekip sayıları proje ihtiyacına göre
+ölçeklendirilebilir. Bu proje 2022 yılında, IAAPA Expo'da Brass Ring Award "Best New
+Product” ödülünü kazanmıştır. Yine 2022'de, Blooloop Innovation Awards'da "İnovasyon
+Ödülü”nü kazanmıştır. Blooloop, eğlence ve tema parkları endüstrisinde yenilikçiliği teşvik eden
+bir organizasyondur.
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+YATIRIM FİNANSM
+0212 317 69 00
+0212 28215 50 - 51
+yf.com.tr
+15
+===== PAGE 16 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Atlantis
+Bu ürün en az 4 en çok 500 koltuklu bir platform olarak üretilir. 2 serbestlik derecesine sahip bir
+XD tiyatro platformudur. Küçük alanlar için 4 koltuk olarak üretilebilirken, 200 ve daha fazla
+koltuk kapasitesi ile büyük XD tiyatro platformları oluşturulabilir.
+Flying Theater L
+Flying Theater ürününün iki çeşidi bulunmaktadır; Flying Theater L (Lifting) ve Flying Theater
+M (Multilevel). Flying Theater L Model'inde, düz haldeyken oturulan platform, film
+başlamadan önce kullanıcıyı ekranın içerisine doğru yönlendirecek şekilde 90 derece yükseltir
+ve kullanıcıya şehrin üzerinde uçuyormuş hissini sağlamayı planlar. L Modelinde 12-40 koltuk
+kapasite vardır. 360 derecelik bir deneyim için 6 eksenli Hexapod robot kullanma imkanı ile 2
+eksenli robot asma koltuk modülü kullanılarak geliştirilmiştir. Ürün deneyimini geliştirmek için
+su, yağmur, koku ibi özel efektler kullanılmıştır.
+I]
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTAN3UL
+0212 317 69 00
+0212 28215 50 - 51
+yf.com.tr
+YATIRIM FİNANS
+16
+===== PAGE 17 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+Flying Theater M
+Flying Theater ürününün diğer bir modeli olan M (multilevel) modeli, çok seviyeli platform
+kullanır. Bu platform, binişten sonra kullanıcıları raylar vasıtasıyla kubbe ekranına yaklaştırır ve
+filmin içinde hissetmelerini sağlar. M Modelinde 18-90 koltuk kapasite bulunmaktadır.360
+derecelik bir deneyim için 6 eksenli Hexapod robot kullanma imkanı ile 2 eksenli robot asma
+koltuk modülü kullanılarak geliştirilmiştir. Ürün deneyimini geliştirmek için su, yağmur, koku
+gibi özel efektler kullanılmıştır.
+Angry Birds
+Rovio Entertainment işbirliği ile geliştirilen yeni Angry Birds temalı arcade makinesi olarak
+oluşturulmuştur. Bu yenilikçi oyun makinesi, oyunculara üç etaplı ve yedi dakikalık benzersiz
+bir oyun deneyimi sunmaktadır. Tamamen operatörsüz çalışabilen bu makine, kullanıcıların
+kesintisiz ve sorunsuz bir şekilde eğlenmelerini sağlamaktadır.
+Makine, gelişmiş teknoloji ve yüksek kaliteli grafikler ile donatılmış olup, Angry Birds
+dünyasının ikonik karakterlerini ve ortamlarını içermektedir. Kullanıcı dostu arayüzü ve
+dayanıklı yapısıyla, uzun süreli ve yoğun kullanımlara uygun olarak tasarlanmıştır.
+YATIRIM FİNAN
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusan Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+17
+===== PAGE 18 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+İçerik, CGI ve Oyunlar:
+I-lsland Coaster:
+İçerik olarak, bir adanın içinden geçen hız treni deneyimi sunulmaktadır. Bu içerikte, yanardağ
+patlamalarıyla sarsılan ve vadiler arasında aniden düşüşlerle hızlanan hız treni simülasyonunda
+adrenalin ve macera seven kitlelere hitap edilmektedir.
+2-Mission Mars
+İçerik olarak Mars'ta bulunan uzay istasyonundan ani bir çıkışla başlayan ve Mars'ın kızıl
+toprakları üzerindeki demir raylarda devam eden bir hız treni deneyimi sunulmaktadır. Bu
+içerikte, Mars gezegeninin manzaraları eşliğinde yüksek hızda bir yolculuk simüle edilmektedir.
+3-MotorideI
+İçerik olarak motosiklet ile vadilerin aşıldığı ve ani düşüşlerle tarihi yapıların arasından geçerek
+yeraltı mağarası manzaralarının simüle edildiği bir film sunulmaktadır.
+YATIRIM FİNAN
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebuscn Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+413
+OTORIDE
+18
+===== PAGE 19 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+4-Motoride 2
+İçerik olarak Amazon ormanlarında bir tapınakta başlayan simülasyon, çeşitli tuzakların
+atlatılmasının ardından ormanda devam etmekte ve adrenalin seven kitlelere hitap etmektedir.
+Bu içerikte, doğa teması simüle edilmektedir.
+5-Escape
+İçerik olarak Uzay şehrinde bir uçan motosiklet kovalamacası konu alınmaktadır. Bu içerik hız
+ve strateji seven kitlelere hitap etmektedir.
+cay
+CHAS ı
+6-Foııow
+İçerik Escape'in devam filmidir ve kovalamaca hikayesini anlatmaktadır. Bu içerikte şehrin
+labirent benzeri sokaklarında ve dinamik ortamlarında bir kovalamaca simüle edilmektedir.
+ASE
+Yatırım Finansman Menkul Değerler AŞ.
+Meclis-' Mebusan Cad. No:81 Fındıklı
+34427 BeyoğluASTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+YATIRIM FİNANS
+DEĞ
+19
+===== PAGE 20 =====
+Yatırım
+Finansman
+TÜRKİYE'NİN İLK BORSA
+ARACI KURUMU
+Dof _Robotik Sanayi A.Ş. Fiyat Tespit Raporu
+7-Meet
+Meet, Escape serisinin üçüncü ve son filmidir. İçerikte yeraltı yolculuğu simüle edilmekte ve
+aksiyon figürleri yer almaktadır. Adrenalin seven kitlelere hitap edilmektedir.
+8-Flybike
+İçerik olarak şehir içinde bir motosiklet grubu konu alınmaktadır. Şehrin dar sokaklarının,
+yüksek otoparkların ve trafiğin simüle edildiği bu içerikte aksiyon dolu sahnelerle adrenalin
+severlere deneyim sunulmaktadır.
+9-Dino Coaster
+İçerik olarak dinazorlarla dolu bir adada geçen bir hız treni macerası konu alınmaktadır. Bu
+içerikte izleyicilere egzotik ada ve dinazor teması sunulmaktadır.
+DÜĞJ@
+Y TIRIM FİNANS
+Yatırım Finansman Menkul Değerler A.Ş.
+Meclis-i Mebusun Cad. No:81 Fındıklı
+34427 Beyoğlu/İSTANBUL
+0212 317 69 oo
+0212 28215 50 - 51
+yf.com.tr
+DEĞE
+20

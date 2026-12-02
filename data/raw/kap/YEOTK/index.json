@@ -1,0 +1,88 @@
+{
+ "code": "YEOTK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 959861,
+   "publishDate": "20.08.2021 22:33:57",
+   "kapTitle": "YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş.",
+   "stockCodes": "YEOTK",
+   "summary": "YEO Teknoloji Enerji ve Endüstri A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_959861_1.pdf",
+     "name": "YEOTK Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7b648351017b64aebb9800f4",
+     "bytes": 1826707
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 959844,
+   "publishDate": "20.08.2021 20:26:21",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "YEOTK Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_959844_1.pdf",
+     "name": "YEOTK - Fiyat Tespit Raporu-1.pdf",
+     "id": "4028328c7b648351017b64876578000e",
+     "bytes": 3815577
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 959859,
+   "publishDate": "20.08.2021 22:31:41",
+   "kapTitle": "YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş.",
+   "stockCodes": "YEOTK",
+   "summary": "YEOTK İzahname 1.Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_959859_1.pdf",
+     "name": "YEOTK İzahname-1.pdf",
+     "id": "4028328c7b648351017b64a2702200f4",
+     "bytes": 2774616
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 960073,
+   "publishDate": "23.08.2021 18:10:53",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 961151,
+   "publishDate": "01.09.2021 13:14:50",
+   "kapTitle": "GLOBAL MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "GLB, GLBMD",
+   "summary": "YEO Teknoloji Enerji ve Endüstri A.Ş.nin Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_961151_1.pdf",
+     "name": "YEOTK Halka Arz Sonuçları.pdf",
+     "id": "4028328c7b648351017ba0d8d52717cb",
+     "bytes": 174266
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

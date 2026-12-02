@@ -1,0 +1,1089 @@
+===== PAGE 1 =====
+Pasifik Holding A.Ş.
+Fiyat Tespit Raporu
+02.09.2025
+İNTEGRAL
+YATIRIM
+MENKUL DFĞFRI FR A.ş
+İNTEGRAL
+===== PAGE 2 =====
+İÇİNDEKİLER
+KISALTMALAR VE TANIMLAR
+I. Rapor Bilgileri
+1.1. Raporun Tarihi
+1.2. Raporun Sayısı
+1.3. Raporun Türü
+1.4. Değerlemeyi Yapan Şirketin Unvanı
+1.5. Değerlemeyi Yapan Şirketin Yetki Belgesi
+1.6. Değerlemeyi Yapan Şirketin Adresi
+1.7. Değerleme Yapılacak Varlık
+1.8. Müşterinin Unvanı
+1.9. Müşterinin Adresi
+Değerleme Tarihi
+1.10.
+Değerleme Para Birimi
+1.11.
+Dayanak Sözleşmenin Tarihi
+1.12.
+Müşteri ve Diğer Tüm Kullanıcılar
+1.13.
+Müşteri ile Olan İlişkinin Niteliği
+1.14.
+Değerlemeyi Gerçekleştirenin İsim/Unvan ve Sicil/Lisans Bilgileri'
+1.15.
+2. Yönetici Özeti
+2.1. Değerleme Çalışmasının Amacı, Konusu ve Dayanağı
+10
+2.2. Çalışmanın Kapsamı ve Kısıtlamalar
+11
+2.3. Uygunluk Beyanı
+2.4. Kullanım Dağıtım ve Yayıma İlişkin Kısıtlamalar
+11
+2.5. Değerleme Çalışmasında Kullanılan Verilere İlişkin DeğerIendirme ve Beyan.... II
+11
+2.6. Değerleme Çalışmasında Kullanılan Değer Esası ve Beyan
+2.7. Değerleme Çalışmasında Uyulan İlkeler
+12
+12
+2.8. Değerleme Sonucu
+13
+3. Şirket Hakkında Bilgiler
+13
+3.1. Halka Arzın Gerekçesi
+13
+3.2. Şirket Hakkında Genel Bilgiler
+13
+3.2.1. Ortaklık Yapısı
+3.2.2. Şirket Faaliyetlerini Tanıtıcı Bilgiler
+17
+3.3. Finansal Yatırımlar Hakkında Bilgi
+37
+3.4. Şirket Hakkında Finansal Bilgiler
+INTECRA[
+DEĞ
+===== PAGE 3 =====
+3.4.1.
+3.4.2.
+37
+Finansal Durum Tablosu
+39
+Gelir Tablosu
+39
+4. Değerleme
+4.1. Değerlemeye İlişkin Varsayımlar ile Özel ve Olağandışı Şartlar
+39
+40
+4.2. Değerlemede Kullanılan Yaklaşım ve Yöntemler
+42
+4.2.1. Maliyet Yaklaşımı
+43
+4.2.2. Pazar Yaklaşımı
+45
+5. Sonuç
+47
+Ekler
+İNTEGRA
+MENKUL DEĞ.
+===== PAGE 4 =====
+KISALTMALAR VE TANIMLAR
+Kurul, SPK
+A.ş.
+AB
+ABD Doları,
+doları, USD
+Aden Pelet
+Agronatura
+Arel DRES
+Ar-Ge
+Avro, EUR
+BişT, Borsa,
+BİA
+Amerikan
+Borsa İstanbul,
+Bizim Menkul Değerler
+Destel Bilişim
+Destel Connect
+Ditravo
+Emlak Konut
+Esas Sözleşme
+Fiyat Tespit Raporu
+Genergy
+GES
+GYO
+Ha
+Halk Yatırım
+Halka Arz Edilen Paylar/
+Halka Arz Edilecek Pa lar
+ISIN
+İhraççı / Şirket / Pasifik
+Holdin
+İntegral Yatırım
+İşlem Günü
+KAP
+KDV
+KV
+Kw/h
+Anonim Şirketi
+Avrupa Birliği
+Amerika Birleşik Devletleri Doları
+Aden Pellet Yenilenebilir Enerji Sanayi ve Ticaret A.Ş.
+Agronatura Green Energy SRL
+Arel Depolamalı Rüzgâr Enerjisi Santrali
+Araştırma ve Geliştirme
+Avrupa Birliği Para Birimi
+Borsa İstanbul A.Ş.
+Bizim Menkul Değerler A.Ş.
+Destel Bilişim Çözümleri A.Ş.
+Destel Connect Elektrik Elektronik Sanayi ve Ticaret
+Ditravo Dijital Hizmet Platfonnu A.Ş.
+Emlak Konut Gayrimenkul Yatırım Ortaklığı Anonim
+irketi
+Pasifik Holding A.Ş. Esas Sözleşmesi
+Halka arz fiyatının belirlenmesinde kullanılan
+yöntemlere ilişkin olarak İntegral Yatırım tarafından
+hazırlanan fi at tes it ra oru
+Genergy Enerji A.Ş.
+Güneş Enerjisi Santrali
+Gayrimenkul Yatırım Ortaklığı
+Hektar
+Halk Yatırım Menkul Değerler A.Ş.
+Şirket'in sermaye artırımı suretiyle ihraç edilecek B
+rubu a ları
+Uluslararası Menkul Kıymet Tanımlama Numarası
+Pasifik Holding A.ş.
+İntegral Yatırım Menkul Değerler A.Ş.
+İlgili düzenlemeler çerçevesinde Borsa İstanbul A.Ş.
+nezdindeki Pay Piyasası'nın işlem yapılmak üzere açık
+oldu u ilan edilen ündür
+Kamuyu Aydınlatma Platformu
+Katma Değer Vergisi
+Sermaye Piyasası Kurulu
+Kilovolt
+Kilovat saat
+İNTECRA',
+===== PAGE 5 =====
+2
+Maden Kanunu
+Merkez Ankara Projesi
+Merkez Cadde
+MKK
+MW
+MWh
+Next Level Bodrum Projesi
+Next Level Country Projesi
+Next Level İstanbul Projesi
+Next Level Kemer Projesi
+Orçay
+Pasifik Akgünler
+Pasifik — Bodrum Adi
+Ortaklığı
+Metrekare
+4/6/1985 tarihli ve 3213 sayılı Maden Kanunu
+Madde numarası
+Pasifik-Merkez Adi Ortaklığı ile Emlak Konut G YO
+arasında yapılmış olan 09.07.2015 tarihli "Arsa Satışı
+Karşılığı Gelir Paylaşımı Sözleşmesi” kapsamında
+Ankara İli, Yenimahalle İlçesi, İstasyon Mahallesi,
+63865 Ada, 2 Parsel no'da kayıtlı taşınmaz üzerinde inşa
+edilen ro•e
+Merkez Cadde Yönetim A.Ş.
+Merkezi Kayıt Kuruluşu A.Ş.
+Megavat
+Megavat saat
+12 Mayıs 2023 tarihinde Emlak Konut GYO A.Ş. ile
+yapılmış olan "Arsa Satışı Karşılığı Gelir Paylaşımı
+Sözleşmesi” (%55 Pasifik Bodrum Adi Ortaklığı- %45
+Emlak Konut GYO A.Ş. paylaşımlı) kapsamında Muğla
+İli, Bodrum İlçesi, Türkbükü Mahallesi'nde kayıtlı
+toplam 51.398 m2'lik konu, ticaret ve park fonksiyonlu
+arsa alanları in ası lanlanan a rimenkul ro•esi
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş (%99) ve
+Pasifik Gayrimenkul Yatınm İnşaat A.Ş. (%1) tarafından
+İstanbul İli Eyüpsultan İlçesi Mithatpaşa Mahallesi'nde
+246 Ada, 5 Parsel' de kayıtlı 42.596,97 m2'lik arsaya
+in ası lanlanan a rimenkul ro•esi
+Pasifik-Levent Adi Ortaklığı ile Emlak Konut G YO
+arasında yapılmış, olan 29.04.2021 tarihli "Arsa Satışı
+Karşılığı Gelir Paylaşımı Sözleşmesi” kapsamında
+İstanbul İli, Beşiktaş İlçesi, Ortaköy Mahallesi 30 Ada,
+74-75-76-77-78-104 Parsel no'da kayıtlı taşınmazlar
+üzerinde in a edile a 'menkul ro•esi
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. (%99) ve
+Pasifik Gayrimenkul Yatırım İnşaat A.Ş. (%1))
+tarafından İstanbul İli Eyüpsultan İlçesi Mithatpaşa
+Mahallesi'nde 244 Ada, I Parsel' de kayıtlı 35.966,98
+m2'lik arsa a in ası devam eden a rimenkul ro•esi.
+Orçay Ortaköy Çay Sanayi ve Ticaret A.Ş.
+Pasifik Akgünler Kıbrıs Lojistik Dış Ticaret A.Ş.
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. (%99) ve
+Pasifik Gayrimenkul Yatırım İnşaat A.Ş. (%1)
+tarafından, 12 Mayıs 2023 tarihinde Emlak Konut GYO
+A.Ş. ile yapılmış olan "Arsa Satışı Karşılığı Gelir
+Paylaşımı Sözleşmesi” (%55 Pasifik Bodrum Adi
+Ortaklığı- %45 Emlak Konut GYO A.Ş. paylaşımlı)
+kapsamında Muğla İli, Bodrum İlçesi, Türkbükü
+Mahallesi'nde 39.584 m2'lik arsanın satın alınması
+amacı la kurulmu adi ortaklık
+İNTEGRA
+A.ş.
+4
+===== PAGE 6 =====
+Pasifik — Etiler Adi Ortaklığı
+Pasifik — Göktürk Adi
+Ortaklığı
+Pasifik — Kemerburgaz Adi
+Ortaklığı
+Pasifik — Levent Adi
+Ortaklığı
+Pasifik — Merkez Adi
+Ortaklığı
+Pasifik Elektron
+Pasifik Enerji Grubu
+Pasifik Eurasia
+Pasifik Eurasia DTİ
+Pasifik Global Lojistik
+Pasifik Grubu
+Pasifik Grup Şirketleri
+Pasifik GYO
+Pasifik ISR
+Pasifik İnşaat
+Pasifik İnşaat ve Gayrimenkul
+Grubu
+Pasifik Madencilik
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. (%99) ve
+Pasifik Gayrimenkul Yatırım İnşaat A.Ş. (%1) tarafından
+Akademiler Sitesi malikleri ile kentsel dönüşüm projesi
+kapsamında kat karşılığı inşaat işinin yapımı amacıyla
+kurulmu adi ortaklık
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. (%99) ve
+Pasifik Gayrimenkul Yatırım İnşaat A.Ş. (%1) tarafından
+İstanbul İli Eyüpsultan İlçesi Mithatpaşa Mahallesi'nde
+244 Ada, I Parsel' de kayıtlı 35.966,98 m2'lik arsanın
+satın alınması amacı la kurulmu adi ortaklık
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş (%99) ve
+Pasifik Gayrimenkul Yatırım İnşaat A.Ş. (%1) tarafından
+İstanbul İli Eyüpsultan İlçesi Mithatpaşa Mahallesi'nde
+246 Ada, 5 Parsel'de kayıtlı 42.596,97 m2'lik arsanın
+satın alınması ve amacı la kurulmu adi ortaklık
+Ankara 54. Noterliği'nin 28.04.2021 tarih 13961
+yevmiye no'su ile tasdik edilen Adi Ortaklık Sözleşmesi
+ile kurulan Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş.
+(%99) ve Pasifik Gayrimenkul Yatırım A.Ş.'nin (%1)
+hissedar oldu u adi ortaklık
+Ankara 63. Noterliği'nin 08.07.2015 tarih 23292
+yevmiye no'su ile tasdik edilen Adi Ortaklık Sözleşmesi
+ile kurulan Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş.
+(%99) ve Pasifik Gayrimenkul Yatırım A.Ş.'nin (%1)
+hissedar oldu u adi ortaklık
+Pasifik Elektron Elektrik Enerjisi Tedarik Ticaret A.Ş.
+Pasifik Yenilenebilir Enerji Sanayi ve Ticaret A.Ş. ve
+Pasifik Yenilenebilir Enerji Sanayi ve Ticaret A.Ş.'nin
+pay sahibi olduğu Genergy Enerji A.Ş., Windrogen
+Elektrik Üretim Depolama Sanayi ve Ticaret A.Ş. ve
+Pasifik Elektron Elektrik Ener'isi Tedarik Ticaret A.
+Pasifik Eurasia Lojistik Dış Ticaret A.Ş.
+Pasifik Eurasia Demiryolu Tren İşletmeciliği A.Ş.
+Pasifik Global Lojistik A.Ş.
+Pasifik Holding A.Ş. ve Pasifik Grup Şirketleri
+Pasifik Holding A.Ş.'nin yatırım yaptığı şirketler ile
+bunların bağlı ortaklıkları, iştirakleri ve iş ortaklıkları /
+mü terek faali etleri
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş.
+Pasifik ISR Demiryolu Lojistik ve Ticaret A.Ş.
+Pasifik Gayrimenkul Yatırım İnşaat A.Ş.
+Pasifik Gayrimenkul Yatırım Ortaklığı A.Ş. ve Pasifik
+Gayrimenkul Yatırım Ortaklığı A.Ş.'nin pay sahibi
+olduğu Pasifik Merkez Ankara Adi Ortaklığı, Pasifik
+Levent Adi Ortaklığı, Pasifik Kemerburgaz Adi
+Ortaklığı, Pasifik Göktürk Adi Ortaklığı, Pasifik Bodrum
+Adi Ortaklı ı ve Merkez Cadde
+Pasifik Madencilik v Ticaret A.Ş.
+Kat:2 Saçıy„
+5
+EĞER.
+===== PAGE 7 =====
+Pasifik PSF
+Pasifik Teknoloji
+Pasifik Teknoloji Grubu
+Pasifik Uluslararası Lojistik
+Grubu
+Pasifik Yenilenebilir Enerji
+Proline
+RES
+Savx Teknoloji
+Seara
+SPKn
+T.C.
+Taha DGKÇŞ
+Takasbank
+TCDD
+TCDD T
+TCDD Taşımacılık A.ş.
+TCMB
+TFRS
+Titra Savunma
+Titra Teknoloji
+TL
+TMS
+TTK/ Türk Ticaret Kanunu
+TTSG
+TÜiK
+UDS
+VUK/ vergi Usul Kanunu
+Windrogen
+YEK
+PSF Pasifik Corp.
+Pasifik Teknoloji A.ş.
+Pasifik Teknoloji A.Ş. ve Pasifik Teknoloji A.Ş.'nin pay
+sahibi olduğu Destel Bilişim Çözümleri A.Ş., Icredible
+Yazılım Teknoloji A.Ş., Ditravo Dijital Hizmet
+Platfomıu A.Ş., Pasifik Group B. V. ve Titra Teknoloji
+Pasifik Eurasia Lojistik Dış Ticaret A.Ş. ve Pasifik
+Eurasia Lojistik Dış Ticaret A.Ş.'nin pay sahibi olduğu
+Pasifik Global Lojistik A.Ş., Pasifik Eurasia Demiryolu
+Tren İşletmeciliği A.Ş., Pasifik ISR Demiryolu Lojistik
+ve Ticaret A. . ve PSF Pasifik Co
+Pasifik Yenilenebilir Enerji Sanayi ve Ticaret A.Ş.
+Proline Bilişim Sistemleri ve Ticaret A.Ş.
+Rüzgar Enerjisi Santrali
+Savx Teknoloji ve Havacılık A.Ş.
+Seara La Cetate SRL
+6362 Sayılı Sermaye Piyasası Kanunu
+Türkiye Cumhuriyeti
+Taha Doğalgaz Kombine Çevrim Santrali
+İstanbul Takas ve Saklama Bankası A.Ş.
+Türkiye Cumhuriyeti Devlet Demir Yolları
+Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık
+Türkiye Cumhuriyeti Devlet Demir Yolları A.Ş.
+Türkiye Cumhuriyet Merkez Bankası
+Türkiye Finansal Raporlama Standartları
+Titra Savunma Sanayi ve Ticaret A.Ş.
+Titra Teknoloji A.Ş.
+Türk Lirası
+Türkiye Muhasebe Standartları
+14.02.2011 tarih ve 27846 sayılı Resmi Gazete'de
+a ımlanan 6102 sa ılı Türk Ticaret Kanunu
+Türkiye Ticaret Sicil Gazetesi
+Türkiye İstatistik Kurumu
+Uluslararası Değerleme Standartları
+Ve benzeri
+10.01.1961 tarih ve 10703 sayılı Resmi Gazete'de
+a ımlanan 213 sa ılı Ver i Usul Kanunu
+Windrogen Elektrik Üretim Depolama Sanayi ve Ticaret
+Yenilenebilir Enerji Kaynakları
+İNTEGRAL
+KUL
+6
+===== PAGE 8 =====
+YEKDEM
+Yıldız Pazar
+Yenilenebilir Enerji Kaynakları Destekleme
+Mekanizması
+Borsa'ya ilk kotasyonda halka arz edilen kısmın piyasa
+değeri 1.000.000.000 TL ve üzeri olan payların işlem
+örece i azar
+Yönetim Kurulu
+Yeminli Mali Müşavir
+UL DEĞ
+. Sk.
+7
+===== PAGE 9 =====
+I. Rapor Bilgileri
+1.1. Raporun Tarihi
+1.2. Raporun Sayısı
+1.3. Raporun Türü
+1.4. Değerlemeyi Yapan Şirketin
+Unvanı
+1.5. Değerlemeyi Yapan Şirketin
+Yetki Belgesi
+1.6. Değerlemeyi Yapan Şirketin
+Adresi
+1.7. Değerleme Yapılacak Varlık
+1.8. Müşterinin Unvanı
+1.9. Müşterinin Adresi
+1.10. Değerleme Tarihi
+1.11. Değerleme Para Birimi
+1.12. Dayanak Sözleşmenin Tarihi
+1.13. Müşteri ve Diğer Tüm
+Kullanıcılar
+1.14. Müşteri ile Olan İlişkinin
+Niteliği
+02.09.2025
+FTR-2025/05
+Fiyat Tespit Raporu
+. İntegral Yatırım Menkul Değerler A.Ş.
+İşbu Fiyat Tespit Raporu, 15.01.2016 tarih ve G-
+027 (387) sayılı yetki belgesine sahip geniş
+yetkili aracı kurum statüsünde olan İntegral
+İntegral
+Yatırım tarafından hazırlanmıştır.
+Yatırım SPK'nın internet sitesinde yayımlanan
+"Gayrimenkul Dışındaki Varlıkları Değerlemeye
+Yetkili Kuruluşlar” arasındadır.
+Büyükdere Caddesi Saat Sokak Spine Tower
+No:5 Kat:2 Maslak-Sarıyer/İstanbul
+Pasifik Holding A.Ş. paylarının tamamının değeri
+bulunarak, halka arz edilecek I TL nominal
+değerli payın fiyatı hesaplanmıştır.
+Pasifik Holding A.Ş.
+. Kızılırmak Mah. Dumlupınar Bul. Next Level
+No:3A iç Kapı No:1 Çankaya/ANKARA
+11.07.2025
+. Türk Lirası
+09.10.2024
+İşbu rapor Pasifik Holding, İntegral Yatırım ve
+Halk Yatırım arasında 09.10.2024 tarihinde
+imzalanmış olan "Halka Arza Aracılık ve
+Finansal Danışmanlık Sözleşmesi” kapsamında
+hazırlanmıştır.
+İşbu rapor ve içinde yer alan veriler VII-128.1
+sayılı Pay Tebliği'nin hükümleri uyarınca KAP'ta
+açıklanacaktır.
+İntegral Yatırım'ın 09.10.2024 tarihinde
+imzalanan "Halka Arza Aracılık ve Finansal
+Danışmanlık Sözleşmesi" dışında değerleme
+konusu Şirket ile önemli bir ilişkisi veya
+bağlantısı bulunmamaktadır. Şirket ile İntegral
+Yatırım arasın a çıkar çatışması veya herhangi
+8
+İNTEGRAL.
+===== PAGE 10 =====
+bir menfaat çatışması bulunmamaktadır. Şirket ile
+İntegral Yatırım arasında herhangi bir sermaye
+ilişkisi yoktur. İntegral Yatırım'ın "Halka Arza
+Aracılık ve Finansal Danışmanlık Sözleşmesi”
+kapsamında elde ettiği ve/veya edeceği proje
+yönetim ücretleri ile yönetim ve satış komisyonu
+haricinde herhangi bir ekonomik çıkarı
+bulunmamaktadır.
+1.15. Değerlemeyi Gerçekleştirenin İsim/Unvan ve Sicil/Lisans Bilgileri:
+İşbu fıyat tespit raporunu hazırlayan ekip, 20 yılın üzerinde sermaye piyasası tecrübesine
+sahip ve Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı (Belge No:205910) belgesi sahibi
+İntegral Yatırım Kurumsal Finansman Birimi Genel Müdür Yardımcısı olarak görev yapan
+Osman İlker Savuran tarafından yönetilmiş olup, ekip lideri Sermaye Piyasası Mevzuatı
+uyarınca hazırlanan bu raporu hazırlayabilmek için gerekli kalite, ehliyet ve 7 yıllık tecrübeye
+sahiptir.
+Osman İlker Savuran, 1996 yılında Orta Doğu Teknik Üniversitesi Ekonomi bölümünden
+lisans derecesi ile mezun olmuştur. 2008 yılında İstanbul Teknik Üniversitesi Gayrimenkul
+Geliştirme programından Yüksek Lisans derecesini almıştır.
+Altınbaş Üniversitesi Hukuk bölümünde 2016 yılında ikinci lisans eğitimini tamamlayan
+Savuran halen İstanbul Ticaret Üniversitesi'nde Özel Hukuk alanında doktora çalışmalarına
+devam etmektedir. Savuran, iş hayatına 1997 yılında Hazine Müsteşarlığı'nda başlamıştır.
+1999 yılında Sermaye Piyasası Kurulu'na geçerek 2006 yılına kadar söz konusu kurumda
+görev yapmıştır.
+2006 yılında Türkiye Semıaye Piyasaları Birliği'nde Genel Sekreter Yardımcısı olarak
+göreve başlamış, 2015 yılına kadar inceleme, hukuk, eğitim ve idari mali işler bölümlerinden
+sorumlu olarak; 2015 yılından itibaren araştırma ve istatistik bölümü, uluslararası ilişkiler
+bölümü, eğitim ve kurumsal iletişim bölümünden sorumlu olarak görev yapmıştır. Mart 2021
+tarihinden itibaren İntegral Yatırım'da Kurumsal Finansmandan Sorumlu Genel Müdür
+Yardımcısı olarak görev yapmaktadır.
+Ekip lideri değerlemeyi tarafsız, yansız ve profesyonelce gerçekleştirmek için gerekli
+niteliklere, kabiliyete ve deneyime sahiptir, ek olarak tarafsız ve önyargısız bir değerleme
+yapabilmesini sınırlayabilecek herhangi bir etmen bulunmamaktadır.
+2. Yönetici Özeti
+2.1. Değerleme Çalışmasının Amacı, Konusu ve Dayanağı
+SPK'nın VII-1281 sayılı Pay Tebliği'nin 29'uncu maddesi uyarınca, halka arz edilecek payların
+satış fiyatının borsa fiyatından farklı veya nominal değerinden yüksek olması durumunda, söz
+konusu satış fiyatı ve bu fiyatın hesaplanmasında kullanılan yöntemlere ilişkin olarak "Fiyat
+Tespit Raporu” hazırlanması gerekmektedir.
+İNTEGRAL.
+9
+===== PAGE 11 =====
+11.07.2025 tarih ve FTR-2025/05 sayılı işbu "Fiyat Tespit Raporu”, 09.10.2024 tarihinde
+Pasifik Holding, İntegral Yatırım ve Halk Yatırım arasında imzalanmış olan "Halka Arza
+Aracılık ve Finansal Danışmanlık Sözleşmesi” gereği Pasifik Holding'in halka arz edilmesi
+planlanan beher pay fiyatının belirlenmesi amacıyla hazırlanmıştır.
+İşbu rapor halka arz edilmesi planlanan Pasifik Holding paylarının satış fiyatının, payların
+nominal değerinden yüksek olması nedeniyle hazırlanmış olup, söz konusu satış fiyatı ve bu
+fiyatın hesaplanmasında kullanılan yöntemlere ilişkin olarak görüş bildirmek dışında hiçbir
+amaca hizmet etmemektedir.
+2.2. Çalışmanın Kapsamı ve Kısıtlamalar
+Bu çalışma Pasifik Holding tarafindan sağlanan bilgiler kullanılarak hazırlanmış olup, Pasifik
+Holding' mevcut yapısı ve geleceğe ilişkin beklentileri de göz önünde bulundurulmuştur.
+Bununla birlikte, Türkiye ekonomisinin gösterdiği ve göstereceği tahmin edilen performans da
+dikkate alınmıştır.
+İşbu rapor, değerleme ile ilgili olarak aşağıda belirtilen sınırlayıcı koşulları bünyesinde
+barındırmaktadır.
+İntegral Yatırım değerleme çalışmasındaki analize esas verilerin doğru ve güvenilir
+olduğunu özen ve dikkatle sorgulamakta ve araştırmaktadır. Bilgi ve belgeler makul
+ölçüde değerlendirildiğinde bariz şekilde gerçeğe aykırı olduğuna ilişkin bir şüpheye
+ulaşılmamıştır. Bununla birlikte, İntegral Yatırım elde edilmiş bilgi ve belgelerin doğru
+olduğunu ve ticari ve hukuki olarak gizli beklenmedik herhangi bir durum veya engeli
+olmadığını taaahhüt edememektedir.
+Şirket'in rekabet ettiği pazar ve ürünlere ilişkin bağımsız bir kuruluş tarafından
+gerçekleştirilmiş bir ticari inceleme raporu bulunmamaktadır. Dolayısıyla, Pasifik
+Holding'in sektördeki konumunu bağımsız bir kuruluşun raporuna dayandırarak
+belirlemek mümkün olmadığından, verilen tahminlerin bağımsız bir rapor ile
+kıyaslanması mümkün değildir.
+Tarafımızca Pasifik Holding ile ilgili herhangi bir hukuki veya vergisel durum tespiti
+yapılmamıştır. İntegral Yatırım, değerleme çalışması kapsammda, Şirket'in aktiflerinin
+fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir araştırma yapmadığı gibi;
+bu konularda İntegral Yatırım'ın herhangi bir sorumluluğu da bulunmamaktadır.
+Muhataplarca değerlendirme yapılırken, raporda ifade edilen değerin hukuki ve vergi
+durum tespitleri haricinde belirlendiği göz ardı edilmemelidir.
+Değerleme çalışması sırasında, Pasifik Holding faaliyetlerinin yürütülmesi için gerekli
+olan tüm yasal koşulları haiz olduğu kabul edilmiş ve bu husus ayrıca incelenmemiştir.
+Yapılan değerleme çalışması kapsamında İntegral Yatırım tarafından genel kabul
+görmüş denetim standardına göre tam kapsamlı veya sınırlı bir denetim çalışması
+yapılmamıştır. Değerleme kapsamında kullanılan geçmiş yıllara ait finansal bilgiler
+(özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve
+bağımsız denetim firmasının denetim/incelemesinden geçmiş olup, bu bilgilerin
+güvenilir bir kaynak olduğu varsayılmıştır.
+Elde edilen bilgilerin objektif ve bağımsız bir şekilde sorgulanması sonucunda
+oluşturulan ve makul oldukları düşünülen verilere göre hazırlanan işbu raporda,
+10
+İNTEGRAŞ,
+===== PAGE 12 =====
+verilerin kullanılmasında gösterilen özene rağmen, şartlar ve olayların beklenildiği gibi
+gelişmemesi ve gelecekte yaşanabilecek olumsuz gelişmeler dolayısıyla Şirket aktifinde
+bulunan finansal yatırımların değeri ve dolayısıyla da Şirket değerinin öngörülen
+şekilde oluşmaması mümkündür.
+Şirket hakkında analiz yapmak ve yatırım kararı oluşturmak isteyen yatırımcıların, Şirket'e ait
+olan KAP ve diğer kamuya açık kaynaklarda ilan edilmiş bulunan tüm finansal tabloları,
+finansal tabloların dipnotlarını, bağımsız denetçi raporlarını, BMD tarafından hazırlanan
+26.08.2025 tarihli finansal yatırımlara ilişkin değerleme raporlarını ve Şirket'in faaliyetleri ile
+finansal durumu hakkında kapsamlı bilgi ve görüş içeren izahnameyi ayrıntılı bir şekilde
+incelemeleri gerekmektedir.
+2.3. Uygunluk Beyanı
+İşbu rapor, SPK'nın 111.62-1 sayılı Sermaye Piyasasında Değerleme Standartları Hakkında
+Tebliği gereği Uluslararası Değerleme Standartları ve Sermaye Piyasası Kurulu Karar
+Organı'nın 11.04.2019 tarih ve 21/500 sayılı kararına uygun olarak hazırlanmış olup, söz
+konusu değerleme çalışmasını yürüten ekibin ve İntegral Yatırım'ın işbu değerleme tarihi
+itibarıyla Sermaye Piyasası Kurulu Karar Organı'nın 11.04.2019 tarih ve 21/500 sayılı
+kararında yer verilen şartları haiz olduğu ve "Gayrimenkul Dışındaki Varlıkları Değerlemeye
+Yetkili Kuruluşlar” listesinde yer aldığı beyan edilmektedir.
+2.4. Kullanım Dağıtım ve Yayıma İlişkin Kısıtlamalar
+İşbu rapor muhatabı olan Pasifik Holding'in dahili kullanımı ve halka arz işlemiyle ilgili
+olabilecek kamu kurumlarının kullanımı ile sınırlıdır. VII-128.1 sayılı Pay Tebliğ hükümleri
+gereğince KAP'ta yayımlanacak olan bu rapor İntegral Yatırım'ın yazılı izni olmadan, kısmen
+veya tamemen yayımlanamaz, kopyalanamaz, çoğaltılamaz veya dağıtılamaz.
+2.5. Değerleme Çalışmasında Kullanılan Verilere İlişkin DeğerIendirme ve Beyan
+İşbu raporda yer verilen değerlendirmelere esas teşkil eden veriler, Deneyim Bağımsız Denetim
+ve Danışmanlık A.Ş. tarafindan bağımsız denetimden geçirilen 2023 ve 2024 yıllık ve
+30.06.2025 tarihinde sona eren ara döneme ait finansal tablolar, kamuya açık olan kaynaklardan
+edinilen bilgilere, Şirket'ten talep edilen diğer bilgi ve belgelere ve Finnet veri tabanından
+edinilen veriler ile İntegral Yatırım'ın bulgu ve tahminlerine dayanmaktadır.
+İntegral Yatırım olarak işbu raporda yer alan bilgilerin anlamını değiştirecek nitelikte bir
+eksiklik bulunmaması için her türlü özenin gösterilmiş olduğunu beyan etmekle birlikte,
+tarafımızla paylaşılan bilgilerin doğru olmadıklarının ortaya çıkması halinde İntegral Yatırım
+ve çalışanlarınca herhangi bir sorumluluk kabul edilmeyecektir.
+2.6. Değerleme Çalışmasında Kullanılan Değer Esası ve Beyan
+Değerleme, görevin koşulları ve amacına uygun şekilde Pazar Değeri'nin tespiti amacıyla,
+Maliyet Yaklaşımı ile Pazar Yaklaşımı kapsamında ele alınan Toplama Yöntemi ve Borsadaki
+Kılavuz Emsaller Yönteminin kullanılması ile yürütülmüş olup, uluslararası kabul görmüş olan
+bu iki yöntemin Şirket'in değerinin belirlenmesinde uygun olduğu kanaatindeyiz.
+İNTEGR- L
+11
+'M •-NKUL OEC
+===== PAGE 13 =====
+2.7. Değerleme Çalışmasında Uyulan İlkeler
+İşbu raporda yer alan değerleme çalışmasının, SPK'nın 111-62.1 sayılı Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ ve Uluslararası Değerleme Standartları dikkate
+alınarak, aşağıda belirtilen etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket
+ve Şirket hissedarlarına zarar vemeyecek biçimde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda
+bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve
+bildirilmemiştir.
+İntegral Yatırım, önceden belirlenmiş fikirleri ve sonuçları içeren bir görevi kabul
+etmemiştir. Değerleme işi gizlilik içinde ve basiretli bir şekilde yürütülmüştür.
+Değerleme çalışmaları yürütülürken bağımsız ve tarafsız olunmuştur. Bağımsızlığa ve
+tarafsızlığa güçlüğe düşürülebilecek teklif veya taleplerde bulunulmamıştır ve bu
+yöndeki teklif veya talepler kabul edilmemiştir, İşbu rapor kişisel çıkar gözetmeksizin
+hazırlanmıştır.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme
+raporunda yer alan diğer bağımsız ve objektif tavsiyelere bağlı değildir.
+Değerleme kapsamında kurulan ilişkilerde ve gerçekleştirilen çalışmalarda doğru
+beyana dayalı, meslek kurallarına uygun, zamanında ve eksiksiz hareket edilerek güveni
+zedeleyici hareketlerden özenle kaçınılmıştır.
+Değerleme görevinin planlaması, yürütülüp sonuçlandırılması ve değerleme raporunun
+hazırlanması safhalarında gerekli mesleki özen ve titizlik gösterilmiştir.
+Değerleme kapsamında sahip olunan maddi, teknolojik ve beşeri kaynaklar etkin ve
+verimli şekilde kullanılmıştır.
+Değerleme çalışması yürütülürken mesleki faaliyetler haksız rekabete yol açmayacak
+şekilde meslek adabını dikkate almıştır. Ticari amaçlarla birlikte toplumsal yarar ve
+çevreye saygı da gözetilmiştir.
+Değerleme çalışmasında kullanılan yaklaşım ve yöntemler değerlemenin amacına
+uygun şekilde değerlendirilmiş ve belirlenmiştir.
+2.8. Değerleme Sonucu
+Şirket'in halka arz edilecek pay başına değerinin tespitinde aşağıdaki iki temel yöntem
+kullanılmıştır.
+a) Maliyet Yaklaşımı: Toplama Yöntemi
+b) Pazar Yaklaşımı: Borsadaki Kılavuz Emsaller Yöntemi
+Şirket'in değerlemesinde Toplama ve Borsadaki Kılavuz Emsaller Yöntemlerine verilen
+ağırlıklar aşağıdaki tabloda yer almakta olup, %25,00 oranında halka arz isk ntosunun da
+12
+İNTEGRAL.
+===== PAGE 14 =====
+uygulanması neticesinde 26.955.518.106 TL Şirket Değeri 'ne ulaşılmıştır. Buna göre, ödenmiş
+sermayesi 18.000.000.000 TL olan Şirket'in pay başına halka arz fiyatı 1,50 TL olarak
+hesaplanmıştır. Sermaye artırımı yoluyla halka arz edilecek payların toplam nominal değeri
+4.000.000.000 TL olup, halka açıklık oranı %20,00 olarak hesaplanmıştır.
+Pasifik Holding A.ş.
+Değerleme Sonucu (TL)
+Kullanılan Yöntemler
+Mali et Yakla ımı-To lama Yöntemi
+Pazar Yaklaşımı-Borsadaki Kılavuz Emsaller
+Yöntemi
+irket De eri
+Halka Arz İskontosu
+İskontolu irket De eri
+Ödenmi Serma re
+Halka Arz Fi atı
+Halka Arz Edilecek Payların Değeri
+Halka Arz Bü üklü ü
+Halka A ıkhk Oranı
+3. Şirket Hakkında Bilgiler
+3.1. Halka Arzın Gerekçesi
+Şirket Değeri
+30.202.261.183
+41.679.120.433
+Sat ekli
+Sermaye Artırımı
+Ortak Satı ı
+Ağırlık
+50
+50,000/0
+Nominal
+2.000.000.000
+2.000.000.000
+4.000.000.000
+Ağırlıklandırılmış
+irket DC eri
+15.101.130.592
+20.839.560.216
+35.940.690.808
+25
+26.955.518.106
+18.000.000.000
+1 50
+Tutar
+3.000.000.000
+3.000.000.000
+6.000.000.000
+20 0096
+Şirket paylarının halka arzı ile kaynak elde edilmesi, kurumsallaşma, Şirket değerinin ortaya
+çıkması, Şirket'e değer yaratacak yatırım fırsatlarının fonlanması, bilinirlik ve tanınırlığın
+pekiştirilmesi, şeffaflık ve hesap verebilirlik ilkelerinin güçlü bir şekilde uygulanması, Şirket'in
+kurumsal kimliğinin güçlendirilmesi hedeflenmektedir.
+3.2. Şirket Hakkında Genel Bilgiler
+Şirket'in ticaret unvanı Pasifik Holding A.Ş. olup, Şirket'in işletme adı bulunmamaktadır.
+Şirket'e ilişkin genel bilgiler aşağıdaki gibidir.
+şirket Hakkında Genel Bilgiler
+Hukuki Statüsü
+Tabi Olduğu Yasal
+Mevzuat
+Kurulduöu Ülke
+Merkez Adresi
+Telefon
+Fax
+İnternet Adresi
+3.2.1. Ortaklık Yapısı
+Anonim irket
+T.C. Kanunları
+Türki e Cumhuri eti
+Kızılırmak Mah. Dumlupınar Bul. Next Level No:3A İç Kapı
+No:1 anka a/ANKARA
++90 312 285 47 72
++90 312 285 47 80
+www. asifik.com
+Şirket'in 01.10.2024 tarihinde gerçekleştirilen son genel kurul toplantısı ve rapor tarihi
+itibarıyla ortaklık yapısına ilişkin bilgiler aşağıdaki tabloda gösterildiği şekildedir.
+13
+İNTEGRAL
+Ivıas
+===== PAGE 15 =====
+Sermaye Payı ve Oranı
+Ortağın
+Adı Soyadı
+Fatih ERDOĞAN
+Abdülkerim FIRAT
+Mehmet ERDOĞAN
+TOPLAM
+Pay
+Grubu*
+Son Genel Kurul Toplantısı
+Rapor Tarihi İtibariyle
+01.10.2024
+(TL)
+ı .ooo.ooo.ooo
+5.000.000.002
+ı .ooo.ooo.ooo
+4.999.999.999
+ı .ooo.ooo.ooo
+4.999.999.999
+18.000.000.000
+5,56
+27,78
+5,56
+27,78
+5,56
+27,78
+100
+(TL)
+ı .ooo.ooo.ooo
+5.000.000.002
+ı .ooo.ooo.ooo
+4.999.999.999
+ı .ooo.ooo.ooo
+4.999.999.999
+18.000.000.000
+5,56
+27,78
+5,56
+27,78
+5,56
+27,78
+100
+* A grubu payların 5 oy hakkı bulunmaktadır.
+** Yüzdeler, küsuratlarından yuvarlanmasından dolayı toplamda %100 etmeyebilir.
+3.2.2. Şirket Faaliyetlerini Tanıtıcı Bilgiler
+İhraççı, yatırım holding olmasının bir gereği olarak esas sözleşmesin yer alan amaç ve faaliyet
+konusuna uygun bir şekilde, kar yaratma yeteneğine veya potansiyeline sahip sermaye
+şirketlerinin sermayelerine yatırım yapmaktadır. İhraççının esas sözleşmesine göre amacı;
+kurulmuş veya kurulacak şirketlerin sermaye veya yönetimine katılarak bunların yatırım,
+finansman, organizasyon ve yönetim meselelerini toplu bir bünye içerisinde yönetmektir. Bu
+suretle ekonomik dalgalanmalara karşı yatırımların güvenliği artımıak, böylece bu şirketlerin
+sağlık bir şekilde milli ekonominin gereklerini uygun olarak gelişmelerinin ve devamlılıklarını
+teminat altına almak ve bu amaca uygun ticari, sınai ve mali işlerde bulunmaktır.
+İhraççı, yatırımlarını sermaye kazancı (değer artış) ve/veya yatırım geliri (kâr payı) elde etmek
+amacıyla yapmış ve uygun bir vade için çıkış stratejisi oluşturmuştur. İhraççı'nın yatırımcısı
+konumunda olan ve mevcut durumda 3 gerçek kişi ortağı bulunmaktadır. İhraççı bahse konu
+yatırımlarını uzun vadeli stratejik yatırımlar kapsamında değerlendirmemektedir ve bu
+yatırımlardan uygun koşullar oluştuğunda, halka arz/kurumsal yatırımcılara satış/tahsisli satış
+gibi çeşitli yöntemler ile çıkış sağlamayı hedeflemektedir.
+Şirket'in yatırımları; inşaat ve gayrimenkul, enerji, madencilik, uluslararası lojistik, teknoloji-
+bilişim ve orman ürünleri sektörlerindedir.
+İhraççı, yeni yatırım alanlarının saptanması, projelendirilmesi ve gelecek planlarının
+yapılmasında dünyadaki gelişmeleri takip etmektedir. Dünya ekonomisi, ülke ekonomisi, siyasi
+ve jeopolitik istikrar göz önünde tutulmaktadır. İhraççı yeni yatırımlarda risk alabilir. Bu
+çerçevede, İhraççı yaptığı yatırımlarda firsatları gözeteceği gibi risk-getiri dengesini de
+sağlamayı hedeflemektedir.
+İhraççı, mevcut yatırımlarının süresini ortalama 5 yıl olarak belirlemiş olup, yatırım stratejisini
+ve çıkış senaryosunu dünya ve ülke ekonomisi ile birlikte uluslararası piyasalarda meydana
+gelen gelişmeler doğrultusunda yılda en az bir kere olmak üzere periyodik olarak gözden
+geçirmeyi ve gerekli durumlarda revize etmeyi planlamaktadır. Çıkış stratejisi olarak halka açık
+şirketler olan Pasifik G YO, Pasifik Eurasia ve Pasifik Teknoloji paylarının borsada satış
+İNTEGRAL
+MENKUL DEĞER
+14
+===== PAGE 16 =====
+yöntemi ve potansiyel yerli ve yabancı yatırımcılara satış; diğer şirketler için ise halka arz
+suretiyle payların satış yöntemlerinin uygulanması planlanmaktadır.
+Faaliyet gösterilen sektörlere ve pazarlara ilişkin detaylı inceleme İzahnamenin 7.2. numaralı
+bölümünde yer almakta olup, işbu Fiyat Tespit Raporu'nda değinilmemiştir. İhraççı'nın yatırım
+yaptığı ortaklıklar vasıtasıyla faaliyet gösterdiği alanlar, aşağıdaki gibidir:
+A. İnşaat ve Gayrimenkul: Şirket inşaat ve gayrimenkul sektöründeki yatırımlarını Pasifik
+İnşaat ve Gayrimenkul Grubu vasıtasıyla gerçekleştirmektedir. Söz konusu grup; Pasifik GYO
+ve Pasifik GYO'nun ortağı olduğu Merkez Ankara Adi Ortaklığı, Pasifik Levent Adi Ortaklığı,
+Pasifik Kemerburgaz Adi Ortaklığı, Pasifik Göktürk Adi Ortaklığı ve Pasifik Bodrum Adi
+Ortaklığı, Pasifik Etiler Adi Ortaklığı ve Merkez Cadde'den oluşmaktadır.
+B. Enerji: Şirket'in enerji alanındaki yatırımlarını, Pasifik Enerji Grubu vasıtasıyla yerine
+getirilmektedir. Pasifik Enerji Grubu, Pasifik Yenilenebilir Enerji ile bu şirketin %20'sine sahip
+olduğu Genergy, %100'üne sahip olduğu Windrogen, Pasifik Elektron, Seara ve %34'üne sahip
+olduğu Agronatura'dan oluşmaktadır. Grup depolamalı rüzgâr enerjisi, güneş enerjisi ve
+doğalgaz çevrim ve elektrik tedarik faaliyetlerinde bulunacaktır.
+C. Madencilik: Şirket'in madencilik alanındaki yatırımları Pasifik Madencilik tarafından
+yürütülmektedir. Pasifik Madencilik Sivas bölgesinde yer alan maden sahalarında polimetalik
+maden üretimi yapacaktır.
+D. Uluslararası Lojistik: Şirket'in uluslararası lojistik alanındaki yatırımları Pasifik
+Uluslararası Lojistik Grubu vasıtasıyla yerine getirilmektedir. Pasifik Uluslararası Lojistik
+Grubu; Pasifik Eurasia ve bağlı ortaklıkları olan Pasifik Global Lojistik, Pasifik Eurasia DT İ,
+Pasifik ISR, Pasifik Akgünler ve PSF Pasifik Corp. 'dan oluşmaktadır.
+E. Teknoloji-Bilişim Sektörü: Şirket'in teknoloji-bilişim alanındaki yatırımları Pasifik
+Teknoloji Grubu vasıtasıyla yerine getirilmektedir. Pasifik Teknoloji Grubu; Pasifik Teknoloji
+ve bağlı ortaklıkları olan Destel Bilişim, Destel Connect, Icredible, Ditravo, Pasifik Group,
+Proline ve Titra Teknoloji'den oluşmaktadır. Pasifik Teknoloji Grubu; (i) siber güvenlik, (ii)
+yazılım geliştirme, (iii) IT / donamm ve (iv) OT / teknolojik altyapı hizmetleri ve (v) savunma
+ve insansız hava araçları yazılımı olmak üzere 5 ana başlık altında hizmet vermektedir.
+F. Orman Ürünleri Sektörü: Şirket'in orman ürünleri sektöründeki yatırımları Aden Pelet
+vasıtasıyla yerine getirilecektir. Aden Pelet ilk aşamada odun peleti üretimi gerçekleştirmeyi
+planlamaktadır.
+İNTEGRAL
+ENKUL DEĞE
+15
+===== PAGE 17 =====
+GYO
+HerkezMkara
+P8şMk
+Pas mx Kemerbwç.azM Ort*ğl
+P asök Oft*flı
+Pas Botum
+Pa"k Eğler
+Marksı Cadde
+Atın P-"t
+Generm
+Wnthown
+Fas Elemn
+seaıa
+'lik —ekr el
+Kaynak: İ:ahname
+Gaynmenkul
+sektörü
+Orman Urunleri
+Sektorü
+Enerji Sektörü
+PASİFİK HOLDİNG
+Faaliyet Alanı
+Gayrimenkul
+Uluslararası Lojistik
+Teknoloji
+Maden
+Enerji
+Orman Ürünleri
+Lojistik
+Sektorü
+Madencilik
+Sektcrü
+Tekn«ojj
+Sektorü
+Sermavesi
+5.323.560.210
+672.000.000
+600.000.000
+25.000.000
+30.000.000
+30.000.000
+Pashk Eurasia I
+PasihK GWbal LojEük
+Pasm 01
+ER
+Pasak Cup.
+PastM MadencMk
+Pasif*
+Da" Şeşim
+Desta Cönned
+Prohe
+ma Samma
+Saa Teknoloğ
+İhraççı Payı
+Tutar (TL) Oran (0/0)
+yatırım
+tarihi
+27.12.2023
+27.12.2023
+5.04.2024
+18.12.2023
+18.12.2023
+29.12.2023
+Ticaret Unvanı
+Pasifik GYO
+Pasifik Eurasia
+Pasifik Teknoloji
+Pasifik Madencilik
+Pasifik Yenilenebilir
+Enerji
+Aden Pelet
+674.880.000
+120.000.000
+306.000.000
+17.500.ooo
+21.000.000
+24.000.000
+12,67
+17,86
+51
+70
+70
+80
+Kaynak: İzahname
+Pasifik Holding'in mevcut finansal yatırımlarından çıkış stratejileri özetle aşağıdaki gibidir:
+Şirket Adı/Unvanı
+Pasifik GYO
+Pasifik Eurasia
+Pasifik Teknoloji
+Pasifik Madencilik
+Pasifik
+Yenilenebilir Enerji
+Kuruluş
+Yeri
+Ankara
+Ankara
+Ankara
+Ankara
+Ankara
+Faaliyet
+Konusu
+Gayrimenkul
+Uluslararası
+Lojistik
+Teknoloji
+Maden
+Enerji
+Elde Edilme
+Tarihi
+27.12.2023
+27.12.2023
+5.04.2024
+18.12.2023
+18.12.2023
+Doğrudan
+Ortaklık
+Payı (0/0)
+12,67
+17,86
+51
+70
+70
+Finansman Çıkış Tarihi
+Özkaynak
+Özkaynak
+Özkaynak
+Özkaynak
+Özkaynak
+Devam
+Etmekte
+Devam
+Etmekte
+Devam
+Etmekte
+Devam
+Etmekte
+Devam
+Etmekte
+16
+İNTEGRAL
+===== PAGE 18 =====
+İstanbul
+Aden Pelet
+Kaynak: İzahname
+İmalat
+29.12.2023
+80
+Özkaynak
+Devam
+Etmekte
+3.3. Finansal Yatırımlar Hakkında Bilgi
+A) İnşaat ve Gayrimenkul Sektöründeki Faaliyetler:
+Pasifik GYO'nun Esas Sözleşmesi'nin "Şirket' in Amaç ve Konu” başlıklı 3. maddesi uyarınca;
+Pasifik GYO, gayrimenkuller, gayrimenkul projeleri, gayrimenkule dayalı haklar, sermaye
+piyasası araçları ve Sermaye Piyasası Kurulunca belirlenecek diğer varlık ve haklardan oluşan
+portföyü işletmek amacıyla paylarını ihraç etmek üzerinde kurulan ve sermaye piyasası
+mevzuatında izin verilen diğer faaliyetlerde bulunabilen sermaye piyasası kurumu niteliğinde
+kayıtlı sermayeli halka açık anonim ortaklıktır.
+Şirket payları 16 Aralık 2021 tarihi itibariyle Borsa İstanbul A.Ş.'de ("BİST”) işlem görmeye
+başlamıştır. Şirket'in 30 Haziran 2025 tarihi itibariyle sermayesi 5.323.560.210 TL'dir.
+Şirket'in 30 Haziran 2025 tarihi itibarıyla ortakları ve paylarına ilişkin bilgiler aşağıdaki gibidir:
+Pasifik GYO Ortaklık Yapısı
+Ortaklar
+Fatih Erdoğan
+Abdülkerim Fırat
+Mehmet Erdoğan
+Pusula. Porföy Belfrio*sse
+Pasifik Holding
+Diğer
+Toplam
+Sermaye (TL) Oran (%)
+734.801.086,99
+734.801.091,48
+734.801.108,35
+684.942.293
+674.670.774
+1.759.543.856,18
+4.800.000.000
+13,8
+13,8
+13,8
+12,87
+12,67
+33,05
+100,00
+Pasifik GYO'nun portföyünde hali hazırda beş adet proje bulunmaktadır. Bunlar; Merkez
+Ankara Projesi, Next Level İstanbul Projesi, Next Level Country Projesi, Next Level
+Kemer Projesi ve Next Level Bodrum Projesi'dir.
+Merkez Ankara Projesi
+9 Temmuz 2015 tarihinde Emlak Konut ile yapılmış
+olan "Arsa Satışı Karşılığı Gelir Paylaşımı Sözleşmesi”
+(%70 Pasifik Merkez Ankara Adi Ortaklığı %30 Emlak
+Konut paylaşımlı) kapsamında Ankara İli, Yenimahalle
+İlçesi, İstasyon Mahallesi'nde 124.476 m2'lik arsa alanı
+içerisinde inşa edilmekte olan projenin toplam inşaat
+alanı 1.182.985,72 m2'dir. Emlak Konut ile yapılan
+sözleşmeye göre, güncel Yüklenici Payı Toplam
+.042.863,80 TL'dir.
+Geliri 12.
+ve. 47305
+ş.
+17
+===== PAGE 19 =====
+Proje; Ankara kent merkezinde, Atatürk Kültür Merkezi Başkent Millet Bahçesi'nin güneyinde,
+Ankara Üniversitesi Tandoğan Kampüsü'nün kuzeyinde yer almaktadır. Taşınmaz kuzeyinden
+Hipodrom Caddesi, güneyinden Ankara Bulvarı ve Celal Bayar Bulvarı, batısından Mevlâna
+Bulvarı ile çevrili olup doğusunda Ankara Büyükşehir Belediyesi Başkanlığı Binası yer
+almaktadır. Projenin konumlu olduğu bölgede; Anıtkabir, Büyükşehir Belediyesi, Ankara Etiler
+Orduevi, Ankara Emniyet Müdürlüğü, Ankamall AV M, TCDD Tren Garı ve Ankara Arena
+Kapalı Spor Salonu gibi önemli yerler bulunmaktadır. Bölge, Ankara Şehrinin en merkezi
+bölgelerinden olup birçok kamu kurumu, üniversite, alışveriş merkezi yakın konumda yer
+almaktadır. Taşınmaz çevresinde ve özellikle parselin üç yönünde kentin önemli ulaşım
+arterleri yer almaktadır. Tren garı/hızlı tren garı ve metro istasyonu bölgeye alternatif ulaşım
+imkanları sunmaktadır.
+Proje kapsamından 3 blok kamu ofisi, I blok cami, 6 blok şehir süiti, 5 blok konvansiyonel
+konut, 2 blok teras ofisi, I blok ofıs ve işyeri, 4 blok rezidans, AVM ve kapalı otopark inşa
+edilmektedir. Projenin fazlar halinde 2029 yılında tamamlanması beklenmektedir. Güncel
+durumda projenin tamamlanma oranı %76'dır.
+Merkez Ankara Projesi'nin 04 Nisan 2022 tarihinde alınmış olan yapı ruhsatlarında 21 Mart
+2024 tarihinde revizyona gidilmiştir. Tadilat Yapı Ruhsatı ile projedeki konut sayısı 483 adet
+artarak 1.578 adetten 2.061 adete yükseltilmiş, 1.781 adet olan ticari ünite sayısı ise 535
+azalarak 1.245 adet olacak şekilde revize edilmiştir.
+Next Level İstanbul Projesi
+Next Level İstanbul Projesi, 29 Nisan 2021
+tarihinde Emlak Konut ile Pasifik Levent Adi
+Ortaklığı arasında yapılmış olan "Arsa Satışı
+Karşılığı Gelir Paylaşımı Sözleşmesi” (%55
+Pasifik Levent Adi Ortaklığı- %45 Emlak Konut
+paylaşımlı) kapsamında, İstanbul İli, Beşiktaş
+İlçesi, Ortaköy Mahallesi, 1799 ada I parselde yer
+almakta olup toplam 14.445,83 m2 arsa alanı
+içerisinde inşa edilmektedir. Projenin toplam yapı
+inşaat alanı 101.302,43m2'dir. Beşiktaş Barbaros Bulvarı üzerinde yer alan 6 adet askeri lojman
+binasının bulunduğu parseller önce Jandarma Genel Komutanlığı tarafından protokol ile
+TOKİ'ye devredildi. Ardından söz konusu parseller Çevre, Şehircilik ve İklim Değişikliği
+Bakanlığı tarafindan 13 Ocak 2021 'de "Rezerv Yapı Alanı” ilan edildi. 6 adet lojman binasının
+bulunduğu parseller için Emlak Konut tarafından hazırlanan yeni imar planı I Şubat 2021 'de
+onaylanmıştır. İnşaat ruhsatı 25 Ocak 2023 tarihinde alınmış olup, güncel inşaat ilerleme
+seviyesi yaklaşık %52'dir. Satışları devam etmekte olan ve A, B, C bloklardan oluşan proje,
+161 adet rezidans, 44 adet ofıs ve ticari bağımsız bölüm olmak üzere toplam 205 bağımsız
+bölümden oluşmaktadır.
+İNTEGRAL
+MENKUL
+c;730ş1E4'.'
+18
+===== PAGE 20 =====
+Proje, Pasifik G Y O'nun %99, Pasifik İnşaat'ın %1 hissesine sahip olduğu Pasifik Levent Adi
+Oftaklığı tarafindan gerçekleştirilmekte olup, 2023 yılında satışa çıkmıştır. 26.09.2023
+tarihinde Emlak Konut'a ait tüm bağımsız bölümler (137 adet) Pasifik G YO tarafından satın
+alınmıştır.
+Next Level Country Projesi
+İstanbul İli, Eyüpsultan İlçesi, Mithatpaşa Mahallesi, 246
+Ada, 5 Parsel'de kayıtlı 42.596,97 m2'lik arsada
+geliştirilen Next Level Country projesi konut ve ticari
+birimlerden oluşmaktadır. Söz konusu projeye ilişkin
+inşaat ruhsatı 09 Ocak 2023 tarihinde alınmış olup,
+hafriyat ve zemin iyileştirmelerine yönelik inşaat
+faaliyetleri devam etmektedir. Güncel inşaat ilerleme
+seviyesi yaklaşık %10'dur. 23 adet bloktan oluşan
+projenin yapı inşaat alanı 82.493,70 m2'dir. Söz konusu
+proje, 158 adet konut ilc 22 adet ofis ve işyeri olmak üzere toplam 180 bağımsız bölümden
+oluşmaktadır.
+Proje, izahname tarihi itibarıyla Pasifik GYO'nun %41,5, Pasifik İnşaat'ın %1 ve Halk
+GYO'nun %57,5 hissesine sahip olduğu Pasifik Kemerburgaz Adi Ortaklığı tarafından
+gerçekleştirilmekte olup lansman hazırlıkları yapılmaktadır.l Projenin tamamlanma oranı
+%3 'tür.
+Next Level Kemer Projesi
+8,
+İstanbul İli, Eyüpsultan İlçesi, Mithatpaşa Mahallesi,
+244 Ada I Parsel'de kayıtlı 35.966,98 m2'lik arsada
+geliştirilen ve satışları devam eden Next Level Kemer
+konut projesinin inşaat ruhsatı 09 Ocak 2023 tarihinde
+alınmış, tadilat ruhsatı 29 Aralık 2023 tarihinde alınmış
+olup inşaat faaliyetleri devam etmektedir. Güncel inşaat
+ilerleme seviyesi yaklaşık %49'dur. 9 adet bloktan
+oluşan projenin yapı inşaat alanı 78.952,15 m2'dir.
+Satışları devam etmekte olan proje 274 adet konut
+bağımsız bölümden oluşmaktadır.
+1 Pasifik GYO, 24.06.2025 tarihinde Pasifik Kemerburgaz Adi Ortaklığı'ndaki %99 hissesinden %57,5'lik kısmını
+Halk G Y O'ya "Adi Ortaklık Pay Devir Sözleşmesi" kapsamında devretmiştir. Arsa sahibi olan Pasifik G YO (%99)
+ve Pasifik İnşaat (%1) ile Pasifik-Kemerburgaz Adi Ortaklığı arasında %35 Arsa Sahibi Hasılat Payı ve %65 Adi
+Ortaklık Hasılat Payı olacak şekilde hasılat paylaşımı yöntemiyle sözleşme imzalanacaktır.
+19

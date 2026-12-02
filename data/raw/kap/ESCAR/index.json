@@ -1,0 +1,95 @@
+{
+ "code": "ESCAR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 945790,
+   "publishDate": "02.07.2021 16:31:28",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Escar Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_945790_1.pdf",
+     "name": "Tasarruf Sahipleri Satış Duyurusu.pdf",
+     "id": "4028328c7a4e423c017a6759184d1f70",
+     "bytes": 675532
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 945853,
+   "publishDate": "02.07.2021 16:57:06",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Escar Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_945853_1.pdf",
+     "name": "Escar Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7a4e423c017a66ba2f9d10a3",
+     "bytes": 4799774
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 945839,
+   "publishDate": "02.07.2021 16:46:54",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Escar İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_945839_1.pdf",
+     "name": "Escar İzahname 1. Bölüm.pdf",
+     "id": "4028328c7a4e423c017a67729bac0a3f",
+     "bytes": 3776948
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 945933,
+   "publishDate": "02.07.2021 18:20:22",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 949948,
+   "publishDate": "09.07.2021 12:18:53",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "ESCAR Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_949948_1.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d7a4e446d017a8a7402ec7fc8",
+     "bytes": 460742
+    },
+    {
+     "n": 2,
+     "file": "sonuc_949948_2.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d7a4e446d017a8a7402f77fc9",
+     "bytes": 214091
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

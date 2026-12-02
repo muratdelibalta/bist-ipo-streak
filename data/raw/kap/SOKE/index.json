@@ -1,0 +1,98 @@
+{
+ "code": "SOKE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1089556,
+   "publishDate": "23.12.2022 18:11:10",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Söke Değirmencilik San. ve Tic. A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1089556_1.pdf",
+     "name": "Söke Un SPK Onaylı Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c84686b4001853f7b96d62a08",
+     "bytes": 525614
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1089558,
+   "publishDate": "23.12.2022 18:11:25",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Söke Değirmencilik San. ve Tic. A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1089558_1.pdf",
+     "name": "Söke Un Fiyat Tespit Raporu.pdf",
+     "id": "4028328c84686b4001853f7fc9222a92",
+     "bytes": 2680129
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1089549,
+   "publishDate": "23.12.2022 18:09:43",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "Söke Değirmencilik San. ve Tic. A.Ş. İzahname -1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1089549_1.pdf",
+     "name": "Söke Un SPK Onaylı İzahname 1. Kısım.pdf",
+     "id": "4028328c84686b4001853f70976127d9",
+     "bytes": 4790567
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1096398,
+   "publishDate": "09.01.2023 09:51:34",
+   "kapTitle": "QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "FNY, QNBIN",
+   "summary": "SÖKE DEĞİRMENCİLİK SANAYİ VE TİCARET AŞ.Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1096398_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c8588f3010185954154a015f7",
+     "bytes": 144500
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1096546,
+   "publishDate": "09.01.2023 10:33:09",
+   "kapTitle": "ULUSOY UN SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "ULUUN",
+   "summary": "Söke Değirmencilik Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları Hk.",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1099264,
+   "publishDate": "10.01.2023 10:31:32",
+   "kapTitle": "ULUSOY UN SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "ULUUN",
+   "summary": "Söke Değirmencilik Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları Hk.",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": []
+  }
+ ],
+ "rejected_results": []
+}

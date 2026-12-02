@@ -1,0 +1,78 @@
+{
+ "code": "VSNMD",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1384458,
+   "publishDate": "27.01.2025 11:48:41",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1384458_1.pdf",
+     "name": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş. TSSD.pdf",
+     "id": "4028328c949953a20194a6f1d2520b19",
+     "bytes": 452261
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1384479,
+   "publishDate": "27.01.2025 12:18:32",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1384479_1.pdf",
+     "name": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu 1. Kısım.pdf",
+     "id": "4028328c949953a20194a70457950d69",
+     "bytes": 4153214
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1384412,
+   "publishDate": "27.01.2025 10:36:50",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Vişne Madencilik Üretim Sanayi  ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname 1. Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1384412_1.pdf",
+     "name": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş. İzahname 1. Kısım.pdf",
+     "id": "4028328d949955a90194a6a53b000be4",
+     "bytes": 4666443
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1389918,
+   "publishDate": "06.02.2025 12:13:40",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Vişne Madencilik Üretim Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1389918_1.pdf",
+     "name": "VSNMD Halka Arz Satis Sonuclari.pdf",
+     "id": "4028328d949955a90194da88a2cf3547",
+     "bytes": 122236
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

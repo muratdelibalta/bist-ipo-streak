@@ -1,0 +1,85 @@
+{
+ "code": "ATATP",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 937350,
+   "publishDate": "21.05.2021 21:04:39",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "ATP Ticari Bilgisayar Ağı ve Elektrik Güç Kaynakları Üretim Pazarlama ve Ticaret A.Ş.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_937350_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d794d3bd80179900bf46c0056",
+     "bytes": 1223149
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 937351,
+   "publishDate": "21.05.2021 21:05:12",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "ATP Ticari Bilgisayar Ağı ve Elektrik Güç Kaynakları Üretim Pazarlama ve Ticaret A.Ş. -Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_937351_1.pdf",
+     "name": "ATP-Fiyat Tespit Raporu.pdf",
+     "id": "4028328d794d3bd80179900738e8001a",
+     "bytes": 1900771
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 937342,
+   "publishDate": "21.05.2021 21:01:04",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "ATP Ticari Bilgisayar Ağı ve Elektrik Güç Kaynakları Üretim Pazarlama ve Ticaret A.Ş. nin SPK tarafından onaylanan İzahnamesi",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_937342_1.pdf",
+     "name": "İzahname 1.pdf",
+     "id": "4028328d794d3bd801798fb8effa7a65",
+     "bytes": 4624258
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 938872,
+   "publishDate": "30.05.2021 18:48:36",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "ATP Ticari Bilgisayar Ağı ve Elektrik Güç Kaynakları Üretim Pazarlama ve Ticaret A.Ş paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_938872_1.pdf",
+     "name": "KAP_ATP İdari Sorumluluk.pdf",
+     "id": "4028328c794d2f890179bde61e8772fc",
+     "bytes": 351841
+    },
+    {
+     "n": 2,
+     "file": "sonuc_938872_2.pdf",
+     "name": "KAP_ATP Satış Sonuçları.pdf",
+     "id": "4028328c794d2f890179bde61e7772fb",
+     "bytes": 394221
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

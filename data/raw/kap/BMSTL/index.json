@@ -1,0 +1,88 @@
+{
+ "code": "BMSTL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1021298,
+   "publishDate": "15.04.2022 19:00:31",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "BMS Birleşik Metal Sanayi ve Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1021298_1.pdf",
+     "name": "BMS Birleşik Metal TSSD.pdf",
+     "id": "4028328c8029244901802de276d12628",
+     "bytes": 1682396
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1021299,
+   "publishDate": "15.04.2022 19:00:44",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "BMS Birleşik Metal Sanayi ve Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1021299_1.pdf",
+     "name": "BMS Tel Fiyat Tespit Raporu_.pdf",
+     "id": "4028328c8029244901802de3c22d267b",
+     "bytes": 4721056
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1021283,
+   "publishDate": "15.04.2022 18:55:46",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "BMS Birleşik Metal Sanayi ve Ticaret Anonim Şirketi Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1021283_1.pdf",
+     "name": "BMS Birleşik Metal İzahname_1.pdf",
+     "id": "4028328c8029244901802d9b4d341c73",
+     "bytes": 5028585
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1021538,
+   "publishDate": "18.04.2022 18:06:37",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1023429,
+   "publishDate": "25.04.2022 11:55:41",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "BMS Birleşik Metal Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1023429_1.pdf",
+     "name": "BMS Tel_Dağıtım Sonuçları.pdf",
+     "id": "4028328d8029261a01805fd4871932a9",
+     "bytes": 599776
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

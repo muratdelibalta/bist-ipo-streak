@@ -1,0 +1,667 @@
+===== PAGE 1 =====
+Özata Denizcilik Sanayi ve Ticaret Anonim Şirketi
+FİYAT TESPİT RAPORU
+02.07.2024
+'E.r///İEıt/I/iIII)
+Vakıf Yatırım Menkul Değerler A.Ş.
+VAKIF YMRIM(EuL LER A
+kat . uIu 'arduıCad. P . M I
+riP41 k No:1 IBeşiktos3 3
+/
+ı 2 52 77 fax: (2 3620
+ıw va"ifyatirirn.c' .
+Js I icrej Situ 5 228
+Boğ çtKuruı'plarV. 22 008 8359
+Me -1i No ("22fl.ıU83.590OOj7
+
+===== PAGE 2 =====
+İçindekiler
+1. Giriş ............................................................................................................................................... 5
+1.1.Raporun Amacı .................................................................................. 5
+1.2.Proje Ekibi ....................................................................................... 5
+1.3.Etik İlkeler....................................................................................... 6
+1.4. SınırlayıcıŞartlar ............................................................................... 6
+2. Şirket ve FaaliyetleriHakkında Bilgiler .................................................... 7
+2.1. Kuruluş ve Tarihçe ............................................................................ 7
+2.2. Sermaye ve Ortaklık Yapısı ................................................................... 8
+2.3.FaaliyetlereİlişkinBilgiler................................................................... 9
+3. Sektörel Bilgiler .............................................................................. 24
+4. Finansal Veriler ............................................................................... 52
+4.2.Bilanço................................................................................................ 52
+4.3.Gelir Tablosu .................................................................................. 56
+5. Değerleme ..................................................................................... 59
+5.2.Değerleme Yöntemleri ...................................................................... 59
+5.2.1. İndirgenmişNakit Akımları (İNA)Yöntemi ................................. 60
+5.2.1.1. Projeksiyonlar ................................................................... 60
+5.1.1.1.2. Net SatışGelirleri Projeksiyonu .............................................. 60
+5.1.1.1.3. SatışlarınMaliyetive FaaliyetGiderleri Projeksiyonu ................... 62
+5.1.1.1.4. Net İşletmeSermayesi Projeksiyonu ........................................ 63
+5.1.1.1.5. Yatırım Harcamaları Projeksiyonu ........................................... 63
+5.1.1.1.6. AğırlıklıOrtalama Sermaye Maliyeti (AOSM) ............................... 64
+5.1.2. İNA Analizi Sonucu .............................................................. 68
+5.1.3. Çarpan Analizi ................................................................... 69
+5.1.4. Çarpan Analizi Sonucu ......................................................... 77
+5.2. Değer lenie Sonucu ........................................................... 79
+6. Ekler ..................................................................................................... 80
+6.1. EK -1 -FiyatTespitRaporuSorumlulukBeyarn ........................ 80
+6.2. EK -2 -FiyatTespitRaporuYetkinlikBeyanı ........................... 81
+2
+Mrs rJr t' ( )t'tU't3.ÇZ >.
+
+===== PAGE 3 =====
+Kısaltmalar ve Tanımlar
+ABD : Amerika BirleşikDevLetLeri
+AOSM : AğırLıkOrtaLama Sermaye MaLiyeti
+BWTS : BaLast suyu yönetimi
+CNC : BilgisayarSayıLımlıYönetim
+DD : Defter Değeri
+DTO : Deniz Ticaret Odası
+DWT : Deadweight long tons (detveyt)
+F/K : Fiyat/Kazanç
+FAL : KolaytaştırmaKomitesi (FaciLitationCommittee)
+FAVÖK : Faiz,Vergi, Amortisman ve İtfaGiderleri Öncesi Kazanç
+FD : Firma Değeri
+FVÖK : Faiz ve Vergi Öncesi Kazanç
+GES : Güneş EnerjisiSantraLi
+GT : GrosTonaj
+IMCO : Inter -GovernmentaL Maritime ConsuLtative Organization
+IMF : International Monetary Fund
+tMO : InternationaL Maritime Organization
+International Organization for Standardization (UlusLararasıStandartlar
+TeşkiLatı)
+_________________
+IVSC : Uluslararası Değerleme StandartLarı Konseyi
+İK : İnsan Kaynakları
+İMEAK : İstanbulve Marmara, Ege, Akdeniz, Karadeniz BölgeLeri
+İNA : İndirgenmişNakit AkımLarı
+İSG : İşSağLığıve GüvenLiği
+KDV : Katma Değer Vergisi
+LEG : Hukuk Komitesi (Legal Committee)
+LNG : SıvılaştırılmışDoğaLgaz
+MARPOL : DenizLerin GemiLerden KirLenmesini Önleme Uluslararası Sözleşmesi
+MEPC .
+Deniz ÇevresiniKoruma Komitesi (Marine Environment
+ProtectionCommittee)
+MGS : MiLLi Gemi SiciLi
+MLC : Denizcilik Çatışma Sözleşmesi (Maritime Labour Convention)
+MSC : Deniz Emniyeti Komitesi (Maritime Safety Committee)
+Offshore : Kıyıdan uzak
+OHSAS Occupational HeaLth and Safety Management Systems (İşSağLığıve
+GüvenliğiYönetim Sistemi)
+________________
+PD : Piyasa Değeri
+SOLAS : Denizde Can GüvenliğiULuslararası SözLeşmesi
+'
+VAKIF YAR
+r*NKUL
+EGFRLEP. A.Ş.
+OrSS No: -9220.0883.5900011
+
+===== PAGE 4 =====
+SPK : Sermaye PiyasasıKuruLu
+TC : Teknik İşBirLiğiKomitesi (TechnicaLCooperation Committee)
+TMS : Türkiye Muhasebe Standardı
+TTSG : Türkiye Ticaret SiciLiGazetesi
+TUGS : Türk ULusLararası Gemi SiciLi
+TÜİK : Türkiye İstatistikKurumu
+UAB : ULaştırma ve ALtyapı BakanLığı
+UDS : ULusLararası DeğerLeme StandartLarı
+UN : BirLeşmişMiLLetLer
+USD : ABD DoLarı
+WEO 7 Dünya Ekonomik Görünüm
+VA FYA1j' MNKULUE S
+Af
+Th
+I
+fl Vc4et Sicil 'VS228
+kururFiarV.D'2 008 8359
+No:
+
+===== PAGE 5 =====
+1. Giriş
+Sermaye Piyasası Kurulu'nun VII -128.1 sayılıPay Tebliği'nin29.maddesinin 1.fıkrası uyarınca, halka
+arz edilecek payların satış fiyatınınborsa fiyatından farklı veya nominal değerinden yüksek olması
+durumunda, söz konusu satışfiyatıve bu fiyatınhesaplanmasında kullanılan yöntemlere ilişkinolarak
+halka arzda satışa aracılık eden yetkilikuruluşça fiyattespitraporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortakLıkların, sermaye piyasası kurumlarının ve ihraççıların,
+sermaye piyasasımevzuatı uyarınca yaptıracaklarıdeğerleme faaliyetlerindekulLanılacak değerteme
+standartlarına ilişkinesasları düzenleyen Sermaye Piyasası Kurulu'nun 111-62.1 sayılı Sermaye
+Piyasasında DeğerLeme Standartları Hakkında Tebliğ'in 3.maddesinin 1 .fıkrası uyarınca, sermaye
+piyasasımevzuatı uyarınca yapılan değerleme faaLiyetLerinde,Türkiye Değerleme Uzmanları Birliğive
+Türkiye Sermaye Piyasaları BirLiğitarafından yayımLanan ULuslararası DeğerLeme Standartlarına
+uyulması zorunludur.
+Türkiye Sermaye PiyasalarıBirliği'nin23 Haziran 2017 tarih ve 38 sayılıGenelgesi ile Uluslararası
+Değerteme Standartları Konseyi (IVSC) tarafından yayımlanan Uluslararası DeğerLeme StandartLarı
+2017 çaLışmasıçerçevesinde,Türkiye Sermaye PiyasalarıBirLiğive Türkiye Değerleme Uzmanları Birliği
+tarafından yayımLanan "Uluslararası DeğerLeme StandartLan"nın güncellendiğive Kurul'un 22.06.2017
+tarih ve 25/856 sayılıkararı ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu, Özata Denizcilik Sanayi ve Ticaret A.Ş.'nin (bundan böyle
+aşağıda "Şirket veya "Özata Denizcilik" olarak anıLacaktır)halka arz edilecek paylarının satış fiyatı
+ve bu fiyatınhesaplanmasında kuLlanıLan yöntemlere ilişkinoLarak Vakıf Yatırım Menkul Değerler A.Ş.
+(bundan böyle aşağıda "Vakıf Yatırım" olarak anılacaktır) tarafından Uluslararası Değerleme
+Standartları 2017'ye uyumLu şekiLde,Özata DenizciLik ile Vakıf Yatırım arasında 28.03.2024 tarihinde
+imzalanmış olan Fiyat Tespit Raporu SözLeşmesi kapsamında, rapor tarihi itibarıyLaediniLen biLgive
+veriLer çerçevesinde,bilinen ve genel kabuL görmüş değerLeme yöntemLeri kuLLanıLarak hazırLanmıştır.
+Özata Denizcilik ile Vakıf Yatırım arasında çıkar çatışması veya herhangi bir menfaat çatışması
+bulunmamaktadır. Vakıf Yatırım ve Ozata Denizcilik arasında herhangi bir sermaye iLişkisiyoktur. Vakıf
+Yatırım'ın haLka arz işleminedeniyle elde edeceği aracılık komisyonu haricinde doğrudan ya da doLayLı
+olarak halka arzın başarısınabağLanmış bir ekonomik çıkarıbulunmamaktadır.
+1 .1. Raporun Amacı
+Bu rapor, Vakıf Yatırım iLe Özata Denizcilik arasında 28.03.2024 tarihinde imzalanmış oLan FiyatTespit
+Raporu Sözleşmesi kapsamında, Şirket paylarının haLka arzında fiyata esas teşkiLedecek değerin
+Sermaye Piyasası KuruLu'nun 111-62.1 sayıLıSermaye Piyasasında DeğerLeme StandartLarı Hakkında
+Tebliğ'i gereği Uluslararası Değerleme StandartLarı'na uygun olarak belirlenmesi amacıyla
+hazırlanmıştır.
+1.2. Proje Ekibi
+Değerleme çalışması,Vakıf Yatırım'ın konusunda uzman çalışma ekibi tarafından yürütülmüştür. Proje
+Ekibi üyeleri,SPK mevzuatı uyarınca hazırlanan bu raporu hazırlayabilmek içingereklibilgibirikimine
+sahiptir.
+Tuğba AKCA, Kurumsal Finansman Direktörü, çalışma hayatına 2009 yılındamali işlerdepartmanı
+altında bütçe alanında başlamıştır.2011 yıLında Vakıf Yatırım Araştırma ve Stratejidepartmanında
+anaList olarak göreve başlayan Akca, Ekim/2023'den itibaren Vakıf Yatırım Kurumsal Finansman Birimi
+Direktörü olarak görev yapmaktadır. Kariyeriboyunca finans ve finans dışıfarklı sektörlerde pek çok
+şirketiinceleyen ve söz konusu şirketlereyönelik analiz değerleme ve raporlama yapan Akca, Istanbul
+BilgiÜniversitesi İşletmeBölümü'nden lisans derecesine, SPK Düzey 3 (belge no:203562) ve Türev
+Araçları(belge no:304802) Lisansları na sahiptir.
+VA1F YATIRIM ME/ıKULDEĞ LER 4Ak Mah. Eh ua M d!n Cad. P f ı
+fluMe ..is No
+
+===== PAGE 6 =====
+Mehmet Doğa DOĞMUŞ, Kurumsal Finansman Birimi Müdür Yardımcısı, iş hayatına vergi denetimi
+alanında başlamıştır.Haziran/2022'den itibaren Vakıf Yatırım Kurumsal Finansman Biriminde görev
+yapmakta oLup, pek çok halka arz projesinde aktif rol atmıştır.Ankara ÜniversitesiSiyasal Bilgiler
+Fakültesi Çalışma Ekonomisi ve Endüstri ilişkileriböLümünden Lisans derecesine sahip olan Doğmuş,
+Sermaye PiyasasıFaaLiyetleriDüzey 3 Lisansı,Türev Araçlar Lisansı ve Kredi DereceLendirme Lisansı
+sahibidir. (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı BeLge Numarası 924586, Türev Araçlar Lisansı
+Belge Numarası 927118, Kredi DereceLendirme Lisansı BeLge Numarası 927244, KurumsaL Yönetim
+Derecelendirme Lisansı BeLge Numarası 927542).
+1.3. Etik İlkeler
+Şirket'inişbu Fiyat Tespit Raporu'nda yer alan değerLeme çalışmasının,Sermaye PiyasasıKuruLu'nun
+iti-62.1 sayılıSermaye Piyasasında DeğerLeme StandartLarı Hakkında TebLiğ'ive Uluslararası DeğerLeme
+Standartları dikkate aLınarak aşağıdakietik ilkeler çerçevesinde hazırLandığınıbeyan ederiz.
+.
+DeğerLeme işinialabiLmek içinbilerek yanlış,yanıltıcıve abartılı beyanlarda bulunuLmamış ve
+bu şekiLde reklam yapı Lmamıştır.
+. Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırLanmamış ve
+biLdirilmemiştir.
+o Vakıf Yatırım, önceden beLirLenmişfikirLeri ve sonuçlarıiçeren bir görevi kabul etmemiştir.
+Değerleme işigizliLikiçindeve basiretU bir şekildeyürütülmüştür.
+.
+Görev, bağımsızlıkve objektiftikiçinde kişiselçıkarLarıgözetmeksizin yerine getiriLmiştir.
+.
+DeğerLeme ücreti,raporun herhangi bir yönüne bağLıdeğildir.
+. GörevLe ilgiliücretler, değerLemenin önceden belirlenmiş sonuçLarına yahut değerteme
+raporunda yer alan diğer bağımsız,objektif tavsiyelerebağLıdeğildir.
+.
+DeğerLeme çalışmasında kullanılan yaklaşım ve yöntemler değerlemenin amacına uygun
+şekildedeğerLendiriLmişve belirlenmiştir.
+1 .4. SınırlayıcıŞartlar
+DeğerLeme çalışmasında kullanılan veriler, Şirket bağımsız denetim raporlari, kamuya açık olan
+kaynaklardan edinilen bilgiler,taLebimiz üzerine Şirket tarafından sağLanmış bilgilerve Vakıf
+Yatırım'ın anaLizlerine ve tahminLerine dayanmaktadır.
+Vakıf Yatırım, değerleme çalışmasındakianaLizlerine esas verilerinin doğru ve güvenilir olduğunu,
+özen ve dikkatle sorgulamakta ve araştırmaktadır.DeğerLeme kapsamında kuLLanıLan geçmiş yılLaraait
+finansal biLgiLer(bağımsız denetimden geçmiş finansaL tabLolar ve dipnotLar) Şirket yönetiminin
+onayından ve bağımsız denetim firmasının görüşünden geçmiş olup güvenilir bir kaynak olduğu
+varsayılmıştır.Tarafımıza sunulan bilgive belgelerindoğru ve eksiksiz oLduğu konusunda makul dikkat
+ve özen gösterilmişve bunun sonucunda, sunulan bilgive belgelerindoğru oLduğu, ticari ve hukuki
+olarak gizLive beklenmedik herhangi bir durum veya engelin oLmadığı varsayılmıştır.
+Vakıf Yatırım tarafından projeksiyondönemine ait veri Lerin oLuşturuLmasında,Şirket'in geçmiş faaLiyet
+ve finansaL sonuçları ile gelecek yıLLarailişkinbeklentiLeri dikkate alınmıştır.Vakıf Yatırım oLarak,
+Şirket'ingeçmiş finansaL performansı da dikkate alınarak projeksiyonlarda kullanılan varsayımlar
+mümkün olduğunca muhafazakar bir bakış açısıyLadeğerLendiriLmiştir.
+Elde edilen bilgilerinobjektif ve bağımsız bir şekilde sorgulanması sonucunda oluşturulan ve makul
+oldukları düşünülen verilere göre hazırlanan bu raporda, verilerin benimsenmesinde gösteriLenözene
+rağmen, şartlarve olaylarınbekLenildiğigibigelişmemesi mümkündür.
+F 'ATIRM MEfr'iKUL DEGRLER A.Ş
+hjEbt/utaM<ğdınCad. Rj aya Sitesi
+.JIokfr9:18 fşikta4 Ş,4T9(BUL !:2I2'3Iii3 17 Faxı(Z2 36 20
+Kuru4ıiarV.IJ32 008 8359
+No: 0l9220-03.5900017
+
+===== PAGE 7 =====
+2. şirketve FaaliyetleriHakkında Bilgiler
+2.1. Kuruluş ve Tarihçe
+2006 • Şirket,"Yaşarsan Gemi İnşaatSanayi ve Ticaret Limited Şirketi"unvanı iLe Limited şirket
+türünde kuruLmuş olup, kuruluş sözleşmesi Yalova Ticaret Sicili Müdürlüğü nezdinde
+31 .05.2006 tarihinde tescil ediLmiş olup, Türkiye Ticaret SiciLi Gazetesi'nin ("TTSG")
+06.06.2006 tarihli ve 6571 sayılınüshasında ilan ediLmiştir.
+2007 e Şirket'inunvanı YaLova Ticaret Sicili Müdürlüğü nezdinde 30.10.2007 tarihinde tesciL
+edilen geneL kurul kararı ile birLikte "Yaşarsan Gemi inşaa Sanayi ve Ticaret Limited
+Şirketi"olarak tadil ediLmiş ve bu husus TTSG'nin 07.11.2007 tarihLi ve 6931 sayıLı
+nüshasında ilan ediLmiştir.
+2017 • 17.10.2017 tarihinde Şirket'intüm paylarıÖzata Tersanecilik Sanayi ve Ticaret A.Ş.
+tarafından devir aLınmıştır.
+.
+Şirket, gemi bakım onarımı faaliyetiyapmak için 46.596,69 m2 kapasiteye sahip
+41 .237,24 m2 açık ve 5.359,45 m2 kapaLı alanı oLan Ozata Tamir Tersanesi (Ozata
+Denizcilik'in tamir faaliyetinigerçekleştirdiğialan)'nikurmuş aynı tarihte Dok 6 isimli
+183,95 metre boy ve 33,6 metre genişliğesahipyüzer havuz satın alınmışve yüzer havuz
+mi Tersanesi'ne getirilerekgerekLiaLtyapıçalışmaLarınınyapılmasına başlanmıştır.150
+metre boyundaki iskele inşa edilerek gemi tamiri, bakım ve onarım faaliyetlerine
+başLamıştır.
+2018 • Dok 6 isimli yüzer havuz için gerekli aLt yapı çalışmalarıtamamlanarak gemi bakım
+onarım faaliyetlerinebaşlanmıştır.
+. 3 adet açık deniz destek gemisinin (Arktur, Azimut ve Neptun isimLi gemiLer) yengeç
+gemisine dönüştürme işialınmış ve çaLışmalara başLanmıştır.
+o 27 geminin bakım onarımı gerçekleştirilmiştir.
+2019 • 60 geminin bakım onarımı gerçekleştirilmişitir.
+2020 • Şirket,YaLova Ticaret SiciliMüdürlüğü nezdinde 01.10.2020 tarihinde tescil ediLen tür
+değiştirmesözleşmesiyle b!rLikte Limited şirkettüründen anonim şirkettürüne dönmüş
+ve bugünkü unvanı oLan "Ozata Denizcilik Sanayi ve Ticaret Anonim Şirketi"unvanını
+almış, bu husus TTSG'nin 01.10.2020 ve 10172 sayıLınüshasında ilan edilmiştir.
+.
+Şirket2018 yıLıiçerisindealmış olduğu yengeç gemisi dönüşümü işikapsamında 3 adet
+gemiden 2 adetini tamamLayarak teslim etmiştir.
+. 37 geminin bakım onarımı gerçekLeştirilmiştir.
+. Yalova ili Altınova iLçesiHersek Köyü TersaneLer Bölgesi'nde yer aLan 41.711,64 m2
+büyükLüğündeki taşınmaz/alan içinHazine iLe Kullanma izni Sözleşmesi akdedilmiştir.
+2021 • Şirket,Özata Tamir Tersanesi'nde hizmet vermek üzere Özata Dok 2 isimLi 264 metre
+uzunluğundaki 52 metre genişliğindekiyüzer havuz satın aLmıştır. Ozata Tamir
+Tersanesi'ne getirilerekgereklialtyapıçalışmalarınınyapılmasına başlanmıştır.
+o 2018 yıLındaalınan yengeç dönüşüm gemi işininson 1 adet gemisinin dönüşüm işlemi
+tamamlanarak teslimi yapılmıştır.
+o Bakım onarım tamamlanarak class belgesi alan Dok 6 adlı yüzer havuz şirkettarafından
+109.500.000 TL + KDV tutarında Ozata Tersanecilik'e 30.12.2021 tarihinde satılmıştır.
+(Dok 6 yüzer havuz ile ilgili15.03.2022 tarihinde yapılan değerleme raporunda havuzun
+değeri 148.100.000 TL olarak kıymet takdir edilmiştir.)
+o 45 geminin bakım onarımı gerçekleştirilmiştir.
+o Yalova ili Altınova ilçesiHersek Köyü Tersaneler Bölgesi'nde yer alan 3.780,75 m2
+büyüklüğündeki taşınmaz/alan içinHazine ile Kullanma izni Sözleşmesi akdedilmiştir.
+2022 e Dok 2 isimli yüzer havuz içingereklialtyapı çalışmalarıtamamlanarak gemi bakım ve
+onarım faaliyetlerinebaşlanmıştır.Bu yeni yüzer
+F -i/A8ok N'18 Bşikta$ 34 I
+7 Wı:oLıı2) 3ğ1235 Fax: 21 36 20
+ar V.D!OO8 8359
+
+===== PAGE 8 =====
+(maksimum boyu 275 metre, maksimum eni 32 metre ve 65.000 DWT oLan gemiler)
+gemilerin havuzLama ve onarım işLerininyapılması sağlanmış ve Şirket'inpazar payı
+genişlemiştir.Şirket'ingemi bakım onarım kapasitesiyılda 100'ün üzerinde gemiye
+bakım onarım hizmeti verilir hale gelmiş ve bu tarihten itibaren Şirketcirosunda oLumlu
+yansımalar görülmeye başlanmıştır.
+. 112 geminin bakım onarımı gerçekLeştiriLdi.
+2023 • Şirket eLektrik enerjisiüreterek, kendi elektrik ihtiyacınıkarşılamak amacıyla Özata
+Tamir Tersanesi kapalı alanlarının çatısına GES kurmuştur. 1 .2 Mw'Lik santralin devreye
+alınmasıylaŞirketfaaliyetleriiçinkullandığıelektriğinbir kısmını üretmiş olacaktır.
+o
+Şirkettarafından Özata TersaneciLik'e ait yüzer havuzun %50'si 217.500.000 TL bedelle
+28.12.2023 tarihinde satın aLınmıştır.(Dok 6 yüzer havuz ile ilgiLi08.03.2024 tarihinde
+Harmoni Gayrimenkul Değerleme ve Danışmanlık A.Ş. tarafından yapıLan değerLeme
+raporunda havuzun (%100) değeri 558.000.000 TL olarak kıymet takdir ediLmiştir.)
+. 104 geminin bakım onarımı gerçekLeştiriLdi.
+. Yalova ili ALtınova ilçesiHersek Köyü Tersaneter BöLgesi'nde yer alan 448,60 m2
+büyüklüğündeki taşınmaz/alan içinHazine ile Kullanma izni Sözleşmesi akdediLmiştir.
+2024 •
+Şirket'in08.03.2024 tarih ve E-29833736-110.03.03-50876 sayılıyazısı iLe bildirilen
+29.02.2024 tarih ve 13/320 sayıLıKurul kararı ile kayıtlısermaye sistemine geçiş
+talebinin olumlu karşılanmasına karar verilmiştir.Kayıtlı sermaye sistemine geçiş
+kapsamında Şirket'inesas sözleşme tadiLi 29.03.2024 tarihLi oLağanüstü genel kuruL
+kararı ile kabuL edilmiştir.
+Şirketin21.05.2024 tarih 10 sayıLıYönetim Kurulu kararı ile Dok6 adlı yüzer havuzun
+Özata TersaneciLik'e ait olan katan %50'Lik kısmının müLkiyetinin yüzer havuz için
+yaptırılandeğerleme raporuna uygun olarak 265.000.000 TL bedeLle satın aLınmasına
+karar verilmiştir.06.06.2024 tarihinde düzenlenen fatura ile Dok 6 adlı yüzer havuzun
+kaLan %50'tik kısmı 265.000.000 TL bedelLe satın alınmıştır.ALımın 14.06.2024 tarihinde
+TUGS'a tescil edilmesiyleDok 6 isimli yüzer havuzun tamamının (%100) müLkiyeti şirkete
+gecmistir.
+2.2. Sermaye ve Ortaklık Yapısı
+Şirket,Sermaye PiyasasıKurulu'nun 08.03.2024 tarih ve 50879 sayıLıizni ile kayıtlısermaye sistemine
+geçmiştir.Şirket'inkayıtlısermayesi 300.000.000 TL oLup, beheri 1 TL nominal değerde 300.000.000
+adet paya böLünmüştür. Söz konusu kayıtlısermaye tavanı izni 2024-2028 yıLLarıarasındaki 5 yıllık
+dönem içingeçerLiolup, Yönetim Kurulunun nominal değerin üzerinde pay çıkarma ve mevcut pay
+sahipLerininhakLarını kısıtLama yetkisibulunmaktadır
+Şirket 2023 yılında 21.000.000 TL sermaye artışı gerçekleştirmiştir.Bu sermaye artışı sermaye
+taahhütLerinin 02.08.2023 tarihinde nakdi olarak ödenmesi ile yapılmıştır.
+Şirketin çıkarılmışsermayesi, beheri 1,00 TL değerinde 18.000.000 adet A Grubu ve beheri 1,00 TL
+değerinde 42.000.000 adet B Grubu paya ayrılmış olmakla birlikte topLam 60.000.000,00 TL
+değerindedir.A Grubu paylar nama ve B Grubu paylar hamiline yazılıdır.
+31 Mart 2024, 31 Aralık 2023, 2022 ve 2021 tarihleri itibariyle,Şirketinhisseterinin çoğunluğunu elinde
+bulunduran hissedarlar ve hisse oranLarı aşağıdakigibidir.
+Y>IKU/VME'İKUL De
+h. puı Ma/Ilin Cad.A
+8 3620
+r'urumpr V.DM22 008 8359
+"° 3 -J20 -0883-s
+
+===== PAGE 9 =====
+Pay Pay Pay Pay
+Pay Oranı Pay Tutarı Oranı Pay Tutarı Oranı Pay Tutarı Oranı Pay Tutarı
+Pay Sahibi Grubu (%) (TL) (%) (TL) (%) (TL) (%) (TL)
+Özata
+TersaneciUk
+Sanayi ve
+Ticaret A.Ş. A 100 60.000.000 100 60.000.000 100 60.000.000 30 18.000.000
+Özata
+Tersanecilik
+Sanayi ve
+Ticaret A.Ş. B
+________________ __________________
+70 42.000.000
+Sermaye
+________________
+TaahhütLeri (-)
+-
+: (21.000.000). (21.000.000).
+Genel Toplam
+_____
+39.000.000 39.000.000 60.000.000
+________________
+60.000.000
+Kaynak: Izahname
+2.3. FaaliyetlereİlişkinBilgiler
+Şirketinesas sözleşmesinin "Amaç ve Konu" başLıklı3. maddesi uyarınca, Şirket'inana faaliyetkonusu
+üLke sanayi ve denizciLiğineparalelolarak her türlü sanayi tesislerini kurmak ve işletmek, gemi ve yat
+gibi her türlü deniz araçLarınıbakım ve onarım yapma, inşa etmek ve işletmek, deniz sanayinde
+ekonomik ve teknik danışmanlık iLe kompLe mühendisLik hizmetlerini vermek, yerLi ve yabancı her
+tonajdaki gemi inşatesisLeri,oteL,yolcu gemisi, yat satın almak, kiraLamak, inşa etmek veya ettirmek,
+gemi ve diğeryüzer vasitalara periyodikbakım, onarım hizmetlerini vermek amacı ile tersane ve yüzer
+havuz işletmeciliğihizmetlerini sunmaktı r.
+Finansal tabLo dönemLeri itibarıylaŞirket'inhasılatının yurt içive yurt dışıbazında kırıLımı aşağıdaki
+tabloda yer almaktadır.
+-w 00i- 0'i!01- 0I!'0'1- 0'i!01
+-
+[HasıI17L
+_ 3f24f7d2i1_ 3*t022 _
+YurtiçiSatışlar 152.662.459 208.549.537 208.947.772 51 .308.253 23.964.341
+YurtdışıSatışlar 719.249.722 1.889.088.621 2.093.969.610 548.197.816 325.503.524
+DiğerGelirler 23.451.058 15.489.007 6.178.925 3.223.086 547.915
+Satıştan ladeler
+- - - - -
+Satışİskontoları
+- - - - -
+Toplam 895.363.238 2.113.127.165 2.309.096.307 602.729.155 350.015.780
+Kaynak: Bağımsız Denetim Raporu
+Şirket'inhasılatı 2021, 2022, 2023 yıllarıitibarıylasırasıyla895.363.238 TL, 2.113.127.165 TL ve
+2.309.096.307 TL olarak gerçekleşmiştir.HasıLat 2024 yılınıniLk çeyreğinde bir önceki yıLınaynı
+çeyreğinegöre %41,93 azaLarak 350.015.780 TL seviyesindegerçekleşmiştir.ŞirketDok 6 isimLi 10 bin
+Ton kaLdırma kapasiteliyüzer havuzuna ek olarak 2022 yılındaDok 2 isimli 28 bin ton kapasiteliyüzer
+havuz satın aLmıştır.2022 ve 2023 yıLlarındahasıLatın artmasının sebepLeri Dok 2 isimli yüzer havuzun
+devreye girmesi, pandemi sonrası artan talep ve müşteri portföyünün genişlemesidir. Şirketin
+hasıLatının 2021, 2022, 2023 yıllarıitibarıyLasırasıyLa%80,33, %89,40 ve %90 .ş
+Akat M. ELukıiabardiıCad.
+F JA BIc*No:1/Beşktaş . T dtJL
+el:", .121352/1577 F 2 d23620
+9 ı.c .
+1IIıfflıcaret i * . 357228
+,M'ÇKrumıar
+. . 922 OO 8359
+frsisNo: o -922o.Og8359OQD17
+
+===== PAGE 10 =====
+oLuşturmaktadır. 2023 ve 2024 yılınınilk çeyreğinde ise yurt dışısatışlarıntopLam satışlaraoranı
+sırasıyla%90,95 ve %92,99 seviyesindegerçekleşmiştir.Şirketyurt içimüşteriLerindenhavuz kullanımı,
+gemi bakım ve onarım hizmetLeri kapsamında geLir elde etmektedir. Diğer satışlarise hurda
+satışLarındanmeydana gelmektedir.
+Şirketin ana faaliyet alanı gemi tamir,bakım ve gemi dönüşümü faaLiyetLeridir.Bakım onarım
+faaliyetleri2022, 2023 yılsonlarıve 31.03.2024 ara dönem finansaL tabLo dönemleri itibarıylanet
+satışLarınortalama %99'unu oluşturmaktadır.Gemi bakım ve onarımı geneL itibarıyla15-90 günlük bir
+süreçtir.Şirket, gemi dönüşüm faaLiyetlerikapsamında 2022-2023 yıLında herhangi bir gelir elde
+etmemiş oLup yalnızca 2021 yılında net satışLarın%2'sini gemi dönüşüm faaliyetlerioLuşturmuştur.
+2023 yılında Dok 2 ve Dok 6 isimLi yüzer havuzLarın hizmet verdiğigemi sayısı 110 adete çıkmıştır.
+ÖzelLikleDok 2 isimli yüzer havuzun 2022 yılındadevreye alınması ile yüksek tonajLıgemilere bakım
+hizmeti sunabilmesi hasılatın artışındaönemli bir katalizör olmuştur.
+Şirket 2021 yıLında aLınan Dok 2 isimli yüzer havuzun faaliyetegeçmesine ilişkinolarak potansiyel
+müşterilerinebiLgilendirmeyapmış ve bu biLgilendirmelersonucunda hasıtatlarda artış görülmüştür.
+Özata Denizcilik,faaLiyetleriniÖzata Tamir Tersanesi'nde sürmekte olup, 31 .03.2024 ve güncel durum
+itibarıyLa140 mavi yaka ve 70 beyaz yaka oLmak üzere ortaLama 210 personeL çaLışmaktadır.Yüzer
+havuzlarda maksimum 264 metre boyuna kadar, rıhtımda maksimum 300 metre boyuna kadar her tipte
+gemi ve deniz aracının her türLü tamir, bakım ve onarım hizmetLeri ile gemi dönüştürme hizmetleri
+verilebitmektedir. Şirket,Özata Tamir Tersanesi içerisindeyapı ve donanımLarLa, gemi tamir bakımı
+ve gemi dönüşümü işLeriyLeiştigaletmektedir.
+Dok 6 adlı yüzer havuz, yurtdışımenşeLi Adriatic Shipyard şirketindenşirketin%100 sahibi oLan Özata
+TersaneciLik tarafından 19.05.2017 tarihinde satın aLınmıştır.Yüzer havuz Türkiye'ye getirilerek
+Panama bayrağıaltında bakım ve onarımLarı yapıLdıktansonra şirkettarafından Ozata TersaneciLik'ten
+30.01.2018 tarihinde satın aLınmıştır.Bakım onarım tamamLanarak havuzun milLiLeştirmeişlemi
+02.04.2018 tarihinde yapılmış ve TUGS'a tescili yapılmış oLup Şirkettarafından Özata Tersanecilik'e
+30.12.2021 tarihinde satılmıştır.Şirket Dok 6 adlı yüzer havuzu 01 .01 .2022 tarihinde 4 yıL süre iLe
+(31.12.2025 tarihine kadar) aylık 7.000.000 TL ~ KDV bedeLle kiraLamıştır.2022 yıLıbaşında kira
+ödemeLeri başLayan havuzun %50'si 28.12.2023 tarihinde Şirket tarafından alınmıştır.Şirket,
+06.06.2024 tarihinde 265.000.000 TL bedeL ile Dok 6 isimli yüzer havuzun kalan %50'Lik Özata
+Tersanecilik payını satın almıştır.ALımın 14.06.2024 tarihinde TUGS'a tescil ediLmesiyLe Dok 6 isimli
+yüzer havuzun tamamının (%100) mütkiyetişirketegeçmiştir. Bu minvalde Ozata TersaneciLik iLe Şirket
+arasında mevcut olan kira ilişkisisonLanmıştır.
+Dok 2 adlı yüzer havuz, şirket tarafından yurtdışımenşeli China Shipbuilding Trading (Shanghai)
+Co.,Ltd.'den 13.10.2020 tarihinde satın alınmıştır.Dok2 adLı havuz esasen natamam oLarak satın
+aLınmış, satın alındıktan sonra tersaneye uLaştırılması,kullanılabiLir haLe getirilmesi için yapılan
+yatırımlarLahavuzun çalışabilirhale gelmesi ve Türk ULuslararası Gemi SiciLine (TUGS) tescil ediLmesi
+07.07.2021 tarihinde olmuştur.
+Şirket Dok 6/10.000 ton ve Dok 2/28.000 ton kaLdırma kapasiteliyüzer havuzları (Yüzer havuz,
+bünyesinde bulunan tankI ann pompalar ile doldurulması ile daldırılarak içerisinegeminin girmesi
+sağlanır.istendiğitakdirde başka yerlere yüzdürülerek götürülebilir.)iLe küçük, orta ve büyük taşıma
+kapasiteligemiLerin bakım onarımını yapabiLmektedir.
+Şirket,kaLiteye,çalışanlarınave çevreye olan sorumLuLuğunun belgeLeniLebiLmesi amacıyla ISOQAR
+tarafından verilmiş oLan ISO 14001 (Çevre Yönetim Sistemi), OHSAS 45001 (işSağLığıve Güvenliği
+Sistemi) ve iSO 9001 (KaliteYönetim Sistemi) Sertifikalarına sahip olmuştur.
+Bununla birLikte Şirket,gemiLerin inşası,onarımı ve dönüştürülmesi faaliyetLeriile ilgiliolarak RMRS
+tarafından Firma UygunLuk sertifikası aLınmıştır.
+,.
+VA ıF YArrıM NKU DEGERLER A.Ş
+10
+M9rsS No. O.922Q-OjC3.59oooı7
+
+===== PAGE 11 =====
+-
+Yiizer Havuz: "Dok 2" 264 m boya (*TescilBoyu: 252m), 52 m genişLiğesahiptir.2021 yıLı
+yapımı olup 28000 ton kaLdırma kapasitesine sahip olup omurga yüksekliği 18,5 m'dir.
+Üzerinde her iki kanadında da olmak üzere 20'şer tonLuk 2 adet vinç buLunmaktadır.
+*
+Tam boy: Tekneyi oluşturan sabit yapılarınkıç taraftakien uç noktasından baş taraftaki en
+uç noktasına kadar ölçülen mesafeyi belirtir. Tescil Boyu: Tam boyun baş tarafından kıçta
+dümen rodu (mili)merkezine kadar olan mesafedir. Tescil boyu gemi ölçme tekniğiaçısından
+belirlenmişve gemi yapısalıile alakalı bir değerdir. Gemi tam boyu bizim içingeçerli olan
+ve gerçek ölçüyü yansıtır.
+-
+Yüzer Havuz: "Dok 6", 184 m boya (TesciLBoyu: 165,6 m), 33,60 m genişLiğesahiptir.1968
+yılıyapımı olup 10.000 ton kaldırma kapasiteni sahip olup omurga yüksekLiği13,75 m'dir.
+Üzerinde her iki kanadında da oLmak üzere 7'şer tonluk 2 adet vinç bulunmaktadır.
+-
+İskele 1: 200 metre uzunLuğunda ve 15 m genişliğindedir.1 adet 50+5 ton kapasitelivinç ile
+donatılmıştır.
+-
+İskele 2: 22 metre uzunluğunda ve 7,5 m genişUğindedir.
+-
+İskele 3: 150 metre uzunluğunda ve 12 m genişLiğindedir.1 adet 12+5 ton kapasitelivinç ile
+donatıLmıştır.
+-
+Tamir Kızağı:130 metre uzunLuğunda,36,5 m genişliğindeve %5 eğime sahiptir.700 ve 1200
+tonluk olmak üzere 2 adet gemi çekme ırgatı ile donatılmıştır.
+-
+İnşaKızağı: 159 metre uzunluğunda, 48 metre genişliğindeve %1 eğime sahiptir.2X50 ton
+kapasitelivinç ile donatı Imıştır.
+-
+Depo 1: Sarf ve yedek malzemeler için318 m2 kapalıalana sahiptir.
+-
+Depo 2: Sarf ve yedek malzemeler için920 m2 kapaLı alana sahiptir.
+VAVğF YATUM MŞŞNKUL DEG LE A.
+Ak MaEb/iJuIa ğrdınCad. P a S
+.2/A kğto:18feşikta$ 33
+11 3620
+X4jıcirotScfl 351228
+ur&4miarV.0. 922 008 8359
+No .9220483.90O017
+
+===== PAGE 12 =====
+-
+Blok Montaj Atölyesi:2.252 m2 kapalı alana sahip olup; içinde,2 adet 10 tonluk vinç, 1 adet
+press ve CNC tezgahı bulunmaktadır.
+-
+Mekanik, Boru ve Teçhiz Atötyeleri:2.415 m2 kapalıalana sahip olup, her türLü ekipmanın
+revizyonu ile tüm ebatLarda borular yapılabilmektedir.Ayrıca tersaneye ait tüm cihaz ve
+maLzemelerin bakım onarımları yapıtabilmektedir.1 adet 7 ton, 2 adet 10 ton tavan vinçLeri
+ve 2 adet 2 ton, 1 adet 1 ton şaryo tavan vinçlerile donatılmışlardır.
+-
+Kuler Yıkama Istasyonu:92 m2 kapalıalana sahip olup, 3 tonluk tavan vinci ile donatılmıştır.
+-
+Ofis Binası: 313 m2 alana sahiptir.Bakım onarım, İSG ve İK departmanları bu binada
+bulunmaktadır. Ayrıca; mühendisLer, formenLer, duş ve soyunma odaları mevcuttur.
+-
+İdari ve Sosyal Bina: 990 m2 alana sahiptir.Yönetim departmanı ile departman müdürleri
+buLunmaktadır. Ayrıca toplantıodaları, duşLarve yemekhane bulunmaktadır.
+-
+İdari Bina: 1 56 m2 alana sahiptir.Bakım onarım personeli,müşteri temsilcileri,mühendisler
+ve formenLer ile duşLar bulunmaktadır.
+b
+FTIF4M MNKUL DEGERLER A.Ş
+)kıEb7uIaMrdjn
+12 20
+)92ÇI rurgrnar VJ22 008 83
+MOrs,9 o1 -9220 -00C3 -59OOl7
+
+===== PAGE 13 =====
+Özata Tamir Tersanesi
+Özata Tamir Tersanesi'nin kroki pLanına aşağıdakigörseLde yer verilmiştir:
+E3 0 SHIPYARDI____ I
+1 HAVUZ 2
+2 HAVUZ 1
+3 İSKELE 1
+4 İSKELE 2
+5 İSKELE VİNÇ
+6 TAMİR KIZAĞI
+7 ÇALIŞMA SAHASI
+8 ATÖLYELER
+9 BLOK MONTAJ ATÖLYESİ
+10 İDARİ VE SOSYAL BİNA
+ii İDARİ VE SOSYAL BİNA
+12 GİRİŞVE GÜVENLİK
+13 ATIK SAHASI
+14 İDARİ VE SOSYAL BİNA
+Bu çerçevede, krokide yer verilen Özata Tamir Tersanesi unsurLarına iLişkingörsettersırası iLe aşağıda
+yer aLmaktadır:
+,
+1VAVIF W'TiRM ME"j<u [
+Ak7Ma Eb4'uaMdjn Cad.
+fL2//)okğfo:ı8ştkta 3
+13
+Sicil
+.v.D.
+çauL.
+3620
+008 8359
+
+===== PAGE 14 =====
+1- Dok 2 İsimliYüzer Havuz
+2- Dok 6 İsimliYUzer Havuz
+__<
+__._f
+•
+..
+-
+.<_
+.
+. .
+-
+r:
+:
+•
+..:.
+-
+..'w»
+'
+-'
+:
+ı- _.
+,.
+;- .r..
+-
+'. .. /
+.
+&n J-• '
+.
+.
+.
+--
+.
+-
+-
+.
+-
+-. .;.••'.:4; __»'• '/)
+-
+-
+.
+,'
+$l'b._
+_
+7LJW
+-.
+•
+4 -k--.---
+,-
+iğ
+4.
+.::
+V. C
+hbikJiş(Març(j>Cad.
+14
+İffiaf
+52 36 20
+/V
+Star>quyrıca,-et Iiicıı: 397228/ Boğaz J(urumIarv T922 008 8359Mergis No: 0 -922OO88359OOO47
+
+===== PAGE 15 =====
+3- 1 Numaralı İskele
+--- -
+,.
+r ;
+-
+h ;; 'I
+-
+)
+.
+i_;
+->--
+. i -t, -- .-- -''---.
+-
+-
+.
+-
+-
+'L4
+,_%ğ' r'N .3-" \•• - Y . > _ q . . .
+..
+.1 ?JI
+0
+\$
+': .Jç'_
+-
+•
+: ---- \\ •.
+.
+-: :;-::-' -:- ş•
+-
+\ş :;
+4- 2 Numaralı İskele
+.. -.
+-•' ,.. --e.. '-.c
+..
+_-- r
+.
+.
+ç;'.• L
+\_
+"fr->\
+•
+.
+-
+-
+.
+'-•
+.'-.-
+'-'
+..
+-
+...
+-
+'
+"- !'
+,
+ATJ'/14KUL
+Dt
+M din Cad. P
+15
+A.
+ÜL
+2;)
+008 8359
+q.ı220.O8a3.59oo7

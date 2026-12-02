@@ -1,0 +1,1826 @@
+===== PAGE 1 =====
+11 Mart 2021
+ÇAN2 TERMİK ANONİM ŞİRKETİ
+Halka Arz Fiyat Tespit Raporu
+I]KIIHALKYATIRIM
+f HalkYatirimMenkulDegerlerA.S
+in
+company/halk-yatirim-menkul-degerler
+halkyatirim
+hafkyatirim
+===== PAGE 2 =====
+İçindekiler
+Yönetici Özeti
+Şirket ve Faaliyetleri Hakkında Bilgiler
+Finansal Bilgiler
+Sektör Hakkında Bilgi
+Değerleme Çalışması
+Gelir Yaklaşımı
+Pazar Yaklaşımı
+Sonuç
+HalkYatirimMenkulDegerierA.S
+İn
+company/halk-yatirim-menkul-degerler
+IHALKY
+MENKUL
+@ halkyatirim
+6
+8
+12
+21
+24
+28
+38
+40
+halkyatirim
+===== PAGE 3 =====
+Kısaltmalar
+AOSM
+BİST
+ÇED
+ÇLI
+EPDK
+EPlAş
+EÜAş
+FAVÖK
+GDDK
+GE
+GöP
+GWh
+İhraççı
+İNA
+Jeo + Rüz + Gün
+Joint Ore Reserves Committee (JORC)
+Kcal
+MWe
+MWh
+MWm
+Nis
+Santral
+Şirket
+SPK
+SUŞ
+SVFM
+TEAŞ
+TKİ
+TL
+TÜFE
+TWh
+UDS
+ÜFE
+YBBO
+YİD
+HalkYatirimMenkulDegerIerA.S
+Ağırlıklı Ortalama Sermaye Maliyeti
+Borsa İstanbul A.Ş.
+Çevresel Etki Değerlendirmesi Raporu
+T.K.I Çan Linyiüeri İşletmesi Müdürlüğü
+Dengeleme Güç Piyasası
+T.C. Enerji Piyasası Düzenleme Kurumu
+Elektrik Piyasaları İşletme A.Ş.
+Elektrik Üretim A.Ş.
+Faiz, Amortisman, Vergi Öncesi Kar
+Firma Değeri
+Geçmişe Dönük Düzeltme Kalemi
+General Electric
+Gün İçi Piyasası
+Gün Öncesi Piyasası
+Giga Watt Saat
+Çan2 Termik A.Ş.
+İndirgenmiş Nakit Akışları
+Jeotermal + Rüzgar + Güneş
+Cevher Rezervleri Komitesi Ortaklığı
+Kilo Kalori (Isıl Değer Ölçüsü)
+Mega Watt
+Mega Watt Elektrik
+Mega Watt Saat
+Mega Watt Mekanik
+Net İşletme Sermayesi
+Piyasa Değeri
+Çan2 Termik Santrali
+çan2 Termik A.ş.
+Sermaye Piyasası Kurulu
+Üretim Şirketi
+Sermaye Varlıkları Fiyatlama Modeli
+Türkiye Elektrik iletim A.Ş.
+Türkiye Kömür İşletmeleri
+Türk Lirası
+Tüketici Fiyat' Endeksi
+Tera Watt Saat
+Uluslararası Değerleme Standartları
+Üretici Fiyatı Endeksi
+Yıllık Bileşik Büyüme Oranı
+Yap işlet Devret
+İn
+companyihalk-yatirim-menkul-degerler
+ENKUL
+halkyatirim
+Aş.
+halkyatirim
+===== PAGE 4 =====
+Tablo Listesi
+Ağırlıklı Özkaynak Değer Hesaplama Tablosu
+Tablo ı:
+Halka Arza İlişkin Bilgiler
+Tablo 2:
+Seçilmiş Mali Oranlar
+Tablo 3:
+Tablo 4: Net Nakit / Borç Pozisyonu
+Gelir Tablosu
+Tablo 5:
+Tablo 6:
+Brüt ve Net Satış Gelirleri
+Tablo 7:
+Kömür Satış ve Geliri
+Tablo 8.
+• Satılan Malın Maliyeti
+Pazarlama Satış ve Dağıtım Giderleri
+Tablo 9:
+Tablo 10.
+• Genel Yönetim Giderleri
+Tablo 11: Brüt ve Net Elektrik Üretim
+Tablo 12: TÜFE ve UFE Tahmini
+TÜFE ve ÜFE Aylık Tahminlerinde Kullanılan 2003 — 2020 Aylık Oranların Odalaması
+Tablo 13:
+Tablo 14: Tahmini ÜFE ve TÜFE Endeks Verileri
+EÜAŞ, GÖR ve İkili Anlaşma Satışları
+Tablo 15:
+Elektrik Üretiminde Kullanılan Kömür
+Tablo 16:
+Kömür Kapasitesi, Elektrik Üretiminde ve Satışta Kullanılacak Kömür Verisi
+Tablo 17:
+Üretimden Elde Edilen Ürün Satış Gelirleri
+Tablo 18:
+Diğer Gelirler
+Tablo 19:
+Satış iade ve İndirimleri
+Tablo 20:
+Tablo 21: Net Satış Gelirleri
+Tablo 22.
+• Kullanılan Kömür Maliyeü
+EPIAŞ Enerji Dengesizlik Tutarı
+Tablo 23:
+• Sermaye Harcamaları ve Amortisman, İffa Payları
+Tablo 24.
+Amortisman ve İtfa Payı Tahminleri
+Tablo 25:
+TEAŞ Sistem Kullanım ve İşletim Giderleri Tahminleri
+Tablo 26:
+Tablo 27:
+Satılan Mal Maliyeti Tahminleri
+Tablo 28.
+• Faaliyet Giderleri
+Yatırım Teşvik ve Vergi Ödemeleri
+Tablo 29.
+İşletme Sermayesi Değişimi
+Tablo 30:
+AOSM Hesaplama Tablosu
+Tablo 31.
+Tablo 32.
+- Borç Maliyeti Hesaplama Tablosu
+İndirgenmiş Nakit Akışlan Hesaplama Tablosu
+Tablo 33:
+Tablo 34.
+• Yurtdışı Benzer Şirketler Tablosu
+• Yurtdışı Benzer İşlemler Tablosu
+Tablo 35.
+Tablo 36:
+Yurtiçi BİST Endeks Çarpanlan Tablosu
+Tablo 37:
+Piyasa Yaklaşımı Değerleme Sonuçlan Tablosu
+Tablo 38: Ağırlıklı Özkaynak Değer Hesaplama Tablosu
+L
+ENKUL
+halkyatirim
+ı
+HalkYatirimMenkuIDegerIerA.S
+İn
+company/halk-yatirim-menkul-degerier
+7
+7
+16
+17
+18
+18
+19
+19
+19
+20
+28
+28
+29
+29
+29
+29
+30
+30
+30
+30
+30
+31
+31
+32
+33
+33
+34
+34
+35
+35
+36
+36
+7
+38
+39
+39
+39
+40
+halkyatirim
+===== PAGE 5 =====
+Şekil Listesi
+Ağırlıklı Özkaynak Değeri
+şekil ı:
+Çan2 Termik, Kömür Kurulu Güç Payı (MW, %)
+şekil 2:
+Çan2 Termik, Termik Kurulu Güç Payı (MW, %)
+şekil 3:
+• Çan2 Termik, Toplam Kurulu Güç Payı (MW, %)
+şekli 4.
+Çan2 Termik Üretimi I Kömür Santralleri Elektrik Üretimi (GWh,
+şekil 5:
+Çan2 Termik Üretimi I Terrnik Santraller Elektrik Üretimi (GWh,
+şekli 6:
+• Çan2 Termik Üretimi I Toplam Elektrik Üretimi (GWh, %)
+şekli 7.
+• Net işletme Sermayesi
+şekil 8.
+Ticari Net işletme Sermayesi
+Şekil 9:
+şekil 10: çan2 Termik A.ş. Elektrik Üretimi (MWh)
+Şekil 11: Türkiye Kurulu Güç (GW)
+• Türkiye Kurulu Güç Birincil Kaynak Dağılımı (GW)
+şekil 12.
+• Türkiye Kurulu Güç Birincil Kaynak Toplam Kurulu Güç Payı (%)
+şekil 13.
+Türkiye Kurulu Güç (GW) 2020 Yıl Sonu itibarıyla
+şekil 14:
+Türkiye Elektrik Brüt Üretim, Brüt Talep, İthalat ve ihracatı (TWh)
+şekil 15:
+• Türkiye Elektrik Brüt Üretim, Brüt Talep, İthalat ve İhracatı (TWh)
+şekil 16.
+- Türkiye Kişi Başı Elektrik Kurulu Güç, Brüt Elektrik Arzı ve Talebi (Watt,
+KWh, KWh)
+şekil 17.
+şekil 19.
+şekil 18: Duyarlılık Analizi
+• Ağırlıklı Özkaynak Değeri (mn TL)
+HalkYatirimMenkuiDegerlerA.S
+İn
+company/halk-yatirim-menkul-degerler
+MENKUL
+halkyatirim
+7
+9
+9
+9
+9
+9
+9
+16
+17
+18
+21
+21
+21
+22
+23
+23
+23
+37
+40
+ı
+halkyatirim
+===== PAGE 6 =====
+Yönetici Özeti
+02.09.2020 tarihli ve 2020/04 sayılı bu rapor, 23.07.2020 tarihinde Çan2 Termik A.Ş. ("Çan2
+veya "Şirket'i) ile Halk Yatırım Menkul Değerler A.Ş. ("Halk Yatırım") ve Vakıf Yatırım Menkul Değerler A.Ş.
+("Vakıf Yatırım") arasında imzalanmış olan Halka Arz Aracılık Sözleşmesi gereği Şirket'in Özsermaye değeri
+ve beher pay değerinin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme
+Standartları Hakkında Tebliğ”i gereği Uluslararası Değerleme Standartları'na uygun olarak tespiti amacıyla
+hazırlanmıştır.
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan Değerleme Çalışmasının, SPK'nın Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ (111-62.1 ) ve Uluslararası Değerleme Standartları dikkate alınarak 24.
+sayfada yer alan etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+DeğerIendirmemizde kullanılan veriler, Şirket adına Eren Bağımsız Denetim A.Ş. (Grant Thornton) tarafından
+31.12.2017 ve 31.12.2020 dönemi için hazırlanan bağımsız denetim raporu, kamuya açık olan kaynaklardan
+edinilen bilgiler, Şirket yönetiminin 2020 - 2029 yılları elektrik ve kömür üretim satış tahminleri ve Halk Yatırım
+bulguları ve tahminlerine dayanmaktadır.
+Halk Yatırım, değerleme çalışmasındaki analizlerin doğru ve güvenilir olduğunu beyan etmektedir.
+Halk Yatırım Değerleme Çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine
+ilişkin herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır. Halk
+Yatırım, Değerleme Çalışmasındaki analizlerine esas verilerinin doğru ve güvenilir olduğunu ozen ve dikkatle
+sorgulamakta ve araştırmaktadır. Bilgi ve belgeler makul ölçüde değerlendirildiğinde bariz şekilde gerçeğe
+aykırı olduğuna ilişkin bir şüpheye ulaşılmamıştır; bununla birlikte, Halk Yatırım elde edilmiş olan bilgi ve
+belgelerin doğru olduğunu ve ticari ve hukuki olarak gizli ve beklenmedik herhangi bir durum veya engeli
+olmadığını taahhüt edememektedir. Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden
+geçmiş finansal tablolar ve dipnotları) şirket yönetiminin ve bağımsız denetim firmasının görüşünden geçmiş
+olup güvenilir bir kaynak olduğu varsayılmıştır. Aynca, Şirket tarafindan sağlanan veya Halk Yatırım
+tarafından geçmiş yılların finansal performansına ilişkin Şirket yönetimi ile görüşülerek yapılan analizler
+neticesindeki tüm tahminler (projeksiyon verileri) Halk Yatırım değerleme ekibinin sorgusundan geçmiştir. Bu
+sorgulama neticesinde en iyi gayret ile oluşturulan tahmin ve projeksiyonların makul olduğu
+değerIendirilmekle birlikte tam olarak doğruluğu veya kesinliğini tespit etmek mümkün değildir. Şirket'in
+rekabet ettiği pazar ve ürüne ilişkin bağımsız bir kuruluş olan Enprode Mühendislik ve Yapım A.Ş. tarafından
+17.03.2020 tarihinde elektrik üretimi ile ilgili hazırlatılmış rapor bulunmaktadır. Dolayısıyla, verilen elektrik
+üretim tahminleri bu rapora dayanmaktadır. Şirket'in bir diğer segmenti olan Kömür ve Madencilik için
+bağımsız bir kurum tarafından hazırlanmış teknik bir olmaması nedeniyle üretim ve satış verilerini rapor ile
+kıyaslamak mümkün değildir. Halk Yatırım olarak, Şirket'in geçmiş finansal performansı da dikkate alınarak
+projeksiyonlarda kullanılan varsayımlar mümkün olduğunca muhafazakar bir bakş açısıyla degerlendirilmiştir.
+Bu kapsamda projeksiyonların gerçekleştirilebilir olduğu yönünde kanaat getirilmiştir.
+Şirket'in halka arz edilecek pay başına değerinin tespitinde UDS 105 Değerleme Yaklaşımları ve Yöntemleri
+kapsamında sırası ile Madde 20 ve Madde 40 ile aşağıdaki iki temel yöntem kullanılmıştır.
+1. Pazar Yaklaşımı: Çarpan Analizi
+2. Gelir Yaklaşımı: İndirgenmiş Nakit Akışları
+ALKY
+HalkYatirimMenkulDegerlerA.S
+İn
+companyjhalk-yatirim-menkul-degerler
+MENKUL D CE
+halkyatirim
+ş.
+halkyatirim
+===== PAGE 7 =====
+Yönetici özeti
+Değerleme metodolojileri sektörün ve Şirket'in spesifik özelliklerine uygun olarak seçilmiştir. Uluslararası kabul
+görmüş olan bu iki yöntemin Şirket'in değerinin belirlenmesinde uygun olduğu kanaatindeyiz.
+Şirket'in değerlemesinde İNA ve Çarpan Analizleri eşit ağırlıklandırılmış olup, 1.288 mn TL özsermaye
+değerine ulaşılmıştır. Sermayesi 252.410.000 TL olan Şirketlin halka arz pay başına değeri 5.10 TL olarak
+hesaplanmıştır. Yaklaşık %24 oranında halka arz iskontosu sonrasında ise özsermaye degeri 984.4 mn TL, pay
+başına değer ise 3.90 TL olarak hesaplanmıştır. Halka arz 67.590.000 TL sermaye artırımı yoluyla yapılacaktır.
+Buna göre, halka arzın büyüklüğü 263.6 mn TL olup, halka açıklık oranı %21 olarak hesaplanmıştır. Şirket'in
+halka arz sonrası çıkarılmış sermayesinin 320.000.000 TL olması planlanmaktadır.
+Tablo 1: Ağırlıklı Özkaynak Değer Hesaplama Tablosu
+Mn TL
+Piyasa Yaklaşımı - Benzer İşlem
+Çarpanları
+Piyasa Yaklaşımı - Benzer İşlem
+Gören Şirket Çarpanları
+Piyasa Yaklaşımı - BİST 100 Endeks
+Çarpanları
+Piyasa Yaklaşımı - BİST Elektrik
+Endeks Çarpanları
+indirgenmiş Nakit Akışları
+Ağırlıklı Özkaynak Değeri
+Kötümser
+ı ,289
+ı ,094
+705
+1,381
+1,187
+Baz
+1 ,400
+1,194
+785
+ı ,496
+ı ,357
+705
+iyimser
+1,510
+1295
+865
+1,612
+ı ,550
+865
+Ağırlık
+12.596
+12.5%
+12.5%
+12.5%
+50.0%
+1,152
+Kötümser
+161
+137
+88
+173
+594
+1,152
+Nihai ÖzkaynakDeğeri
+1.288 mn TL
+Baz
+175
+149
+98
+187
+679
+1,288
+İyimser
+189
+162
+108
+201
+775
+1,435
+şekil 1: Ağırlıklı Özkaynak Değeri (mn TL)
+Ağırlıklı Özkaynak Değeri
+İndirgenmiş Nakit Akışları
+Piyasa Yaklaşımı - BİST Elektrik Endeks Çarpanları
+Piyasa Yaklaşımı - BİST 100 Endeks Çarpanları
+Piyasa Yaklaşımı - Benzer İşlem Gören Şirket Çarpanları
+Piyasa Yaklaşımı - Benzer İşlem Çarpanları
+Tablo 2: Halka Arza İlişkin Bilgiler
+Halka Arza İlişkin Bilgiler
+Halka Arz İskontosu Öncesi Özkaynak Değeri
+Halka Arz İskontosu (%)
+Halka Arz Iskontolu Özkaynak Değeri
+Halka Arz Öncesi Ödenmiş Sermaye
+Halka Arz Pay Başına Değer
+Sermaye Artırımı
+Sermaye Artırım Oranı (%)
+Ek satışı
+Ek Satışın Sermayeye Oranı (%)
+Halka Arz Edilecek Nominal Pay Adedi
+1.435
+1,187
+1.550
+1,381 1.612
+1.295
+1,289 1.510
+Halka Arz Edilecek Nominal Pay Adedi (Ek Satış Dahil)
+Halka Açıklık Oranı
+Halka Açıklık Oranı (Ek Satış Dahil)
+Halka Arz Büyüklüğü
+Halka Arz Büyüklüğü (Ek Satış Dahil)
+Halka Arz Sonrası Ödenmiş Sermaye
+f HalkYatirimMenkulDegerlerA.S
+İn
+1,094
+ENKULD E
+Aş.
+companyihalk-yatirim-menkul-degerler
+halkyatirim
+TL
+240/0
+2523410,000
+3.90
+270/0
+6.759.000
+2.680/0
+67,5901000
+21.12%
+23.23%
+2631601,000
+289.961,000
+320.000,000
+halkyatırim
+===== PAGE 8 =====
+Şirket ve Faaliyetleri Hakkında Bilgiler
+• Çan2 Termik A.Ş, Ankara Ticaret Sicili 'ne 27.05.2003 tarihinde Çan Kömür ve inşaat Limited Şirketi unvanı
+ile tescil edilmiş olup, 04.09.2013 tarihinde unvan değişikliği ile süresiz olarak Çan Kömür ve inşaat A.Ş.
+kurulmuştur. Şirket'in unvanı daha sonra 21 Ocak 2021 tarihinde Çan2 Termik A.Ş. olarak değiştirilmiştir.
+Şirket, elektrik enerjisi üretim tesisleri kurulması, tesislerin işletmeye alınması, kiralanması, elektrik enerjisi
+üretilmesi, üretilen elektrik enerjisinin ve/veya oluşturulan kapasitenin müşterilere satışı ile iştigal etmektedir.
+Türkiye ekonomisinde yaşanan gelişmeler, elektrik piyasasında regülasyona ilişkin düzenlemeler, elektriğe
+olan talep ve elektrik satış fiyatları, santralin üretim kapasitesi gibi hususlar Şirket'in faaliyet sonuçlarına etki
+eden önemli faktörler olarak yer almaktadır.
+Şirket'in %100 payla ana ortağı konumunda olan Odaş Elektrik Üretim Sanayi Ticaret A.Ş. enerji ve
+madencilik alanlarında faaliyet gösteren bir şirketler topluluğudur. Odaş Elektrik Üretim Sanayi Ticaret A.Ş.
+28.09.2010 tarihinde kurulmuştur. Odaş Elektrik Uretim Sanayi Ticaret A.Ş. ve iştirakleri sahip olduğu iş
+modelinde elektrik üretimi, elektrik perakende ve doğal gaz satışı, maden üretimi ve satışında faaliyet
+göstermektedir. Madencilik faaliyetleri kapsamında ise stratejik metal olan antimuan trioksit üretiminin yanı
+sıra sahip olduğu çeşitli ruhsatlardaki değerli metal ve kömür kaynaklarını genişletme çalışmaları da devam
+etmektedir.
+Çan2 Termik A.Ş., enerji sektöründe faaliyet göstermek üzere 09.09.2013 yılında Odaş Elektrik Üretim San.
+Tic. A.Ş. tarafından %92'si devir alınan bir elektrik üretim, tedarik ve madencilik şirketidir. Odaş Elektrik
+Üretim Sanayi Ticaret A.Ş.lnin Şirket'teki ortaklık oranı 22.09.2020 tarihi itibariyle %100'e ulaşmıştır.
+Şirket'in mevcut durum itibariyle 340 MWm / 330MWe kurulu güce sahip yerli kömüre dayalı termik santrali
+bulunmaktadır. Çan2 Termik Santrali 01.08.2018 tarihi itibariyle ilgili Bakanlık kabulü yapılarak ticari
+faaliyete geçmiştir. Çan2 Termik Santrali, 2020 yılı içerisinde toplam 1.866 GWh brüt elektrik üretimi
+gerçekleştirmiştir.
+Çan2 Termik Santrali, EÜAŞ ile yapmış olduğu, yerli kömür santrallerden elektrik tedariğine yönelik
+düzenleme kapsamındaki ikili anlaşma ile ilgili düzenlemede öngörülen fiyat ile elektrik enerjisi satışı
+yapmaktadır. Yerli Kömür Yakıtlı Elektrik Üretim Santrallerini işleten özel şirketlerden elektrik enerjisi satın
+kapsamında, öngörülen fiyatlar ABD Dolarına
+alımına yönelik olarak hazırlanan anlaşma metni
+endekslenmiş bulunmaktadır.
+Mevcut durumda Şirket çıkarılmış sermayesindeki ve toplam oy hakkı içindeki payları %5 ve fazlası olanlara
+ilişkin bilgiler aşağıdaki tabloda yer almaktadır.
+Ad So d I Unvan
+Odaş Elektrik üretim Sanayi Tic. A.Ş.
+Toplam
+Sermayedeki Pa ı (TL)
+Serma edeki Pa ı %
+252.410.000
+252.410.000
+100
+Toplam O Hakkı %
+100
+100
+• Mevcut durumda Şirket'in ana hissedarı Odaş Elektrik Üretim Sanayi Ticaret A.Ş.'nin çıkarılmış sermayesi
+/ oy hakkı içerisindeki payı dolaylı olarak %5i geçen pay sahiplerine ilişkin tablo aşağıda yer almaktadır,
+Ad So d I Unvan
+Burak Altay
+Bahattin Özal
+Toplam
+Sermayedeki Payı (TL)
+46.342.476
+13.958.273
+60.300.749
+Serma edeki Pa I (%
+18,36*
+5,53
+23,89
+Toplam O
+* Toplam paylar içinde %2,83 oranındaki payın tamamı Burak Altay'a ait olan BB Enerji Yatırım
+A.Ş.'ye ("BB Enerji") aittir. BB Enerji de Odaş'ın %2,83 oranında ortağı konumundadır.
+Hakkı %)
+24.09
+12.93
+San yi ic.
+HalkYatirimMenkuIDegerlerA.S
+İn
+companyjhalk-yatirim-menku!-degerler
+MEN
+halkyatirim
+L
+ER
+Aş.
+halkyatirim
+===== PAGE 9 =====
+Şirket ve Faaliyetleri Hakkında Bilgiler
+şekil 2: çan2 Termik, Kömür Kurulu Güç
+11 11 11 1.11 il
+Payı
+Payı
+Payı
+Şekil 5: Çan2 Termik Üretimi I Kömür Santralleri
+Elektrik Üretimi (GWh,
+19.032
+2018
+19.570
+2019
+20.323
+2020
+113.249
+2018
+112.894
+2019
+2020
+Çan2 Termik Kurulu Güç
+• Kömür Kurulu Güç
+Şekil 3: Çan2 Termik, Termik Kurulu Güç
+• Kömür Elektrik Üretim
+Çan2 Termik Kurulu Güç
+Üretimi I Termik Santraller
+Şekil 6: Çan2 Termik
+Elektrik Üretimi (GWh, 0/0)
+46.909
+2018
+20183
+2019
+47.730
+2020
+Çan2 Termik Kurulu Güç
+Toplam Kurulu Güç
+94,860
+2020
+Çan2 Termik Kurulu Güç
+%1.76 3
+2018
+2019
+179.462
+2020
+Termik Kurulu Güç •
+şekil 4: çan2 Termik,
+• Termik Elektrik Üretim
+Çan2 Termik Kurulu Güç
+Termik Üretimi I Toplam Elektrik
+2018
+2019
+şekil 7: çan2
+Üretimi (GWh, 0/0)
+304.802
+303.898
+2019
+2018
+Toplam Elektrik Üretimi •
+2020
+Çan2 Termik Kurulu Güç
+m Toplam Kurulu Güç
+çan2 Termik A.ş. Payı
+İn
+MENK L D
+halkyatirim
+RLER
+HalkYatirimMenkulDegerlerA.S
+companyjhalk-yatirim-menkul-degerler
+halkyatirim
+===== PAGE 10 =====
+10
+Şirket ve Faaliyetleri Hakkında Bilgiler
+Önemli Gelişmeler
+Şirket'in ana ortağı konumunda ofan Odaş Elektrik Üretim Sanayi Tic. A.Ş. mevcut sektör koşullarında en
+avantajlı elektrik üretim yöntemlerini değerlendirmek amacıyla kalorifik değeri yüksek yerli kömür
+kaynaklarına yönelerek 2013 yılının Eylül ayında Çanakkale ili Çan ilçesinde bedeli ödenmiş rödovans hakkı
+bulunan Çan2 Termik A.Ş.'nin %92'sini satın almıştır. 22.09.2020 tarihinde yapılan hisse devri ile birlikte
+ODAŞ Elektrik Üretim San. Tic. A.Ş. Şirket'in %100'üne sahip bulunmaktadır.
+• Mevcut ruhsat sahasında Joint Ore Reserves Committee ("JORC") standartlarına uygun sondaj çalışmaları
+yapılmıştır.
+2013 yılında Joint Ore Reserves Committee standartlarına uygun sondaj çalışmaları sonrasında tespit edilen
+rezervlerin ortalama kalorisi 3.481 kcal/kg olup, bu değer Türkiye'de linyit ile elektrik üreten santraller
+içerisinde en yüksek değerdir. Bu durum, üretim maliyetinde de emsallerine göre avantaj sağlamaktadır.
+Sahip olunan bu avantajların da değerIendirilmesiyle 2014 yılında 340 MWm / 330 Mwe elektrik üretim
+santralinin yatırım sürecine başlanmıştır. Bu süreçte santralin ekipmanlarından bazıları (türbin, jeneratör,
+kazan gibi) Avusturya'nın Graz şehrinde bulunan mevcut bir santralden tedarik edilerek sağlanmıştır.
+Santral'a ilişkin ön lisans belgesi Enerji Piyasası Düzenleme Kurumu'nun 10.07.2014 tarih ve 5117-5 sayılı
+kararı ile alınmıştır. Çevresel Etki Değerlendirmesi Raporu ("ÇED") 05.12.2014 tarihinde kabul edilmiştir.
+Lisans Belgesi Enerji Piyasası Düzenleme Kurumu'nun 28.01.2016 tarih ve 6083-2 sayılı kararı ile
+onaylanmıştır. 06.12.2019 tarihi itibarıyla Çevre izin ve Lisans Belgesi alınmış olup, Lisans Belgesi'nin süresi
+bu tarihten itibaren 5 yıl'dır (2019 - 2024).
+1 Ağustos 2018 tarihi itibariyle Bakanlık kabulü yapılarak ticari faaliyete geçmiştir.
+Şirket Faaliyetleri
+Çan2 Termik Santral, Çanakkale ili, Çan ilçesi Yayaköy mevkiinde bulunan, 330MWe / 340 MWm güce sahip
+yerli kömür yakıtlı ve Pülverize Once - Through tipli kazan teknolojisine sahiptir. Santral yatırımına 2014
+yılında başlanmıştır. Santral'in Bakanlık kabul işlemleri 01.08.2018 tarihinde tamamlanarak, ticari işletmeye
+geçmiştir.
+• Çan2 Termik Santral yerli linyit kömürü kullanarak elektrik üretimi konusunda faaliyet göstermektedir. Elektrik
+enerjisi üretimi; kazanda yakılan kömürün yaydığı ısı ile saf suyun ısıtılması sonucu elde edilen kızgın
+buharın türbine sevk edilerek sahip olduğu enerjiyi türbinin kanatlarına çarparak oluşturduğu dönme
+hareketine bırakması ile gerçekleşir.
+• Santral'in ana ekipmanları ve santral sistemleri konusunda uzmanlaşmış Avrupa şirketleri tarafından imal
+edilmiştir. örnek olarak;
+- Türbin (MAN),
+- Jeneratör ELİN (Andritz),
+- Kazan ise Wagner-Biro (Alstom Licence) tarafından sağlanmıştır.
+• Santral'in Temel Dizayn ve Devreye alma çalışmaları Skoda Praha firması ile yapılmıştır. Kazan teknolojisi
+Alstom (GE) dizaynı olup, yanma teknolojisi mühendislik çalışmaları Steinmüeller Engineering tarafından
+yapılmıştır.
+Ayrıca Baca Gazı Arıtma Sisteminde General Electric (GE) teknolojisi seçilmiş olup, diğer santrallerde ol
+baca gazı by - pass sistemi konulmamıştır.
+Çan2 Termik Santrai'in kurulu gücü 330MWe'dir. Bu da Santralin saatte 330 MWh br • t elektrik ür ebile ini
+ifade etmektedir
+HalkYatirimMenkulDegerIerA.S
+İn
+company/halk-yatirim-menkul-degerler
+MENKU
+halkyatirim
+halkyatirim
+===== PAGE 11 =====
+Şirket ve Faaliyetleri Hakkında Bilgiler
+Şirket'in Olumlu Yönleri
+l.
+2.
+3.
+4.
+5.
+6.
+Şirket'in yeni teknoloji ile kurulmuş olması,
+10 MW ve üzeri kurulu güce sahip olan santrallerin dengeleme unsuru olarak kullanılması gerekliliği,
+Türkiye'nin sahip olduğu zengin kömür rezervi,
+Şirket'in kendi kömür rezervi olması,
+Şirket'in EÜAŞ'a 7 yıl süresince USD endeksli fiyatlama .ile elektrik enerjisi satışı,
+Şirket'e Türkiye'de mukim konumda olup Çanakkale Çan 2. bölgede gerçekleştirilen komple yeni yatırım
+için yatırım teşvik belgesi verilmiştir. Yatırım teşvik belgesine konu kapamadan önceki toplam yatırım
+tutarı üzerinden %40 oranında yatırıma katkı oranı hesaplanmakta olup, 320.715.946 TL'ye kadar
+ulaşılacak vergiye kadar %80 oranında vergi indirimi sağlamaktadır.
+Şirket'in Olumsuz Yönleri
+2.
+3.
+4.
+Şirket'in regüle bir piyasada faaliyet gösteriyor olması nedeniyle fiyat başta olmak üzere çeşitli önemli
+değişkenler piyasa güçleri dışı faktörlere bağlıdır.
+Şirket rekabetin yoğun olduğu bir sektörde faaliyet göstermektedir,
+iklim değişikliğine ilişkin mevzuat gelişmeleri ve sera gazı salınımının azaltılması ve engellenmesine
+ilişkin sınırlandırmalar Şirket faaliyetlerini olumsuz şekilde etkileyebilecektir. 2015 yılında, G7 ülkeleri 21 .
+yüzyılın sonu itibariyle karbon salınımının tamamen sonlandırılmasına ilişkin adımların önemli
+bölümünün tamamlanmış olması konusunda mutabık kalmışlardır. 2015 yılının sonunda Paris,
+Fransa'da düzenlenen Dünya iklim Konferansı sırasında belirlenmiş olan hedefler doğrultusunda, sera
+gazı salınımının 2050 yılına kadar, 2010 yılına göre %40 ile %70 arasında azaltılması öngörülmüştür. Bu
+durum, özellikle fosil yakıt kaynakları ile enerji üretiminin yenilenebilir enerji üretimine dönüşümünü
+gerektirmektedir. Türkiye, Paris iklim Anlaşma'sını henüz onaylamış değildir. Bunun ile birlikte karbon
+salınımının azaltılmasına yönelik olarak dekarbonizasyon sürecinin hızla uygulamaya alınması veya
+beklenenden önce uygulamasının genişletilmesi veya Şirket faaliyetlerini yeni uygulamaya konulan
+politikalara uyumlulaştırmada gecikilmesi hallerinde; faaliyetler, finansal durum ve faaliyet sonuçları
+olumsuz etkilenebilecektir.
+Tüm bunların yanında, yenilebilir enerji yatırımlarının maliyetlerindeki düşüşler, uluslararası ve ulusal
+finansal kurumların düşük maliyetlerle sağladığı finansman destekleri, ülkemizde halihazırda çıkartılan
+(ve halihazırda desteklenen) yerli kömür ısıl enerji verimliliğinin (ülke genel ortalamasının) düşük olması
+ve bunun üretim faaliyetleri üzerindeki etkileri, Şirket Santral'in teknolojisinin gorece yeni olmasına
+rağmen, yenilebilir enerji santrallerine yönelik teknolojik gelişimlerin çok hızlı bir şekilde gerçekleşmesi,
+AB ve üyesi ülkelerin sera gazı salınımını arttırıcı etkisi olan üretim mamullerine uygulanan vergileri
+arttırmaya dönük politikalar geliştirmeleri gibi nedenlerle önümüzdeki yıllarda Şirket faaliyetleri, finansal
+durum ve faaliyet sonuçları olumsuz etkilenebilir.
+HalkYatirimMenkuIDegerlerA.S
+İn
+companyihalk-yatirim-menkul-degerler
+NKU DE
+halkyatirim
+halkyatırim
+===== PAGE 12 =====
+Finansal Bilgiler
+Bilanço
+Nakit ve Nakit Benzerleri
+Ticari Alacaklar
+Diğer Alacaklar
+Stoklar
+Peşin Ödenmiş Giderler
+Diğer Dönen Varlıklar
+Toplam Dönen Varlıklar
+Diğer Alacaklar
+Maddi Duran Varlıklar
+Maddi Olmayan Duran Varlıklar
+Kullanım Hakkı Varlıkları
+Peşin Ödenmiş Giderler
+Ertelenmiş Vergi Varlığı
+Diğer Duran Varlıklar
+Toplam Duran Varlıklar
+Toplam Varlıklar
+Kısa Vadeli Borçlar
+Uzun Vadeli Borçların Kısa Vadeli Kısımları
+Diğer Finansal Yükümlülükler
+Ticari Borçlar
+Çalışanlara Sağlanan Faydalar
+Diğer Borçlar
+Ertelenmiş Gelirler
+Karşılıklar
+Diğer Kısa Vadefi Yükümlülükler
+Toplam Kısa Vadeli Yükümlülükler
+Uzun Vadeli Borçlar
+Diğer Borçlar
+Uzun Vadeli Karşılıklar
+Ertelenmiş Vergi Yükümlülüğü
+Diğer Uzun Vadeli Yükümlülükler
+Tpplam Uzun Vadeli Yükümlülükler
+Toplam Yükümlülükler
+Özkaynaklar
+ödenmiş Sermaye
+Yeniden Değerleme ve Ölçüm Kazançları
+Şirket Birleşmelerin Etkisi
+Diğer Kazanç ve Kayıplar
+Sermaye Avansları
+Geçmiş Yıllar Karları / Zararları
+Net Dönem Karı / Zararı
+Toplam Kaynaklar
+Bağımsız
+Denetimden
+Geçmiş MY
+2017
+51945,169
+71982,110
+457,850
+471842,810
+66,771 ,281
+37,180
+708,347
+225,927, 746
+13028,281 ,291
+347577,399
+14,585
+345,701
+324,334
+31038,406
+619074,980
+240,047
+81 ,038
+44,815, 160
+-33,511
+Bağımsız
+Denetimden
+Geçmiş MY
+2018
+23785,433
+55,4071807
+46,0201949
+3,535, 148
+99,121 ,655
+228,9783551
+32,829
+,598
+4,885, 906
+284,910
+22,083
+86,665, 777
+12,301
+2, 169,612
+263,8861835
+600,521
+22,5061556
+560,731 ,071
+978,821734
+372,434
+44,815, 160
+-68,035
+HalkYatirimMenkulDegerlerA.S
+İn
+company/halk-yatirim-menkul-degerler
+Bağımsız
+Denetimden
+Geçmiş MY
+2019
+155,509567
+853036,278
+16,044, 542
+33,214
+15,361 ,852
+ı ,881 ,031
+2,3713829
+394,714312
+1 7919,383
+219,871 ,545
+8943,323
+2422023,493
+49250,696
+1722,375
+949, 166,908
+590,022
+2, 154,031
+654,691 ,656
+-1,3991068
+-207,514
+HAL
+MENKUL
+halkyatirim
+Bağımsız
+Denetimden
+Geçmiş MY
+2020
+100771,197
+13,970747
+35, 165,872
+209 744
+4,491 , 133
+2210,821
+142,
+78,238288
+2803047,374
+4,520, 746
+4,351 , 445
+101
+7,346258
+4,511,163
+ı ,296, 196,294
+51550,965
+920,645
+252,410,000
+654,691 ,656
+-457,852
+2756,020 41
+E Aş.
+halkyatirim
+===== PAGE 13 =====
+13
+Finansal Bilgiler I Bölümlere Göre Raporlama - 2020
+01 .oı .2020 - 31.12.2020
+KAR VEYA ZARAR KISMI
+Hasılat
+Satışların Maliyeti (-)
+BRÜT KAR]ZARAR
+Genel Yönetim Giderleri (-)
+Pazarlama Giderleri(-)
+Araştırma ve Geliştirme Giderleri
+Esas Faaliyetlerden Diğer Gelirler
+Esas Faaliyetlerden Diğer Giderler (-)
+ESAS FAALİYET KARI/ZARARI
+Yatırım Faaliyetlerinden Gelirler
+FİNANSMAN GİDERİ ONCESI FAALİYET
+KARI/ZARARI
+Finansman Gelirleri
+Finansman Giderleri (-)
+Maden
+23.716.049
+(23.303.805)
+412.244
+(1.098.972)
+1.377.195
+(5.565.828
+(4.875,3601
+(4.875.360i
+9.842.133
+2.872.770)
+2.094.003
+(1.406.3361
+(1.406.336)
+687.667
+687.667
+Enerji Üretim
+733.546.984
+(521.706.4661
+211.840.518
+(20.208.822)
+(7.404.935)
+42.473.466
+(21.525.860
+205-174.360
+389.456
+205.563.816
+345.687.071
+(703.274.703]
+1152.023.816)
+188.688.856
+188.688.856
+36.665.040
+36.665.040
+Toplam
+757.263.032
+545.010.2711
+212.252.761
+(21.307.794)
+(7.404.935)
+43.850.661
+(27.091.69ş
+200.298.998
+389.456
+200.688.454
+355.529.204
+(706.147.4731
+(149.929.8151
+187.282.520
+187.282.520
+37.352.705
+37.352.705
+Eliminasyon
+Etkisi
+(17.713.719)
+17.713.719
+2.400
+(2.400)
+4.558.671
+4.558.671
+4.558.671
+(8.629.342)
+4.070.671
+SURDURULEN FAALİYETLER VERGİ ONCESI
+KARI/ZARARI
+Sürdürülen Faaliyetler Vergi Gideri/GeIiri
+Dönem Vergi Gideri/Geliri
+Ertelenmiş Vergi Gideri/Geliri
+SURDURULEN FAALİYETLER DONEM
+Konsolide
+Toplam
+739.549.313
+(527.296.5521
+212.252.761
+(21.305.394)
+(7.404.935)
+43.848.261
+(22.533.0241
+204.857.669
+389.456
+205.247.125
+346.899.862
+'702.076.8021
+(149.929.815)
+187.282.520
+187.282.520
+37.352.705
+37.352.705
+KARI/ZARARI
+DÖNEM KARI/ZARARI
+Dönen Varlıklar
+Duran Varlıklar
+Toplam varlıklar
+Kısa Vadeli
+Yükümlülükler
+Uzun Vadeli
+Yükümlülükler
+Toplam
+Yükümlülükler
+Özkaynaklar
+Maden
+37.007.268
+38.015.658
+75.022.926
+81.418.437
+2.128.907
+83.547.344
+(8.524.417)
+31.12.2020
+Enerji üretim
+349.698.785
+2.398.162.311
+2.747.861.096
+642.191.457
+ı .303.538.971
+ı -945.730.428
+802.130.668
+Toplam
+386.706.053
+2.436.177.970
+2.822.884.022
+723.609.894
+ı .305.667.878
+2.029.277.772
+793.606.251
+HalkYatirimMenkulDegerlerA.S
+İn
+company/halk-yatirim-menkul-degerler
+Eliminasyon Etkisi
+(65.713.782)
+(1.150.000)
+(65.346.844)
+(65.713.783)
+(64.196.844)
+(1.150.000)
+AL
+MENKUL
+halkyatirim
+Konsolide Toplam
+320.992.271
+2.435.027.970
+2.756.020.241
+657.896.112
+1.305.667.878
+1.963.563.99
+792.45 51
+Ş,
+halkyatırim
+===== PAGE 14 =====
+Finansal Bilgiler I Bölümlere Göre Raporlama
+Dönen Varlıklar
+Duran Varlıklar
+Toplam Varlıklar
+Kısa Vadeli
+Yükümlülükler
+Uzun Vadeli
+Yükümlülükler
+Toplam
+Yükümlülükler
+Özkaynaklar
+Maden
+37.007.268
+38.015.658
+75.022.926
+81.418.437
+2.128.907
+83.547.344
+(8.524.417)
+31.12.2020
+Enerji Üretim
+349.698.785
+2.398.162.311
+2.747.861.096
+642.191.457
+ı .303.538.971
+1.945.730.428
+802.130.668
+Toplam
+386.706.053
+2.436.177.970
+2.822.884.022
+723.609.894
+1.305.667.878
+2.029.277.772
+793.606.251
+Eliminasyon Etkisi
+(65.713.782)
+(1.150.000)
+(65.346.844)
+(65.713.783)
+(64.196.844)
+(1.150.000)
+14
+- 2020
+Konsolide Toplam
+320.992.271
+2.435.027.970
+2.756.020.241
+657.896.112
+1.305.667.878
+ı .963.563.990
+HalkYatirimMenkuIDegerlerA.S
+İn
+companyjhalk-yatirim-menkul-degerler
+MENK
+halkyatirim
+792.456.251
+E Aş.
+halkyatirim
+===== PAGE 15 =====
+Finansal Bilgiler
+Bilanço
+Nakit ve Nakit Benzerleri
+Ticari Alacaklar
+Diğer Alacaklar
+Stoklar
+Peşin Ödenmiş Giderler
+Diğer Dönen Varlıklar
+Toplam Dönen Varlıklar
+Diğer Alacaklar
+Maddi Duran Varlıklar
+Maddi Olmayan Duran Varlıklar
+Kullanım Hakkı Varlıkları
+Peşin Ödenmiş Giderler
+Ertelenmiş Vergi Varlığı
+Diğer Duran Varlıklar
+Toplam Duran Varlıklar
+Toplam Varlıklar
+Kısa Vadeli Borçlar
+Uzun Vadeli Borçların Kısa Vadeli Kısımları
+Diğer Finansal Yükümlülükler
+Ticari Borçlar
+Çalışanlara Sağlanan Faydalar
+Diğer Borçlar
+Ertelenmiş Gelirler
+Karşılıklar
+Diğer Kısa Vadeli Yükümlülükler
+Toplam Kısa Vadeli Yükümlülükler
+Uzun Vadeli Borçlar
+Diğer Borçlar
+Uzun Vadeli Karşılıklar
+Ertelenmiş Vergi Yükümlülüğü
+Diğer Uzun Vadeli Yükümlülükler
+Toplam Uzun Vadeli Yükümlülükler
+Toplam Yükümlülükler
+Özkaynaklar
+Ödenmiş Sermaye
+Yeniden Değerleme ve Ölçüm Kazançları
+Şirket Birleşmelerin Etkisi
+Diğer Kazanç ve Kayıplar
+Sermaye Avansları
+Geçmiş Yıllar Karları / Zararları
+Net Dönem Karı / Zararı
+Toplam Kaynaklar
+Aktif Toplamı:
+Bağımsız
+Denetimden
+Geçmiş MY 2017
+51945,169
+4543,342
+71982,110
+457,850
+66,771 ,281
+37,180
+797302,037
+708,347
+225,927746
+14,585
+92,233251
+345,701
+324,334
+3,0381406
+240,047
+81 ,038
+956285,992
+441815,160
+-33,511
+Bağımsız
+Denetimden
+Geçmiş M_y_ 2018
+23785,433
+3,535, 148
+99,121 ,655
+2285978,551
+32,829
+,598
+284,910
+22,083
+12,301
+600,521
+978,821,734
+372,434
+441815,160
+-68,035
+Bağımsız
+Denetimden
+Geçmiş MY_ 2019
+16 542
+119,283,806
+658 953
+33,214
+15,361 ,852
+ı ,881 ,031
+2,371 ,829
+219,871 ,545
+49250,696
+942,912,313
+590,022
+46,610, 189
+1946,000,381
+750 765,300
+971410,000
+-207,514
+150,411,415
+Bağımsız
+Denetimden
+Çeçmiş YY_2020
+42,0161966
+35, 165,872
+3205992,271
+209 , 744
+4,491 , 133
+2,210,821
+142
+46216,445
+4,351 , 445
+101
+ı ,296, 196,294
+920,645
+654,691 ,656
+-457,852
+37
+Şirket'in toplam varlıkları 2018 - 2020 döneminde anış göstermiştir. 2018 yılında 2.490.683.085 TL olan aktif büyüklük
+2019 yılında yıllık bazda %8,3 büyüme ile 2.696.765.081 TL'ye yükselmiştir. 2020 yılında bir önceki yıla göre %2,2
+büyüme ile 2.696.765.681 TL olan toplam varlıklar, 2020 yılında 2.756.020.241 TL olmuştur.
+Dönen Varlıklar:
+Dönen varlıklar 2019 yılında bir önceki yılın 1,96 katına yükselerek 449.658.953 TL seviyesinde gerçek şmiştir. 2020
+yılında ise yıllık bazda %0,71 düşüş göstererek 320.992.271 TL'ye gerilemiştir. Dönen varlıklarda illar itibar'
+gerçekleşen artışın en büyük nedeni Çan2 Termik Santrallin 2018 yılında devreye girmesi ile nakit döna
+nün oluş
+faaliyete geçmesinden dolayı ticari alacakların artması ve işletme ihtiyacı için stokların artmış olmasıdı
+HalkYatirimMenkutDegerlerA.S
+İn
+company/halk-yatirim-menkul-degerler
+halkyatirim
+IRI
+AL
+MENKU CERLER Aş.
+halkyatırim
+===== PAGE 16 =====
+16
+Finansal Bilgiler
+Duran Varlıklar:
+2019 yılında bir önceki yıla göre yatay seyreden duran varlıklar, 2020 yılı itibarıyla 2.435.020.241 TL olmuştur.
+Kısa Vadeli Yükümlülükler:
+Şirket'in kısa vadeli yükümlülükleri 2018 yılı sonunda 560.731.071 TL iken 2019 yıl sonunda 942.912.313 TL'ye
+yükselmiştir. 2020 yıl sonu itibariyle 657.896.111 TL düzeyinde gerçekleşmiştir. Yıllar itibarıyla kısa vadeli
+yükümlülüklerde yaşanan yükselişte, uzun vadeli kredi borçlarının bir kısmının kısa vadeliye dönüşmesi ve döviz
+kurlarında meydana gelen artış etkili olmuştur. 2020 yıl sonundaki düşüşün nedeni ise uzun vadeli kredilerin vadelerinin
+yeniden yapılandırılmasından kaynaklanmaktadır.
+Uzun Vadeli Yükümlülükler:
+Şirket'in uzun vadeli yükümlülükleri 2018 yılında 1.055.268.639 TL iken 2019 yılında ı .003.088.068 TL, 2020 yılında ise
+ı .305.667.878 TL olmuştur.
+Özkaynaklar:
+2018 yılında 874.683.375 TL olan toplam özkaynaklar 2019 yılında 750.765.300 TL olmuştur. Söz konusu düşüş, çan2
+Termik Santral'i için kullanılan kredilere ilişkin oluşan kur farkları ve finansman giderlerinin dönem kâr / zararına
+etkisinden kaynaklanmaktadır. 2020 yıl sonunda 792.456.251 TL olmuştur.
+Şirket'in 31.12.2020, 31.12.2019 ve 31.12.2018 mali yıllarına ilişkin seçilmiş mali oranları aşağıdaki tabloda yer
+almaktadır.
+Tablo 3: Seçilmiş Mali Oranlar
+Seçilmiş Mali Oranlar
+Cari Oran (Dönen varlıklar I Kısa Vadeli Yükümlülükler)
+Likit Oran [(Dönen varlıklar - Stoklar) / Kısa Vadeli Yükümlülükler]
+Nakit Oran [(Hazır değerler + Menkul Kıymetler) / Kısa Vadeli
+Yükümlülükler]
+Özsermaye Karlılık Oranı (Net kar / Özsermaye)
+Kaldıraç Oranı (Toplam Borçlar / Aktif)
+Şekil 8: Net İşletme Sermayesi
+657.896,111
+31.12.2020
+0,49
+0,29
+0,00
+0,05
+0,71
+320,992271
+Varlıklar
+(TL)
+31.12.2019
+0,48
+0,39
+0,00
+-0,20
+0,72
+Kısa Vadeli
+Yükümlülükler
+31.12.2020
+31.12.2018
+0,41
+0,33
+0,00
+- 0,11
+0,65
+Nis
+Dönen Varlıklar
+(TL)
+Kısa Vadeli
+Yükümlülükler
+31.12.2018
+Nis
+Dönen Varlıklar
+(TL)
+Kısa Vadeli
+Yükümlülükler
+31.12.2019
+Şirket'in 12 aylık dönem içerisinde net işletme sermayesi ihtiyacı bulunmaktadır. Yatırımı 01 ,08.2018 tarihinde
+tamamlanarak geçici kabulü yapılan 340 MWm / 330 MVVe kurulu güce sahip Çan2 Termik Santrallin kademeli olarak
+üretimin artırıldığı dönem olan Ramp Up periyodunun 24.03.2019 tarihinde sonlanması ve Santral'in esas olarak bu
+tarih itibariyle stabil üretime ve FAVÖK elde etmeye başlamasına karşın, kredilerdeki ödemesiz dönemin bitip uzun
+vadeli kredilerin kısa vadeliye düşmesi, işletme sermayesindeki ihtiyacın ana nedenidir. Şirket'in döviz cinsiden olan
+ve kısa vadeye düşen uzun vadeli kredilerinde kurlardaki yükseliş Şirket'in net işletme sermayesini olumsuz bir
+şekilde etkilemektedir. Şirket yönetiminin net işletme sermayesini fonlamak için planları aşağıdaki gibidir;
+1. Şirket'in gelirlerinin büyük oranda dövize endeksli olmasının gelirleri artırması ve yabancı par cinsinden ola
+kredi borçlarının kur etkisini dengelemesi planlanmaktadır.
+2. Şirket halka arz yolu ile sermaye artışından sağlanması planlanan gelirler ile kredi bd
+kapatmayı planladığından işletme sermayesinin olumlu etkilenmesini öngörmektedir.
+f HalkYatirimMenkulDegerlerA.S
+İn companyjhalk-yatirim-menkul-degerler
+MENKUL D Ö
+halkyatirim halkyatirim
+===== PAGE 17 =====
+Şirket'in 12 aylık dönem içerisinde ticari net işletme sermayesi pozitiftir. Ticari alacaklarda 2019 yılına göre gerileme ve
+Finansal Bilgiler
+Şekil 9: Ticari Net İşletme Sermayesi
+1 342 832 268 1 625 777 688
+17
+37.1
+79.2
+Ticari
+Alacaklar
+46. o
+Stoklar
+-448.8
+Ticari
+Borçlar
+226.3
+-323.5
+85.0
+-461.9
+Stoklar Ticari
+Borçlar
+2019
+103.6
+-150.5
+Nis
+Ticari
+Alacaklar
+Nis
+Ticari
+Alacaklar
+Stoklar
+-194.4
+Ticari
+Borçlar
+Nis
+2018
+2020
+stoklarda artış olmuştur. Ticari net işletme sermayesini 2019 yılı negatif seviyeden pozitife çeviren
+borçlardaki belirgin gerilemedir.
+Tablo 4: Net Nakit / Borç Pozisyonu
+Net Nakit I Borç Pozisyonu (TL)
+Toplam Finansal Yükümlülükler
+Kısa Vadeli Yükümlülükler
+Uzun Vadeli Borçların Kısa Vadeli Kısımları
+Uzun Vadeli Yükümlülükler
+Diğer Finansal Yükümlülükler
+Nakit ve Nakit Benzerleri
+Net Bor
+Net Finansal Borç:
+2017
+653,666,964
+o
+34,577 ,399
+14,585
+5,945, 169
+647 721 795
+2018
+22,083
+978,821 ,734
+12,301
+1,107 559
+1 336
+2019
+2 968,335
+kalem ticari
+2020
+1,203 171
+Net Finansal Borç, Şirket'in kısa ve uzun vadeli mali borçlarından nakit ve nakit benzerleri çıkartılarak hesaplanmaktadır.
+Özsermaye Değeri hesaplanırken Net Finansal Borç, Firma Değeri'nden düşülmektedir. Şirket 2020 yıl sonu itibarıyla
+ı .625.777.688 TL net borç pozisyonundadır.
+Aş.
+HalkYatirimMenkuIDegerlerA.S
+İn
+company/halk-yatirim-menkul-degerler
+halkyatirim
+halkyatirim
+===== PAGE 18 =====
+Finansal Bilgiler
+Tablo 5: Gelir Tablosu
+Hasılat
+Satışların Maliyeti
+Brüt Kar
+Brüt Kar Marjı (%)
+Genel Yönetim Giderleri
+Pazarlama Giderleri
+Faaliyet Kan I Zararı
+Faaliyet Kar Marjı (%)
+Amortisman
+FAVÖK
+FA VÖK Marjı
+Diğer Faaliyetlerden Gelirler
+Diğer Faaliyetlerden Diğer Giderler
+Yatırım Faaliyetlerinden Gelirler
+Yatırım Faaliyetlerinden Giderler
+Finansal Gelirler
+Finansal Giderler
+Vergi
+Ertelenmiş Vergi Gideri / Geliri
+Net Kar I Zarar
+Net Kar Marjı (%)
+Net Satışlar:
+Bağımsız
+Denetimden Geçmiş
+MY 2017
+o
+o
+o
+-2,221295
+1274,473
+-946,822
+12,549
+-1,137
+24,268, 752
+Bağımsız
+Denetimden Gecmis
+MY 2018
+234.157,733
+-216,495769
+17,6613964
+80/0
+-2,9921659
+40/0
+29.923,651
+170/0
+-3,358
+204,899, 150
+-298, 706,313
+-956,468
+-22,936209
+-42%
+Bağımsız
+Denetimden Geçmiş
+MY 2019
+741
+-14883,051
+631637,771
+213, 698,255
+290/0
+21264,586
+-801883,234
+-435,365238
+-200/0
+18
+Bağımsız
+Denetimden Geçmiş
+MY 2020
+7391549,313
+-527296,553
+290/0
+-7 , 404,935
+2596
+789695,449
+350/0
+-22.533,024
+389,456
+346.899,862
+187282,520
+Şirket, 2018 yılında devreye giren Çan2 Termik Santral'inin etkisiyle 2018 yılında 234.157.733 TL net satış geliri
+kaydetmiştir. 2019 yılında net satış gelirlerini bir önceki yılın 3,2 katına çıkararak 741.955.505 TL'ye Yükselten Şirket,
+COVID-19 salgının sınırlı etkisiyle 2020 yılında bir önceki yıla göre azalışla 739.549.313 TL net satış geliri elde
+etmiştir.
+Tablo 6: Brüt ve Net Satış Gelirleri
+Brüt satış Gelirleri (TL)
+TEİAŞ/EPİAŞ/EUAŞ Elektrik satış Geliri
+ikili Anlaşmalar Elektrik Satışı
+Grup Şirketlerine Satışlar
+Maden Satış Gelirleri
+Üretimden Elde Edilen Urün Satışları
+Diğer Gelirler
+Satışlardan İadeler
+Net Satı Gelirleri
+Satış Gelirleri Dağılımı
+TEİAŞ/EPIAŞ/EUAŞ Elektrik satış Geliri
+İkili Anlaşmalar Elektrik Satışı
+Grup Şirketlerine Satışlar
+Maden Satış Gelirleri
+Üretimden Elde Edilen Ürün Satışları
+Diğer Gelirler
+To lam
+Şekil 10: Çan2 Termik A.Ş. Elektrik Üretimi (MWh)
+307,224
+2018
+EÜAŞ Satışları
+(kili Anlaşma ve GÖP Satışları
+ı 738
+%52
+730.080
+019
+lektrik Uretimi
+2018
+-24,833
+234 157 733
+2018
+52.840/0
+19.610/0
+18.7996
+7.58%
+1.18%
+100.000/0
+Büyüme oram
+%22
+EUAş Payı %
+2019
+155,051 ,947
+3, 133,086
+-10,961 ,409
+741 955 505
+2019
+47.010/0
+31.66%
+20.590/0
+0.4296
+0.32%
+100.000/0
+1,8661048
+755,182
+2020
+İkili Anlaşm
+2020 yıl sonu itibarıyla brüt satış gelirlerinin %97.74'ünü elektrik satış geliri oluşturmaktadır. Elektrik Pi
+Bazı Kanunlarda Değişiklik Yapılmasına İlişkin 6719 sayılı Kanun ile EUAŞ'a yerli kömür ya
+santrallarını işleten şirketlerden elektrik enerjisi alımı görevi verilmiştir. Bu kapsamda Çan2 Term•
+2020/12
+667,100
+-13025,471
+739 549 313
+2020/12
+43.070/0
+51.19%
+3.480/0
+0.79%
+0.09%
+100.00%
+%60
+GöP Payı
+ilk kez E I Ş
+halkyatitim
+ER Aş.
+730.080 MWh elektrik satışı yapmıştır.
+f HalkYatirimMenkuIDegerIerA.S
+İn companyihalk-yatirim-menkul-degerler
+@ halkyatirirn
+===== PAGE 19 =====
+Finansal Bilgiler
+Tablo 7: Kömür Satış ve Geliri
+Kömür Satışve Geliri
+Satılan Kömür Miktarı (Ton)
+Kömür Satış Gelirleri (TL)
+Birim Satış Fiyatı (TL / ton)
+Tablo 8: Satılan Malın Maliyeti
+Satılan Malın Maliyeti
+EPİAŞ enerji dengesizlik tutarı
+Kömür Kullanım Maliyeti
+Amortisman ve İtfa Gider Payı
+EPiAş GİB Borç Tutarı
+Personel Giderleri
+Göp Sistem Alış Tutarı
+Fuel Oil Kullanım Maliyeti
+TEİAŞ Sistem Kullanım Ücreti
+Diğer Giderler
+Sigorta Giderleri
+Motorin Kullanım Maliyeti
+Kireç Taşı Kullanım Maliyeti
+EPiAş Piyasa işletim Ücreti
+Bakım Onarım Gideri
+Kömür Satış Maliyeti
+EPIAŞ Diğer Giderler
+EPiAş DGP Borç Tutarı
+Antimuan Satış Maliyeti
+Grup Şirketler Dengesizlik
+[kili anlaşmalar enerji ticari mallar maliyeti
+Grup Şirketler GDDK
+TEİASŞ Geçmişe Dönük Düzeltme Tutarı
+TEİASŞ Sistem İşletim Ucreti
+Üretimden Elde Edilen Mamül Satış
+Diğer Maliyet Bedeli
+To lam
+Tablo 9: Pazarlama Satış ve Dağıtım Giderleri
+Pazarlama Satış ve Dağıtım Giderleri
+Nakliye Giderleri
+Personel Giderleri
+To lam
+2018
+41,471
+17745,262
+2019
+3,235
+3 133 086
+968.5
+% Payı
+2018
+6,6031411
+4, 789, 765
+5546,092
+2,414251
+704,498
+231,030
+121,625
+13,969815
+2437,385
+344,742
+606,334
+216 495 769
+427.9
+% Payı
+54.4%
+13.20/0
+3.1%
+2.2%
+1.196
+0.0%
+0.3%
+1.1%
+0.2%
+O.O%
+4.70/0
+O.O%
+0,30/0
+O.O%
+2019
+61
+30785,500
+253942,244
+11,777207
+9028,480
+2734,719
+2.553,878
+2.025,029
+833,390
+727,704
+594,098
+2,156
+575 342 199
+2018
+148 249
+2 992 659
+2020
+37.8%
+25.0% 1741492,239
+10.796
+5.4%
+5.2%
+4.5%
+1.6%
+1.0%
+0.9%
+0.6%
+0.5%
+0.4%
+0.496
+O.O%
+0.1%
+0.1%
+0.0%
+O.O%
+44878,614
+8,730275
+4284,277
+4,061 ,062
+348,835
+448,705
+10,769896
+64,889
+38,417
+9.819,224
+27 296.553
+2019
+HalkYatirimMenkulDegerIerA.S
+İn
+companyjhalk-yatirim-menkul-degerler
+796,928
+872 843
+1 669.771
+MENKUL
+haikyatirim
+2020
+28287
+1 173 238
+41.5
+% Pavı
+14.6%
+33.1%
+14.2%
+6.2%
+8.5%
+1.7%
+3.496
+0.70/0
+0.80/0
+4,20/0
+0.1%
+0.0%
+0.0%
+O.O%
+0.0%
+0.0%
+2020
+70 035
+7.404.935
+Ş.
+halkyatırim
+===== PAGE 20 =====
+Finansal Bilgiler
+Tablo 10: Genel Yönetim Giderleri
+Genel Yönetim Giderleri
+Personel Gideri
+Kira Gideri
+Danışmanlık Gideri
+Amortisman Gideri
+Vergi giderleri
+Seyahat Giderleri
+Dava Karşılık Giderleri
+Kargo Gideri
+Aidat Gideri
+Kullanılmamış izin Karşılığı
+Noter Gideri
+Kıdem Tazminat Karşılığı
+Akaryakıt Gideri
+Sigorta Gideri
+Temsil Ağırlama Giderleri
+Beyanname ve Sözleşme Damga Vergisi
+Diğer Giderler
+To lam
+Operasyonel Kârlılık:
+2017
+315,230
+162,059
+18,943
+903,560
+10,758
+180,226
+25,000
+44,351
+20,433
+147,539
+16,724
+8,499
+9,504
+132,299
+226,170
+2 221 295
+2018
+2,344285
+576,880
+208,021
+ı ,021 ,641
+114,939
+308,619
+26,000
+40,927
+34, 179
+250,188
+46,690
+86,741
+39,705
+23,283
+82,228
+360,189
+5 564 512
+2019
+742,257
+102,724
+5,748
+134,735
+885,961
+43,814
+39,697
+122,075
+10,912
+34,918
+713,858
+14 883 051
+20
+2020
+955,581
+1,2961885
+2,969145
+435,294
+52,754
+95,934
+19,507
+132,470
+47,888
+92,504
+99,743
+12,954
+21 ,686
+19344,081
+21 305 394
+Şirket'in artan brüt kârlılık sayesinde yıllar itibarıyla operasyonel kârlılığında büyüme eğilimi yaşanmaktadır. Brüt kâr
+marjı 2019 yılında bir önceki yıla göre 14,9 puan artışla %22,5'e yükselirken, 2020 yılında 6 puan artışla %29'a
+ulaşmıştır. Brüt kâr marjındaki yükselişin de desteğiyle faaliyet kârı 2019 yılında bir önceki yılın 4,5 katına çıkarak
+90.441.836 TL seviyesinde gerçekleşmiştir. 2020 yılında ise cirodaki düşüşe rağmen faaliyet kârı bir önceki yıla göre
+%126 artarak 204.857.669 TL olmuştur.
+Net Kâr / Zarar:
+Şirket'in 2018 yılında devreye giren Çan2 Termik Santral'i için kullanılan kredilerden kaynaklı kur ve faiz giderleri
+nedeniyle yıllar itibarıyla net finansman gideri kaydettiği görülmektedir. 2018 yılında 93.807.163 TL'ye, 2019 yılında da
+247.322.950 TL'ye yükselmiştir. 2020 yılında ise bir önceki yıla göre %43,6 artışla 355.176.941 TL net finansman gideri
+oluşmuştur. Böylece Şirket, yıllar itibarıyla yükseliş eğilimi gösteren operasyonel kârlılığına karşın, kurlardaki artışın da
+etkisiyle net finansman giderlerinde yaşanan artış nedeniyle 2018'de 97.636.618 TL ve 2019 yılında 147.888.570 TL net
+zarar (ana ortaklık) kaydetmiştir. 2020 yılında ise 37.352.705 TL net kar (ana ortaklık) kaydetmiştir.
+HalkYatirinnMenkulDegerlerA.S
+İn
+company/halk-yatirim-menkul-degerler
+L
+MENKUL
+haikyatirim
+E
+I
+Aş.
+halkyatırim

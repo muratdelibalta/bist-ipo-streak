@@ -1,0 +1,85 @@
+{
+ "code": "TATEN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1180970,
+   "publishDate": "04.08.2023 18:17:00",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Tatlıpınar Enerji Üretim A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1180970_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f0189c0ef3ab540cb",
+     "bytes": 332115
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1180973,
+   "publishDate": "04.08.2023 18:19:46",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Tatlıpınar Enerji Üretim A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1180973_1.pdf",
+     "name": "Tatlıpınar_Fiyat_Tespit_Raporu_1.Kısım.pdf",
+     "id": "4028328d89555d7f0189c082c3bb3668",
+     "bytes": 4678507
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1180941,
+   "publishDate": "04.08.2023 18:12:17",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Tatlıpınar Enerji Üretim A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1180941_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328d89555d7f0189c11609974853",
+     "bytes": 4199517
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1184942,
+   "publishDate": "14.08.2023 06:52:28",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "TATEN Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1184942_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c89555baa0189f22760325c9d",
+     "bytes": 216338
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1184942_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c89555baa0189f227603a5c9e",
+     "bytes": 291156
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

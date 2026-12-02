@@ -1,0 +1,95 @@
+{
+ "code": "DURKN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1331652,
+   "publishDate": "06.09.2024 18:28:45",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Durukan Şekerleme Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1331652_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d919f184a0191c7bfb93c6314",
+     "bytes": 279722
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1331611,
+   "publishDate": "06.09.2024 18:15:19",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Durukan Şekerleme Sanayi ve Ticaret A.Ş. İzahname1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1331611_1.pdf",
+     "name": "İzahname1.pdf",
+     "id": "4028328d919f184a0191c7bbed98623e",
+     "bytes": 5042479
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1332178,
+   "publishDate": "09.09.2024 18:13:24",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1333859,
+   "publishDate": "13.09.2024 13:15:08",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Durukan Şekerleme Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1333859_1.pdf",
+     "name": "KAP Durukan Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c919f164a0191eadd13a72bb7",
+     "bytes": 117261
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1333859_2.pdf",
+     "name": "KAP İdari Sorumluluk Pay Alımları.pdf",
+     "id": "4028328c919f164a0191eadd13b52bb8",
+     "bytes": 83357
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1333885,
+   "publishDate": "13.09.2024 14:34:41",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Durukan Şekerleme Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1333885_1.pdf",
+     "name": "KAP Durukan Halka Arzına İlişkin Sonuçlar-düzeltme.pdf",
+     "id": "4028328d919f184a0191eb27b47f2709",
+     "bytes": 214293
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

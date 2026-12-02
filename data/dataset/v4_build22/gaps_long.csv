@@ -1,0 +1,444 @@
+code,column,status,cause,inputs_missing,documents_held,unread_pages
+ISKPL,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",85
+ISKPL,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",85
+TRILC,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 4, izahm 20",51
+TRILC,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 4, izahm 20",51
+TRILC,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 4, izahm 20",51
+MTRKS,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 16, ftr 1",192
+MTRKS,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 16, ftr 1",192
+MTRKS,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 16, ftr 1",192
+MTRKS,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 16, ftr 1",192
+MTRKS,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 16, ftr 1",192
+MTRKS,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 16, ftr 1",192
+MTRKS,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 16, ftr 1",192
+TUREX,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 5",141
+TUREX,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 5",141
+QUAGR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 4",143
+QUAGR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 4",143
+GWIND,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 3, izahm 4",17
+GWIND,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 3, izahm 4",17
+GWIND,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 3, izahm 4",17
+AYDEM,c_pe,,not defined: loss in the last fiscal year,,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 3, izahm 11",804
+AYDEM,c_peg,,not defined: loss in the last fiscal year,,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 3, izahm 11",804
+AYDEM,d_pe_post,,not defined: loss in the last fiscal year,,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 3, izahm 11",804
+CANTE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 16",316
+PENTA,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 11",71
+MERCN,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",0
+MERCN,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",0
+BMSCH,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 20",0
+BMSCH,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 20",0
+BASGZ,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
+BASGZ,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
+BASGZ,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
+BASGZ,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
+BASGZ,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
+BASGZ,c_peg,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
+BASGZ,d_demand_multiple,X,withheld (status X),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
+EDATA,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, izahm 3",0
+EDATA,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, izahm 3",0
+KTSKR,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"ftr 1, izahname 1, sonuc 1, izahm 8, tssd 1",57
+KTSKR,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"ftr 1, izahname 1, sonuc 1, izahm 8, tssd 1",57
+KTSKR,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"ftr 1, izahname 1, sonuc 1, izahm 8, tssd 1",57
+KTSKR,c_peg,,not defined: profit fell or the year before was a loss,,"ftr 1, izahname 1, sonuc 1, izahm 8, tssd 1",57
+KTSKR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"ftr 1, izahname 1, sonuc 1, izahm 8, tssd 1",57
+KTSKR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"ftr 1, izahname 1, sonuc 1, izahm 8, tssd 1",57
+VBTYZ,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 5",88
+VBTYZ,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 5",88
+ESCAR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 4",172
+ESCAR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 4",172
+KARYE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 4",0
+KARYE,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 4",0
+KARYE,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 4",0
+MANAS,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, sonuc 2, bdr 1, izahm 5, ftr 1",0
+MANAS,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, sonuc 2, bdr 1, izahm 5, ftr 1",0
+MANAS,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, sonuc 2, bdr 1, izahm 5, ftr 1",0
+MANAS,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, sonuc 2, bdr 1, izahm 5, ftr 1",0
+KZBGY,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,c_profit_margin_pct,,input not read: printed in a held document,net_profit;revenue,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,c_roe_pct,,input not read: printed in a held document,net_profit,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,c_pe,,input not read: printed in a held document,net_profit,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,c_peg,,input not read: printed in a held document,net_profit,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,d_demand_multiple,X,withheld (status X),demand,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+KZBGY,d_pe_post,,input not read: printed in a held document,net_profit,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
+EGEPO,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"ftr 1, izahname 1, sonuc 1, izahm 3, tssd 1",26
+EGEPO,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"ftr 1, izahname 1, sonuc 1, izahm 3, tssd 1",26
+ORCAY,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, sonuc 1, bdr 1, izahm 5, ftr 1",68
+ORCAY,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, sonuc 1, bdr 1, izahm 5, ftr 1",68
+YEOTK,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 2, izahname 1, sonuc 1, izahm 9",45
+YEOTK,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 2, izahname 1, sonuc 1, izahm 9",45
+TEZOL,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 11",10
+TEZOL,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 11",10
+TEZOL,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 11",10
+TEZOL,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 11",10
+TEZOL,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 11",10
+KIMMR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"ftr 1, izahname 1, sonuc 1, bdr 2, izahm 3, tssd 1",56
+KIMMR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"ftr 1, izahname 1, sonuc 1, bdr 2, izahm 3, tssd 1",56
+MAREN,o_proceeds_wc_pct,,input not read: printed in a held document,proceeds,"tssd 1, ftr 1, sonuc 1, bdr 2, izahm 7",0
+MAREN,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 2, izahm 7",0
+MAREN,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 2, izahm 7",0
+GLCVY,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 2, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 4",28
+GLCVY,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 2, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 4",28
+GLCVY,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 2, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 4",28
+GLCVY,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 2, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 4",28
+GLCVY,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 2, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 4",28
+HEDEF,o_proceeds_invest_pct,,input not read: printed in a held document,proceeds,"tssd 1, ftr 6, izahname 1, sonuc 2, bdr 2, izahm 3",132
+HEDEF,o_proceeds_debt_pct,,input not read: printed in a held document,proceeds,"tssd 1, ftr 6, izahname 1, sonuc 2, bdr 2, izahm 3",132
+HEDEF,o_proceeds_wc_pct,,input not read: printed in a held document,proceeds,"tssd 1, ftr 6, izahname 1, sonuc 2, bdr 2, izahm 3",132
+IHAAS,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, sonuc 1, bdr 2, izahm 6, ftr 1",97
+IHAAS,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, sonuc 1, bdr 2, izahm 6, ftr 1",97
+ARASE,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, izahm 7",0
+ARASE,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, izahm 7",0
+ARASE,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, izahm 7",0
+ULUFA,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 2, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 5",148
+ULUFA,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 2, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 5",148
+ULUFA,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 2, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 5",148
+ULUFA,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 2, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 5",148
+ULUFA,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 2, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 5",148
+ISSEN,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 9, izahm 11",570
+ISSEN,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 9, izahm 11",570
+MIATK,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 3",67
+MIATK,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 3",67
+KONKA,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 5",101
+KONKA,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 5",101
+KONKA,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 5",101
+PCILT,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 3, izahname 1, sonuc 1, bdr 2, izahm 5",162
+PCILT,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 3, izahname 1, sonuc 1, bdr 2, izahm 5",162
+RNPOL,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",157
+RNPOL,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",157
+PSGYO,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 3, ftr 1, sonuc 1, izahm 5",0
+PSGYO,c_pe,,not defined: loss in the last fiscal year,,"tssd 3, ftr 1, sonuc 1, izahm 5",0
+PSGYO,c_ev_ebitda,,input not read: printed in a held document,borrowings;ebitda,"tssd 3, ftr 1, sonuc 1, izahm 5",0
+PSGYO,c_netdebt_ebitda,,input not read: printed in a held document,borrowings;ebitda,"tssd 3, ftr 1, sonuc 1, izahm 5",0
+PSGYO,c_peg,,input not read: printed in a held document,net_profit,"tssd 3, ftr 1, sonuc 1, izahm 5",0
+PSGYO,d_pe_post,,not defined: loss in the last fiscal year,,"tssd 3, ftr 1, sonuc 1, izahm 5",0
+HUNER,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",212
+HUNER,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",212
+HUNER,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",212
+DAPGM,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 5",0
+DAPGM,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 5",0
+DAPGM,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 5",0
+INVES,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 5",73
+INVES,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 5",73
+HTTBT,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 4",0
+GRSEL,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 3",0
+GRSEL,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 3",0
+ENSRI,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 3",55
+ENSRI,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, sonuc 1, bdr 1, izahm 3",55
+LIDER,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"sonuc 1, tssd 1, ftr 1, izahname 1, bdr 2, izahm 3",188
+LIDER,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"sonuc 1, tssd 1, ftr 1, izahname 1, bdr 2, izahm 3",188
+CONSE,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 2, izahm 7",260
+CONSE,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 2, izahm 7",260
+CONSE,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 2, izahm 7",260
+CONSE,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 2, izahm 7",260
+BMSTL,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 1",0
+BMSTL,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 1",0
+IMASM,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",0
+IMASM,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",0
+YYLGD,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 2",122
+YYLGD,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 2",122
+SEGYO,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 2, izahm 3",78
+SEGYO,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 2, izahm 3",78
+SEGYO,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 2, izahm 3",78
+EUREN,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 4",221
+EUREN,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 4",221
+PRDGS,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),net_profit;revenue,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,c_roe_pct,,input not read: printed in a held document,net_profit,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,c_pe,,input not read: printed in a held document,net_profit,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,c_peg,,input not read: printed in a held document,net_profit,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PRDGS,d_pe_post,,input not read: printed in a held document,net_profit,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 2",0
+MAKIM,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",95
+MAKIM,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",95
+MAKIM,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",95
+MAKIM,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",95
+MAKIM,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",95
+KLRHO,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 4, izahm 8",115
+KLRHO,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 4, izahm 8",115
+KLRHO,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 4, izahm 8",115
+KLRHO,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 4, izahm 8",115
+KLRHO,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 4, izahm 8",115
+KRPLS,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",0
+OBASE,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 10",146
+OBASE,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 10",146
+OBASE,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 10",146
+OBASE,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 10",146
+BARMA,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",80
+BARMA,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",80
+OZSUB,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 3",68
+OZSUB,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 3",68
+PLTUR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",0
+PLTUR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",0
+BRKVY,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 3",76
+BRKVY,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 3",76
+BRKVY,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 3",76
+BRKVY,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 3",76
+AHGAZ,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 3, bdr 3, izahm 5",369
+AHGAZ,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 3, bdr 3, izahm 5",369
+TERA,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 4",133
+TERA,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 4",133
+TERA,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 4",133
+TERA,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 4",133
+EYGYO,c_profit_margin_pct,,input not read: printed in a held document,net_profit,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,c_roe_pct,,input not read: printed in a held document,net_profit,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,c_pe,,input not read: printed in a held document,net_profit,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,c_peg,,input not read: printed in a held document,net_profit,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+EYGYO,d_pe_post,,input not read: printed in a held document,net_profit,"tssd 2, izahname 1, sonuc 1, bdr 11, izahm 10, ftr 2",435
+TNZTP,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 3, izahname 1, sonuc 2, bdr 2, izahm 6",208
+TNZTP,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 3, izahname 1, sonuc 2, bdr 2, izahm 6",208
+TNZTP,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 3, izahname 1, sonuc 2, bdr 2, izahm 6",208
+TNZTP,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 3, izahname 1, sonuc 2, bdr 2, izahm 6",208
+ASTOR,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, izahname 1, sonuc 1, izahm 5, ftr 1",0
+ASTOR,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, izahname 1, sonuc 1, izahm 5, ftr 1",0
+MACKO,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",97
+MACKO,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",97
+MACKO,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",97
+AKFYE,o_proceeds_invest_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 2",0
+AKFYE,o_proceeds_debt_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 2",0
+AKFYE,o_proceeds_wc_pct,,"not defined: no new shares, the company receives no proceeds",proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 2",0
+GRTRK,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+GRTRK,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+KAYSE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 4",142
+KTLEV,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",173
+KTLEV,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",173
+KTLEV,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",173
+KTLEV,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",173
+KTLEV,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",173
+KTLEV,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",173
+FORTE,o_proceeds_invest_pct,X,withheld (status X),proceeds,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 2",0
+FORTE,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 2",0
+FORTE,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 2",0
+ATAKP,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 4",180
+FZLGY,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",79
+FZLGY,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",79
+ASGYO,o_proceeds_invest_pct,X,withheld (status X),proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 2",0
+ASGYO,o_proceeds_debt_pct,,input not read: printed in a held document,proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 2",0
+ASGYO,o_proceeds_wc_pct,X,withheld (status X),proceeds,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 2",0
+ASGYO,c_ev_ebitda,,input not printed in any held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 2",0
+ASGYO,c_netdebt_ebitda,,input not printed in any held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 2",0
+IZENR,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 2, ftr 1, izahname 1, sonuc 1, izahm 4",0
+OFSYM,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",220
+OFSYM,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",220
+OFSYM,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",220
+OFSYM,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",220
+BYDNR,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",111
+BYDNR,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",111
+BYDNR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",111
+BYDNR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",111
+KZGYO,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",1
+KZGYO,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",1
+EBEBK,c_roe_pct,,input not read: printed in a held document,equity,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",268
+EBEBK,c_equity_to_assets_pct,,input not read: printed in a held document,equity,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",268
+EBEBK,c_pb,,input not read: printed in a held document,equity,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",268
+EBEBK,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",268
+EBEBK,d_pb_post,,input not read: printed in a held document,equity,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",268
+TARKM,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 3",100
+TARKM,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 3",100
+ADGYO,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 8",281
+ADGYO,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 8",281
+DMRGD,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 5, izahm 9",174
+MEKAG,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 6",128
+MEKAG,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 6",128
+DOFER,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",0
+DOFER,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",0
+MHRGY,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"sonuc 1, tssd 1, ftr 1, izahname 1, bdr 2, izahm 2",93
+MHRGY,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"sonuc 1, tssd 1, ftr 1, izahname 1, bdr 2, izahm 2",93
+TABGD,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 2",259
+VRGYO,c_profit_margin_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 6",47
+VRGYO,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 6",47
+VRGYO,c_ev_ebitda,X,withheld by a check (status X / bounds / units),,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 6",47
+MARBL,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 4, izahm 8, ftr 2",75
+MARBL,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 4, izahm 8, ftr 2",75
+BINHO,c_profit_margin_pct,,input not read: printed in a held document,net_profit;revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,c_roe_pct,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,c_pe,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,c_peg,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+BINHO,d_pe_post,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",151
+EKOS,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 2, bdr 4, izahm 5, ftr 2",211
+EKOS,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 2, bdr 4, izahm 5, ftr 2",211
+SKYMD,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 3",20
+SKYMD,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 3",20
+CATES,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",0
+BEGYO,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 3, izahm 12",815
+SURGY,c_profit_margin_pct,,input not read: printed in a held document,net_profit;revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+SURGY,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+SURGY,c_roe_pct,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+SURGY,c_pe,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+SURGY,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+SURGY,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+SURGY,c_peg,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+SURGY,d_pe_post,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",282
+KBORU,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 3, ftr 2",25
+KBORU,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 3, ftr 2",25
+MEGMT,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 4, izahm 17",0
+MEGMT,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 4, izahm 17",0
+PATEK,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 5",116
+OBAMS,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 7",255
+ARTMS,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 3",2
+ARTMS,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 3",2
+MOGAN,c_pe,,not defined: loss in the last fiscal year,,"tssd 1, ftr 4, izahname 1, sonuc 1, izahm 6",308
+MOGAN,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 4, izahname 1, sonuc 1, izahm 6",308
+MOGAN,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 4, izahname 1, sonuc 1, izahm 6",308
+MOGAN,c_peg,,not defined: loss in the last fiscal year,,"tssd 1, ftr 4, izahname 1, sonuc 1, izahm 6",308
+MOGAN,d_pe_post,,not defined: loss in the last fiscal year,,"tssd 1, ftr 4, izahname 1, sonuc 1, izahm 6",308
+ENTRA,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+LILAK,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 6",0
+KOCMT,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",137
+KOCMT,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",137
+KOCMT,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 4",137
+ONRYT,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 5",182
+ONRYT,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 5",182
+ONRYT,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 5",182
+ONRYT,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 5",182
+ONRYT,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 5",182
+OZYSR,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 1",0
+OZYSR,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 1",0
+OZYSR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 1",0
+OZYSR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, izahm 1",0
+ALKLC,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 4, ftr 2",222
+ALKLC,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 4, ftr 2",222
+YIGIT,c_firm_age_years,X,withheld (status X),founded,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",58
+HOROZ,c_profit_margin_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 9",35
+HOROZ,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 9",35
+HOROZ,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 9",35
+HOROZ,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 9",35
+HOROZ,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 9",35
+DCTTR,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",0
+DCTTR,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",0
+DCTTR,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",0
+GUNDG,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 6",234
+GUNDG,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 6",234
+GUNDG,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 6",234
+GUNDG,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 6",234
+GUNDG,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 6",234
+AHSGY,c_profit_margin_pct,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",194
+AHSGY,c_roe_pct,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",194
+AHSGY,c_pe,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",194
+AHSGY,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",194
+AHSGY,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",194
+AHSGY,c_peg,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",194
+AHSGY,d_pe_post,,input not read: printed in a held document,net_profit,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",194
+DURKN,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 2, bdr 1, izahm 3, ftr 2",2
+DURKN,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 2, bdr 1, izahm 3, ftr 2",2
+BINBN,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",3
+BINBN,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",3
+BINBN,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",3
+CGCAM,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 3, izahname 1, sonuc 1, bdr 2, izahm 9, ftr 2",25
+CGCAM,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 3, izahname 1, sonuc 1, bdr 2, izahm 9, ftr 2",25
+CGCAM,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 3, izahname 1, sonuc 1, bdr 2, izahm 9, ftr 2",25
+SMRVA,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 4",1
+SMRVA,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 4",1
+SMRVA,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 4",1
+SMRVA,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 4",1
+SMRVA,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 4",1
+SMRVA,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 4",1
+EGEGY,c_pe,,not defined: loss in the last fiscal year,,"izahname 1, sonuc 1, bdr 1, izahm 6, tssd 1, ftr 1",2
+EGEGY,c_ev_ebitda,,not defined: EBITDA not positive,,"izahname 1, sonuc 1, bdr 1, izahm 6, tssd 1, ftr 1",2
+EGEGY,c_netdebt_ebitda,,not defined: EBITDA not positive,,"izahname 1, sonuc 1, bdr 1, izahm 6, tssd 1, ftr 1",2
+EGEGY,c_peg,,not defined: loss in the last fiscal year,,"izahname 1, sonuc 1, bdr 1, izahm 6, tssd 1, ftr 1",2
+EGEGY,d_pe_post,,not defined: loss in the last fiscal year,,"izahname 1, sonuc 1, bdr 1, izahm 6, tssd 1, ftr 1",2
+DSTKF,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, izahname 1, sonuc 1, bdr 4, izahm 5, ftr 1",86
+DSTKF,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, izahname 1, sonuc 1, bdr 4, izahm 5, ftr 1",86
+DSTKF,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, izahname 1, sonuc 1, bdr 4, izahm 5, ftr 1",86
+DSTKF,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, izahname 1, sonuc 1, bdr 4, izahm 5, ftr 1",86
+VSNMD,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 5",0
+ENDAE,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 5, izahname 1, sonuc 2, bdr 3, izahm 6",409
+ENDAE,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 5, izahname 1, sonuc 2, bdr 3, izahm 6",409
+ENDAE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 5, izahname 1, sonuc 2, bdr 3, izahm 6",409
+BALSU,c_firm_age_years,X,withheld (status X),founded,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+BALSU,d_demand_multiple,X,withheld (status X),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+BULGS,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",3
+ECOGR,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 4, izahname 1, sonuc 1, bdr 1, izahm 5",0
+ECOGR,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 4, izahname 1, sonuc 1, bdr 1, izahm 5",0
+ECOGR,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 4, izahname 1, sonuc 1, bdr 1, izahm 5",0
+VAKFA,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 7",2
+VAKFA,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 7",2
+VAKFA,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 7",2
+VAKFA,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 7",2
+PAHOL,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 4",0
+ZERGY,c_revenue_growth_pct,,input not read: printed in a held document,revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",0
+ZERGY,c_pe,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",0
+ZERGY,c_peg,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",0
+ZERGY,d_pe_post,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 3",0
+ARFYE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 5",193
+MEYSU,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 2, bdr 2, izahm 3",21
+FRMPL,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",3
+ZGYO,c_peg,,not defined: profit fell or the year before was a loss,,"sonuc 1, tssd 1, izahname 1, bdr 1, izahm 7, ftr 2",2
+AKHAN,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",64
+BESTE,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 1",69
+BESTE,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 1",69
+ATATR,c_ev_ebitda,,input not read: printed in a held document,borrowings;ebitda,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 21",32
+ATATR,c_netdebt_ebitda,,input not read: printed in a held document,borrowings;ebitda,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 2, izahm 21",32
+EMPAE,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 6",3
+EMPAE,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 6",3
+EMPAE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 2, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 6",3
+GENKM,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 4, ftr 2",178
+GENKM,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, izahname 1, sonuc 1, bdr 2, izahm 4, ftr 2",178
+SVGYO,c_pe,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 3",71
+SVGYO,c_ev_ebitda,,not defined: EBITDA not positive,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 3",71
+SVGYO,c_netdebt_ebitda,,not defined: EBITDA not positive,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 3",71
+SVGYO,c_peg,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 3",71
+SVGYO,d_pe_post,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 3",71
+LXGYO,c_pe,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 1",73
+LXGYO,c_ev_ebitda,,not defined: EBITDA not positive,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 1",73
+LXGYO,c_netdebt_ebitda,,not defined: EBITDA not positive,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 1",73
+LXGYO,c_peg,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 1",73
+LXGYO,d_pe_post,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 1",73
+MCARD,c_ev_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 4, izahm 1",43
+MCARD,c_netdebt_ebitda,,input not read: printed in a held document,borrowings,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 4, izahm 1",43
+MCARD,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 4, izahm 1",43
+AAGYO,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 2, ftr 2, izahname 1, sonuc 1, bdr 1, izahm 3",50
+EKDMR,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 2",112
+EKDMR,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 2",112
+EKDMR,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 2",112
+BETAE,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 2, ftr 1, izahname 1, sonuc 3, izahm 29",0
+BETAE,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 2, ftr 1, izahname 1, sonuc 3, izahm 29",0
+SOHOE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 2",3
+SOHOE,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 2",3
+SOHOE,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 2",3
+GOLDA,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 2, bdr 1, izahm 29",0
+GOLDA,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 2, izahname 1, sonuc 2, bdr 1, izahm 29",0
+EKIM,c_pe,,not defined: loss in the last fiscal year,,"izahname 1, sonuc 2, bdr 1, izahm 4, tssd 1, ftr 2",360
+EKIM,c_peg,,not defined: loss in the last fiscal year,,"izahname 1, sonuc 2, bdr 1, izahm 4, tssd 1, ftr 2",360
+EKIM,d_pe_post,,not defined: loss in the last fiscal year,,"izahname 1, sonuc 2, bdr 1, izahm 4, tssd 1, ftr 2",360
+ISVEA,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 3, bdr 1, izahm 3",45
+SARAE,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 1, izahm 2",3
+METEN,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 2",281
+ALBTN,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+ALBTN,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+ALBTN,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
+MASFN,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 2, izahname 1, sonuc 1, bdr 3, izahm 4",14
+KARCL,c_ev_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",175
+KARCL,c_netdebt_ebitda,,input not read: printed in a held document,ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",175
+KARCL,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, izahm 3",175
+QUICK,c_profit_margin_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",141
+QUICK,c_revenue_growth_pct,,not defined: financial company (no 'Hasılat' line; EBITDA not used),revenue,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",141
+QUICK,c_ev_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",141
+QUICK,c_netdebt_ebitda,,not defined: financial company (no 'Hasılat' line; EBITDA not used),borrowings;ebitda,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",141
+TKNKA,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 1",46
+VEYAS,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 8",213
+KPEKS,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 7",241
+INTET,d_demand_multiple_retail,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2",0
+INTET,d_demand_multiple_inst,,not defined: the offer had no investor-group tranches (sale on the exchange),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2",0
+BKRGY,c_pe,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 1",203
+BKRGY,c_peg,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 1",203
+BKRGY,d_pe_post,,not defined: loss in the last fiscal year,,"tssd 1, ftr 1, izahname 1, sonuc 2, bdr 2, izahm 1",203
+NETGL,c_peg,,not defined: profit fell or the year before was a loss,,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 2",151

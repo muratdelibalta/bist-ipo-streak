@@ -1,0 +1,77 @@
+{
+ "code": "EGEPO",
+ "disclosures": [
+  {
+   "kind": "ftr",
+   "index": 959798,
+   "publishDate": "20.08.2021 19:08:28",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Nasmed Özel Sağlık Hizmetleri Ticaret A.Ş.Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_959798_1.pdf",
+     "name": "FiyatTespit Raporu.pdf",
+     "id": "4028328c7afb2947017b6435a05024fb",
+     "bytes": 4876827
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 961336,
+   "publishDate": "01.09.2021 19:40:55",
+   "kapTitle": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
+   "stockCodes": "EGEPO",
+   "summary": "İzahname Setinin Yayımlandığı Yerlerin Yönetim Kurulu Kararı?nın Tescili",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_961336_1.pdf",
+     "name": "Egepol Özel Durum Açıklama_İzahname Seti _01.09.2021.pdf",
+     "id": "4028328d7b64858a017ba23ae9d62268",
+     "bytes": 125848
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 960071,
+   "publishDate": "23.08.2021 18:10:08",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 960755,
+   "publishDate": "27.08.2021 12:53:27",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Nasmed Özel Sağlık Hizmetleri Ticaret A.Ş nin  Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_960755_1.pdf",
+     "name": "İdari sorumluluğu bulanan kişiler.pdf",
+     "id": "4028328d7b648589017b86e4edd478e9",
+     "bytes": 113323
+    },
+    {
+     "n": 2,
+     "file": "sonuc_960755_2.pdf",
+     "name": "Halka Arz Sonuçlar.pdf",
+     "id": "4028328d7b648589017b86e4eddc78ea",
+     "bytes": 170683
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

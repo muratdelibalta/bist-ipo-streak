@@ -1,0 +1,110 @@
+{
+ "code": "BASGZ",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 938776,
+   "publishDate": "28.05.2021 18:22:51",
+   "kapTitle": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI  A.Ş.",
+   "stockCodes": "BASGZ",
+   "summary": "tasarruf sahiplerine satış duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_938776_1.pdf",
+     "name": "TASARRUF SAHİPLERİNE SATIŞ DUYURUSU.pdf",
+     "id": "4028328d794d3bd70179b391dbd171e7",
+     "bytes": 948312
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 938751,
+   "publishDate": "28.05.2021 18:00:13",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Başkent Doğalgaz Dağıtım Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arz işlem için hazırlanan fiyat tespit raporudur.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_938751_1.pdf",
+     "name": "Başkent Doğalgaz Dağıtım Gayrimenkul Yatırım Ortaklığı A.Ş. Fiyat Tespit Raporu.pdf",
+     "id": "4028328d794d3bd70179b34baf281b1a",
+     "bytes": 3814102
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 938710,
+   "publishDate": "28.05.2021 17:07:16",
+   "kapTitle": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI  A.Ş.",
+   "stockCodes": "BASGZ",
+   "summary": "Sermaye Piyasası Kurulu'nca tarafından 27.05.2021 tarihinde onaylanan Halka Arz İzahnamesi",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_938710_1.pdf",
+     "name": "Baskentgaz_izahname_kısım4.pdf",
+     "id": "4028328d794d3bd70179b34ca5f86644",
+     "bytes": 4126746
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 940358,
+   "publishDate": "07.06.2021 09:34:04",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Başkent Doğalgaz Dağıtım Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_940358_1.pdf",
+     "name": "BASGZ_Halka Arz Sonuclari.pdf",
+     "id": "4028328c794d2f8a0179e516af321b5e",
+     "bytes": 278506
+    },
+    {
+     "n": 2,
+     "file": "sonuc_940358_2.pdf",
+     "name": "BASGZ_Idari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328c794d2f8a0179e516af4d1b5f",
+     "bytes": 438029
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 940499,
+   "publishDate": "07.06.2021 14:00:10",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Başkent Doğalgaz Dağıtım Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin verilen satmama taahhütleri ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_940499_1.pdf",
+     "name": "Torunlar Gida Satmama Taahhüdü.pdf",
+     "id": "4028328c794d2f890179e60e21bf2e90",
+     "bytes": 354166
+    },
+    {
+     "n": 2,
+     "file": "sonuc_940499_2.pdf",
+     "name": "Torunlar Kagit Satmama Taahhüdü.pdf",
+     "id": "4028328c794d2f890179e60e21cf2e91",
+     "bytes": 433262
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

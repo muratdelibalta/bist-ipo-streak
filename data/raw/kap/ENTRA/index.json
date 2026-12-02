@@ -1,0 +1,85 @@
+{
+ "code": "ENTRA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1261674,
+   "publishDate": "22.03.2024 20:07:31",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "IC Enterra Yenilenebilir Enerji A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1261674_1.pdf",
+     "name": "Tasarruf Sahiplerine Satis Duyurusu.pdf",
+     "id": "4028328d8e21d0ec018e66f724471b28",
+     "bytes": 1120723
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1261675,
+   "publishDate": "22.03.2024 20:07:46",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "IC Enterra Yenilenebilir Enerji A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1261675_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d8e21d0ec018e66f982bb1b57",
+     "bytes": 4022370
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1261663,
+   "publishDate": "22.03.2024 20:03:15",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "IC Enterra Yenilenebilir Enerji A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1261663_1.pdf",
+     "name": "IC Enterra - İzahname - 1.Kisim.pdf",
+     "id": "4028328d8e21d0ec018e66d5be2a148b",
+     "bytes": 4102753
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1264654,
+   "publishDate": "01.04.2024 09:06:47",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "IC Enterra Yenilenebilir Enerji A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1264654_1.pdf",
+     "name": "ENTRA_Halka Arz Sonucu.pdf",
+     "id": "4028328c8e21cef8018e982999155f87",
+     "bytes": 128734
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1264654_2.pdf",
+     "name": "ENTRA_İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c8e21cef8018e982999305f88",
+     "bytes": 84307
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

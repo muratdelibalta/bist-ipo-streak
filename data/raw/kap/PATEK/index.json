@@ -1,0 +1,70 @@
+{
+ "code": "PATEK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1246502,
+   "publishDate": "02.02.2024 18:06:06",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1246502_1.pdf",
+     "name": "OnayliTSSD-PATEK_.pdf",
+     "id": "4028328d8b2fcee7018d6a5939b31f72",
+     "bytes": 207647
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1246503,
+   "publishDate": "02.02.2024 18:06:54",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu ekte yer almaktadır.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": []
+  },
+  {
+   "kind": "izahname",
+   "index": 1246457,
+   "publishDate": "02.02.2024 17:06:26",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1246457_1.pdf",
+     "name": "PATEK Onaylı İzahname 1. Kısım (1-58).pdf",
+     "id": "4028328d8b2fcee7018d6a2290cd1981",
+     "bytes": 3446758
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1248144,
+   "publishDate": "08.02.2024 16:27:03",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1248144_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328d8d6db484018d88e261651374",
+     "bytes": 392645
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

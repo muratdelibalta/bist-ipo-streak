@@ -1,0 +1,96 @@
+{
+ "code": "NTGAZ",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 919334,
+   "publishDate": "19.03.2021 16:05:45",
+   "kapTitle": "NATURELGAZ SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "NTGAZ",
+   "summary": "Naturelgaz Sanayi ve Ticaret Anonim Şirketi nin Sermaye Piyasasi Kurulu Tarafindan Onaylanan Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_919334_1.pdf",
+     "name": "Naturelgaz Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7841d89b01784a7cc41b2bc6",
+     "bytes": 772028
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 919347,
+   "publishDate": "19.03.2021 16:24:36",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Naturelgaz Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_919347_1.pdf",
+     "name": "Naturelgaz_Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7841dbda01784aa679562c03",
+     "bytes": 4635889
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 919316,
+   "publishDate": "19.03.2021 15:58:33",
+   "kapTitle": "NATURELGAZ SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "NTGAZ",
+   "summary": "Naturelgaz Sanayi ve Ticaret Anonim Şirketi nin Sermaye Piyasasi Kurulu Tarafindan Onaylanan İzahnamesi",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_919316_1.pdf",
+     "name": "Naturelgaz İzahname 1. Kısım (1-50 Sayfa).pdf",
+     "id": "4028328c7841d89b01784a3ae1bf1f69",
+     "bytes": 4257869
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 921307,
+   "publishDate": "29.03.2021 09:33:19",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Naturelgaz Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_921307_1.pdf",
+     "name": "Naturelgaz_Halka_Arz_Sonucları.pdf",
+     "id": "4028328c7850aacc01787ca6b2a93f50",
+     "bytes": 287416
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 921640,
+   "publishDate": "29.03.2021 23:50:01",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Naturelgaz Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_921640_1.pdf",
+     "name": "Naturelgaz_Halka_Arz_Sonucları.pdf",
+     "id": "4028328c7850aacb01787f8cd1f46575",
+     "bytes": 287532
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

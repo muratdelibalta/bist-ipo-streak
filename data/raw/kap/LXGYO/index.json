@@ -1,0 +1,115 @@
+{
+ "code": "LXGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1560479,
+   "publishDate": "23.02.2026 16:53:32",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Luxera Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1560479_1.pdf",
+     "name": "Luxera GYO Onaylı TSSD.pdf",
+     "id": "4028328d9c81f589019c8ac676fd2f68",
+     "bytes": 351719
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1560476,
+   "publishDate": "23.02.2026 16:50:26",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Luxera Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1560476_1.pdf",
+     "name": "Luxera GYO - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9c4c12c4019c7c1528da4fee",
+     "bytes": 4442881
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1560407,
+   "publishDate": "23.02.2026 15:57:16",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Luxera Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1560407_1.pdf",
+     "name": "Luxera GYO Onaylı İzahname.pdf",
+     "id": "4028328c9c81f416019c8a928d4f2d0b",
+     "bytes": 3767663
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1566741,
+   "publishDate": "05.03.2026 21:05:55",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.Halka Arzına İlişkin Satış Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1566741_1.pdf",
+     "name": "Luxera GYO Halka Arz Sonuçları.pdf",
+     "id": "4028328d9c81f589019cbf2b41f473d2",
+     "bytes": 115800
+    }
+   ]
+  }
+ ],
+ "rejected_results": [
+  {
+   "kind": "sonuc",
+   "index": 1564889,
+   "publishDate": "03.03.2026 12:36:46",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Savur Gayrimenkul Yatırım Ortaklığı A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1564889_1.pdf",
+     "name": "Savur GYO Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d9c81f589019cb30dd77a78c7",
+     "bytes": 113412
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1564891,
+   "publishDate": "03.03.2026 12:58:37",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Savur Gayrimenkul Yatırım Ortaklığı A.Ş. Halka Arzına İlişkin Satış Sonuçları - Düzeltme",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1564891_1.pdf",
+     "name": "Savur GYO Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d9c81f589019cb3219ba679e8",
+     "bytes": 113605
+    }
+   ]
+  }
+ ]
+}

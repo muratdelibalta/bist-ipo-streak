@@ -1,0 +1,78 @@
+{
+ "code": "AHSGY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1325781,
+   "publishDate": "16.08.2024 18:30:19",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "AHES Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1325781_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c9132faf001915bb382581950",
+     "bytes": 162559
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1325782,
+   "publishDate": "16.08.2024 18:30:54",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "AHES Gayrimenkul Yatırım Ortaklığı A.Ş. paylarının halka arzına ilişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1325782_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9132faf001915bb5550019cf",
+     "bytes": 3476869
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1325678,
+   "publishDate": "16.08.2024 17:39:48",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "AHES Gayrimenkul Yatırım Ortaklığı A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1325678_1.pdf",
+     "name": "AHES ONAYLI İZAHNAME1.pdf",
+     "id": "4028328c9132faf001915b7bdd0e0c58",
+     "bytes": 3280014
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1327578,
+   "publishDate": "26.08.2024 09:30:50",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "AHES Gayrimenkul Yatırm Ortaklığı A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1327578_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328d916b98a001918d5d8f762d07",
+     "bytes": 391506
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

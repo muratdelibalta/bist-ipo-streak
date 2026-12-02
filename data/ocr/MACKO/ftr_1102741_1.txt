@@ -1,0 +1,1705 @@
+===== PAGE 1 =====
+İNFO YATIRIM MENKUL DEGERLERA.Ş.
+mackolik
+Mackolik İnternet Hizmetleri Ticaret A.Ş.
+Fiyat Tespit Raporu
+29 Aralık 2022
+L D' ĞFFR ER A.ş.
+Y IRI ME
+ün BüyükcIMü.r f
+ray M'
+"k wo:4 0:16
+021
+Ş Kurunlar V.D. 47
+: 27108'
+===== PAGE 2 =====
+mackolik
+İçindekiler
+Info Yatmm Kurumsal Finansman
+Sayfa
+o
+o
+o
+o
+o
+o
+Kısaltmalar
+Raporun Amacı & Etik İlkeler
+Yönetici özeti
+Yatırım Tezi
+Değerleme özeti
+Temel Yatırım Unsurları
+Riskler
+Şirket Profili
+Satışlar
+Finansal Analiz
+Değerleme Yöntemleri
+İndirgenmiş Nakit Akışı
+Piyasa Çarpanları
+Nihai Değer
+Sektör
+2
+INFO
+3
+4
+6
+7
+8
+9
+11
+13
+17
+21
+32
+33
+45
+49
+50
+ER A.ş.
+75
+271081
+===== PAGE 3 =====
+mackolik
+KISALTMALAR
+Kısaltma
+Aş.
+ABD.
+USD
+ABD Doları,
+AOSM
+ARGE
+BİST
+CRR
+BITDA
+FVFM
+A.D.
+Info Yatırım
+Kurul, SPK
+KKO
+KDV
+ROA
+ROIC
+ROE
+SGK
+SMM
+Şirket, Mackolik
+TCMB
+TL
+TUIK
+YBBO
+Info Yatırım Kurumsal Finansman
+Anonim Şirket
+Anwika Birleşik thvletleri
+Amerika Birleşik resni para birimi
+Ağrlıklı ortalarm serrmye Niyeti
+Araştrrvz ve geliştirnp
+Borsa Etanbul
+Sermeye Yeterlilik Oranı (Toplam YatrrNSatş)
+FAVÖK-Faiz Vergi Armrtisrmn Öncesi Kar
+—as Faaliyet Karı
+Firrm thğeri
+Honon•ik thğer
+Finansal Varlkları Fiyatlan•z Vbdeli
+Anlamı
+hdirgennş nakim akniarı
+hfo Yatırım A.Ş.
+Serımye Masası Kurulu
+Kapasite Kullanm Oranı
+Katrm thğer Vergisi
+thğil
+Aktif Karlılık
+Yatrımrı Getirisi
+Özkaynak Getirisi
+Sosyal Güvenlik Kurum
+Satdan kin Wiyeti
+Nbckolik hternet Hzrretleri Ticaret A.Ş.
+Türkiye Curthuriyeti Azerkez Bankası
+Türk Lirası
+Türkiye İstatistik Kurunu
+Yönetim Kurulu
+Y dik Bileşik Büyürre Oranı
+r:ĞÜRLER A.ş,
+Ç4i
+t).ıc,
+aza
+3
+===== PAGE 4 =====
+Info Yatırım Kurumsal Finansman
+mackolik
+RAPOR ÖZETİ
+Raporun Amacı
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Mackolik Intemet Hizmetleri Ticaret A.Ş. (Şirket) arasında 19 Eylül
+2022 tarihinde imzalanmış olan halka arza aracılık sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil edecek
+değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ"i gereği
+Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliği uyarınca Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler
+çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getimıek için zamanında ve verimli bir şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan diğer bağımsız ve objektif
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Ram Bağımsız Denetim ve Danışmanlık A.Ş. tarafından 2019, 2020, 2021 ve
+2022/09 dönemleri için hazırlanan bağımsız denetim raporuna, kamuya açık olan kaynaklardan elde edilen bilgilere, Bloomberg-
+Finnet-Rasyonet veri tabanına, talebimiz üzerine Şirket tarafından sağlanmış bilgilere ve diğer verilere dayanmaktadır.
+İnfo Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir
+araştırma yapmamıştır.
+Değerleme çalışmasına esas teşkil etmek üzere Info Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli
+ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullan ilan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıklandmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca Şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak 1 TL nominal değerli payın değeri hesaplanmıştır.
+INF
+L DEĞE
+No:4
+ptü
+Fu: 02
+İŞ Kururninr V.O. d'
+4
+LER A,ş.
+AST.
+: 271081
+===== PAGE 5 =====
+Info Yatırım Kurumsal Finansman
+mackolik
+Değerleme Tarihi & Rapor Tarihi
+Değerleme tarihi 13 Aralık 2022 olup rapor tarihi 29 Aralık 2022'dir.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak Türk Lirası kullanılmıştır.
+Değer Esası
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda,
+istekli bir satıcı ve istekli bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibarıyla el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin sahip
+olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiklik bulunmaması
+için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Değerleme Uzmanına İlişkin Bilgiler
+Hüseyin GÜLER, Genel Müdür Yardımcısı
+Hüseyin Güler, 2006 yıhnda Marmara Üniversitesi Sermaye Piyasaşi ve Borsa Bölümünden mezun olup, 2010 yılında Marmara
+Üniversitesi'nde Sermaye Piyasası alanında yüksek lisans derecesine sahip olmuştur. 2005 — 2013 yılları arasında Turkish Yatınm
+Menkul Değerler A.Ş.'de Kurumsal Finansman ve Araştırma departmanlarında görevler üstlenmiştir. 2005 yılından iübaren yapılan
+gerek lider olarak gerekse de konsorsiyum üyesi olarak girilen halka arzlarda aktif rol almış, şirket değerlemesi, halka arz, sermaye
+artırımına aracılık, pay alım teklffi projelerinde çeşitli görevler üstlenmiştir. Mart 2013 — Nisan 2019 dönemleri arasında AI Capital
+Yatırım Menkul Değerler A.Ş.'de kurumsai finansman müdürü olarak görev yapmış olan Hüseyin GÜLER, 9 şirketin halka arz projesi,
+2 şirketin de özel sektör bono ihracı projelerinde görev almıştır. Bununla birlikte halka arz konsorsiyum üyelikleri, sermaye artırımı,
+pay alım teklifi ve ayrılma hakkı işlemlerine aracılık, marka ve şirket değerlemesi projelerini aktif olarak yürütmüştür. 2019 yılı Nisan
+ayından itibaren Info Yatırım'da kurumsal finansmandan sorumlu genel müdür yardımcısı olarak görev yapan Hüseyin Güler, Info
+Yatırım bünyesinde 10 şirketin halka arz projesi, 7 şirketin özel sektör bono ihracı, çeşitli şirketlerin sermaye artırımı, pay alım teklifi
+& ayrılma hakkı ve değerleme projelerini yürütmüş olup, Sermaye Piyasası Faaliyetleri Düzey 3, Türev Araçlar ve Kurumsal Yönetim
+Derecelendirme Lisansı'na sahiptir.
+INF
+Y TIRI MENK Dl Aş.
+P 775
+711081
+5
+===== PAGE 6 =====
+NFO YATIRIM MENKUL DEGERLER Aş.
+MACKOLİK FİYAT TESPİT RAPORU
+O
+o
+o
+2022 Yılında Yapılan Yatırımlar Güçlü Beklenti Yaratmakta
+2001 yılında kuruldu. Mackolik, kurulduğu 2001 yılından itibaren
+Türkiye'nin yanı sıra diğer ülkelerin futbol, basketbol, tenis
+canlı skorları sporseverlerle buluşmasını
+dallarında
+amaçlamaktadır. Bu doğrultuda web siteleri, iOS, Android ve Huawei
+uygulamalannın yanı sıra sosyal medya platformlarını da
+kullanmaktadır. Şirketin kurduğu yazılım altyapısı sayesinde web
+siteleri ve uygulamalar çoklu dile uyarlanabilecek dinamik bir alt yapıya
+sahip olup farklı coğrafya ve kültürlerde web sitesi ve uygulamaların
+kullanımının pratik bir şekilde entegrasyonu sağlanmaktadır. Bu
+kapsamda Şirket, Fransa merkezli canlı skor ve veri platfonnu
+Match en Direct (MeD)'in sahibi Activaweb SAS'm sermayesini
+temsil eden payların tamamım 2021 yılında satın almıştır. Mackolik
+markası Türkiye'de bilinirliği yüksek, yeni dönemin
+kişiselleştirilmiş reklam platformuna hazır altyapısı ile öne
+çıkmaktadır. Ayrıca Şirket'in yazılım ihracat gelirleri %50 oranında
+kurumlar vergisi indirimine tabidir. 2019 yılında Türkiye'ye canlı
+bahisin gelmesiyle birlikte canh skor paylaşımı yapan Mackolik, bu
+gelişmeden olumlu etkilenmiştir. Buna bağlı olarak mevcut durumda
+Nesine.com ile 2022-2024 dönemi için anlaşma yapılmıştır.
+Fransa operasyonu ve Global Matchoholic yatırımı. Mackolik, bilişim
+sektöründeki yatırımlarını artırmak ve yurt dışında bulunduğu sektörde
+büyümek adına Match en Direct (MeD) markasıyla hizmet veren
+Activaweb SAS'ın sermayesinin tamamını 27.07.2021 tarihinde satın
+atmıştır. İlgili bağlı ortaklık 2008 yılında Fransa'da kurulmuş olup
+Mackolik İle aym alanda faaliyet göstermektedir. Fransa ligi ve milli
+takımının popülerliği bağlı ortaklığı öne çıkanrken Fransızca
+konuşan Kuzey Afrika ülkeleri Fransa operasyonu için gelecekte
+önemli bir potansiyeldir. Ayrıca Mackolik 2022 yılında yatırımına
+başladığı ve 2023 Ocak'ta daha geniş kitlelere ulaşması planlanan 14
+dil desteği sunan uluslararası mobil uygulaması olan Matchoholic'i
+devreye almıştır. Şirket'in hem Türkiye hem de Fransa'daki
+tecrübesini diğer ülkelerde de kullanarak gelir üretecek olması
+önemli bir potansiyel olarak düşünülmektedir. İş modeli yüksek
+yatırım gerektirmeyen ve karlılığı yüksek olan Şirket son 3 yıldır net
+nakit pozisyonunda olup 2021 ve 2022'de toplamda 138 mn TL
+temettü dağıtmıştır.
+Türkiye'de 13,6 milyon kullanıcı ve yazılım gelirleri. 20 yıl' aşan
+faaliyetleriyle Türkiye'de 13,6 milyon ve 13 yıllık geçmişiyle Fransa'da
+4,6 milyon kullanıcıya sahip platformlarla hizmet verilmektedir. %50'si
+18-34 yaş ve ağırlığı erkek kullanıcı kitlesiyle reklam verenler için ideal
+aktivite alanı sağlayan Mackolik'in 2021 reklam gösterim adedi 78
+milyar adettir. 2020 yılında Şirket bünyesinde yazılım ekibi
+kurulmuş; web siteleri ve mobil uygulamalar Şirket bünyesinde
+geliştirilme başlanmış ve 2022/09 itibari ile 9 aylık yazılım geliri 15,2
+milyon TL 'dir.
+Değerleme. Şirket değerlemesi için İNA ve piyasa çarpanları
+yaklaşımları kullanılmış ve 950 mn TL halka arz değeri tespit edilmiştir.
+Belirlenen değer 2022/09-4Ç verilerine göre sırasıyla 8,5x EV/EBITDA
+ve 8,8x F/K çarpanlarına, 2023 beklenen EBITDA'sına göre 8,1x
+EV/EBITDA çarpanına işaret etmektedir. Şirket'in nakit üreten iş
+modeli sebebiyle her dönem nette finansman geliri sağlaması,
+düşük borçluluk ve yüksek temettü verimi nedeniyle düşük risklilik
+çarpanları yorumlamada dikkate alınmalıdır.
+Değer
+Piyasa
+Borç (Nakit) (30.09.22)
+Firma
+Bilanço (mTL)
+wn. Varlıklar
+mıran Varlıklar
+Aktifler
+Ksa Vad. Borç.
+Vad.%rç.
+&kaynak
+Finansal Borç
+Değer Çarpanları
+EV/ZITDA 22/09-4Ç
+FIK22/09-4Ç
+22109
+B//Satlş 22]09-4Ç
+Net Borç/21TDA 22/09-4Ç
+Piyasa Çarpanları
+Yurtiçi Çarpanlar
+Yurtdışı Çarpanlar
+Ana Pazar
+Piyasa Çarpanları
+Yurtiçi Çarpanlar
+Yurtdışı Çarpanlar
+Ana Pazar
+mTL
+950
+-79
+871
+30.09.2022
+118,5
+53,1
+171
+29,5
+140,6
+1,9
+8,5x
+8,8x
+6,8x
+5,0x
+-0,8x
+EV/EBITDA 22/09-4Ç
+15,6x
+12,4x
+15,2x
+FIK22/09-4Ç
+17,2x
+14,3x
+20,78
+Ortaklık Yapısı
+Gelir Tablosu (mTL)
+Net Satışar
+EBITDA
+EBITDA Marjı
+Net Kar
+2021
+124,1
+86,0
+6996
+85,5
+2022T
+175,8
+96,6
+550/0
+m.d.
+2023T
+224,8
+108,1
+4896
+m.d.
+%34
+Istanbuıpyş
+Pre-lPOGSYF
+Abdulkadir
+Emre
+Uğurlu
+INFO
+07
+Wdiaa Yeni
+Teknoloji
+Yat Aş.
+2 15
+27toaı
+===== PAGE 7 =====
+Info Yatınm Kurumsal Finansman
+mackolik
+Yatırım Tezi
+Grafik:2 2019-2022/09 döneminde karna değer yaratıldı...
+Grafik:1 2021'de %69 olan EBffDA nurjının 2024'e kadar
+gerilenpsi ve sonrasında yatırımların geri dönüşü ile haff yükselnwsi
+EBfTDA & EBTDA
+140%
+Kamak: Şuket
+300
+250
+200
+150
+100
+50
+ROIC& EVA (Ekonomik Katma Değer)
+46,20/2
+Âj6
+108
+52,80/0
+747
+2026T
+70,00/0
+50,06/0
+40,00/0
+30,00/0
+20,01/0
+120%
+110%
+100%
+8026
+700/0
+6096
+109%
+11,1
+2019
+70,0
+sop
+40,0
+30,0
+20,0
+10,0
+19
+2020
+49, M
+2025T
+129%
+11 6
+mm
+--—ROIC
+40,7
+2021
+58 1
+980/0
+20
+2019
+86
+2021
+550070 - -x
+97
+2022T
+2023T 2024T
+EBITDA Majl
+20uıog
+Kapak: Şirkd Tahminleri
+Grafik:3 Yüksek döviz geliri ve finansal borcun olmamasına karşın artan
+kurlar TL bazlı net varlıklarını artırdı...
+Net Döviz Varlkları (mTL)
+Grafik:4 Şirket vergi olan yurtdşl yazılım gelirleri ve Fransa bağlı
+ortaklığı gelirkri ülkeye önemli bir sağlarken yüksek döve
+varlıkhrmın en büyük nedeni bu dururMur...
+2018-2022/09
+%15,1 YBBO
+43
+Kaynak: Şirket
+173
+62
+2019
+94
+2020
+60
+mı
+72
+20ü109
+%26.7
+114
+30
+2021
+Döve Satş (mTL)
+123
+2022/09
+2022109
+Döviz Geliri
+Net Satış
+Grafik:5 Şirket temettü poliitkasında dağıtılabilir kann en az %50'sini
+nakit temettü dağıtma kararı almıştır...
+Nakit Temettü Tutarları
+101
+Grafik: 6 Ulaşılan halka arz EV/EBITDA çarpanı referans değerlerin
+50
+45
+40
+35
+30
+25
+23
+15
+10
+5
+alündadır...
+Medyan: 12,3X
+16
+Referans EV'EBITDA
+35,4
+2021
+37
+2022/06
+Kaynak: şirket
+Kaynak: 8 Finxt
+INF
+DEĞE
+Y TIRIM
+Büyükf1ml
+Plaza 2. K: P D: ifi Ü
+Tep
+iğ Kurumlnr V,D. (
+7
+A.ş.
+AST.
+2 75
+7
+: 271081
+===== PAGE 8 =====
+mackolik
+Değerleme
+Halka arz iskontosu öncesi 1.188
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+sonrası 950 mn TL değere
+ulaşılmıştır
+jNA'dan hesaplanan değere %70;
+yurtiçi bilişim, yurtdışı benzer,
+Ana Pazar ve Hizmet Endeksi
+çarpanlarından hesaplanan
+değerlere %7,5'er ağırlık
+verilmiştir
+Halka arz fiyatı ile belirlenen
+Şirket değeri, 2022/09'da
+gerçekleşen son 4 çeyrek
+EBITDA ve net kar verilerine göre
+8,5x EV/EBITDA ve 8,8x F/K
+çarpanlarına işaret etmektedir
+Nakit üreten iş modeli sebebiyle
+her dönem nefte finansman geliri
+sağlaması F/K çarpanını ön plana
+çıkarmakta
+Duyarlılık analizinde Şirket değer
+aralığı 773 mn TL ve 2.308 mn TL
+bandında hareket etmektedir
+Duyarlılık Analizi
+Firma Değeri Kırılımı
+Projeksiyon
+Dönemi
+43 ,40/0
+Info Yatırım Kurumsal Finansman
+Değerleme Özeti
+%20,0 halka arz iskontosu. Şirket'e tam benzer bir şirket BİSTte ve yurtdışı
+piyasalarda işlem görmemektedir. Benzer şirket bulunmama riskini elimine etmek
+adına UDS'nin 10.3 nolu maddesi tek bir yöntem kullanılabilmesinin önünü açsa da
+sadece İNA kullanılmamış, piyasa algısını yansıtması açısından çarpan analiziyle de
+değer tespit edilmiştir. Şirket'in iç dinamiklerini ve Yönetim'in beklentilerini yansıtan
+İNA yöntemine %70 ağırlık verilirken mevcut piyasa algısını' da yansıtmak adına
+piyasa çarpanlarına %30 ağırlık verilerek şirket değeri tespit edilmiştir. Geleneksel
+değerleme metodolojilerine göre halka arz fiyatı belirlenirken tespit edilen değere
+%20,0 halka arz iskontosu uygulanmıştır. Baz değere ek olarak iyimser ve kötümser
+nakit akış modellemesi ve piyasa çarpanlarına göre duyarlılık yapılmış, baz değer
+için değer aralığı belirlenmişür.
+Özeti
+Metodolojiler
+İNA
+Bist Bilişim Endeksi
+Yurtdışı Bermrler
+Ana Pazr
+Himet Endeksi
+Halka Arz Piyasa Değeri
+Halka Arz Iskontosu
+Nihai Değer
+Değer Çarpanları
+EV/EBITDA
+EV/Net Satış
+PD/DD
+İNA Duyarlılık Analizi
+Değer (mTL)
+1.014
+1.761
+1.443
+1.930
+ı .237
+1.188
+-20,00/0
+950
+202249
+8,8
+6,8
+Ağırlık Pay Başı (TL)
+70,00/0
+7,50/0
+7,50/0
+7,50/0
+7,50/0
+100%
+2022T
+9,0
+m.d.
+m.d.
+40,58
+70,44
+57,73
+77,21
+49,47
+2023T
+3,9
+m.d.
+Piyasa çarpanları ve İNA yaklaşımı için iyimser ve kötümser senaryolar simüle
+edilmeye çalışılmış; değerin oynaklığı ortaya konulmuştur. Çarpan Analizi duyarlılık
+analizi için baz senaryoda hesaplanan çarpanların %20 düşük veya yüksek olması
+durumunda Şirket'in piyasa değerinin sahip olacağı aralık tespit edilmiştir. İNA için
+yapılan duyarlılık analizinde AOSM, Uç Değer Büyüme Oranı ve Projeksiyon
+Döneminde Beklenen EBITDA rakamlarındaki sapmalar incelenmiş olup detayları İNA
+başlığı altında gösterilmektedir. Tüm değer senaryolari ise 773 mn TL ve 2.308 mn TL
+bandında hareket etmektedir.
+Devam Eden
+Değer 56,6%
+INF
+RA.Ş.
+W ST.
+(1) BİST Bilişim
+(2) Bermrler
+(3) İNA
+(4) Ana Paar
+(5) Hizrıet Endeksi
+8
+1.417mTL
+1.163 mn
+773 mn
+ı .552 mTL
+997 mTL
+2.105 mn
+ı .724 mn
+(3) INAITL
+2.308 m TL
+1.476mTL
+===== PAGE 9 =====
+mackolik
+Temel Yatırım
+Unsurları
+Şirket finansal güçlülük, büyüme
+beklentisi, özkaynakların verimli
+kullanımı, borçluluk ve getiri
+açısından önemli bir konumda yer
+alıyor
+Tek merkezden yönetilebilen ve
+küresel bir reklam mecrası
+olabilecek potansiyel dikkat çekiyor
+Genişleyen yazılım ekibi ile voleybol
+gibi yeni sporlar ürün portföyüne
+eklenebilir
+Reklamsız Mackolik ürünü ile aylık
+abonelik üzerinden yeni iş modelleri
+geliştirilerek gelir segmentleri
+çeşitlendirilmektedir
+Info Yatırım Kurumsal Finansman
+Değerleme görüşü. Şirket, yüksek temettü potansiyeli, sürdürülebilir kara karşın
+düşük işletme semayesi ve sabit kıymet yatırımına ihtiyaç duyması ile güçlü nakit
+üreten mekanizması, yazılım ihracatma ek olarak 2008 yılından beri faaliyet gösteren
+Fransa'da yerleşik bir bağlı ortaklığa sahip olması, 2021-2022/09 dönemlerinin
+ortalamasında %34'ü aşan döviz bazlı gelirleri, kendi yazılım ekibi ve özelleştirilmiş
+yazılımı ile teknoloji tarafında gelişime açık yapısı, Fransızca konuşan Kuzey Afrika
+ülkeleri ve Global App yatırımı ile globalde büyüme potansiyeli, güçlü marka algısı,
+yazılım gelirlerinde vergi teşviki, pandemi sonrası paradigma değişimine uğrayan yeni
+dünyamn reklam mecrasına hazır altyapısı, sade bilanço, düşük borçlu]uk, güçlü gelir
+büyümesi ve 2018 yılından buyana 2019 dolar krizi ve 2020 pandemisi dahil olmak
+üzere her dönem yükselen oranda kar üretmesi ve EBITDA 'da son 3 yılda yıllık bileşik
+%82'lik büyümesi ile ön plana çıkmaktadır.
+Yüksek nakit üreten iş modeli. Şirket 2018 ve 2019 gibi Brunson krizinin yaşandığı
+yıllar ve 2020 yılı pandemisi de dahil olmak üzere her dönem sürdürülebilir ve yükselen
+oranlarda net kar üretmiştir. Üretilen yüksek kara karşın işletme sermayesi ve sabit
+kıymet yatırımının düşük olması yüksek nakit pozisyonu oluşturmaktadır. Bu minvalde
+Şirket 2021 ve 2022'de 138 mn TL nakit temettü dağıtmış ve halka arz sonrası
+dağıtılabilir karının en az %50'sini nakit temettü olarak dağıtmayı taahhüt etmiştir.
+Fransa bağlı ortaklığı ve döviz bazlı gelirler. 2008 yılında kurulmuş Fransa bağlı
+ortaklığı Şirket bünyesine satın alma tarihi olan 27 Temmuz 2021 'den itibaren %100
+ortaklıkla tam konsolide edilmiştir. Şirket, Fransa'da yerleşik bir şirket üzerinden Euro
+bazlı gelir elde etmektedir. Fransa liginin popülerliği, Fransa milli takımının güçlü
+görünümü ve AB ülkelerinin düşük riskli yapısına sahip olan bir ülkede yerleşik faaliyet,
+ihracat yapan bir firmaya göre daha güçlü döviz geliri anlamına gelmektedir. İlgili bağlı
+ortaklık için Mackolik merkezden faaliyetlerin yönetilmesine bağlı olarak Fransa'da
+personel bulunmaması artan gelirlere karşın ölçek ekonomisi ile Mackolik'in kar marjını
+artırmaktadır. Bununla birlikte 2021 yılında artan yazılım ihracatı Şirket'e yüksek
+oranda döviz geliri sağlamıştır. 2021 yılında toplam gelirlerin yaklaşık %26,7'si döviz
+bazlı gelirlerden kaynaklanırken Şirket her dönem yüksek döviz pozisyonunda yer
+almıştır. 2022/09 itibariyle Şirket'in net döviz varlıkları 72 mn TL olup ilgili pozisyon
+dağıtılan temettü ile azalmıştır. Temettü dağıtımı öncesi 2020 yılanda net döviz
+varlıkları 94 mn TL'ye ulaşmıştır.
+Global aplikasyon önemli bir potansiyel. Şirket 2023 yılında global aplikasyonun
+daha geniş kitlelere ulaşmaşinı planlamaktadır. Şu an itibariyle 14 dil mevcut iken
+2023'te 20 dilde faaliyet gösterecek aplikasyon için 'OS yatırımı tamamlanmış olup
+mevcut sürümünden Eylül 2022 itibariyle 26 bin dolar gelir elde edilmiştir. 2022
+sonunda ise toplam gelirin 70 bin dolar civarında olacağı ifade edilmiştir. Android
+uygulamasının da faaliyet geçmesiyle 2023'de gelirlerin artacağı öngörülmüştür. 2022
+yılında uluslararası bir araştırma şirketinden kapsamlı pazar araştırma raporu talep
+edilmiş olup rapor sonuçları 2022 sonunda gelecektir. ilgili rapor sonrası uygulamanın
+kitlelere ulaşması için android yazılımı tamamlanacak ve küresel pazara hitap etmek
+amacıyla ülkelere göre özelleştirilmiş Global Mackolik devreye alınacaktır. İlgili
+uygulama ile Türkiye'den global ölçekte önemli bir ürün çıkacak ve Şirket'in küresel
+pazarda bir oyuncu olması için ilk adımlar atılmış olacaktır. Mackolik Türkiye ve
+Mackolik Fransa toplamda 160 milyonluk pazarda 2022'de son 4 çeyrek itibariyle 173
+mn TL gelir üretmiştir. Bu durum küresel pazarda önemli bir gelir potansiyeline işaret
+etmektedir.
+Reklamsız Mackolik (Pro Üyelik) ile yeni gelir segmenti. iOS uygulamasında Pro
+üyelik 2022 2. çeyrek, Android uygulamasında ise 3. çeyrekte öncelikli olarak test
+sürümleriyle başlayarak canlıya alınmıştır. OS'ta Ekim ayı sonuna kadar gerçekleşen
+toplam gelir 119.736 TL'dir. 11.180 satın alım gerçekleştirilmiştir. Android ise çıktığı
+günden 15 Kasım'a kadar yaklaşık 2.000 satın alım gerçekleşmiştir. 21 Ekim tarihinde
+yayına alınan Android satışlarından beklenen gelir 15 Kasım itibarıyla 20.000 TL'dir.
+Yönetim pro üyelikten ilerleyen dönemlerde önemli tutarlarda gelir beklemesine
+rağmen değerleme çalışmasında muhafazakar tarafta kalmak adına pro üyelik
+gelirlerine projeksiyonda yer verilmemiştir.
+Y TIRIM MEF i'.
+9
+===== PAGE 10 =====
+mackolik
+Temel Yatırım
+Unsurları
+2023 Ocak ayından itibaren Global
+App daha geniş kitlelere ulaşacak
+olup global bir markanın doğması
+planlanmaktadır.
+Sade bilanço, düşük borçluluk, düşük
+ilişkili taraf hacmi, düşük işletme
+sermayesi ve maddi duran varlık
+gereksinimi, döviz bazlı gelir
+nedeniyle kur artışına karşı korunaklı
+yapı ile yüksek EBITDA ve net kar
+büyümesi dikkat çekmekte
+TV reklamların hızla dijitale kayıyor
+olması pandemi sonrası önemli
+paradigma değişikliği anlamına
+geliyor
+Fransızca konuşulan ülkelerdeki
+pazarlar MeD için yeni pazarlara işaret
+etmekte
+Info Yatınm Kurumsal Finansman
+Yazılım merkezi İngiltere'den Türkiye'ye alındı. 2020 yılından buyana Şirket kendi
+bünyesinde yazılım merkezini kumak için yatırım yapmıştır. Şirket'in kendi yazılım
+ekibini kuması İngiltere merkeze olan bağımlığını azalttığı gibi kur riskini de ortadan
+kaldırmıştır. Ayrıca içeride oluşan know how ile geliştirilen yazılımların satılmasından
+önemli tutarda yazılım ihracat geliri elde edilmeye başlanmıştır. Şirket, kendi yazılım
+ekibi ve reklam verimliliğini artırıcı yazılım ürünü ile yazılım ve teknoloji alanında da
+önemli bir atılım gerçekleştirmiştir.
+Güçlü marka ve vergi avantajı. Mackolik markası Türkiye'de bilinirliği yüksek, güçlü
+teknolojik altyapısı ile öne çıkmaktadır. Ayrıca Şirket'in yazılım ihracat gelirleri %50
+oranında kurumlar vergisi indirimine tabidir.
+Global marka algısının oluşturulacak olması. Hitap edilen sektörün spor olması ve
+Türkiye ve dünyada potansiyeli yüksek bir sektör olması önem arz etmektedir. Yeni
+yönetim anlayışıyla yurtdışına açılma maksadıyla AB'de birçok ülkeye girilmesi ve
+global bir oyuncu olunması hedeflenmektedir. Mackolik Türkiye için güçlü bir marka
+olmakla birlikte önümüzdeki yıllarda global düzeyde bir marka olmak için yatırımlar
+planlamıştır. 2021 yılından bu yana Şirket'in geçmişe nazaran pazarlama
+harcamalarının önemli oranda artması, 2022 yılında uluslararası bir kuruma Kuzey
+Afrika ve Global App için pazar araştırması yaptırılması ve halka arz projesi bu
+anlamda birbirini destekleyen adımlardır.
+Kurumsal yapı ve güçlü raporlama standartları. 2012 yılında İngiltere merkezli
+firmaya Şirketin satılması ve 2021 'de Fransa operasyonunun konsolide edilmesi hem
+bağlı ortaklık hem de ana ortaklık olarak kurumsal bir yapının doğmasına sebep
+olmuştur. Şirket 2017 yılına kadar bağımsız denetim raporlaması yaparken halka arz
+için 2018-2022/09 döneminde de bağımsız denetim yaptırmıştır. Uluslararası ortaklar
+ve bağlı ortaklığa ek olarak niş bir sektörde 20 yıllık tecrübe önemli bir knowhow'a
+işaret etmektedir.
+Güçlü finansallar ve sade mali tablolar. Şirket sade bilançosu ile dikkat çekmektedir.
+TFRS16 kapsamındaki kiralama yükümlülüğü dışında finansal borcun bulunmaması.
+düşük işletme semayesi, düşük ticari borç, stokların olmaması, farklı alanda faaliyet
+gösteren bağlı ortaklık yapısının bulunmaması, yatırım amaçlı ya da maddi duran
+varlık değerlemeleri ya da bedelli sermaye artışı yerine yüksek kariliıkla artan
+özkaynak ve düşük ilişkili taraf hacmi öne çıkmaktadır. Şirket'in 2022/09'da gelirlerinin
+%42'si döviz bazlı olup 2018-2022/09 döneminde her dönem yüksek döviz pozisyonu
+artan kur ortamında dirençli yapıya işaret etmektedir. Altman Z skor finansal güçlülük
+testi güçlü mali verilere işaret ederken son 3 yılda yaşanan EBİTDA ve net kar
+büyümeleri, yüksek temettü verimi ve %76'yı aşan özkaynak karlılığı verimli sermaye
+yönetimi anlamına gelmektedir.
+Pandemi sonrası paradigma değişimi. Pandemi sonrası tüm dünyada önemli bir
+paradigma değişimi yaşanmaktadır. Teknoloji yatırımları hız kazanırken dijital reklam
+ön plana çıkmaktadır. Pahalı ve daha az etkili TV ve gazete reklamlarından
+kişiselleştirilmiş, optimize edilmiş, hedef tükeüciye ulaşabilen ve tıklanma ve
+gezinmelerin ölçülerek daha faydalı hale getirilebilen reklam mecrasına ciddi bir kayış
+olmuştur. Şirketin yeniçağın reklam platformuna hazır olması güçlü bir özellik olarak
+görülmektedir.
+Kuzey Afrika önemli bir pazar. Şirket'in Fransa'da yerleşik bir bağlı ortaklığı
+bulunması Fransızca konuşulan pazarlar için önemli bir potansiyel anlamına
+gelmektedir. Şirket uluslararası bir kuruluş olan Rero Marketing firmasından Kuzey
+Afrika pazarındaki potansiyellerin belirlenmesi için araştırma hizmeti almaktadır. Bu
+kapsamda pazar araştırmaları sonucu 2022 yılında Match en Direct ile Kuzey Afrika
+ülkelerinde Bwise firması ile yeni bir şans oyunu iş ortaklığı başlamıştır. Söz konusu
+şirketten araştırma hizmeti alınmaya devam edilmekte olup mevcut durum itibarıyla da
+temel olarak global pazarlarda özellikle Matchoholic için pazar araştırması hizmeti
+alınmaktadır. Şirket Fransa ve Türkiye operasyonlarını aynı merkez ve maliyetlerle
+yönetebilmektedir. Türkiye merkezdeki operasyonlarla giderlerin karşılanabilme
+potansiyeli ile hızlı büyüme Şirket için önemli bir hikaye oluşturabilir.
+YAT RİM MF ut, DIIĞrRl RA.ş.
+No•4 K:? D:
+75
+Kurum'm V.D. '1/0
+t Tic
+J. 71081
+10
+===== PAGE 11 =====
+mackolik
+Riskler
+Pandeminin tekrar gündeme gelmesi
+reklam bütçelerini kısabilir.
+2022 Kasım - Aralık ayında
+gerçekleşecek dünya kupası
+mevsimsel olarak güçlü olunan yılın
+son çeyreğinde Şirket gelirlerini
+kısmen baskılayabilir.
+Info Yatırım Kurumsal Finansman
+İnsan kaynağında aksamalar yaşanması. Özellikle yazılımın geliştirilmesinde
+insan kaynağı önemli bir rol oynamaktadır. Şirket belli dönemlerde yazılımcı
+bulamadığında maliyeti uygun yazılımcıları taşere etmektedir. Şirket'in yazılım
+ekibindeki know how ile hem reklam gelirlerinin optimizasyonu sağlanmakta hem de
+yazılım ihracat! elde edilmektedir. Gerekli insan kaynağının temin edilememesi
+durumunda gelirlerde aksamalar yaşanabilir.
+Reklam bütçelerinin kısılması ya da liglerin durdurulması. Pandemi ya da
+jeopolitik risklerin ortaya çıkması şirketlerin reklam bütçelerini 2020 yılında olduğu
+gibi önemli oranda azaltabilir. Bu durum gelirlerinde reklamın önemli yer ettiği
+Mackolik için büyük bir risk anlamına gelmektedir.
+Sözleşmeli gelirlerde enflasyonun geç yansıması. Yükselen enflasyon ortamında
+Şirket'in sözleşmeli gelirlerinde enflasyon yansıması sonraki dönemlere
+kayabilmektedir.
+Dünya kupası. 2022 Kasım-Aralık ayında gerçekleşecek ve ilk defa sonbahara denk
+gelecek dünya kupası Şirket'in mevsimsel olarak en iyi gelir elde ettiği yılın son
+çeyreğinde gelirleri kısmen baskılayabilir.
+INF
+Dl ĞERLER A.ş.
+Y MEN
+75
+mı
+11
+===== PAGE 12 =====
+Info Yatırım Kurumsal Finansman
+mackolik
+Yatırım Tezi
+Stratejik Sektör
+Pkrka — Maçkolik Türkiye'de bilinen bir nwka olmakla birlikte Fransa bağlı ortaklığı ile Awupa'da marka algısını güçlendirnEktedir.
+11
+Maçkolik
+Büyürne — EBITDMyıIlık bileşik %82 büyüme performansı sergilerken global aplikasyon ve Kuzey Afrika ülkeleri önemü potansiyel.
+Döviz Pozisyonu — Şrket 2018-2022/09'da her dönem net döviz pozisyonunda yer almıştır.
+Yatırım — 2023 yılında hız verilecek global apfikasyon Şirketin küresel bir oyuncu oln•ıak için önemli bir potansiyel
+Sade Bilanço — Düşük borçluluğa karşın sade bibnço dikkat çekrrpktedir.
+İhracat — Vergi teşükine tabi yazılım ihracatına ek olarak Fransa operasyonu döüz bazlı gelir
+O Güçlü Finansallar —Yüksek büyüme sürdürülebilir bir şekilde gerçekleşirken düşük borçluluk ve sade bilanço dikkat çekiyor
+Fransa Bağlı Ortaklığı — 2008 yılından bu yana faaliyet gösteren Fransa bağlı ortaklığı AB'de Euro bazlı gelir sağlarnaktadır.
+Nakit Üreten Yapı — Yüksek karlılığa karşın düşük işlefre sermayesi ve sabit kıyrnet yatırımı nakit üreten bir mekaniznıa anlamına gelmektedir.
+Halka Arz Hikayesi
+Güçlü Maçkollk nurkası; Global aplikasyon yatırımı ile küresel bir oyuncu olma hikayesi; Fransa'da yerleşik bağlı ortaklığı ile Franszca konuşulan Kuzey
+Afrika pazarına açılım potansiyeli; 2019-2022/09 döneminde yıllık bileşik %82'Iik EBffDA Son 2021-2022109 dönenderinde gelirlerin ortalanwda
+%34'ünü aşan boyutta ihracat; Atan kur ortamında yüksek döve pozisyonu; Yüksek karlılığa karşın düşük yatrm ihtiyacının nam üreten bir NEkaniznu
+yaratması
+Marka
+Maçkolik Algısı
+Yıllara sari
+oluşan güçlü
+nurka algısı
+Yurtdışı
+Gelir
+Fransa
+• 2022/09'da
+gelirlerin %42, 1'i
+döve bazlı
+Büyüme
+Mali Tablolar
+• Son 3 yılda güçlü
+gelir ve EBffDA
+Şirket yüksek temettü verimi ve kurumsal yatırımcılara ek olarak bireysel yatırımcılara da Şirket'e ortak olma
+penceresini açacağı halka arzı ile global aplikasyon yatırımı için öneml bir paNpryrna kanalı elde etmiş olacaktır
+Y İRİM ĞER ER A.ş.
+my hTh
+12
+.4 13:16 ü
+AST.
+Ji9760CFax: 275
+iş Kurumlar V.D. 47
+s 047MX)367B7Thl ı T
+271081
+===== PAGE 13 =====
+mackolik
+Şirket Profili
+Şirket Türkiye'de 13,6 milyon;
+Fransa'da 4,6 milyon kullanıcıya
+ulaşmaktadır.
+2022 Şubat ayında tamamı
+geçmiş yıl karlanndan
+karşılanarak sermaye 25 mn
+TL'ye yükseltildi
+iOS ve Android
+Uygulamalarının
+Yayına Alınması
+201 v
+Sahadan.com'un
+devreye alınması
+Activaweb
+Kuruluş
+Mackölik Kuruluş
+OrtaMık Yapısı (TL)
+Ortaklar
+Mediazz Yeni Medya ve Teknoloji Yatırımları A.Ş.
+Abdulkadir Emre Uğurlu
+lünbuı Porfföy Yönetimi Aş. Pre4PO GSYF
+Toplam
+Info Yatmm Kurumsal Finansman
+Sektörde önemli tecrübe. Şirket, Kokteyl Telekomünikasyon Intemet Hizmetleri
+Ticaret Ltd. Şti. unvanı ile 07.11.2001 'de kurulmuş olup, 18.02.2008 tarihinde ise
+Şirket'in unvanı Mackolik Intemet Hizmetleri Ticaret Limited Şirketi olarak tescil
+edilmiştir. Şirket'in 31.05.2011 tarihinde ise tür ve unvan değişikliği yapılmış olup, nihai
+unvanı olan Mackolik Intemet Hizmetleri Ticaret A.Ş. olarak değiştirilmiştir. Şirket, ilk
+olarak "Mackolik.com" web sitesiyle 2001 yılında faaliyete başlamıştır. Spor haberleri
+ve canlı sonuçları kullanıcıya en hızlı şekilde ulaştımak hedefiyle büyüyerek
+faaliyetlerine devam etmiştir. 2005 yılında "Sahadan.com" markasını oluşturarak
+kullanıcılarına yeni bir platform altında da hizmet vemıeyi sürdürmüştür. Şirket, 2010-
+2011 yıllarında akıllı telefonların piyasaya girmesiyle 2011 yılında Android ve 2012
+yılında iOS mobil uygulamalarını kullanıcılara sunmuş olup henüz gelişmekte olan
+mobil pazarda önemli bir adım atılmıştır.
+Ana ortaklar. Mediazz Yeni Medya ve Teknoloji Yatırımlan A.Ş. Mackolik'in 25 milyon
+TL tutarındaki mevcut sermayesinde %51 payla hakim ortak konumundadır.
+4.250.000 adet A grubu imtiyazlı payların 4.225.000 adedi Mediazz Yeni Medya ve
+Teknoloji Yatırımları A.Ş.'ye, kalan 25.000 adedi ise Emre Uğurlu'ya aittir. İstanbul
+Portföy Pre-IPO GSYF ve Abdülkadir Emre Uğurlu sırasıyla %34 ve %15 olarak
+sermayeden pay almışlardır. A Grubu payların 6 kişiden oluşan Yönetim Kurulu'nun 3
+üyesini aday gösterme ve Genel Kurul'da 5 oy hakkı imtiyazı bulunurken B grubu
+payların herhangi bir imtiyazı bulunmamaktadır.
+Şirket'in Kendi Yazılım Ekibini
+Kurarak İngiltere Merkezden
+Alınan Yazıtım Hizmetine Şirket
+Bünyesinde Başlanması
+Perform Grup'un
+Mackolik'in Tamamını
+Satın Alması
+2020
+2016
+2012
+Mackolik'in Match en
+Direct'i Satın Alması
+Perform Grup'un
+Mackolik'in Bir Kısmını
+Satın Alması
+14 Dilde
+Yayınlanacak Global
+Matchoholic Yatırımı
+2022
+2021
+Mackolik'in Mediazz,
+İstanbul Portföy Fonu ve
+Emre Uğurlu Tarafından
+Satın Alınması
+Nominal
+12.750.000
+3.750.000
+8.500.000
+25.000.000
+Oran
+51,026
+15,026
+34,026
+100%
+13
+0/034
+İstanbulPYŞ
+Pre-lPOGSYF
+%15
+Mdulkadir
+Emre
+Uğurlu
+Ortaklık Yapısı
+INFOP
+Y TIRIM
+, f,' 17
+Akdiau Yeni
+Teknoloji
+Yat. Aş.
+===== PAGE 14 =====
+mackolik
+Şirket Profili
+30.11.2022 itibarıyla personel
+sayısı 45 olup tamamı beyaz
+yakalıdır
+2019 yılında sektörde canlı
+bahsin gelmesi Şirket
+faaliyetlerine pozitif yansımış ve
+Nesine.com ile 3 yıllık sözleşme
+imzalanmıştır
+2020 yılında Şirket İngiltere
+merkezden sağladığı yazılım
+hizmetlerini kendi bünyesine
+almıştır
+Fransa'da kurulu Activaweb SAS
+27.07.2021 tarihinde satın alındı
+02.09.2021'de Dazn Mackolik
+paylan yeni ortaklara devredildi
+25
+2019
+Info Yatırım Kurumsal Finansman
+Personel. ŞirkeYin 2019 yılsonu itibarıyla personel sayısı 25 iken 2020 ve 2021'de
+sırasıyla 28 ve 32 olarak gerçekleşmiştir. 30 Eylül 2022'de 38 olan personel sayısı 30
+Kasım 2022'de 45'e yükselmiştir. Şirket personellerinin tamamı beyaz yakalı olup
+Şirketin bağlı ortaklığı Activaweb SAS'ın mevcut durum itibarıyla personeli
+bulunmamaktadır
+Faaliyet Gelişimi. Web sitesi ve yayına alınan Android ve iOS uygulamaları ile geniş
+kitlelerin canlı skor bilgilerine, spor haberlerine ve tarihsel futbol ve basketbol
+verilerine kolay, hızlı ve pratik bir şekilde ulaşabilmesini sağlayan Şirket'in merkezi
+İstanbul'dadır. 2020 yılında Şirket bünyesinde yazılım ekibi kurulmuş; daha önce
+Dazn Media Services Ltd.'den sağlanan (önceki unvanıyla Perform Media Services
+Ltd.) tüm yazılım hizmetleri, web siteleri ve mobil uygulamalar artık Şirket bünyesinde
+geliştirilmeye başlanmıştır. 2013-2019 Temmuz arasında uzun süreli marka işbirlikleri
+kapsamında Tuttur.com ile çalışılmıştır. 2019 yılında Türkiye'ye canlı bahisin
+gelmesiyle birlikte canlı skor paylaşımı yapan Mackolik, sektördeki bu gelişmeden
+olumlu etkilenmiştir. Buna bağlı olarak yeni marka işbirliği Nesine.com ile 3 yıllık bir
+anlaşma yapmıştır. 2022—2024 yılları için yeniden 3 yıllık bir sözleşme imzalanmıştır.
+2014-2020 arası dönemde ise Medyanet ile çalışılmıştır. 2021 yılında Kokteyl Bilgi
+Teknolojisi Hizmetleri A.Ş. ile çalışılmış olup 2022 yılı için de Kokteyl Bilgi Teknolojisi
+Hizmetleri AŞ. ile yapılan reklam anlaşması yenilenmiştir. Commit IT Consultancy ile
+2013 yılından bu yana çalışılmaktadır. Mackolik, bilişim sektöründeki yatırımlarını
+artırmak, yurt dışında da bulunduğu sektörde büyümek adına 2008 yılında Fransa'da
+1 .OOO Euro sermayeli olarak kurulan Activaweb SAS'ın sermayesini temsil eden
+paylarının tamamını 27.07.2021 tarihinde 124.373.100 TL'ye satın almıştır.
+Activaweb, Mackolik'e benzer bir şekilde Fransa'da yerel olarak canlı skor bilgilerini
+bulunduğu plafformlarda kullanıcılarıyla buluşturmaktadır. Match en Direct
+(Activaweb SAS'nin marka adı) 2008 yılında Fransa'da basit ama yenilikçi bir fikirle,
+çevrimiçi (online) futbol yaygınlaşmaya başladığı zamanda ortaya çıkmıştır. Match en
+Direct, spor tutkunu topluluğa aynı anda birçok maçı canlı olarak takip etme ve
+forumda kendi tahminlerini yapıp paylaşabilmelerini sağlamıştır. Hızlı yakalanan
+başarıyla 2010 yılında ilk önce iOS mobil uygulamasını sonrasında Android mobil
+uygulamasını başlatarak gelişimini sürdürmüştür. Sadece 5 yıl içinde sadık kullanıcı
+kitlesinin de etkisiyle canlı skor pazarında ana faktör olmuştur.
+Ortaklık Yapısı Gelişimi. 28.06.2012 tarihinde İngiltere merkezli Perform Media
+Şales Ltd., Şirket'in yaklaşık %51 'lik kısmına karşılık gelen B grubu paylarını Şirket'in
+ilgili dönemdeki ortaklarından devralmıştır. 26.05.2016 tarihinde de Şirket
+sermayesinin kalan kısmı Perform Media Şales Ltd.'ye satılmış ve 03.06.2016
+itibariyle Perform Media Channels Ltd. Şirket'in tek ortağı olmuştur. 02.09.2021
+tarihinde Dazn Media Şales Ltd.inin Şirket'teki pay sahipliği durumu sona ermiş olup
+Mediazz Yeni Medya ve Teknoloji Yatırımları A.Ş.'nin Şirket'teki doğrudan sermaye
+payı %51, İstanbul Portföy Yönetimi A.Ş. Pre-IPO Girişim Sermayesi Yatırım
+Fonu'nun Şirket'teki sermaye payı %34 ve Abdülkadir Emre Uğurlu'nun pay oranı
+%15 olmuştur.
+Personel Sayısı
+28
+2020
+32
+2021
+14
+37
+2022/09
+45
+30.11.2022
+ĞFRUER Aş.
+M MENK
+ra n Büyükdf*li/
+Pi. . 2' No:4
+.,'3t97600Fax: 9 12 75
+İŞ Kurumlar V.D, 4/
+s No: 047036787tmı
+707
+: 271081
+===== PAGE 15 =====
+mackolik
+99900
+Alpaslan
+Ensari
+YK Başkanı
+Hasan
+Turgay
+Ozaner
+YK Başkan
+Vekili
+Abdulkadir
+Emre Uğurlu
+YK Üyesi/
+Ge nel Müdür
+Neda Soydan
+YK Uyesi
+Gökhan
+Samim Say
+Bağımsız YK
+Üyesi
+İsmail Se lim
+Akdoğan
+Bagımsız YK
+Üyesi
+Ortaklar & Kuruluş
+Ortak lar
+Info Yatınm Kurumsal Finansman
+Yönetim Kurulu
+1968 yılmda İstanbul'da d«an Ensari, 1990 yılında Boğaiçj Üniversitesi hşaat Mühendisüğl Bölümü'nden nwmn olup yüksek lisans eğitimini
+l.hiversty of NEssachusseE'de MBA dalnda 1992 yanda tartumlamştr. Aym dönemde Stone&Webster Engineering inşat
+mühendisi olarak Fişmştr. Çalşnu hayatnda ABC Danışrnanlk, bkrbaş N4enkuI Değerler AŞ., iktisat Yatırım Menkul Değerler A.Ş., Global NEnkuI
+Değerbr A.Ş.,'Ğ orta üst düDY pozisyonlarda bulunmuştur. 2011'de Studio Pilates StudioWı'nn İstanbul ve Adana'da frandüse'mı üstlennüş,
+2014'te Lent Co Döner, 2015'te Mapark aopark ve üaşm Hzrretleri Sanayi ve Ticaret AŞ. ve Tuina Gda Sauna Hzmetleri Sanayi ve Ticaret Ltd.
+Ştj.'ye yatrmlar gerçekleştirmiş; 2012'den Etanbut Porfföy Yönetini AŞ.'nin, 20219den itibaen ise Wckofik'in yönetim kurukmda
+alrnaktadr. SPL 3 Lisansı ve Türev Ara*r Lisansma sahip olup hgilüe. Arzunca ve hayanca dilkrini
+1976 yılnda doğan Ozner, 1990'da Boğaüçi Üniversitesi'nde N4akine Mühendisliği bölümünden olmuştur. Çalışma hayatna Marbaş Menkul
+Değerler AŞ.'de Borsa Temsilcisi olarak iş hayatma başlamış, 1993 yanda da Global Menkul Değerler AŞ.'de Müdür Yardırışı görevine başlamıştr.
+1999 yılnda Global Menkul Değerler AŞ.'den ayrdarak vasmda şüsi va•lklarnn yönetihwsiyle ilgilenmişür. 2012 ydndan bu pna
+İstanbul Portföy Yönetjri AŞ.'nin yönetim kurulu almış okap aynı znunda söz konusu Şrkette pay sahibidi. Mevcut dırum itibariyk Etanbul
+Portföy Yönetm AŞ.'de pay sahibi olup yönetim kurulunda görev alrrznwktadr.
+1976 yılnda Ankara'da doğan L5urlu, Boğaiçi Üniversitesi Kmya Whendisüği Bölününden nwajn olmuş yüksek lisans eğitimini ise İstanbul
+Üniversitesi'nde Pamrianu ve Yöneüm Stratejileri alanında Enpmlamştr. Profesyonel kariyerine 1999 yimda başlayan l..Eurlu, farklı sektörlerde
+edindiği ve iş geliştirnw &crübesinin ardından 2006 htemet yörelmiştir. Yenwksepetimm'da üst görevlerinde
+bulunduktan sorra2012 ydnda Mackolik'te Gene! Müdür olarak göreve başlamştr. 2017 yılmda 35 ülkeden sorurNu olarak, Perform Türkiye, Doğu
+Avrupa ve MENA Genel Müdürü olarak göreve Üniversitebr& dijital pazrlarra ve iş geliştlrrne konularında seminer ve derslv verniş
+olan IXurIu, İngilüe, Ahunca ve bilffEktedir.
+Kirnya, rrwlmrrw bilimi, nano-teholoji, ve dijital ünüşüm konularında umznlk sahibi olan Soydan, iş hayetna 1997 ydında
+Kore'de Kyungln firmasnda başlamştr. 1998 ydmda Türkiye'de Eksoy Kimya ve Kyungln firmasmn joint venture fabrikası Kirsoy'un kuruluş projesini
+yürütrnüştür. Eksoy Kimya'da 10 Yd Genel Müdür oluak ğrev almştr. kda SOYDAN akademik hayatma Emir Anprikan Koleji'nde beşlamş,
+Boğaiçi Üniversitesi Kimya Bölününün ardından mster eğitimini tarrumlamış, Boğaziçi Üniversitesi Çevre Mühendisliği alannda doktorasını
+yürütürlen eşanlı olarak Oxford Üniversitesi'nde Nano-teknoloji alannda post-graduate yogramnı tanıamlamştr. ve akademik kariyerinde çeşitfi
+başarılara imm atan Soydan, Etanbul Porfföy Yönetimi AŞ.'de Bosphorist, OneLife ve TechForce Girişim %rrrayesi Yatrm Fonlarında fon
+yöneticiliğine devam etrnektedir.
+1969 yılında Gaiantep'te doğmştur. TED Kolqünin 1990 ydnda Fhcettepe Üniversitesi küsadi bari Bilimler memn olan
+Gökhan Sarim Sayı profesyonel iş hayatna aynı yıl Türkiye Bankasında başhrmş ve ardından 5 yil aşkın bir süre Dünya Bankasında Sağ'*
+Reformları Proje'sinde almştr. 1999 ydnda Symantec Türkiye Ofisini kurmuş ve 15 süreyle Synuntec Türkiye Üke WdürIXü Güney
+Doğu Avrupa Bölge Direktörlüğü görevlerini üsöenrniştir. 2017 ydnda güvenlik otormsyonu ve orkestrasyonu alanında teknobji geliştiren ATAR Labs'l
+kupmuş ve Türkiye ğjvenük sektöründe b? ilki başararak ATAR Labs'n dünyanm 6. büyük software şirketi Mcro Focus'a exit'irü gerçekleştirmiştir. Aynı
+y' hnovera'nm da emni gerçekleştirdikten sonra BiAJtın, ve GovernID'ye ortak olrmştur.
+1959 yünda doğan Akdoğa, Üniversib eğitiminl Lhiversitat Hamburg'da tamaniamştır. İş hayatna 1982 ydında terrburg nwkedi Ale Şirketi olan
+Dr. A. Akdogan GnüHde başlamş olup 2002 ydına kadar bu şirkeüe görev afmıştr. 1982 — 1989 ydları arasında yine Fbrrburg "Mkedi olan Aile
+rkeö Besler Fleischvaren Produktion GnthHde çalşmştr. 1982 — 2022 ydları arasında ETI Warenhandels GrbH'nin sahibi olarak görev almıştır.
+evamnda Kurt Bartı Tekstil Sayvi ve Tearet AŞ. 'de pay sahibi ve YK üyeliği, Ihsa Arrbalaj Sanayi ve Ticaret AŞ. pay sahibi ve YK başkant, Greff
+FPS Turkey Arrbalaj Sanayi ve Ticaret A.Ş.'de YK üyesi olarak görev almş; 2002'den bu yana TN4S Giyim Sanayi ve Ticaret AŞ.'de pay sahibi ve YK
+başkam 2007'de bu yana Maksi Kmyevi Maddeler İth. İhr. Paz Tic. AŞ.'de pay sahibi ve YK üyesi, 2015 yılndan bu yana Atlas Dunnage Ambalaj
+Sanayi ve Ticaret A.Ş.m pay sahibi ve yönetim Kurulu başkanı olarak görev almaktadr.
+Sunulan Ana Hizmetler
+FAALİYET ÖZETİ
+ve,dhzz Yeni FMya ve Teknobji YatA.Ş.
+Abdukadir UĞRU
+Etanbuı 7Yş A.ş. Re GSYF
+2001 yinda kuruEu
+Merkez: Kadköy I ktanbul
+Çalışan 36
+INFO
+_-ĞERLE
+Y TIRI MENKk
+Rüyüktfaül CAİ
+No:4 D: 16 ümr.
+„ 12 0716
+'Ş Kurumlar VD.
+Mers No: 047036787(.uot ı
+Kınlımı 8 MaH Verlkr
+Gelir Krılımı
+Geürleri
+- Mobil Reklam Gelirleri
+- Şans Oyunu İş Ortaklığı
+- Web Sitesi Reklam Geliri
+- Bazlı Satşlar
+Yazam Fünpt
+thta &ürkri
+Mali Veriler, mTL 2022109 -4Ç
+A.ş.
+3
+Mt Satşlar
+art)A
+özmnak
+AMIer
+Kar
+172,7
+102,2
+140,6
+171,5
+107,4
+2022Tl
+175,8
+96,6
+m.d.
+m.d.
+m.d.
+Kaynak: Bağmtız 8 Şithet
+Sekt&
+Y Era sâri küreseldekj dijtaIEşrre trendb.'le birhkte dğtal nedya yatrn•iarı
+büyünEsini sürdürürken dğer REcralarn payları küçühEIdedir. 2021 ydmda,
+mnya genelinde % 15,7 büyüdüğü tahnin edilen tophm medya yatrrdarnn %59'u
+dijital rmcralara yapdrken, dijital büyünp paynı ağrlklı okrak yazdı başn ve
+W 'den alnzktadr. Küresel çapta dijtal NEdya yatrnkrnn payı 2014 yinda
+%26,3, 2017 y'nda iken 2021 yinda %59'a yübseh*ür. 2021 yinda
+küresel çapta yatrı*rı 2020 yina kvasla %15,7, daha nomüe bir yi
+olan 2019 ydma Wash %11,2 arışla 706 müyar LED *rak gerçekkşrrişür.
+Türkiye'de Tahrrini A,bdya ve Yatrmarı raporu veriE•rine göre 2021 ydnda
+Türkiye'de toplam rredya yatrntrı yük %30,6 artşla 22.811 trilyon TL olarak
+gerçekeşn*tir. Topkm nujya ve renam yatrnlarnn %74,3ü organze medya
+sektörü yatrmarndan, %25, 7 Si r*myatrniarndan oüşrmktadr. Organize
+reklam ve rmdya yatrnümn tahmini olarak dital-organize cedya
+sektörü yatrnkrı, tebveyon (TV), açk hava, basm,
+%2,51 radyo, sineme yatrriarmdan oluşnukiadr.
+Kaynak: zenlth
+===== PAGE 16 =====
+Info Yatırım Kurumsal Finansman
+mackolik
+900/0 YBBO
+2020 - 2023T
+Net Satış, milyon TL
+800/0 YBBO
+2020 - 2023T
+3620/0
+2020
+EBITDA, milyon TL
+20/0
+102
+2022/09-4Ç
+-526
+190/0
+86
+2021
+2022T
+280/0
+12
+INFO
+225
+108
+2023T
+YA IM ENKU
+ER A.ş.
+Sa y Mh Üyükdmi Â
+D.•16Ü
+.M326XFax: 97 275
+Kurumlar V,D. 41
+047E036787n11 ü. : 271W1
+===== PAGE 17 =====
+114
+30
+2021
+Kapak; Ş;rket
+mackolik
+Satışlar
+2021 'de güçlü artan satışların
+2022/09'da benzer trendi
+koruduğu görülmekte
+2021'de gelirlerin %26,7'si
+dövizli gelir olarak kaydedilirken
+2022/09'da bu oran %42,1 olarak
+Kg— : Şık at
+Info Yatmm Kurumsal Finansman
+Yazılım ve reklam gelirleri net satışları oluşturmakta. Şirket'in reklam ve yazılım
+hizmetleri olmak üzere iki ana gelir kaynağı bulunmaktadır. Şirket, ilgili platformlarında
+yer alan reklam alanlarının belirli süreler için satışını yaparak reklam geliri elde
+etmektedir. Yazılım hizmeti kapsamında ise reklam gelirlerinin optimizasyonu üzerine
+hizmet vermektedir. 2019 yılında 28,7 milyon TL olan Şirket'in satışları 2020 yılında
+pandemi sebebiyle birçok spor organizasyonun durdurulması ya da iptal edilmesiyle
+2019 yılına göre %14,8'lik sınırlı artışla 32,9 milyon TL'ye, 2021 yılında da spor
+organizasyonlarının tekrar başlaması, Şirket'in kendi ürettiği yazılım sayesinde reklam
+başına kazandığı gelirlerin artması, elde edilen 15,7 milyon TL'lik yazılım geliri ve
+iktisap edilen Activaweb SAS'ın konsolide edilmesiyle 2020 yılına göre %245,7 artışla
+113,8 milyon TL'ye yükselmiştir. Şirkefin net satışları 2021/09'da 64,4 milyon TL iken,
+2022/09'da artışla 123,3 milyon TL'ye yükselmiştir. Bu yükselişteki etkenler ise
+Şirket'in reklam gelirlerindeki verim artışı, bağlı ortaklığın konsolidasyonu ve döviz
+kurlarındaki yükseliştir.
+2021'de gelirlerin %26,7'si ihracat kaynaklı. 2021 yılında devreye giren yazılım
+gelirleri ilgili yılda toplam gelirin %13,8'ini oluşturmuş ve 16 mn TL olarak
+kaydedilmiştir. 2022 yılında çok daha keskin bir artış yaşanmış ve 2021/09'da 10,0 mn
+TL olan yazılım gelirleri 2022/09'da 15,0 mn TL olarak kaydedilmiştir. 2022 yılında
+artan kurlar döviz bazlı satılan yazılım gelirlerinin yılın çeyreğinde net satışlara güçlü
+katkısının sürmesini sağlayabilir. Döviz bazlı satılan yazılım gelirlerine ek olarak
+Fransa bağlı ortaklığının konsolide edilmesiyle 2021 'de toplam gelirin %26,7'si dövizli
+gelir olarak gerçekleşmiştir. 2022/09'da ise ilgili dövizli gelir oranı %42,1 olarak
+Hasılat (TL)
+Reklam Gelirleri
+Ahbil Reklam Gelirleri
+Şans Oyunu İş Bidiği
+Web Sitesi Reklam Gelib
+Proje Bazlı Satışlar
+Yazılım Hizmet Geliri
+Daü Sağlama Gelirleri
+Üyelik Gelirleri
+Toplam
+gerçekleşti
+30.09.2022
+108.007.185
+87,6
+56.442.333
+45,80/0
+37.867.633
+30,70/0
+7.211.492
+5,90/0
+5,30/0
+6.485.727
+12,30/
+15.178.710
+61.281
+0,00/
+123.247.176 100,0
+kaydedilmiştir.
+30.092021
+54.737.202
+85,0
+35.444.710
+15.061.383
+23,496
+2.841.698
+4,40/0
+1.389.410
+14,90/
+9.617.710
+6000
+64.360.912 100,0
+31.12.2021
+98.144.120
+65.385.274
+22.135.207
+7.062.408
+3.561.232
+15.699.075
+6.000
+o
+113.849.195
+86,20
+57,40/0
+6,20/0
+3,10/0
+13,8
+0,00/
+O, 00
+100,00
+31.12.2020
+32.734.314
+99,40
+15.344.153
+14.750.000
+44,80/0
+2.579.456
+60.705
+0,20/0
+o
+0,00/
+194.419
+32.928.733 100,00
+31.12.2019
+n-350.303
+12.914.080
+12.425.000
+2.935.508
+75.715
+322.195
+o
+98,90/0
+45,00/0
+43,30/0
+10,20/0
+0,30/0
+1,196
+0,00/0
+28.672.498 100,00/0
+Grafik:4 Şirket vergi istisnası olan yurtdşı yazılım gelirleri ve Fransa bağlı
+ortaklığı gelirleri ik ülkeye önemli bir döviz girdisi sağlarken yüksek döviz
+varlıklarının en büyük nedeni bu durumdur...
+Grafik:5 ŞirketTn geliştirdiği yazılım sonrası hem yazılım hem de
+verimi artan reklam gelirleri 2021'den itibaren halı bir yükseliş sergilerken
+2022/09'daki veriler de 2021 'deki büyünwyi doğrular niteliktedir...
+%26.7
+Satş (mTL)
+%42.1
+123
+52
+Yazdm Gefri & Reklam (mTL)
+%14.9
+70
+SON 4Ç
+%13.8
+98
+16
+2021
+10
+55
+19
+z Reklam Geliri
+INFO
+%12.3
+108
+151
+2022109
+2022/09
+• Döviz Geliri
+Net Satış
+• Yazılım Geliri
+Y İRİP. MENKUL DV
+LER Aş.
+'ray V' .Adrer r ,
+Plaza •
+. P D:lfit-ş'
+Tel:
+2 75
+Aliş Kun Hnl;y V.D.
+271081
+17
+===== PAGE 18 =====
+mackolik
+Satışlar
+Şirket, Türkiye'de 2001 yılından
+beri, 2021 yılında iktisap ettiği
+Activaweb SAS (Match En
+Direct) ise 2008 yılından beri
+spor müsabakalarını ve spor
+haberlerini takip eden kişiler için
+veri ve haber kaynağı olarak
+hizmet vermektedir.
+Şirket, Macko/ik İOS, Android ve
+Huawei, Sahadan iOS, Android
+ve Huawei, Match en Direct iOS
+Android ve Huawei Matchoholic
+fos olmak üzere 10 mobil
+uygulamayla reklam geliri elde
+etmektedir.
+Commjt IT ile 10 yıla yakın
+süredir çalışılmakta
+Commit IT Mackolik'in reklam
+alanlarını Google, Facebook,
+Tiktok, Amazon ve Mopub gibi
+reklam hizmeti sağlayan büyük
+reklam ağlarına satmaktadır
+Info Yatırım Kurumsal Finansman
+Reklam gelirleri. Şirket; mobil uygulamalarından, web sitelerinden, şans oyunu iş
+birlikteliklerinden ve firmalarla doğrudan anlaşarak yaptığı proje bazlı satışlarıyla
+reklam geliri elde etmektedir. Şirket'in bu faaliyet alanındaki müşterileri; ulusal ve
+uluslararası reklam ajansları ve özellikle Şirket'in platformları üzprinden potansiyel
+müşterilerine ulaşarak reklam vermek isteyen firmalardır. Şirket, yazılım ekibiyle
+reklam alanlarında, web sitelerinde ve uygulamalarında özelleştirmeler yaparak
+müşteri özelinde projeler gerçekleştirebilmektedir. Finansal tablo dönemleri itibarıyla
+gelirlerin önemli bir kısmını reklam gelirleri oluşturmaktadır, Bir önceki sayfadaki
+hasılat tablosunda Şirket'in Commit IT vasıtasıyla gerçekleştirdiği ya da reklam
+ajansına yaptığı satışlarla elde ettiği gelirler; dolayısıyla reklam vermek isteyen firmaya
+doğrudan yapmadığı satışlar, mobil reklam gelirleri ve web sitesi reklam gelirleri olarak
+satışın gerçekleştiği platfomıa göre sınıflandırılmıştır. Şirket'in şans oyunu iş birliği ve
+proje bazlı satışlar kapsamında elde ettiği gelirler de web sitelerindeki ve
+uygulamalarındaki reklam alanlarının satışı olup mobil ve web sitesi reklam
+gelirlerinden farkı ise nihai müşteriye doğrudan gerçekleştirilmiş olmasıdır. Şirket'in
+platformlarını kullanarak doğru kitlelere ulaşacağını düşünen reklam ajansları ve
+firmalar Şirketin reklam alanlarını belirli süreler için reklam vermek amacıyla Şirket'le
+anlaşmalar yaparak satın almaktadır. Bu sebeple Şirket için kullanıcıların ihtiyacına
+cevap veren kullanıcı dostu uygulama ve web sitesi tasarımları büyük öneme sahiptir.
+Şirket, müşteri özelinde farklı gelir modelleri belirleyebilmekte olup bazı müşterileriyle
+belirli süreler için sabit fiyat üzerinden anlaşmalar yaparken bazı firmaları ise aracı
+olarak kullanmaktadır. Aracı firma, Mackolik'in reklam alanlarını satarak komisyon
+geliri elde ederken Şirket bu sayede reklam alanlarını sözleşmeyle belirlenmiş sabit
+fiyata bağlı kalmadan değişken birim fiyatlarla daha verimli şekilde satabilmektedir.
+Aracı firmayla elde edilen değişken birim fiyatlı gelir modeli, mobil reklam gelirleri
+bölümünde detaylı olarak açıklanmıştır.
+Mobil reklam gelirleri. Şirket, 2011—2012 yıllarında Android ve iOS mobil
+uygulamalarını kullanıcılara sunarken 2020 yılında kendi bünyesinde kurduğu yazılım
+ekibiyle uygulamaları yenilemiştir. Şirket, kullanıcı memnuniyetini yükselterek en
+büyük gelir kaynağı olan mobil reklam gelirlerini artırmak amacıyla uygulamalarda
+güncelleştirme, bakım, yenileme, yeni özellikler ekleme gibi faaliyetlerini yazılım
+ekibiyle sürdürmektedir. Mobil reklam gelirleri, Şirket'in mobil uygulamalarındaki
+reklam alanlarını satarak elde ettiği gelirlerdir. Şirket bu alanları, aracı firma üzerinden
+satışını gerçekleştirerek gelir elde etmektedir. Globaj firmalar ya da kobiier, özetle
+ürünlerini doğrudan potansiyel müşterilerine hitap ederek pazarlamak isteyen firmalar;
+Google, Facebook: Amazon, Tiktok gibi kişiselleştirilmiş reklam hizmeti sunan büyük
+reklam ağlarıyla çalışmakta ve bu firmalar aracılığıyla reklam vermektedirler.
+Kişiselleştirilmiş reklam hizmeti sunan bu büyük ağlar ise kullanıcının profilini ve
+tercihlerini analiz ederek kullanıcıya özel kişiselleştirilmiş reklamları uygulamalarda
+kullanıcımn karşısına çıkarmaya çalışmaktadır. Bu kapsamda Şirket, mobil
+uygulamalarındaki reklam alanlarının; kişiselleştirilmiş reklam hizmeti sunan global
+kuruluşlara verimli bir şekilde satışı için aracı firma Commit IT ile çalışmakta ve
+satışlarını bu firma üzerinden gerçekleştirmektedir. Commit IT ise Mackolik'in reklam
+alanlarını Google, Facebook, Tiktok, Amazon ve Mopub gibi kişiselleştimniş reklam
+hizmeti sağlayan büyük kuruluşlara verimli bir şekilde satarak komisyon elde
+etmektedir. Bu kapsamda aracı firma, her kullanıcıya ziyaret anında gösterilecek
+kişiselleşürilmiş reklam için bu giobal kuruluşlardan her ziyaret anında 7/24 0 an için
+en iyi teklifleri alarak anlık müzayedeler gerçekleştirmekte ve Şirket'in reklam
+alanlarının satışının en yüksek fiyatlarla gerçekleşmesini sağlamaktadır. Örneğin bir
+Mackolik uygulaması kullanıcısı; ayakkabı, tatil ve bilgisayarla ilgileniyorsa global
+reklam ağlan Mackolik'in reklam alanlarında kullanıcının karşısına ayakkabı, tatil veya
+bilgisayarla ilgili kendi ağındaki reklamı çıkartmak için birbiriyle yarışarak anlık teklif
+vermektedir, Commit IT tarafından anlık yürütülen müzayede sonucunda en yüksek
+fiyatı veren global ağın reklamı kullanıcının karşısına çıkmaktadır.
+İNFO
+:ĞER
+ATI M MENK
+Büyükdeniz.
+r No:8 K: 7 D:
+12319?GOOFax: 0211-
+B*.ziŞ Kurumlar V.D.
+k W. 047MX36787MX)1 1 T
+18
+R A.ş.
+75
+===== PAGE 19 =====
+mackolik
+Satışlar
+Pandemi yılı olan 2020 haricinde
+Şirket'in mobil uygulamalarında
+kullanıcı sayısı her geçen dönem
+artmıştır
+Yazılım optimizasyonu ve
+kullanıcı sayısındaki artış
+sebebiyle yükselen reklam
+alanlarının birim fiyatlan, bağlı
+ortaklığın konsolidasyonu ve
+döviz kurlarındaki yükselişin
+etkisiyle Şirket'in reklam gelirleri
+kullanıcına sayısına göre daha
+hızlı artmıştır
+Proje bazlı satışlar kar marjını
+artınrken prodüksiyon giderlerini
+53.117.325.063 76.273.041.448 62.828.144.575 74.524.802.265
+yükseltmiştir
+Info Yatırım Kurumsal Finansman
+Mobil Reklam gelirleri. Aşağıdaki tabloda mackolik ve sahadan uygulamalarının aylık
+ortalama kullanan tekil kullanıcı sayıları, aylık ortama ekran görüntülemeleri ve yıllık
+toplam ekran görüntülemeleri gösterilmiştir. Aylık ortalama tekil kullanıcı sayısı, aylık
+ortalama kaç fark!ı tekil şahsın Şirket'in uygulamalarını kullandığını göstermektedir. Bu
+sebeple aylık ortama tekil kullanıcı sayısı reklam vermek isteyen firmalar için önemli
+bir göstergeyken Şirket'in reklam alanlarının birim fiyatlamasını etkileyen unsurlardan
+biridir. 2019 yılında 5,3 milyon olan tekil kullanıcı sayısı 2020 yılında pandemi sonrası
+birçok spor organizasyonunun durması ve/veya ertelenmesi sebebiyle 2019 yılına
+göre %7,9 düşüşle 4,8 milyon kullanıcıya gerilerken 2021 yılında pandemi etkilerinin
+azalarak spor organizasyonlarının başlaması, uygulamaların yenilenmesiyle 2020
+yılına göre %8,0 artışla 5,2 milyon kullanıcıya yükselmişür. 2022'nin ilk dokuz aylık
+döneminde de 2021'in ilk dokuz ayına göre %9,3 artarak 5,6 milyon kullanıcıya
+yükselmiştir. Şirketin iktisap ettiği Activaweb SAS'in uygulaması Match en Diredin
+aylık ortalama kullanan tekil kullanıcı sayıları, aylık ortama ekran görüntülemeleri ve
+yıllık toplam ekran görüntülemeleri aşağıdaki tabloda gösterilmiştir. 2019 yılında aylık
+ortalama 1,6 milyon tekil kullanıcısı olan MeD'in 2020 yılında pandemi etkisiyle
+ortalama tekil kullanıcı sayısı 2019 yılına göre %19,2 düşüşle 1,3 milyon kullanıcıya
+gerilerken, 2021 yılında pandemi etkilerinin azalmasıyla 2020 yılına göre %15,3 artışla
+I milyon kişiye yükselmiştir. 2022'nin ilk dokuz aylık döneminde de 2021'in ilk dokuz
+ayına göre %2,2 artarak 1,5 milyon kullanıcıya yükselmiştir. Şirket'in uygulamalarını
+kullanan kişi sayısında artış görülürken yukarıda anlatılan yazılım optimizasyonu ve
+kullanıcı sayısındaki artış sebebiyle yükselen reklam alanlarının birim fiyatları, bağlı
+ortaklığın konsolidasyonu ve döviz kurlarındaki yükselişe bağlı olarak Şirket'in reklam
+gelirleri kullanıcına sayısına göre daha hızlı artmıştır.
+Şans Oyunu İş Birliği. Şans Oyunu iş Birliği gelirleri, şans oyunları sektöründe yer
+alan firmalarla yapılan sözleşmelerden elde edilen reklam aelirleridir. Hem Mackolik'in
+hem ae-bağlı ortaklığı Activaweb SASnin şans oyunu iş ortaklığı bulunmakta ve
+yapılan. anlaşmalar neticesinde gelir elde etmektedir. Mackolik bu kapsamda uzun
+vadeli, sözleşmede belirtilmiş sabit fiyatlar üzerinden gelir ederken Activaweb SAS ise
+yıllık anlaşmalar ve değişken gelir modeliyle satışlarını gerçekleştirmektedir.
+Proje Bazlı Satışlar. Şirket'in reklam vermek isteyen firmayla birebir anlaşarak belli
+bir süre için reklam alanlarını satarak gerçekleştirdiği satışlardır. Arada aracı
+olmadığıhdğn ve doğrudan marka ile yapıldığından bu satışlardaki kar marif mobil ve
+web sitesi satış kanallarına göre daha yüksektir.
+Mackolik ve Sahadan
+Aylık Ortalama
+Aylık Ortalama
+Yıllık Toplam
+Perfornuns Göstergesi | 30.09.2022
+Tekil
+Kullanıcı — Mobil
+30.09.2021
+5.093.137
+5.901.925.007
+31.12.2021
+5.228.354
+6.356.086.787
+31.12.2020
+4.841.153
+31.122019
+5.254.129
+5.566.244
+6.450.345.820
+Ekran
+Görüntülenme
+Ekran
+Görüntülenme
+5.235.678.715 6.210.400.189
+- Mobil
+58.053.112.380
+Met)
+Performns Göstergesi
+Tekil
+Aylık Ortalama
+Kullanıcı — Mobil
+Ekran
+Aylık Ortalama
+Görüntülenme
+Yıllık Toplam
+Görüntülenme
+Mobil
+- Mobil
+- Mobil
+30.09.2022
+ı .513.261
+435.148.197
+3.916.333.769
+30.092021
+1.481.105
+403.481.085
+3.631.329.768
+19
+31.12.2021
+1.503.141
+434.413.623
+5.212.963.473
+31.12.2020
+ı .303%6
+339.537.074
+4.074.444.891
+INFO
+YA ı MENKU EĞERL
+..4 D: 16
+19 ffiMFax:
+Kurumlar V. D. 478
+: 04780û3G787WOt ı T'
+-c.
+31.12.2019
+1.612.826
+421.660.328
+5.059.923.937
+R A.ş.
+5
+71081
+===== PAGE 20 =====
+mackolik
+Satışlar
+Reklam ajansları Mackolik'in
+reklam alanlarım reklam vermek
+isteyen nihai firmaya satmakta
+ya da Google, Facebook gibi
+reklam ağlarına bağlamaktadır
+Commjt IT'nin anlık müzayede
+sürecini geliştiren yazılım, temel
+olarak Google, Facebook,
+Twitter, Mopub, Inmobi, Tiktok,
+A4G, Criteo gibi büyük reklam
+ağlarıyla daha verimli çalışarak
+bu firmalardan aynı anda daha
+fazla teklif alınmasına imkân
+sağlamakta ve reklam gelirini
+artırmaktadır.
+Dazn döneminde yazılım alt
+yapısı İngiltere merkezden
+yönetilirken Şirket 2020 yılında
+kurduğu yazılım ekibi ile İngiltere
+merkeze olan bağımlılığım ve kur
+riskini elimine etmiştir
+Info Yatırım Kurumsal Finansman
+Web sitesi reklam geliri. Şirket'in web sitelerindeki reklam alanlarının satışını
+gerçekleştirerek reklam geliri elde ettiği satış kanalıdır. Şirket, bu kanalda reklam
+alanlarını reklam ajanslarına yapılan anlaşmalarla belirti bir süreyle satışını sabit
+fiyatlarla gerçekleştirmektedir. Reklam ajansları ise Commit IT'den farklı olarak
+Mackolik'in reklam alanlarını reklam vermek isteyen nihai firmaya satmakta ya da
+Google, Facebook gibi reklam ağlarına bağlamaktadır. Aşağıdaki tabloda Mackolik ve
+Match en Direct ve Sahadan web sitelerinin aylık ortalama kullanan tekil kullanıcı
+sayıları, aylık ortama ekran görüntülemeleri ve yıllık toplam ekran görüntülemeleri
+gösterilmiştir.
+Yazılım gelirleri. Şirket, bünyesinde bulunan yazılım ekibiyle uygulama ve web
+sitelerinde geliştirmeleri, güncellemeleri yapmak, reklam gelirlerini artırmak
+çalışmalarını sürdürmektedir. Buna ek olarak müşterilerinin kendi yazılım ve
+süreçlerini iyileştirecek bir hizmet talep etmeleri halinde onlara bu hizmeti sunarak gelir
+elde etmektedir. Şirket, 2021 yılında reklam alanlarının satışının optimizasyonunu
+sağlayarak reklam alanlarının birim fiyatını artıracak bir yazılım optimizasyonunu kendi
+bünyesinde geliştiniştir. Bu optimizasyon hizmeti, Commit IT'nin anlık müzayede
+sürecini geliştiren bir yazılım olup temel olarak Google, Facebook, Twitter, Mopub,
+Inmobi, Tiktok, A4G, Criteo gibi büyük reklam ağlarıyla daha verimli çalışarak bu
+firmalardan aynı anda daha fazla teklif alınmasına imkân sağlamaktadır. Şirket, bu
+optimizasyonu kendi platformları için Commit IT yazılımına entegre etmiş ve verim
+artışı sağlamıştır. Bu durum üzerine Şirke?in uzun yıllardır iş birliği sürdürdüğü Commit
+IT, başka müşterilerinin operasyonlarını da iyileştirmek amacıyla Mackolik'in bu
+optimizasyonunu kullanmak istemiş ve Şirket'ten yazılım hizmeti almaya başlamıştır.
+Şirket, bu yazılımı sürekli kontrol etmekte, iyileşürmekte ve güncellemektedir. Yaşanan
+problemleri çözerek Commit IT'nin anlık müzayede sisteminin geliştirmesi ve daha
+verimli çalışması için hizmet vermektedir. Yazılımlarda tüm veriler, arka tarafta "back
+endi' çalışan veri tabamnda toplanarak, işlenir ve dağıtılır. Ön taraf "front end" ile son
+kullanıcıya ulaştırılır. Bu bağlamda uygulamaların ve web sitelerinin düzgün ve doğru
+çalışması adına back end ile front end arasındaki veri akışının ve iletişimin iyi olması
+gerekmektedir. Mackolik'in platformlarında sağlıklı bir akış olması sebebiyle eskiden
+bağlı olduğu Dazn Media Group, kendi yazılımlarının da iyüeştirilmesi için Mackolik'ten
+optimizasyon hizmeti almıştır. Bu opümizasyon, Dazn Media Group'un
+yazılımlarındaki "back end" ile "front end" arasındaki veri akışını iyileşürerek,
+yavaşlama, donma gibi durumların önüne geçmek amacıyla geliştirilmiş, Mackolik,
+kendi bünyesinde kullandığı sağlıklı veri akışını sağlayan yazılım modülünü Dazn
+Media Group'un sistemine entegre ederek 2022 yılsonuna kadar yazılım hizmet satışı
+gerçekleştirmeyi hedeflemektedir.
+Mackolik ve Sahadan
+Aylık Ortalama
+Aylık Ortalama
+Yıllık Toplam
+McD
+Aylık Ortalama
+Aylık Or&lama
+mık Toplam
+Performans Göstergesi | 30.09.2022 30092021
+Tekli
+Kullanıcı — Web
+sayfa
+Görüntülenme
+Sayfa
+Görünüilenme
+- Web
+- Web
+4.359.818
+102.230.740
+920.076.658
+30,092022
+3.287.086
+57.317.190
+515.854.711
+20
+5.615.460
+118.470.023
+1.066.230.206
+30.092021
+3.696.163
+83.583.967
+752.255.703
+31.12.2021
+5.558.901
+119.924.952
+1.439.099.424
+31.12.2021
+3.726.859
+84.212.356
+1.010.548.269
+31.12.2020
+4.650.065
+112.553.473
+1.350.641.681
+31.12.2019
+6.523.949
+169.536.655
+2.034.439.863
+Perfornuns Göstergesi
+Tekil Kullanıcı —
+Web
+Sayfa
+Görüntülenme — Web
+Sayfa
+Görüntülenme
+- Web
+31.12.2020
+2.853.289
+60.602.055
+727.224.659
+INFO
+31.122019
+3.097.103
+58.299.077
+699.588.918
+ERLER A.ş.
+17 V DL •

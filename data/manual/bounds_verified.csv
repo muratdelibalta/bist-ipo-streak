@@ -1,0 +1,7 @@
+code,column,document,page,note
+KLSYN,c_pe,ftr_1002956_1.pdf,1,"net profit 2020 99.375 TL (TL table): a tiny but real profit; checked 2 Dec 2026: ChatGPT proposal, independent agent re-read the inputs on the page image (data/v4/verification/chatgpt_check/verdicts.csv)"
+KLSYN,d_pe_post,ftr_1002956_1.pdf,1,"same net profit 99.375 TL; checked 2 Dec 2026: ChatGPT proposal, independent agent re-read the inputs on the page image (data/v4/verification/chatgpt_check/verdicts.csv)"
+MHRGY,c_profit_margin_pct,ftr_1201255_1.pdf,12,"REIT: fair-value gains make net profit ~21x revenue (TL table); checked 2 Dec 2026: ChatGPT proposal, independent agent re-read the inputs on the page image (data/v4/verification/chatgpt_check/verdicts.csv)"
+ZGYO,c_profit_margin_pct,ftrannex_1532559_1.pdf,14,"REIT: fair-value gains make net profit ~158x revenue (TL table); checked 2 Dec 2026: ChatGPT proposal, independent agent re-read the inputs on the page image (data/v4/verification/chatgpt_check/verdicts.csv)"
+ADGYO,c_revenue_growth_pct,izahname_1193997_1.pdf,10,"revenue 2021 10.617.767 TL (first small year) vs 2022 641.463.559 TL; checked 2 Dec 2026: ChatGPT proposal, independent agent re-read the inputs on the page image (data/v4/verification/chatgpt_check/verdicts.csv)"
+CWENE,c_peg,izahname_1138975_2.pdf,8,"net profit 2021 2.998.333 TL vs 2022 904.211.972 TL: growth ~30,000 %; checked 2 Dec 2026: ChatGPT proposal, independent agent re-read the inputs on the page image (data/v4/verification/chatgpt_check/verdicts.csv)"

@@ -1,0 +1,78 @@
+{
+ "code": "KMPUR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1021372,
+   "publishDate": "16.04.2022 00:19:46",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kimteks Poliüretan Sanayi ve Ticaret A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1021372_1.pdf",
+     "name": "KIMPUR - SPK ONAYLI TSSD.pdf",
+     "id": "4028328c8029244901802eeb9cfc2117",
+     "bytes": 1663340
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1021373,
+   "publishDate": "16.04.2022 00:20:34",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kimteks Poliüretan Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1021373_1.pdf",
+     "name": "Kimpur_Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8029244901802eedd5ab213e",
+     "bytes": 2589650
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1021354,
+   "publishDate": "15.04.2022 23:46:44",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kimteks Poliüretan Sanayi ve Ticaret A.Ş.'nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1021354_1.pdf",
+     "name": "KIMPUR - SPK ONAYLI IZAHNAME _1-25 syf.pdf",
+     "id": "4028328c8029244901802e6ed49a2a8c",
+     "bytes": 3868430
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1023408,
+   "publishDate": "25.04.2022 10:20:55",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Kimteks Poliüretan Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1023408_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d8029261b01805f8c562f374c",
+     "bytes": 126289
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

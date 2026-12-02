@@ -1,0 +1,102 @@
+{
+ "code": "ALBTN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1634743,
+   "publishDate": "18.07.2026 01:01:35",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Albayrak Hazır Beton A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1634743_1.pdf",
+     "name": "ALBTN_TSSD.pdf",
+     "id": "4028328d9f52dddc019f71eb1d434267",
+     "bytes": 265274
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1634744,
+   "publishDate": "18.07.2026 01:01:47",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Albayrak Hazır Beton A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1634744_1.pdf",
+     "name": "ALBTN_FTR_Bolum1.pdf",
+     "id": "4028328d9f52dddc019f71e86cf94235",
+     "bytes": 6576064
+    },
+    {
+     "n": 2,
+     "file": "ftr_1634744_2.pdf",
+     "name": "ALBTN_FTR_Bolum2.pdf",
+     "id": "4028328d9f52dddc019f71e86d2d4236",
+     "bytes": 3558447
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1634722,
+   "publishDate": "18.07.2026 00:46:51",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Albayrak Hazır Beton A.Ş. İzahname - 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1634722_1.pdf",
+     "name": "ALBTN_Onaylı_Izahname.1.pdf",
+     "id": "4028328c9f52dc3f019f71757a0a15d4",
+     "bytes": 10338136
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1635152,
+   "publishDate": "20.07.2026 18:33:32",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1636388,
+   "publishDate": "24.07.2026 12:36:28",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "Albayrak Hazır Beton San ve A.Ş. Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1636388_1.pdf",
+     "name": "ALBTN_HalkaArz_Sonuc.pdf",
+     "id": "4028328d9f52dddd019f93711f1148a3",
+     "bytes": 192000
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1636388_2.pdf",
+     "name": "ALTBN_IdariSorumlulukLıste.pdf",
+     "id": "4028328d9f52dddd019f93711f1948a4",
+     "bytes": 209484
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

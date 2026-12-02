@@ -1,0 +1,88 @@
+{
+ "code": "LIDER",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1004831,
+   "publishDate": "25.02.2022 19:43:43",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Gezinomi Seyahat Turizm Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1004831_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7da7e96e017f31bac8ad0924",
+     "bytes": 144872
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1004724,
+   "publishDate": "25.02.2022 18:35:27",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Gür-Sel Turizm Taşımacılık ve Servis Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1004724_1.pdf",
+     "name": "Gürsel Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7da7e96e017f309628f95b17",
+     "bytes": 4641194
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1004712,
+   "publishDate": "25.02.2022 18:33:35",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Gür-Sel Turizm Taşımacılık ve Servis Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1004712_1.pdf",
+     "name": "Gürsel SPK Onaylı İzahname 1. Bölüm.pdf",
+     "id": "4028328c7da7e73c017f317a45416e7d",
+     "bytes": 4631543
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1013210,
+   "publishDate": "25.03.2022 18:38:17",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1014312,
+   "publishDate": "31.03.2022 11:38:11",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "LDR Turizm A.Ş. (LIDER) Halka arz sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1014312_1.pdf",
+     "name": "LDR Turizm A.Ş. Halka Arzına İlişkin Satış Sonuçları.pdf",
+     "id": "4028328c7fd42dd6017fdf1ee29b63fc",
+     "bytes": 214754
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

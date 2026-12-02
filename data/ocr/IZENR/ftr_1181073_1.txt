@@ -1,0 +1,1312 @@
+===== PAGE 1 =====
+İZDEMiR
+ENERJİ
+İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.ş.
+FİYAT TESPİT RAPORU
+15 Temmuz 2023
+Garanti BBVA
+Yatırım
+===== PAGE 2 =====
+İÇİNDEKİLER
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+81
+9.
+3
+KISALTMALAR
+GİRİŞ
+5
+işiN KAPSAMI
+6
+HALKA ARZ GEREKÇESİ
+9
+ŞİRKET HAKKINDA GENEL BİLGİ
+10
+SEKTÖR HAKKINDA GENEL BİLGİ
+17
+ŞİRKET'İN FİNANSAL BİLGİLERİ
+26
+DEĞERLEME
+29
+İZDEMİR ENERJİ DEĞERLEMESİ SONUCU
+57
+2
+Garanti Yatırım Menkul Kıymetler A.Ş.
+===== PAGE 3 =====
+Kısaltmalar
+KISALTMALAR
+ABD Doları, Amerikan Doları,
+USD, $
+Ar-Ge
+Avrupa Birliği
+Bağımsız Denetim Raporu
+Borsa İstanbul veya BİST
+Ca itali
+HSY BÜ ımsız Denetim
+Elektrik Piyasası Kanunu
+Elektrik Piyasası Lisans
+Yönetmeli
+EPDK
+EPiAş
+EPKn
+EUR veya Avro
+EÜA
+FAVÖK
+FVÖK
+Garanti Bankası
+Garanti BBVA Yatırım
+GES
+GSYH
+GW
+GWh
+İD , İşletme Değeri
+İzdemir Ene I i,
+irket,
+İmnir Demir Çelik
+KAP
+Kurul
+kV
+ihra
+Amerika Birleşik Devletleri Doları
+rme ve Tasarım
+bulunan siyasi ve ekonomik örgütlenme
+HSY Danışmanlık ve Bağımsız Denetim A.Ş. tarafından
+hazırlanan I Ocak - 31 Aralık 2020, 1 Ocak - 31 Aralık
+2021, ı ocak - 31 Aralık 2022 ve ı Ocak- 31 Mart 2023
+hesap dönemlerine ait konsolide finansal tablolar ve özel
+Borsa istanbul
+rmu veri tabanı
+HSY
+irketi
+Elektrik
+02.11.2013 tarihli ve 28809 sayılı Resmî Gazete'de
+Lisans Yönetmeliflİ
+I inevji
+nleme Kurumu
+letme A.
+Gazete'de
+30.03.2013 tarihli ve 28
+Elektrik Pi
+Kanunu
+anan 6446
+nin resmi ara birimi
+i ncesi Kâr
+Amortisman ve
+Esas faaU karı
+Faiz ve
+Kâr
+Âl"şr
+Garanti Bankası
+Garanti BBVA Yatırım Menkul
+isi santrali
+iliVisa'
+Hasıla
+Saat
+Tanımı UDS 200 İşletmeler ve İşletmedeki Paylar madde
+20.3.a.'da verilen bir işletmedeki toplam özsermaye
+değerine borç ve borç benzeri yükümlülüklerin değerinin
+eklenmesi ile bulunan değerden, bu yükümlülükleri
+karşılamak için bulundurulan tüm nakit veya nakit
+rdir
+ı ile elde edilen
+I I ilili!ji Elektrik Üretim A.
+ilemiy $ Ş
+Platformu
+Kilo
+3
+Garanti Yatırım Menkul Kıymetler A.Ş.
+KIY,
+10 10
+===== PAGE 4 =====
+KISALTMALAR
+kWh / kWs
+LTM, S12A
+Modus Ener'i
+MW
+MWe
+MWh / MWs
+MWm
+MW
+OECD
+PTF
+TEDAŞ
+TEİAŞ
+TETA
+TERS
+TL
+TTK
+TÜFE
+TÜiK
+TWh / TWs
+UDS
+UFRS
+ÜFE
+YBBO
+YEK
+YEKA
+YEKDEM
+YEKDEM Yönetmeliği
+Yenilenebilir Enerji Kanunu
+YİD
+Garanti Yatırım Menkul Kıymetler A.Ş.
+TANIMLAR
+Kilowatt saat
+Son 12 a
+Mil on
+Modus Ene • i Yatırım ve Danı manlık
+Me
+Me
+Me
+Me
+Me
+awatt
+awatt elektrik
+awatt saat
+awatt mekanik
+awatt te e eak)
+Ekonomik Kalkınına ve İşbirliği Örgütü (Organisation
+for Economic Co-o eration and Develo ment)
+Pi asa takas fiyatı
+Türki e Elektrik Da ıtım A.
+Türkiye Elektrik İletim A.Ş.
+Türki e Elektrik Ticaret ve Taahhüt A.
+Türki e Finansal Ra orlama Standartları
+Türk Lirası
+14.02.2011 tarihli ve 27846 sayılı Resmî Gazete'de
+a ımlanan 6102 sa 111 Türk Ticaret Kanunu
+Tüketici Fiyat Endeksi
+Türki e İstatistik Kurumu
+Terawatt saat
+Türkiye Değerleme Uzmanları Birliği ve Türkiye
+Sermaye Piyasaları Birliği tarafından yayımlanan
+Uluslararası Dev erleme Standartları 2017
+Uluslararası Finansal Ra orlama Standartları
+Üretici Fiyat Endeksi
+Yıllık Bile ikBü • e Oranı
+Yenilenebilir ener'i ka nakları
+Yenilenebilir Ene 'i Ka akları Alanları
+Yenilenebilir ene 'i ka akları destekleme mekanizmm•ı
+01.10.2013 tarihli ve 28782 sayılı Resmî Gazete'de
+yayımlanan Yenilenebilir Enerji Kaynaklarının
+Belgelendirilmesi ve Desteklenmesine İlişkin
+Yönetmelik
+18.05.2005 tarihli ve 25819 sayılı Resmî Gazete'de
+yayımlanan 5346 sayılı Yenilenebilir Enerji
+Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı
+Kullanımına İlişkin Kanun
+Ya -İ let-Devret
+4
+===== PAGE 5 =====
+Giriş
+Sermaye Piyasası Kurulu'nun VII-128.1 sayılı Pay Tebliği'nin 29. maddesinin 1. fıkrası
+uyarınca halka arz edilecek payların satış fiyatının borsa fiyatından farklı veya nominal
+değerinden yüksek olması durumunda, söz konusu satış fiyatı ve bu fiyatın hesaplanmasında
+kullanılan yöntemlere ilişkin olarak halka arzda satışa aracılık eden yetkili kuruluşça fiyat tespit
+raporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortaklıkların, sermaye piyasası kurumlarının ve ihraççıların,
+semaye piyasası mevzuatı uyarınca yaptıracakları değerleme faaliyetlerinde kullanılacak
+değerleme standartlarına ilişkin esasları düzenleyen Sermaye Piyasası Kurulu'nun 111-62.1
+sayılı Sermaye Piyasasında Değerleme Standartları Hakkında Tebliği'nin 3. Maddesi'nin 1.
+fıkrası uyarınca sermaye piyasası mevzuatı uyarınca yapılan değerleme faaliyetlerinde, Türkiye
+Değerleme Uzmanları Birliği ve Türkiye Sermaye Piyasaları Birliği tarafından yayımlanan
+Uluslararası Değerleme Standartlarına uyulması zorunludur.
+Türkiye Sermaye Piyasaları Birliği'nin 23 Haziran 2017 tarih ve 38 sayılı Genelgesi ile
+Uluslararası Değerleme Standartları Konseyi (IVSC) tarafından yayımlanan Uluslararası
+Değerleme Standartları 2017 çalışmasının Kurul'un 22.06.2017 tarih ve 25/856 sayılı kararı ile
+uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu İzdemir Enerji'nin halka arz edilecek paylarının satış
+fiyatı ve bu fiyatm hesaplanmasında kullanılan yöntemlere ilişkin olarak Garanti BBVA
+Yatırım tarafindan Uluslararası Değerleme Standartları 2017'ye uyumlu şekilde, izdemir Enerji
+ile Garanti BBVA Yatırım arasında 05.12.2022 tarihinde imzalanmış olan Halka Arz Aracılık
+Sözleşmesi kapsamında, rapor tarihi itibarıyla edinilen bilgi ve veriler çerçevesinde, bilinen ve
+genel kabul görmüş değerleme yöntemleri kullanılarak hazırlanmıştır.
+5
+Garanti Yatırım Menkul Kıymetler AŞ.
+===== PAGE 6 =====
+İşin Kapsamı
+Fiyat Tespit Raporunu hazırlayan:
+İşbu Fiyat Tespit Raporu 22.01.2016 tarih ve G-034 (160) sayılı Geniş Yetkili Aracı Kurum
+yetki belgesine sahip, halka arza aracılık ve yatırım danışmanlığı faaliyetlerinin her ikisinde de
+bulunma izni bulunan Garanti BBVA Yatırım tarafından hazırlanmıştır.
+Ayrı bir kurumsal finansman bölümüne sahip olan, halka arza aracılık ve yatırım danışmanlığı
+faaliyetlerinde bulunma izinlerinin her ikisine birlikte sahip olan bir aracı kurum olan Garanti
+BBVA Yatırım, Sermaye Piyasası Kurulu'nun 11/04/2019 tarih ve 21/500 sayılı kararında
+istenen şartlara haiz olarak gayrimenkuller dışındaki varlıklara ilişkin değerleme hizmeti
+verebilmektedir. Sermaye Piyasası Kurulu'nun 06/10/2022 tarih ve 58/1477 sayılı kararında
+açıkladığı üzere 'Gayrimenkul Dışındaki Varlıkları Değerlemeye Yetkili Kuruluşlar
+Listesi'nde de yer almaktadır.
+Fiyat Tespit Raporu'nu hazırlayan Garanti BBVA Yatırım değerlemeyi tarafsız, yansız ve
+profesyonelce gerçekleştirmek için gerekli niteliklere, kabiliyete ve deneyime sahip personeli
+istihdam etmektedir, İzdemir Enerji ile 5 Aralık 2022 tarihinde imzalanan "Halka Arz Aracılık
+Yetki Sözleşmesi” dışında Garanti BBVA Yatırım'ın değerleme konusu Şirket ile önemli bir
+ilişkisi veya bağlantısı bulumnamaktadır.
+İşbu fiyat tespit raporunu hazırlayan ekip 7 yılın üzerinde danışmanlık ve kurumsal finansman
+tecrübesine ve Sermaye Piyasası Faaliyetleri Düzey 3 Lisansı (Belge No: 922148) sahibi
+Garanti BBVA Yatırım Kurumsal Finansman Yöneticisi Taylan Özgür Toprak tarafindan
+yönetilmiştir.
+Ekip lideri değerlemeyi tarafsız, yansız ve profesyonelce gerçekleştirmek için gerekli
+niteliklere, kabiliyete ve deneyime sahiptir, ek olarak tarafsız ve önyargısız bir değerleme
+yapabilmesini sınırlayabilecek herhangi bir etmen bulunmamaktadır.
+Bu değerleme raporu Türkiye Değerleme Uzmanları Birliği Üyelerinin; birbirleri ve müşterileri
+ile olan iş ve diğer ilişkilerinde uyacakları meslek kurallarım ve etik ilkeleri belirleyen Türkiye
+Değerleme Uzmanları Birliği Meslek Kuralları'nda belirtilen etik ilkelere uygun olarak
+hazırlanmıştır. Bu kapsamda aşağıda sıralanan ilkelere uyulmuştur;
+Yapılan değerleme çalışmasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve
+Şirket hissedarlarına zarar vermeyecek biçimde yürütülmüştür. Değerleme kapsamında
+kurulan ilişkilerde ve gerçekleştirilen çalışmalarda doğru beyana dayalı, meslek
+kurallarına uygun, zamanmda ve eksiksiz hareket edilerek güveni zedeleyici
+hareketlerden özenle kaçınılmıştır.
+Değerleme çalışmaları yürütülürken bağımsız ve tarafsız olunmuştur. Bağımsızlığa ve
+tarafsızlığa gölge düşürebilecek teklif veya taleplerde bulunulmamıştır ve bu yöndeki
+teklif veya talepler kabul edilmemiştir.
+Değerleme görevinin planlanması, yürütülüp sonuçlandırılması ve değerleme
+raporunun hazırlanması safhalarında gerekli mesleki özen ve titizlik gösterilmiştir.
+Değerleme kapsamında sahip olunan maddi, teknolojik ve beşeri kaynaklar etkin ve
+verimli şekilde kullanılmıştır.
+Garanti Yatırım Menkul Kıymetler A.Ş.
+6
+• 'i3u3wzail
+===== PAGE 7 =====
+• Değerleme çalışması yürütülürken mesleki faaliyetler haksız rekabete yol açmayacak
+şekilde meslek adabı dikkate alınmıştır. Ticari amaçlarla birlikte toplumsal yarar ve
+çevreye saygı da gözetilmiştir.
+Müşteri ve diğer tüm kullanıcılar:
+Bu rapor Garanti BBVA Yatırım ve İzdemir Enerji arasından 05.12.2022 tarihinde imzalanmış
+olan Halka Arz Aracılık Yetki Sözleşmesi kapsamında hazırlanmıştır.
+Bu rapor ve içinde yer alan veriler VII- 128.1 sayılı Pay Tebliği 'nin hükümleri uyarınca kamuya
+açıklanacaktır ancak bu raporun muhatabı İzdemir Enerji olarak kalacaktır.
+Değerlemesi yapılacak varlık:
+Yapılan değerleme kapsamında İzdemir Enerji paylarının tamamının değeri bulunarak I TL
+nominal değerli payın değeri hesaplanmıştır.
+Değerleme para birimi:
+Yapılan değerleme çalışmasında para birimi olarak ABD Doları kullanılmıştır.
+Değerlemenin amacı:
+Bu rapor, halka arz edilecek İzdemir Enerji paylarının satış fiyatının payların nominal
+değerinden yüksek olmasından dolayı, söz konusu satış fiyatı ve bu fiyatın hesaplanmasında
+kullanılan yöntemlere ilişkin olarak görüş bildirmek dışında hiçbir amaca hizmet etmemektedir.
+Kullanılan değer esası:
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri ile
+dikkate alınmıştır. Değerleme yaklaşımları olarak ise Pazar Yaklaşımı ve Gelir Yaklaşımı
+dikkate alınmıştır.
+Değerleme tarihi:
+Değerleme tarihi aynı zamanda rapor tarihi de olan 15 Teınxnuz 2023 'tür.
+Değerlemeyj gerçekleştirenin işinin niteliği ve kapsamı ile konuya ilişkin kısıtlanalar:
+Yapılan değerleme çalışması kapsamında Garanti BBVA Yatırım tarafından genel kabul
+görmüş denetim standardına göre tam kapsamlı veya sınırlı bir denetim çalışması
+yapılmamıştır.
+Değerleme kapsamında kullanılan geçmiş yıllara ait finansal bilgiler (bağımsız denetimden
+geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim firmasının
+görüşünden geçmiş olup güvenilir bir kaynak olduğu varsayılmıştır.
+Tarafımızca İzdemir Enerji ile ilgili herhangi bir hukuki veya vergisel durum tespiti de
+yapılmamıştır. Dolayısıyla Garanti BBVA Yatırım, değerleme çalışması kapsamında, Şirket'in
+aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin herhangi bir araştırma yapmadığı
+gibi bu konularda herhangi bir sorumluluğu bulumnamaktadır. Muhataplarca değerlendirme
+yapılırken, raporda ifade edilen değerin, hukuki ve vergi durum tespitleri haricinde belirlendiği
+göz ardı edilmemelidir.
+Garanti BBVA Yatırım değerleme çalışmasındaki analizlerine esas verilerinin doğru ve
+güvenilir olduğunu, özen ve dikkatle sorgulamakta ve araştırmaktadır. Bilgi ve belgeler makul
+7
+Garanti Yatırım Menkul Kıymetler A.Ş.
+Aş.
+===== PAGE 8 =====
+ölçüde değerlendirildiğinde bariz şekilde gerçeğe aykırı olduğuna ilişkin bir şüpheye
+ulaşmamıştır; bununla birlikte Garanti BBVA Yatırım elde edilmiş bilgi ve belgelerin doğru
+olduğunu taahhüt edememektedir.
+Elde edilen bilgilerin objektif ve bağımsız bir şekilde sorgulanması sonucunda oluşturulan ve
+makul oldukları düşünülen verilere göre hazırlanan bu raporda, verilerin benimsenmesinde
+gösterilen özene rağmen, şartlar ve olayların beklenildiği gibi gelişmemesi ve gelecekte
+yaşanabilecek olumsuz gelişmeler dolayısıyla Şirket değerinin öngörülen şekilde oluşmaması
+halinde Garanti BBVA Yatırım ve çalışanları hiçbir şekilde sorumlu olmayacaktır.
+Değerlemeyi gerçekleştirenin dayanak olarak kullandığı bilgilerin nitelikleri ve kaynakları:
+Raporda kullanılan veriler değerleme uzmanlarınca güvenilir olduğu kabul edilen Şirket
+yönetiminin sağladığı bilgilere, HSY Bağımsız Denetim tarafından TMS/TFRS kapsamında
+denetimden geçirilmiş 31.12.2020, 31.12.2021, 31.12.2022 ve 31.03.2023 tarihli finansal
+tablolara, CapitalIQ, Bloomberg ve Rasyonet veri tabanlarına, Modus Enerji tarafından
+sağlanan 2023 ile 2045 yılları arası Türkiye elektrik fiyat beklentilerine ve kamuya açık olan
+kaynaklardan edilen bilgilere ve bulgulara dayanmaktadır.
+Garanti BBVA Yatırım olarak, fiyat tespit raporunda yer alan bilgilerin anlamını değiştirecek
+nitelikte bir eksiklik bulunmaması için her türlü özenin gösterilmiş olduğunu beyan etmekle
+birlikte, tarafımızla paylaşılan bilgilerin doğru olmadıklarının ortaya çıkması halinde Garanti
+BBVA Yatırım ve çalışanlarınca herhangi bir sorumluluk kabul edilmeyecektir.
+Önemli ve/veya anlamlı varsayımlar ve/veya özel varsayımlar:
+Değerleme kapsamında Pazar Yaklaşımını temsilen Benzer Şirketler Değerleme Çarpanı
+Yöntemi, Gelir Yaklaşımım temsilen ise İndirgenmiş Nakit Akımları Yöntemi kullanılmıştır.
+Belirtilen yöntemler özelinde yapılan varsayımlar raporun ilerleyen bölümlerinde verilmiştir.
+Raporda şirketlerin ve varlıkların hiçbir hukuki sorumluluk taşımadığı varsayılmıştır. Bu
+icra davası gibi
+kapsamda değerleme çalışması her türlü ipotek, rehin sözleşmesi,
+yükümlülüklerden bağımsız ve tümüyle pazarlanabilir sahiplik payları temel alınarak
+gerçekleştirilmiştir.
+I lazırlanan raporun türü:
+Fiziki olarak hazırlanan bu rapor İzdemir Enerji paylarının halka arzından önce dijital olarak
+KAP' da yayımlanacaktır.
+Kullanım. dağıtım veya yayımlanma kısıtlamaları:
+İşbu rapor, muhatabı olan İzdemir Enerji'nin dahili kullanımı ve halka arz işlemiyle ilgili
+olabilecek kamu kurumlarının kullanımı ile sınırlıdır. VII-128.1 sayılı Pay Tebliğ hükümleri
+gereğince KAP'da yayımlanacak olan bu rapor Garanti BBVA Yatırım'ın yazılı izni olmadan,
+kısmen veya tamamen yayımlanamaz, çoğaltılamaz veya dağıtılamaz.
+DÜ erlemenin Uluslararası DÜ erleme Standartları'na u un olarak a Ildı ınınte it edilmesi:
+İşbu rapor kapsamında yapılan değerleme çalışmaları İzdemir Enerji paylarının halka arzı
+kapsamında Uluslararası Değerleme Standartları Konseyi tarafından yayımlanan Uluslararası
+Değerleme Standartları 2017' ye (https://www.tspb.org.tr/wp-contenÜuploads/2015/06/Ek-
+UDS.pdf) mevzuatın izin verdiği ölçüde uyumlu olarak hazırl
+8
+Garanti Yatırım Menkul Kıymetler A.Ş.
+===== PAGE 9 =====
+Halka Arz Gerekçesi
+Şirket paylarının halka arzı ile kaynak elde edilmesi, kurumsallaşma, Şirket değerinin ortaya
+çıkması, bilinirlik ve tanınırlığın pekiştirilmesi, şeffaflık ve hesap verilebilirlik ilkelerinin daha
+güçlü bir şekilde uygulanması, Şirket'in kurumsal kimliğinin güçlendirmesi hedeflenmektedir.
+Şirket'in mevcut pay sahiplerinden İzmir Demir Çelik Sanayi A.Ş.'nin sahip olduğu 40.100.000
+TL nominal değerli 40.100.000 adet payın halka arz kapsamında satılması sonucunda Şirket
+herhangi bir gelir elde etmeyecektir. Ayrıca, toplanan kesin talebin satışa sunulan pay
+miktarından fazla olması ve gerekli görülmesi halinde mevcut ortaklardan İzmir Demir Çelik
+Sanayi Anonim Şirketi 'nin sahip olduğu 23.020.000 TL nominal değerli 23.020.000 adet payın,
+anılan ortağın nihai kararına tabi olmak üzere dağıtıma tabi tutulacak toplam pay miktarına
+eklenmesi planlanmaktadır. Şirket, ek satışın gerçekleşmesi halinde herhangi bir gelir elde
+etmeyecektir.
+Şirket, sermaye artışı kapsamında ihraç edeceği 75.000.000 TL nominal değerli 75.000.000
+adet yeni payın ihracı yoluyla elde edeceği halka arz gelirini ağırlıklı olarak GES (Güneş
+enerjisi elektrik santrali) kurulması ve işletme sermayesinin finansmanı için kullanmayı
+planlamaktadır.
+Toplamda 115.100.000 TL nominal değerli 115.100.00 adet payın (ek satış hariç) halka arz
+kapsamında satılması planlanmaktadır. Bu durumda halka arz büyüklüğü 115.100.000 TL
+nominal değerli 115.100.000 adet payın halka arz fiyatıyla çarpılması sonucunda bulunacak
+tutara tekabül edecektir- Ek satışın gerçekleşmesi halinde toplamda 138.120.000 nominal
+değerli 138.120.000 adet payın halka arz kapsamında satılması planlanmaktadır. Ek satışın
+gerçekleşmesi durumunda halka arz büyüklüğü 138.120.000 TL nominal değerli 138.120.000
+adet payın halka arz fiyatıyla çarpılması sonucunda bulunacak tutara tekabül edecektir.
+Halka arz gelirinin, makul bir ekonomik veya finansal gerekçeye dayanmak koşuluyla verilen
+aralıklar içerisinde kalınmasına özen gösterilerek, aşağıda yer aldığı şekilde %75-80'inin GES
+kurulması amacıyla, %20-25'inin işletme sermayesinin finansmanı amacıyla kullanılması
+planlanmaktadır.
+Garanti Yatırım Menkul Kıymetler A.Ş.
+9
+===== PAGE 10 =====
+Şirket Hakkında Genel Bilgi
+Ortaklık Yapısı
+İzmir Demir Çelik Sanayi A.Ş. tarafından kontrol edilen Şirket'in doğrudan ve dolaylı ortaklık
+yapılan aşağıda verilmektedir.
+Şekil I Doğrudan ve Dolaylı Pay Sahipliğine İlişkin Bilgi
+Ticaret Adi Soyuie
+Sanii
+Liman Â
+ve Ticaret
+lik S
+Halil şahin
+TOPLAM
+Ortağın Ticaret Unvanü Adı Soyadı
+Halil ahin
+Ahmet B
+Mahmut Nedim Ko
+Serkan ahin
+Hüse
+Selin Şlihin
+ııİ"ii
+Diğer (İzmir Demir Çelik'in Halka Açık
+TOPLAM
+Kaynak: Şirket,
+İeki12 Tüzel Ortaklaçıa liiNiıı
+Ç"iiii Sanayi A.Ş. Ortaklrk
+Yapısı
+Ş8iiİ.4i
+Halil
+Nuri ŞAHİN
+Mahmut Nedim Koç
+Ahmet BA
+Hüseyin BA
+Garanti Yatırım Menkul Kıymetler A.Ş.
+Sermaye Payı (TL)*
+427.186.526+1)
+25.316.000,00
+9.852.63»»
+Sermaye Payı
+61.259.667
+40.201.584
+#9.604.991
+36.903.781
+18.432.910
+11.379.666
+4.551.866
+138.624.464
+Sermaye Tutarı (TL)
+871.889.341
+56.394.236
+44.413.260
+45.390.483
+20.176.415
+15.462.500
+Sermaye Payı (%)
+85,44
+7.45
+1,97
+100
+12,25
+'LII' •
+17,4',
+7,38
+27,72
+100
+Sermaye Oram
+[76
+%2,96
+%3,03
+10
+===== PAGE 11 =====
+Selim ŞAHİN
+Diğer
+TOPLAM
+Şahin Koç Çelik Sanayi AŞ. Ortaklık
+şahin Grubu H
+Mahmut Nedim KOÇ
+TOPLAM
+Şahin Şirketler Grubu Holding AŞ.
+Ortaklık Yapısı
+Halil
+Nuri
+Ahmet BAŞTUĞ
+Selim ŞAHİN
+Serkan
+Hüseyin B
+Selin
+Başak sAHİN
+TOPLAM
+İDÇ Liman İşletmeleri A.Ş. Ortaklık
+Yapısı
+İzmir Demır Çelik Sanayı A.Ş.
+Akdemir elik Sanayi ve Ticaret A.Ş.
+Halil ŞAHN
+Nuri ŞAHİN
+Ahmet I
+TOPLAM
+Akdermr
+ve Ticaret A.Ş.
+Demir Çelik Sanayı A
+Liman İ
+Halil ŞAH ['4
+Nuri
+Ahmet BA T
+Kaynak: Şirket) İzahname
+(*)işbufiyat tespit raporu tarihi itibarıyla
+Garanti Yatırım Menkul Kıymetler A.Ş.
+7.869.906
+438.403.859
+1.500.000.000
+Sermaye Tutarı (TL)
+629.187.089
+209.728.911
+838.916.000
+Sermaye Tutarı (TL)
+153.932.879
+207.458.067
+148.606.038
+151.214.000
+151.214,001
+59.508.014
+50.000.000
+50.000.000
+20.000.000
+991.933.000
+Sermaye Tutarı (TL)
+22.957.097,50
+42.897,43
+1,69
+[69
+11
+1,69
+23.000.000
+Sermaye Tutarı (TL)
+5.
+Şii'
+ı
+Sermaye Oranı
+Sermaye Oranı
+0/02*' 91
+%14,98
+Sermaye Ora!"
+%0.'87
+Sermaye Oram
+%979998
+0/090003
+11
+===== PAGE 12 =====
+Faali etler Hakkında Genel Bil iler
+Şirketin ana faaliyet konusu, Esas Sözleşme'nin "Amaç ve Konu” başlıklı üçüncü maddesinde
+yer aldığı üzere temel olarak enerji üretimi ve ticaretidir. İzdemir Enerji Elektrik Üretim A.Ş.
+ithal kömür kullanarak elektrik üretmektedir. Şirketin İzmir/Aliağa'da yer alan 87.072 m2'si
+kapalı 16.413 m2'si açık olmak üzere toplam 103.485 m2 olan 1 adet termik enerji santrali
+bulunmaktadır. Santral, 1 adet süperkritik çevrimli pulverize yakma kazanı, 1 adet buhar türbini
+ve jeneratör ile toplam 370 M W kurulu güce sahiptir. Tesiste pulverize kömür yakma
+teknolojisi uygulanmaktadır, Pülverize sistemler yüksek verimi ve yüksek emre amadeliği
+sebebiyle tercih edilirler. Bu sistemlerde kömür, değirmenler vasıtasıyla 70 mikron altına
+öğütülüp kazana püskürtülmek suretiyle yakılmaktadır.
+İzmir Aliağa'da 103.485 rn2 arazi üzerinde bulunan ve ithal kömüre dayalı olarak elektrik
+üretmekle iştigal eden, kurulu gücü 370 MW olan Santral 'in inşaatına Aralık 2011 tarihinde
+başlanmış olup Santral, Nisan 2014 tarihinde üretime başlanıştır.
+Aşağıda, Şirket'in üretim lisansına ilişkin bilgiler verilmiştir.
+Lisans Sahibi
+Tüzel Kişi
+Elektrik Üretim
+Anonim
+Üretim
+Tesis
+Adı
+İzdemir
+Enerji
+Kaynak
+Türü
+İthal
+Kömür
+Lisans No
+Eü/2116-
+8/1490
+Kurulu
+Gücü
+(MWm /
+MWe)
+375 / 370
+Lisans
+Başlangıç
+Tarihi
+04.06.2009
+Düzenleme
+Tarihinden
+İtibaren
+Lisans
+Süresi
+49 yıl
+Lisans Bitiş
+Tarihi
+04.06.2058
+Santral'de temiz kömür yakma teknolojilerinden, pulverize kömür yakma teknolojisi
+uygulanmaktadır. Ana yakıt olarak ithal kömür, yardımcı yakıt (devreye alma yakıtı) olarak
+doğalgaz kullanılmaktadır.
+Kömür, kapalı stok sahasından kapalı bantlı taşıma sistemi ile değirmenlere iletilmektedir.
+Değirmenlerde toz haline getirilen kömür, brülörler aracılığıyla pulverize tip kazanda
+yakılmaktadır. Kazanda gerçekleşen yanma sonucu ortaya çıkan yüksek basınç ve sıcaklıktaki
+kızgın buhar, buhar türbinine gönderilerek türbin rotorunun döndürülmesini sağlar ve türbin
+rotoruna bağlı olan jeneratörde elektrik üretilir. Jeneratör terminallerinde üretilen elektrik
+daha sonra step-up (yükseltici) trafoya aktarılır. Trafolardan şalt sahasında, oradan da 3 80 kV
+gerilim seviyesinde ulusal şebekeye aktarılmaktadır.
+Kullanılan DeNOx, baca gazı kükürt arıtma teknolojileri ve elektrostatik toz çökeltme
+filtreleri ile düşük emisyon değerleri elde edilmektedir. Santralın elektrik üretimi sırasında
+ortaya çıkan ana atıkları olan kül ve alçıtaşı, Almanya' da ve diğer gelişmiş ülkelerde olduğu
+gibi, çimento, beton ve alçı firmalarında ham madde olarak kullanılmakta ve ekonomik değer
+olarak geri kazandırılmaktadır.
+Şirket'in 2020, 2021, 2022 yılları ve 2023 ilk üç aylık dönem itibarıyla müşterilerinin toplam
+satışlar içerisindeki payı aşağıdaki tabloda yer almaktadır:
+12
+Garanti Yatırım Menkul Kıymetler A.Ş.
+===== PAGE 13 =====
+"020
+2
+3
+3
+Müşteri 4
+4
+Müşteri 5
+5
+Müşteri 6
+6
+Müşteri 7
+7
+Müşteri 8
+8
+Müşteri 9
+9
+Müşteri 10
+10
+11
+TOPLAM
+Müşteri 2
+2
+Müşteri 3
+3
+Müşteri 4
+4
+Müşteri 5
+5
+Müşteri 6
+6
+Müşteri 7
+7
+Müşteri 8
+8
+Müşteri 9
+9
+Müşteri 10
+10
+Diğer Müşteriler
+II
+TOPLAM
+Müşteri I
+I
+Müşteri 2
+2
+3
+Müşteri 4
+4
+5
+6
+Müşteri 7
+7
+8
+Müşteri 9
+9
+10
+10
+'griler
+Mü
+11
+TOPLAM
+Garanti Yatırım Menkul Kıymetler A.Ş.
+420.527.372
+252.893.141
+172.337.556
+19.831.312
+10.514,588
+5.212.981
+2.026.803
+555.211
+89.526
+52.268
+14.537
+884.055.296
+ıııı.ıı.ııı...ııı—
+794.298.950
+493.886.700
+33.959.242
+21.112.113
+18.522.370
+3.407.385
+2.830.009
+272.844
+74.297
+41.289
+31.826
+1.368.437.026
+4.645.036.549
+1.791.900.720
+137.914.368
+101.743.153
+64.750.733
+12.420,995
+4.346.121
+1.026.676
+326.209
+147.680
+129.847
+6.759.743.051
+47,57
+28,61
+19,49
+19
+0,59
+0,06
+0,01
+0,01
+0,00
+100,00
+58,04
+ELEKT"I/
+ELEKT# ENERJ
+ENERJİSİ
+ELEK
+ENERJİSİ
+ELEKTRİK ENERJİSİ
+PRİMER FREKANS
+HİZMET BEDELİ
+ELEKTRİK ENERJİSİ
+'!iAN
+(UçUcU
+KÜL/İ'#'
+$ICOÂ'(UÇUCU
+UÇUCU
+ELEK ENERJİSİ
+ELEKTRİK ENERJİSİ
+ELEKTRİK ENERJİSİ
+lıı_-ı
+FREKANS
+1,54
+0,25
+!j'j.iİİ
+0,01
+0,00
+ono
+100.00
+68.72
+26,51
+2,04
+1,51
+0,18
+0,06
+0,02
+0,00
+0,00
+0,00
+idi, iki
+BEDELİ
+ELEKTRİK ENERJİSİ
+(UÇUCU
+KÜL/A
+ELEKTRİK ENERJİSİ
+ELEKTRİK ENERJİSİ
+YAN (UÇUCU
+AN ÜRÜN (UÇUCU
+Açıldama
+ELEKTRİK ENERJİSİ
+ELEKTRİK ENERJİSİ
+ELEKTRİK EN
+PRİMER FREKANS
+ELEKTRİK EN
+ELEKTRİK ENERJİ'"
+YAN
+KÜL/A
+ELEKTRİK ENERJİ#I
+YAN
+İŞLETME MALZEMESİ
+13
+teı.U2İZ iü
+===== PAGE 14 =====
+Şirket'in 2020, 2021, 2022 yılları ve 2023 ilk üç aylık dönem itibarıyla tedarikçilerinin toplam
+tedarik zinciri içerisindeki payı aşağıdaki tabloda yer almaktadır:
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+1E 10
+Müşteri 3
+MOteri 4
+eri 5
+Müşteri 6
+7
+Müşteri 9
+Müşteri 10
+TOPLAM
+(TL)
+ı .306.726.332
+405.852.710
+36.872.758
+26.311.315
+13.630.411
+2.883.335
+2.436.908
+228.349
+80.128
+31.286
+1.795.053.532
+72,80
+22,61
+isi
+ELEK
+El
+ENERJİ*İ
+PRİMER V HIZMET
+2,05
+BEDELİ
+—ıııııııııııııııııııııııı•
+1,47
+0,76
+0,16
+0,14
+0,01
+0,00
+0,00
+0,00
+100,00
+EL
+ENERJİSİ
+ELE" İŞENERJİSİ
+eoçjicûj
+ENERJİSİ
+El
+YAN
+iUiUCU
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+II
+I
+2
+3
+4
+5
+6
+Tedarikçi (2020 Yılı)
+Tedarikçi I
+Tedarikçi 2
+Tedarik' 3
+Tedarikçi 4
+Tedarikçi 5
+Tedarikçi 6
+Tedarikçi 7
+Tedarikçi 8
+Tedarikçi 9
+Tedarikçi 10
+D Tedarikçiler
+TOPLAM
+'İ Y114
+Tedarikçi I
+Tedarikçi 2
+Tedarikçi 3
+Tedarikçi 5
+Tedarikçi 6
+Alış (TL)
+85.732.819
+65.904.937
+63.067.602
+50.384.511
+41.255.734
+40.548.195
+33.136.869
+29.999,485
+23.860.451
+18.225.728
+105.669.325
+557.785.657
+Alış
+633.233.127
+122.269.442
+78.314.321
+62.650.567
+53.126.458
+51.809.452
+15,37
+11,82
+11,31
+9,03
+7,40
+7,27
+5,94
+5,38
+4,28
+3,27
+18,94
+51,99
+10,04
+6,43
+ııııııııııııııııııııııııııı—ı •
+5,14
+4,36
+4,25
+Açıklama
+KÖMÜR ALIMI
+KÖMÇ'İİ ALIMI
+KÖMÜR ALIMI
+İLETİM HATTI SİSTEM
+KULLANIM BEDELİ
+ELEKTRİK ENERJİSİ ALIŞI
+GÜMRÜK VERGİSİ, ÇEVRE
+KATKI PAYI
+KÖMÜR ALIMI
+ELEKTRİK ENERJİSİ
+YÜKLEME/BOŞALTMA,
+_TERMİNAL Hi"!!
+MÜR ALIMI
+ıklama
+R ALIMI
+KÖMÜR ALIMI
+ALIMI
+ELEKTRİK ENERJİSİ ALIŞI
+Garanti Yatırım Menkul Kıymetler A.Ş.
+BEDELİ
+KÖMÜR ALIMI
+14
+ili
+===== PAGE 15 =====
+7
+8
+9
+10
+II
+Tedarikçi 7
+Tedarikçi 8
+Tedarikçi 9
+Tedarikçi 10
+Diğer Tedarikçiler
+TOPLAM
+Teda
+(2022 Yılı)
+Tedarikçi I
+Tedarikçi 2
+I itki
+3
+Tedarikçi 4
+Tedarikçi 5
+Tedarikçi 6
+7
+Tedarikçi 8
+2
+3
+4
+5
+6
+7
+8
+9
+10
+II
+I
+2
+3
+4
+5
+6
+7
+8
+Tedarikçi 9
+Tedarikçi 10
+Di Tedarikçiler
+TOPLAM
+Tedarikçi
+(2023-1
+Tedarikçi I
+Tedarikçi 2
+Tedarikçi 3
+Tedarikçi 4
+Tedarikçi 5
+Tedarikçi 6
+Tedarikçi 7
+Tedarikçi 8
+33.668.329
+22.073.079
+18.856.098
+15.830.418
+126.238.879
+1.218.070.170
+Alış
+3.283.262.725
+1.247.647.837
+470.307.271
+337.218.708
+216.973.362
+169.619.234
+165.547.942
+159.031.155
+122.432.408
+105.858.638
+658.419,588
+Alış (TL)
+502.085.471
+388.079.110
+353.115.742
+182.502.838
+68.085.764
+61.043.896
+33.622.770
+19.085.303
+2,76
+1,81
+1,55
+1,30
+10,36
+100,00
+47,33
+17,99
+Û, 78
+4,86
+3,13
+2,45
+2,39
+2.9
+1,77
+1,53
+949
+100,00
+29,75
+20,92
+10,81
+4,03
+3,62
+1,99
+1,13
+Garanti Yatırım Menkul Kıymetler A.Ş.
+ELEKTRİK ENERJİSİ ALIŞI
+KÖMÜR ALIMI
+KÖMÜR YÜKLEME/
+BOŞALTMA, TERMİNAL
+HİZMET, KİRA
+FİNANSAL HİZMET,
+ARDİYE, NAKLİYE,
+YÖNETİM HİZMET BED.
+Açıklaiii+
+KÖMÜR ALIMI
+FİNANSAL
+HİZMET, ARDİYE,
+NAKLİYE, YÖNETİM
+i BED.
+KÖMÜR ALIMI
+KÖMÜR ALIMI
+KÖMÜR ALIMI
+Â' iti
+ELEKTRİK ENERJİSİ
+['X ALIMI
+KÖMÜR ALIMI
+ELEKTRİK EN
+ALIŞI
+BOŞALTMA, TERMİNAL
+' "H,KİRA
+Açıklama
+ALIMI, 'İ' '*ANSAL
+HİZMET, ARDİYE,
+NAKLİYE, YÖNETİM
+HİZMET BEL).
+KÖMÜR ALIMI
+KÖMÜR ALIMI
+ELEKTRİK ENERJİSİ ALIŞI
+ELEKTRİK ENERJİSİ ALIŞI
+İLETİM HATTI SİSTEM
+KULLANIM BEDELİ
+NAVLUN BEDELİ
+YÜKLEMEBOŞALTMA,
+KİRA
+15
+===== PAGE 16 =====
+9
+10
+II
+Tedarikçi 9
+Tedarikçi 10
+Diğer Tedarikçiler
+TOPLAM
+ı ı .702.085
+11.207.690
+57.239.182
+1.687.769.850
+BAKIM MALZEMESİ
+0,69
+BEDELİ
+GÜMRÜK VERGİSİ, ÇEVRE
+0,66
+KATKI PAYI
+3,39
+100,00
+Aşağıda 31.12.2020, 31.12.2021 ve 31.12.2022 tarihlerinde sona eren yıllara ve 2022 ile 2023
+ilk üç aylık dönemlere ilişkin üretim miktarları, kapasite kullanım oranı ve personel sayısı
+verilmektedir.
+Fawasİte Kullanım Oranları
+Personel
+Brüt Uqetim Miktarı
+Kapasite Kullanım oranları (%)
+Personel Sayısı (kişi)
+2.541.455
+0/0989'
+231
+556.470
+%93,4
+231
+2021
+2.423.392
+232
+2022
+240
+01
+31.03.2023
+727.440
+%94,4
+240
+Santral normal şartlarda yılda ortalama 950 bin ile I milyon ton arası kömür tüketmektedir.
+Santral yılın belirli zamanlarında planlı bakıma alımnaktadır. Şirket, bakım esnasında
+EPİAŞ'tan elektrik satın alarak müşterilerinin ihtiyacını karşılamaya devam etmektedir. Son
+üç yıla ait özet veriler aşağıda yer almaktadır.
+Tüketim
+Satın Alınan Elektrik Miktarı
+Tüketim
+Duruş Süresi
+Satın Alınan Elektrik Miktarı
+'Û'hlthıııme
+Kayna
+Garanti Yatırım Menkul Kıymetler AŞ.
+2020
+59119!
+270.120
+166.026
+iiii
+61
+31.03.2022
+37.253
+23
+73.392
+182.554
+38
+146254
+01.01.2023-
+31.03.2023
+46.798
+3 gün
+31.651
+16
+===== PAGE 17 =====
+Sektör Hakkında Genel Bilgi
+Türkiye elektrik tüketimi 2010-2021 yılları arasında yıllık ortalama %4,75 oranında bir büyüme
+göstermiştir. Elektrik tüketiminin büyümesi artan ekonomik faaliyet, artan nüfus, gelir seviyesi
+ve kentleşme sayesinde olmuştur.
+Brüt elektrik üretimi/talebi, Türkiye'deki GSYİH büyümesi ve endüstriyel talep ile önemli
+ölçüde ilişkilidir. 2006-2021 yılları arasında, kişi başı elektrik tüketimi büyümesi ve kişi başı
+GSYİH büyümesi arasındaki korelasyon katsayısı 0,79 olup bu yüksek korelasyonun gelecekte
+de devam etmesi beklenmektedir.
+Türkiye'nin geçmiş dönemde kaydettiği büyümeye rağmen, kişi başına net elektrik tüketimi
+(3,39 MWh) OECD emsal ülkelerdeki tüketim miktarının (2018 yıl sonu itibarıyla 8,0 M Wh /
+kişi başına) oldukça altındadır. Bu da Türkiye'deki elektrik tüketim artış potansiyelini gözler
+önüne sermektedir.
+Piyasa İşleyişi:
+Türkiye elektrik piyasasında 5 temel taraf bulunmaktadır. Bu taraflar aşağıda anlatılmaktadır:
+1) Üreticiler: 2022 yıl sonu itibarıyla, karnu ve özel sektör kuruluşlarının toplam kurulu gücü
+103,81 GW'dir (Toplama lisansız santraller dahil edilmiştir. Lisansız santrallerin aynı dönem
+itibarıyla kurulu gücü 8,6 GW'dir). 2022 yılının ilk 12 ayında özel sektör enerji üreticileri
+tarafından üretilen elektrik, toplam elektrik üretiminin %86'sını oluştururken, termik
+santrallerden üretilen elektrik, toplam elektrik üretiminin %60'ını oluşturmuştur.
+(https://www.teias.gov.tr/tr-TWaylik-e1ektrik-uretim-tuketim-raporlari, 18.01.2023)
+2) İletim: Bir devlet kuruluşu olan TEİAŞ, elektrik iletim sektörünün yam sıra dengeleme güç
+piyasası ve alakalı diğer yan hizmetleri sunmaktadır.
+3) Toptan Satış: Kamu ve özel sektör şirketleri toptan satış faaliyetlerinde bulunabilirler.
+Karnu tarafında devlet üretim şirketi EÜAŞ (2018 yılında Türkiye Elektrik Ticaret ve Taahhüt
+A.Ş. (TETAŞ) ile birleşme sonrası) toptan satış faaliyetlerinde bulunmaktadır.
+4) Dağıtım: 2013 yılından bu yana tamamı özel sektör oyuncuları tarafından işletilen 21
+dağıtım bölgesi bulunmaktadır.
+5) Perakende Satış: Yıllık serbest tüketici sınırını aşan tüketiciler, tedarikçilerini seçme
+hakkına sahiptir. Perakende satış lisansına sahip satıcılar, dağıtım bölgesi kısıtlamasına
+bakılmaksızın uygun müşterilere satış yapabilir. Uygun olmayan aboneler, elektriği ilgili
+dağıtım şirketinin münhasır perakende şirketlerinden satın almalıdır. 21 görevli perakende
+şirketine ek olarak diğer perakende şirketleri de bulunmaktadır.
+Piyasanın işleyişi ve tarafların rolleri aşağıdaki grafikte gösterilmektedir:
+17
+Garanti Yatırım Menkul Kıymetler A.Ş.
+===== PAGE 18 =====
+Şekil 3 Türkiye Elektrik Piyasası İşleyişi
+Toptxn "üş
+EPlAş
+Piyasa Işktmecisi
+Güyİçi ve Gûn-thcesi
+Piyasası
+21 G«evf PerakeMe Şirkeö ve
+Diğer Peraketğ Şirke6eri
+Oreüm
+Knmudlş
+TEİAŞ
+Kamu Sektörü 'küm Ağ İşletimcisi
+Enem Dengeleme Piyasası
+1
+O Dağıtım
+21 Dağıtım Bebesi ve ŞiteÜer
+TÛm Oyuıcutar Sekör
+Müstenkr
+-48 milyon elektiktükeüdsi
+Elektrik Sektörüne Bakış
+Elektrik Üretim Anonim Şirketi tarafından hazırlanan 2021 yılı Elektrik Üretimi ve Ticareti
+Sektör Raporu'na göre uzun dönemde (2020-2050 arası) ortalama %3,0 büyümesi beklenen
+dünya ekonomisi; dünyadaki nüfus artışı, sanayileşme ve kentleşmenin yarattığı koşullarla
+birlikte enerjiye olan talebi önemli ölçüde arttırmaktadır. Yapılan projeksiyon çalışmaları
+uyarınca, mevcut enerji politikalarının devamı halinde, 2050 yılında dünya enerji talebinin,
+ortalama yıllık %0,8'lik anışlarla, 2020 yılına göre % 26,3 (589,1 eksa joule'den (EJ) 714,8
+EJ'ye) daha fazla olacağına işaret etmektedir. Dünyada elektriğin, 2050 yılına kadar en hızlı
+büyüyen (%1,9) nihai-kullanıcı enerji formu olması, nihai enerji tüketimindeki payının
+2020'deki %19,8 düzeyinden 2030' da %21 , I 'e, 2050'de ise %26,2 'ye çıkması beklenmektedir.
+Uluslararası Enerji Ajansı tarafından hazırlanan ve mevcut politikaların devamım öngören
+senaryo çalışmasına göre (WE02021) elektrik üretiminin, 2020'de 26.762 TWh'den ortalama
+%1,8'lik artışlarla 2030'da 33.575 teravatsaat'e (TWh) ve 2050'de de 46.703 TWh'ye
+yükselmesi beklenmektedir. Bu rakamlar 2020-2050 döneminde %74,5'lik bir artışa işaret
+etmektedir.
+Türkiye'de 2022 yılında elektrik üretiminin enerji kaynaklarına göre dağılımına ilişkin gafik
+aşağıda gösterilmektedir:
+Garanti Yatırım Menkul Kıymetler A.Ş.
+18
+===== PAGE 19 =====
+Türkiye 2022 Brüt Elektrik Üretiminin Birincil Enerji
+Kaynaklarına Göre Dağılımı
+9.079,8
+• Taşkömürü + İthal Kömür+Asfaltit • Linyit
+3.104,4
+Sıvı Yakıtlar
+Hidrolik
+Doğal Gaz +Lng
+• Jeotermal + Rüzgar-FGüneş
+Yenilenebilir + Atık
+Kaynak: htt s://www.teias. ov.tr/a lik-elektrik-uretim-tuketim-ra orlari
+KAYNAKLARA ve KURULUŞLARA GÖRE KURULU Güç
+TAŞÖ»ÂJR;
+NAFTA;
+111
+251,9
+K&tür;
+ADK sı; 387,5
+BARAJLI;
+1.921,3
+Yap
+1164)
+LB1,3
+Kaynak:
+3.274,6
+Yine yukarıda yer alan grafikte Aralık 2022 itibarıyla elektrik enerjisi kurulu gücünün
+kaynaklara göre dağılımı gösterilmiş olup ithal kömürün, elektrik enerjisi kaynakları içerisinde
+yaklaşık %10'luk bir paya sahip olduğu görülmektedir.
+2020 yılı başında dünyayı etkisi altına alan Covid-19, Türkiye'de etkisini Mart ayından itibaren
+göstemeye başlamıştır. İlk Covid-19 vakasının açıklandığı 1 1 Mart tarihinden itibaren Mayıs
+ayının sonuna kadar kademeli olarak kısıtlamalar ve sıkılaştırmalar getirilmiş olup bu
+19
+4
+Garanti Yatırım Menkul Kıymetler AŞ.
+===== PAGE 20 =====
+kısıtlamalar ve sıkılaştırma adımları çerçevesinde özellikle Nisan ve Mayıs aylarmda elektrik
+talebinde bir önceki yıla göre kayda değer azalmalar meydana gelmiştir. Haziran ayından
+itibaren sıkılaştıma adımlarının gevşetilmesi ile birlikte elektrik talebi toparlanmaya başlamış
+ve Covid-19 öncesi seviyelere ulaşmıştır. Covid-19 etkilerine rağmen normalleşme adımlarıyla
+birlikte 2021 yılı toplam elektrik tüketimi 2019 yılına kıyasla %11 'lik bir artışla 286,7 TWh'e
+yükselmiştir.
+2020'de tüm dünyayı olduğu gibi Türkiye'yi de etkisi altına alan Covid-19 pandemisinin
+ardından 2021 yılı, elektrik talebinin yükseldiği bir yıl olmuştur. TEİAŞ tarafından açıklanan
+aylık verilere göre, ilk 10 ay için Ocak ve Şubat ayları hariç olmak üzere tüm aylarda 2020
+yılına göre kayda değer artışlar gözlemlenmiştir. Ocak ve Şubat aylarında bir önceki yılın aynı
+ayına göre sırasıyla %0,2 ve %3,0 azalan aylık elektrik talebi, Nisan ayında %26,9 ve Mayıs
+ayında %19,8 yükselmiştir. Günlük veriler itibarıyla rekorların kaydedildiği Ağustos ayında
+gerçekleşen 32,5 TWh'lik aylık toplam elektrik talebi, en yüksek aylık talep olarak kayıtlara
+geçmiştir.
+T.C. Enerji ve Tabii Kaynaklar Bakanlığı tarafından hazırlanan ve 2020-2040 dönemini
+kapsayan Türkiye Elektrik Enerjisi Talep Projeksiyonu Raporu'na göre farklı senaryolar
+(Senaryo 1: Düşük, Senaryo 2: Referans ve Senaryo 3: Yüksek) üzerinde yapılan
+projeksiyonların sonucu şu şekildedir: "2020 yılında yaklaşık 305 T Wh olarak gerçekleşen
+elektrik talebinin önümüzdeki 20 yıllık dönemde tüm senaryolar dikkate alındığında yıllık
+ortalama %2,9-3,7 arasındaki artış oranı ile 545-636 TWh bandında gerçekleşeceği
+öngörülmekte olup referans senaryo için beklenen talep artış oranı %3,4 ve elektrik talebi 591
+TIVh'tir. Bu şekilde, kişi başı elektrik tüketiminin 5.430-6.336 kWh bandına yükseleceği ve
+referans senaryonun 5.895 kWh düzeyinde gerçekleşeceği öngörülmektedir. "1
+İzdemir Enerji Elektrik Üretim Anonim Şirketi'nin Türkiye Elektrik Sektöründeki Yeri:
+Enerji tüketimi ile gayri sarfi yurtiçi hasıla büyüme hızı değişkenleri arasında yüksek bir
+korelasyon değeri vardır. Türkiye gibi gelişmekte olan ve hızlı büyüme gösteren ülkelerde
+enerji üretimi de düzenli artış göstermektedir. Türkiye toplam elektrik talebi 2000-2019 yılları
+arasında 2001, 2009 ve 2019 yılları haricinde bir düşüş göstermemiş ve artış trendini
+sürdürmüştür. 2020'de tüm dünyayı olduğu gibi Türkiye'yi de etkisi altına alan Covid-19
+pandemisinin ardından 2021 yılı, elektrik talebinin yükseldiği bir yıl olmuştur. 2021 yılının
+ilkbahar aylarında Covid-19 pandemisi kaynaklı kısıtlamaların kalkmasıyla toplam elektrik
+tüketimi salgın öncesi düzeyini geçmekle beraber özellikle sanayi elektrik tüketimi, Nisan
+2020' den beri her ay ortalama %3 artmaktadır2. Türkiye'nin toplam net elektrik tüketimi 2021
+yıl sonu itibarıyla %9'luk yıllık büyümeyle 286 TWh'e ulaşmıştır. T.C. Enerji ve Tabi
+Kaynaklar Bakanlığı'nın intemet sitesinde yer alan bilgiler uyarınca elektrik enerjisi tüketimi
+2022 yılında bir önceki yıla göre %1,25 oranında azalarak 328,7 TWh, elektrik üretimi ise bir
+önceki yıla göre %2,60 azalarak 326 T Wh olarak gerçekleşmiştir. Nitekim Enerji ve Tabii
+Kaynaklar Bakanlığı tarafından yayınlanan ve 2020-2035 dönemini kapsayan Türkiye
+Ortalama PTF ve Türkiye Ulusal Enerji Planı çalışmasının sonuçlarına göre elektrik
+tüketiminin 2025 yılında 380,2 TWh, 2030 yılında 455,3 TWh, 2035 yılında ise 510,5 TWh
+seviyesine ulaşması beklenmektedir.
+1 https://enqji.gov.tr/eigm-raporlari
+2 https://assets.kpmg.com/contenüdam/kpmg/tr/pdff2022/04/enerji-sektorel-bakis.pdf
+Garanti Yatırım Menkul Kıymetler A.Ş.
+20

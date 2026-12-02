@@ -1,0 +1,104 @@
+{
+ "code": "VRGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1206315,
+   "publishDate": "13.10.2023 19:51:25",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Vera Konsept Gayrimenkul Yatırım Ortaklığı A.Ş.?nin Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu Hk.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1206315_1.pdf",
+     "name": "EK11-Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8ae7be4f018b29b7bb9770f0",
+     "bytes": 101053
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1206316,
+   "publishDate": "13.10.2023 19:56:23",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Vera Konsept Gayrimenkul Yatırım Ortaklığı A.Ş.'nin Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu Hk.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1206316_1.pdf",
+     "name": "İntegral Yatırım_Vera GYO_Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8ae7be4f018b29f597ae770f",
+     "bytes": 1570035
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1206279,
+   "publishDate": "13.10.2023 19:33:10",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Vera Konsept Gayrimenkul Yatırım Ortaklığı A.Ş.?nin SPK Onaylı İzahnamesi Hk.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1206279_1.pdf",
+     "name": "Vera Konsept GYO_İzahnamesi 1. Parça (Syf.1-60).pdf",
+     "id": "4028328c8ae7be4f018b29d08e5073d1",
+     "bytes": 3227807
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1208424,
+   "publishDate": "21.10.2023 19:23:18",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Vera Konsept Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1208424_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328d8b2fcee7018b52fa0af04453",
+     "bytes": 391306
+    }
+   ]
+  }
+ ],
+ "rejected_results": [
+  {
+   "kind": "sonuc",
+   "index": 1206661,
+   "publishDate": "16.10.2023 13:09:56",
+   "kapTitle": "YAPI KREDİ YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "YKR, YKYAT",
+   "summary": "MHR Gayrimenkul Yatırım Ortaklığı Anonim Şirketi paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1206661_1.pdf",
+     "name": "MHR GYO Halka Arz Sonuçları.pdf",
+     "id": "4028328d8b2fcee7018b37e53a0c1b1e",
+     "bytes": 213731
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1206661_2.pdf",
+     "name": "MHR GYO İdari Sorumluluğu Bulunanların Pay Alımları.pdf",
+     "id": "4028328d8b2fcee7018b37e53a131b1f",
+     "bytes": 189265
+    }
+   ]
+  }
+ ]
+}

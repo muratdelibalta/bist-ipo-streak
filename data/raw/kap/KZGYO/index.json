@@ -1,0 +1,78 @@
+{
+ "code": "KZGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1186833,
+   "publishDate": "17.08.2023 22:54:44",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Kuzugrup Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1186833_1.pdf",
+     "name": "Kuzugrup GYO- Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f018a050fa9830daf",
+     "bytes": 526644
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1186827,
+   "publishDate": "17.08.2023 22:45:53",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Kuzugrup Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin Hazırlanan Fiyat Tespit Raporu  / İzahname Ekleri - Ek-9",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1186827_1.pdf",
+     "name": "Kuzugrup GYO - EK 9 - Fiyat Tespit Raporu.pdf",
+     "id": "4028328d89555d7f018a05070da50cdb",
+     "bytes": 4776695
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1186794,
+   "publishDate": "17.08.2023 21:43:25",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Kuzugrup Gayrimenkul Yatırım Ortaklığı A.Ş. Paylarının Halka Arzına İlişkin İzahname - Kısım 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1186794_1.pdf",
+     "name": "Kuzugrup GYO- İzahname 1. Kısım.pdf",
+     "id": "4028328c89555ba9018a04c5639456d2",
+     "bytes": 3853974
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1189295,
+   "publishDate": "24.08.2023 16:10:04",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "KUZUGRUP GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. HALKA ARZINA İLİŞKİN SATIŞ SONUÇLARI",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1189295_1.pdf",
+     "name": "Kuzugrup GYO Halka Arzına İlişkin Satış Sonuçları.pdf",
+     "id": "4028328c89555baa018a27aa1a4152ef",
+     "bytes": 124139
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

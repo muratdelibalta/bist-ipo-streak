@@ -1,0 +1,1281 @@
+===== PAGE 1 =====
+iş YATIRIM
+ı«şTşn
+Koton Mağazacılık Tekstil Sanayi ve
+Ticaret Aşo
+Fiyat Tespit Raporu
+19 Mart 2024
+ATIR
+U EĞE
+===== PAGE 2 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İçindekiler
+İS YATIRIM
+Kısaltmalar ve Tanımlar
+Tablolar
+11
+Şekiller
+12
+Rapor özeti
+14
+1 şirket Hakkında Özet Bilgi
+14
+1.1 Genel Bakış ve Tarihçe
+14
+Şirket Faaliyetleri
+1.2.1
+1.2.2
+1.2.3
+16
+Ürünler
+19
+Tasarım ve Geliştirme
+20
+Satış Kanalları
+29
+1.3 Şirketin Avantajları ve Dezavantajları
+1.3.1
+1.3.2
+29
+Şirketin Avantajları
+36
+Şirketin Dezavantajları
+2
+3
+4
+36
+Finansal Durum
+54
+Sektör Hakkında Bilgiler
+64
+Değerleme Yöntemleri
+64
+İndirgenmiş Nakit Akımları Analizi
+65
+4.2 Piyasa Çarpanları Analizi
+5 Değerlemeye ilişkin Önemli Hususlar
+65
+65
+5.1 Değerlemede Esas Alınan Finansal Veriler
+5.2 Benzer Şirketler
+69
+6 Koton Değerlemesi
+69
+6.1 Piyasa Çarpanları Analizi
+6.1.1
+6.1.2
+6.1.3
+70
+Yabancı Benzer Şirketler Çarpam Yöntemi
+Yerli Benzer Şirketler Çarpanı Yöntemi
+73
+Piyasa Çarpanları Analizi Sonucu
+73
+6.2 İndirgenmiş Nakit Akımları Analizi
+6.2.1
+6.2.2
+6.2.3
+6.2.4
+6.2.5
+6.2.6
+73
+Makroekonomik Varsayımlar
+Hasılat Projeksiyonu
+77
+Kur Farkı Gelirleri Projeksiyonu
+77
+Brüt Kar Projeksiyonu
+78
+Faaliyet Giderleri Projeksiyonu
+81
+FA VÖK Projeksiyonu
+İş Yatırım Menkul Değerler A.Ş.
+AT İM
+KU Üş ER
+2
+===== PAGE 3 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İS YATIRIM
+6.2.7
+6.2.8
+6.2.9
+6.2.10
+6.2.11
+Vadeli Alımlara İlişkin Reeskont Faizi Gideri Projeksiyonu
+İşletme Sermayesi
+Yatırım Harcamaları ve Amonisman
+83
+Ağırlıklandırılmış Ortalama Sermaye Maliyeti (AOSM)
+İndirgenmiş Nakit Akımları Hesabı
+85
+6.3 Değerleme Sonucu
+87
+7 Ekler
+88
+E
+ER
+İş Yatırım Menkul Değerler AŞ.
+3
+===== PAGE 4 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Kısaltmalar ve Tanımlar
+KISALTMALAR
+AB
+ABD
+ABD doları, dolar, USD
+Adobe Creative Cloud
+Amazon
+Ar-Ge
+A.ş.
+Azadea
+B2B
+B2C
+BAE
+BDT
+Bire-Bir (Like for Like)
+İŞ YATIRIM
+Birincil Pazarlar (Primary Markets)
+BOBİ FRS
+Bosna
+Boyner
+Centric
+CEO
+CFO
+CMO
+İş Yatırım Menkul Değerler A.Ş.
+TANIMLAR
+Avrupa Birliği
+Amerika Birleşik Devletleri
+ABD'nin resmi para birimi
+Adobe Inc. tarafından geliştirilen, kullanıcılarına
+grafik tasarım, video düzenleme, web geliştirme,
+fotoğrafçılık gibi bazı uygulamalar ile bulut
+özelliklerinin yer aldığı yazılım koleksiyonuna
+erişim hakkı veren uygulama
+ABD menşeli e-ticaret, bulut bilişim, dijital akış, ve
+yapay zekaya odaklanan ve amazon.com adresinde
+yer alan e-pazaryeri platformunu işleten çok uluslu
+teknoloji şirketi
+Araştırma ve geliştirme
+Anonim şirketi
+Azadea.com adresinde yer alan e-pazaryeri
+platformu
+İşletmeden işletmeye (business-to-business)
+işletmeden tüketiciye (business-to-consumer)
+Birleşik Arap Emirlikleri
+Bağımsız Devletler Topluluğu
+Geçmiş belirli bir dönem ile içinde bulunulan aynı
+zaman diliminde ve aynı mağazalar arasında
+karşılaştırma yapmak için kullanılan ölçme
+yöntemidir. Bu yönteme göre analiz yapılırken
+dikkat edilmesi gereken en önemli kural eşitliktir.
+Mağaza sayısındaki değişimler, bir dönemde
+diğerine eşit koşullarda kıyaslama yapmayı
+imkânsız kılmaktadır. Bu nedenle belirli bir
+dönemin diğerine göre analizi yapılırken iki
+dönemde de faal olan aynı mağazalar
+karşılaştırılarak değerlendirme yapılır.
+Aksi belirtilmedikçe, Kuzey Makedonya,
+Kazakistan, Sırbistan, Bosna, Fas, Gürcistan, Suudi
+Arabistan ve BAE pazarı
+Büyük ve Orta Boy İşletmeler İçin Finansal
+Raporlama Standardı
+Bosna-Hersek
+Boyner Büyük Mağazacılık A.Ş.
+ABD menşeli Centric Software GmbH ünvanlı
+yazılım şirketi
+Genel Müdür (Chief Executive Officer)
+Finans Genel Müdür Yardımcısı (Chief Financial
+Officer)
+Marka Genel Müdür Yardımcısı (Chief
+Merchandising Officer)
+İRİM
+NKU
+4
+===== PAGE 5 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET Aş.
+İŞ YATIRIM
+FİYAT TESPİT RAPORU
+KISALTMALAR
+CRM, CRM programı
+Çetinkaya
+çok katlı mağaza
+Dante
+EIU
+E-ticaret
+Eximbank
+Fashion Days
+FAVÖK (EBITDA)
+FAVÖK marjı (EBITDA margin)
+Fitch
+Franchise
+Franchise Alan
+Gencallar
+Gerber Technology
+Grup, Koton Grubu
+GSYiH
+Hepsiburada
+IHS
+IMF
+Instagram
+İş Yatırım Menkul Değerler A.Ş.
+TIRI,'
+TANIMLAR
+Müşteri ilişkileri yönetimi, müşteri ilişkileri
+yönetimi için kullanılan yazılımlar ve programlar
+ÇGS Çetinkaya Giyim Sanayi ve Ticaret A.Ş.
+Müşterilerine birçok çeşit ve tür ürün sunan,
+kapasitesi yüksek, çok markalı perakende mağaza
+çeşidi (department Store)
+Dantemen.com adresinde yer alan e-pazaryeri
+platformu
+Economist Intelligence Unit (The Economist'in
+araştırma birimi)
+Elektronik ticaret
+Türkiye İhracat Kredi Bankası A.Ş.
+Fashiondays.com adresinde yer alan e-pazaryeri
+platformu
+Vergi öncesi kâra, net finansman giderlerinin
+eklenmesi, net parasal pozisyon kazançlarının
+çıkarılması, ticari mal alımlarına ilişkin vade farkı
+giderlerinin eklenmesi, net yatırım faaliyetlerinden
+giderlerin eklenmesi, amortisman ve itfa giderleri
+ile diğer tek seferlik karşılıkların eklenmesiyle
+bulunan finansal veri
+FAVÖK'ün hasılata bölünmesiyle bulunan finansal
+veri
+Fitch Ratings Inc. unvanlı kredi derecelendirme
+kuruluşu
+Bir sistem veya markanın hak sahibinin, belli şartlar
+dahilinde işin yönetim ve yürütülmesine ilişkin
+sürekli disiplin ve destek sağlayarak, belirli bir
+maddi bedel karşılığında, bağımsız yatırımcılara
+sistem veya markasını kullandırmasına dayanan
+uzun süreli ticari ilişki
+Franchise sistemine dâhil olup, sistemin konusu
+markayı kullanma hakkını devralan kişi
+Gencallar Giyim Sanayi ve Ticaret A.Ş.
+Moda, otomotiv, mobilya ve dünya genelindeki
+diğer sektörler için yazılım ve otomasyon çözümleri
+geliştiren bir şirket olan Gerber Technology LLC
+Genel merkez
+Şirket ve Bağlı Ortaklıkları
+Gayri safi yurt içi hasıla
+Hepsiburada.com adresinde yer alan e-pazaryeri
+platformu
+IHS Markit Ltd.
+Uluslararası Para Fonu (International Monetary
+Fund)
+ABD menşeli Meta Inc. tarafından geliştirilen,
+instagram.com adresinde yer alan, ücretsiz
+fotoğraf ve video paylaşım ve sosyal medya
+Idlfuııııu
+5
+===== PAGE 6 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+KISALTMALAR
+İş Yatırım, Konsorsiyum Lideri
+Jumia
+Katkı marjı (contribution margin)
+KDV
+KGK
+Kitle Pazarı Segmenti
+Koton Club
+Kotonverse
+Körfez Arap Ülkeleri işbirliği Konseyi, KİK
+Köşe mağaza (corner Store)
+Kurumsal kanal
+Limango
+Lüks Segment
+Megatrend sunumu
+MENA
+Metaverse
+Monobrand mağaza
+Myntra
+Namshi
+iş Yatırım Menkul Değerler A.Ş.
+İŞ YATIRIM
+TANIMLAR
+iş Yatırım Menkul Değerler A.Ş.
+Jumia.com adresinde yer alan e-pazaryeri
+platformu
+Brüt kârdan kira giderleri, personel giderleri ve
+diğer giderlerin düşülmesiyle elde edilen kârın
+hasılata bölünmesiyle elde edilen finansal veri
+Katma değer vergisi
+Kamu Gözetimi, Muhasebe ve Denetim
+Standartları Kurumu
+Genellikle geniş tüketime yönelik olan ve yaygın
+şekilde bulunan, münhasır olmayan dağıtım ve
+tenzilata konu olan markalar (mass market
+segment)
+Koton'un müşteri sadakat programı
+Koton tarafından geliştirilen, dijital dünya ile
+modayı buluşturan Türkiye'nin ilk metaverse odaklı
+projesi
+Üyeleri Suudi Arabistan, Bahreyn, BAE, Umman,
+Kuveyt ve Katar olan uluslararası örgüt
+Çok katlı mağazalar veya diğer mağazalar içinde
+belli bir marka için (genellikle tanınmış markalar)
+bölüm (köşe) ayrılarak oluşturulan mağazalar
+Çok katlı mağaza ve diğer kurumsal satışların
+izlendiği toptan satış alt kanalı
+Limango.com adresinde yer alan e-pazaryeri
+platformu
+Daha yüksek fiyat konumlandırması, seçici dağıtım
+ve ayrıcalık dolayısıyla pazarın geri kalanına
+nispeten geniş kitlelerce daha ayrıcalıklı olarak
+görülen, markalı, yüksek kaliteli/seçkin ve tasarım
+kıyafetler sınıflandırması (high segment, luxury
+players)
+Bir sonraki sezonda modada etkili olacak önemli
+büyük trendlerin belirlenerek sezon defileleri
+başlamadan sezonun ilk öne çıkması öngörülen
+trendlerini içerir şekilde sunulması
+Orta Doğu ve Kuzey Afrika bölgesi (MENA — Middle
+East and North Afrika)
+Sanal ve artırılmış gerçeklik cihazları aracılığıyla
+oluşturulan çevrimiçi (online) üç boyutlu sanal
+ortamlar için kullanılan genel terim
+Sadece aynı markalı (örneğin sadece Koton
+markalı) ürünlerin satıldığı mağaza (monobrand
+Store)
+Myntra.com adresinde yer alan e-pazaryeri
+platformu
+Namshi.com adresinde yer alan e-pazaryeri
+platformu
+E
+6
+===== PAGE 7 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+KISALTMALAR
+Noon
+Net borç (TFRS 16 etkileri dahil) (net debt
+(including the effects of TFRS 16))
+Net borç (TFRS 16 etkileri hariç) (net debt
+(excluding the effects of TFRS 16))
+Net işletme sermayesi (net working capital)
+OC&C
+OC&C Raporu
+Orta Segment
+Özdilek
+Satışa dönüşüm oranı (conversion rate)
+Satış hızı oranı (sell-through rate)
+Sepet büyüklüğü
+SKU
+Sweatshirt
+şirket, ihraççı, Koton
+T.C.
+TERS
+TikTok
+İş Yatırım Menkul Değerler AŞ.
+İŞ YATIRIM
+TANIMLAR
+Noon.com adresinde yer alan e-pazaryeri
+platformu
+Kısa vadeli borçlanmalar, uzun vadeli
+borçlanmaların kısa vadeli kısımları, finansal
+kiralama yükümlülükleri (hem kısa vadeli hem de
+uzun vadeli) ve uzun vadeli borçlanmaların
+toplamından nakit ve nakit benzerlerinin
+düşülmesiyle bulunan finansal veri
+Kısa vadeli borçlanmalar, uzun vadeli
+borçlanmaların kısa vadeli kısımları ve uzun vadeli
+borçlanmaların toplamından nakit ve nakit
+benzerlerinin düşülmesiyle bulunan finansal veri
+Ticari alacaklar, diğer alacaklar, stoklar, peşin
+ödenmiş giderler ve diğer dönen varlıkların
+toplamından ticari borçlar, ertelenmiş gelirler ve
+diğer kısa vadeli yükümlülüklerin toplamının
+düşülmesiyle bulunan finansal veri
+OC&C Strategy Consultants LLP
+OC&C'nin perakende hazır giyim sektörüne ilişkin 9
+Ocak 2024 tarihli ve
+https://kurumsal.koton.com.tr/wp-
+content/pdfs/market_report adresinde yer alan
+raporu
+Lüks Segment gibi ayrıcalıklı veya yüksek fiyatlı
+olmayan, ancak Kitle Pazarı Segmentine oranla
+fiyat kalitesi bakımından geniş kitlelerce daha
+seçkin olarak görülen, markalı, orta fiyatlı
+kıyafetler sınıflandırması, (mid segment)
+Özdilek Ev Tekstil Sanayi ve Ticaret A.Ş.
+Şirket'in işlettiği monobrand mağazalara yapılan
+müşteri ziyaretlerinden ne kadarının satışa
+dönüştüğünü ölçmek için kullanılan oran — "Fatura
+Sayısı / Ziyaret Sayısı"
+Belli bir zaman periyodunda toplam stokların ne
+kadarının satıldığını gösteren ve genellikle sezon
+sonu performansım ölçmek için kullanılan bir birim
+Fatura başna ortalama satış tutarı (KDV hariç)
+Ürünlere belirli kodlar verilerek ürünlerin takibinin
+yapılmasını sağlayan yöntem kapsamında
+kutlanılan birim (Stock Keeping Unit)
+Geniş ve rahat kalıba sahip olan genellikle uzun
+kollu üst giyim ürünleri
+Koton Mağazacılık Tekstil Sanayi ve Ticaret Anonim
+Şirketi
+Türkiye Cumhuriyeti
+Türkiye Finansal Raporlama Standartları
+Çin Halk Cumhuriyeti menşeli ByteDance
+firmasının geliştirdiği video oluşturma, paylaşma
+7
+===== PAGE 8 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+KISALTMALAR
+TL
+TMS
+Trendyol
+VUK
+Walmart
+Web
+X kuşağı
+YBBO
+Yatırım harcaması (capital expenditure, capex)
+Y kuşağı
+YouTube
+Zalando
+Zalora
+Z kuşağı
+7456 sayılı Kanun
+'ATI,
+İş Yatırım Menkul Değerler A.Ş.
+İŞ YATIRIM
+TANIMLAR
+ve canlı yayın yapma imkânı sağlayan sosyal medya
+uygulaması
+Türk Lirası
+Türkiye Muhasebe Standartları
+Trendyol.com adresinde yer alan e-pazaryeri
+platformu
+213 sayılı Vergi Usul Kanunu
+Walmart.com adresinde yer alan e-pazaryeri
+platformu
+internette veri sahipliği ve kontrolünü merkezî
+olmaktan çıkaran blok zinciri gibi teknolojiler için
+kullanılan genel terim
+1965 ila 1980 yılları arasında doğan bireyler
+Yıllık Birleşik Büyüme Oranı
+Nakit akış tablosunda gösterildiği üzere, maddi ve
+maddi olmayan duran varlıkların alımlarından
+kaynaklanan nakit çıkışları
+1980 ve 2000 yılları arasında doğan bireyler
+Youtube.com adresinde yer alan video paylaşım ve
+sosyal medya platformunu işleten Youtube LLC,
+Zalando.com adresinde yer alan e-pazaryeri
+platformu
+Zalora.com adresinde yer alan e-pazaryeri
+platformu
+2000 yılı ve sonrasında doğan bireyler
+6/2/2023 Tarihinde Meydana Gelen Depremlerin
+Yol Açtığı Ekonomik Kayıpların Telafisi için Ek
+Motorlu Taşıtlar Vergisi İhdası ile Bazı Kanunlarda
+ve 375 Sayılı Kanun Hükmünde Kararnamede
+Değişiklik Yapılması Hakkında Kanun
+8
+===== PAGE 9 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Tablolar
+İS YATIRIM
+Tablo ı:
+Tablo 4:
+Tablo 6.
+Tablo 7:
+Doğrudan Pay Sahipliğine İlişkin Bilgi
+15
+Tablo 2: Çalışan Sayıları
+16
+Tablo 3: Konsolide Satışlar
+16
+Satış Kanallarının Payları
+20
+Tablo 5: Koton Mağaza Sayısı
+20
+• Türkiye Mağaza Dağılımı
+21
+Bire-bir Gelir ve Bire-bir Brüt Kar
+22
+Tablo 8: Satış Hızı Oranı
+22
+Tablo 9: Mağaza Ağı Optimizasyonu
+23
+Tablo 10: Türkiye Mağaza Sayısı
+23
+Tablo 11:
+Yurt Dışı Mağaza Sayısı
+24
+Uluslararası Mağazaların Ülke Bazlı Kırılımı
+Tablo 12:
+24
+Tablo 13:
+E-Ticaret Gelir Kırılımı
+26
+Tablo 14: E-Ticaret Ortalama Sepet Büyüklükleri
+27
+E-Ticaret Faaliyetlerinin Satışa Dönüşüm Oranı, Yatırım Getirisi ve Sıklığına İlişkin Veriler
+Tablo 15:
+27
+Tablo 16:
+Şirket'in Bilançosu
+37
+Tablo 17:
+Şirket'in Gelir Tablosu
+43
+• Satışların Kırılımı
+Tablo 18.
+44
+Tablo 19.
+• Satışların Maliyeti ve Brüt Kar
+45
+Tablo 20: Genel Yönetim Giderleri
+46
+Tablo 21.
+• Pazarlama Giderleri
+47
+Tablo 22: Araştırma ve Geliştirme Giderleri
+49
+: Esas Faaliyetlerden Diğer Gelirler
+Tablo 23
+50
+Tablo 24:
+Esas Faaliyetlerden Diğer Giderler
+50
+Tablo 25.
+Yatırım Faaliyetlerinden Gelirler
+51
+Tablo 26: Yatırım Faaliyetlerinden Giderler
+51
+Tablo 27:
+Finansman Gelirleri
+52
+Tablo 28
+: Finansman Giderleri
+52
+Şirket'in FAVÖK Hesaplaması
+Tablo 29:
+53
+Tablo 30:
+Operasyonel Metrikler
+53
+Tablo 31:
+Net Borçluluk Durumu
+54
+• Çarpan Analizinde Kullanılan FAVÖK Hesaplaması
+Tablo 32.
+65
+Tablo 33:
+Net Kar Hesaplaması
+66
+Tablo 34: Net Finansal Borç Hesabı
+67
+Tablo 35.
+• Yabancı Benzer Şirketler Aqklamaları
+67
+Tablo 36.
+• Yerli Benzer Şirketler Açıklamaları
+68
+• Yabancı Benzer Şirketler FD/FAVÖK ve F/K Çarpanları
+Tablo 37.
+70
+• TL ve ABD Doları bazında Değerlemede Kullanılan Şirket Verileri ve Döviz Kurları
+Tablo 38.
+71
+: Yabancı Benzer Şirketler FD/FAVÖK Çarpanına göre Özkaynak Değeri Hesabı
+Tablo 39
+71
+• Yabancı Benzer Şirketler F/K Çarpanına göre Özkaynak Değeri Hesabı
+Tablo 40.
+71
+• Yabancı Benzer Şirketler Ağırlıklandırılmış Çarpanlarına göre Özkaynak Değeri Hesabı
+Tablo 41.
+71
+• Yerli Benzer Şirketler FD/FAVÖK ve F/K Çarpanları
+Tablo 42.
+72
+• Yerli Benzer Şirketler FD/FAVÖK Çarpanına göre Özkaynak Değeri Hesabı
+Tablo 43.
+72
+Tablo 44.
+Tablo 45
+Tablo 46:
+• Yerli Benzer Şirketler F/K Çarpanına göre Özkaynak Değeri Hesabı
+: Yerli Benzer Şirketler Ağırlıklandırılmış Çarpanlarına göre Özkaynak Değeri Hesabı
+Piyasa Çarpanları Özeti
+İş Yatırım Menkul Değerler A.Ş.
+... 73
+73
+73
+9
+===== PAGE 10 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İS YATIRIM
+Tablo 47:
+Tablo 50:
+Tablo 51
+Tablo 52.
+Tablo 53
+Tablo 55:
+Tablo 56.
+Tablo 57:
+Tablo 58:
+Tablo 59:
+Tablo 60:
+Tablo 61:
+Tablo 62:
+Tablo 63.
+Tablo 64.
+Tablo 65.
+Tablo 66:
+Tablo 67
+Tablo 68
+Tablo 69.
+Tablo 70:
+Tablo 73.
+Tablo 74.
+Tablo 75:
+Hasılat Projeksiyon Kırıtımı
+74
+Tablo 48: Hasılat Büyüme Oranları
+74
+Tablo 49: Ortalama Net Mağaza Sayısı Projeksiyonu
+75
+Metrekare Bazında Perakende Satışları Reel Büyüme Tahminleri
+76
+: E-Ticaret Satışları Reel Büyüme Tahminleri 76
+• Toptan Satış Kanalları Reel Büyüme Tahminleri
+77
+: Kur Farkı Gelirleri Projeksiyonu
+77
+Tablo 54: Brüt Kar Marjt Projeksiyonu
+78
+Brüt Kar Projeksiyonu
+78
+• Genel Yönetim Giderlerinin Satışlara Oranı
+79
+Genel Yönetim Giderleri Projeksiyonu
+79
+Satış ve Pazarlama Giderlerinin Satışlara Oranı
+79
+Satış ve Pazarlama Giderleri Projeksiyonu
+80
+Araştırma ve Geliştirme Giderlerinin Satışlara Oranı
+80
+Araştırma ve Geliştirme Giderleri Projeksiyonu
+80
+Kira Giderlerinin Satışlara Oranı
+80
+• Kira Giderleri Projeksiyonu .
+• FAVÖK Projeksiyonu
+81
+81
+• Vadeli Alımlara ilişkin Reeskont Faizi Gideri Projeksiyonu
+81
+İşletme Sermayesi Projeksiyonu
+82
+: Yatırım Harcamaları ve Satışlara Oranı
+83
+: Amortisman Projeksiyonu ve Satışlara Oranı
+83
+• ABD Enflasyonu 10 Yıl Vade Karşılığı Getiri Hesaplaması
+84
+Risksiz Getiri Oram Hesaplama Yöntemi
+84
+Tablo 71: AOSM Hesabı
+85
+Tablo 72: İNA Hesabı
+86
+• Raporlama Tarihine Taşınmış İNA Özkaynak Değeri
+87
+• Değerleme Yöntemleri Sonucu
+87
+Halka Arz Fiyatı Hesabı
+87
+İş Yatırım Menkul Değerler A.Ş.
+10
+===== PAGE 11 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Şekiller
+Şekil 1: Kadın Ürün Kategorisi Gelir Dağılımı
+İŞ YATIRIM
+17
+şekil 2: Erkek Ürün Kategorisi Gelir Dağılımı
+18
+Şekil 3: Çocuk Ürün Kategorisi Gelir Dağılımı
+18
+Şekil 4: Temel Performans Kriterlerinde Yerli Rakip Analizi
+30
+Şekil 5: Türkiye Hazır Giyim Pazarının Gelişimi (2022 Fiyatlarıyla Enflasyona Göre Düzeltilmiş)l
+56
+Şekil 6: Covid Dönemi Öncesi ve Sonrası Hazır Giyim Pazarıl
+57
+Şekil 7: Organize ve Organize Olmayan Perakendeciler
+57
+Şekil 8: Organize ve Organize Olmayan Perakendeciler
+Şekil 9: Temel Performans Kriterleri
+59
+60
+Şekil 10: Türkiye'de Kadın Giyim için Oyuncu Bazında Fiyat Analizi (Elbiseler)
+61
+Şekil 11: Türkiye'de Kadın Giyim İçin Oyuncu Bazında Fiyat Analizi (Ceket ve Montlar)
+61
+Şekil 12: Ortalama Fiyatlama Endeksil
+62
+Şekil 13: Açılabilecek Yeni Mağaza Adedi Potansiyeli Analizi
+63
+Şekil 14: Hazır Giyim E-Ticaretîn Payı (Türkiye ve Gelişmiş Ülkeler)
+64
+İş Yatırım Menkul Değerler A.Ş.
+11
+===== PAGE 12 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Rapor özeti
+Raporun Amacı
+İŞ YATIRIM
+Bu rapor, İş Yatırım Menkul Değerler A.Ş. ("iş Yatırım”) ile Koton Mağazacılık Tekstil Sanayi ve Ticaret A.Ş.
+("Koton” veya "Şirket") arasında 27.11.2023 tarihinde imzalanmış olan halka arza aracılık yetki sözleşmesi
+kapsamında şirket paylarının halka arzında fiyata esas teşkil edecek değerin Sermaye Piyasası Kurulu'nun
+111.62-1 sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ”i gereği Uluslararası Değerleme
+Standartları'na uygun olarak befirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+Şirket'in işbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1
+sayılı "Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ”i ve Uluslararası Değerleme Standartları
+dikkate alınarak aşağıdaki etik ilkeler çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar şirket ve Şirket
+hissedarlarına zarar vermeyecek bir biçimde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu
+şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve bildirilmemiştir.
+Önceden belirlenmiş fikirleri ve sonuçları içeren bir görevi kabul etmemiştir. Değerleme işi gizlilik
+içinde ve basiretli bir şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarları gözetmeksizin yerine getirilmiştir.
+Değerleme ücreti, raporun herhangi bir yönüne bağlı değildir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda
+yer alan diğer bağımsız, objektif tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+DeğerIendirmemizde kullanılan veriler, Şirket adına PwC Bağımsız Denetim ve Serbest Muhasebeci Mali
+Müşavirlik A.Ş. tarafından 31.12.2021 ve DRT Bağımsız Denetim ve Serbest Muhasebeci Mali Müşavirlik A.Ş.
+tarafından 31.12.2022 ve 31.12.2023 dönemleri için hazırlanan bağımsız denetim raporları, kamuya açık olan
+kaynaklardan edinilen bilgiler, talebimiz üzerine şirket tarafından sağlanmış bilgiler ve İş Yatırım'ın
+analizlerine dayanmaktadır.
+İş Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibi bu konularda herhangi bir sorumluluğu bulunmamaktadır.
+Değerleme çalışmasına esas teşkil etmek üzere İş Yatırım'a sunulan bilgi ve belgelerin doğru olduğu, ticari ve
+hukuki olarak gizli ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin
+güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği, Şirket yönetiminin konusunda uzman kişilerden oluştuğu
+varsayılmıştır.
+Kullanılan geçmiş yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotları)
+Şirket yönetiminin onayı ve bağımsız denetim firmasının gö üşünden geçmiş olup güvenilir bir kaynak olduğu
+varsayılmıştır.
+iş Yatırım Menkul Değerler A.ş.
+12
+===== PAGE 13 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET Aş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+Farklı tarihlerdeki finansal veriler ile değerleme yöntemleri ve ağırlıklandırmaların kullanılması durumunda
+farklı değerlere ulaşılabilir.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı kararı uyarınca Sermaye Piyasası Kurulu'nun
+11.04.2019 ve 2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak
+Esaslar başlığının F maddesinin 9. Maddesi” çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası
+Kurulu'nun kararında belirtilen niteliklere sahip olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket
+Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin, sahip olduğumuz tüm bilgiler
+çerçevesinde, gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksiktik
+bulunmaması için her türlü özenin gösterilmiş olduğunu beyan ederiz.
+İş Yatırım Menkul Değerler A.Ş.
+13
+===== PAGE 14 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+1 şirket Hakkında özet Bilgi
+1.1 Genel Bakış ve Tarihçe
+İŞ YATIRIM
+Koton, merkezi İstanbul'da bulunan ve yurt içi ve yurt dışında yaygın kitlelere erişen önde gelen bir moda
+şirketidir ve 35 yıllık geçmişiyle, dört kıtada Koton markalı ürünleri tasarlayan ve satan bölgesel bir perakende
+hazır giyim şirketine dönüşmüştür. Şirket başarısını, 70 ülkeyi kapsayan çok kanallı bir satış ağı üzerinden,
+uygun fiyatla, kaliteli, stil sahibi ve her yaş ve cinsiyeti kapsayacak şekilde geniş bir ürün yelpazesi sunmak
+üzerine inşa etmiştir.
+Ağırlıklı olarak dünyada önde gelen bir tekstil merkezi olan Türkiye'den yapılan hızlı tedarik ve şirket içi ürün
+geliştirme kabiliyeti, Şirket'in kendine özgü değerlerini oluşturmakta ve bu değerler, Şirketlin ürünlerini,
+rekabetçi teslim süreleri içinde satışa hazır hale getirebilmesini sağlamaktadır. Bu durum ayrıca Koton'un, her
+yaştan ve cinsiyetten bireyler için kaliteli ve uygun fiyatlı moda ürünleri sunabilmesini sağlamaktadır. Tekstil
+endüstrisindeki uzmanlığı ve köklü geçmişi sayesinde Koton, 2012'den 2023'e kadar geçen on bir yılın onunda
+"En Beğenilen Kadın Markası" seçilmiş; 20221de "Anchor Mağaza” (alışveriş merkezlerinde en çok aranan
+marka) ödülleri dâhil olmak üzere birden fazla ödül kategorisinde birçok kez ödül kazanmış ve uzun süredir
+bir aşk markası (love brand) olarak değerlendirilmiştir (2021 yılında araştırma yapılmamıştır ve 2024 yılında
+henüz araştırma yapılmamıştır). (Kaynak: Alışveriş Merkezleri ve Alışveriş Merkezi Yatırımcıları Derneği)
+Hem doğrudan hem de Franchise olarak işletilen mağazaları dâhil olmak üzere monobrand mağazaları, e-
+ticaret, çevrimiçi (online) pazaryerleri ve toptan satış ile çok kanallı yürüttüğü operasyonları sayesinde Koton,
+20231te 300 milyondan fazla ziyaretçiye ulaşmış ve 60 milyon adedin üzerinde ürün satmıştır. 31 Aralık 2023
+itibarıyla, Koton Grubıînun çok kanallı satış ağı (i) dünya çapında toplam alanı 507.351 metrekare olan 437
+mağaza (perakende satış), (ii) koton.com ve Koton mobil uygulamasının yanı sıra 57 ülkede 29 çevrimiçi
+(online) pazaryeri ve (iii) satış kanalları yapısını tamamlayıcı bir kol olarak değerIendirilen toptan satış
+kanallarını içermektedir.
+Koton, Türkiye'deki perakende satış alanını 2012 yılında yaklaşık 117 bin metrekareden 2023 yılında yaklaşık
+225 bin metrekareye artırırken, yurt dışındaki perakende alanını aynı dönemde yaklaşık 47 bin metrekareden
+yaklaşık 166 bin metrekareye artırmıştır.
+Şirket'in faaliyet gösterdiği pazarlara dair geliştirdiği yerel bilgi birikimi, Grup'un yurt dışındaki mağaza sayısını
+2012'de 96'dan 31 Aralık 2023 itibarıyla 196'ya yükseltmesini sağlamıştır. Ayrıca Şirketlin sergilediği teknoloji
+ve dijital odaklı yaklaşım ve tesis ettiği sürekli iyileştirmeye dayalı kurum kültürü ite esnek çevrimiçi (online)
+altyapısı, Grup'un yurt dışı e-ticaret faaliyetlerini büyütmesini ve 31 Aralık 2023 itibarıyla 57 ülkeye
+ulaştırmasını sağlamıştır.
+1.2 Şirket Faaliyetleri
+Koton, modaya uygun stiller, kaliteli ve uygun fiyatlı geniş bir ürün yelpazesi sunmaktadır. Koton, kadın, erkek
+ve çocuk kategorilerinde yılda 30 binden fazla SKU ile giyim ve aksesuar ürünleri tasarlamakta, geliştirmekte
+ve satmaktadır. Bu kapsamda Koton müşterilerine, üst giyim, alt giyim, elbise, denim, dış giyim ve triko
+ürünleri sunmaktadır. Şirket'in ürün yelpazesi aynı zamanda iç giyim, plaj giysileri ve mayolar, abiye ve davet
+giysileri ve spor giyimin yanı sıra tekstil aksesuarları, deri görünümlü ürünler, takılar ve kozmetik gibi
+aksesuarları da içermektedir. Koton'un tüm yaş ve cinsiyetler için her ihtiyaca yönelik ürün seçenekleri
+bulunmaktadır. Sunulan ürünler arasında Fahriye Evcen, Bensu Soral, Aslıhan Malbora, Rachel Araz, Ayşegül
+Afacan Köksal, Tuba Ünsal ve Melis Ağazat gibi önde gelen Türk ünlüler ve sosyal medya fenomenleriyle
+ortaklaşa geliştirilen özel koleksiyonlar da yer almaktadır.
+İş Yatırım Menkul Değerler A.Ş.
+14
+===== PAGE 15 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+31 Aralık 2023 itibarıyla, Grup'un monobrand mağaza ağı 437 mağazaya ulaşmıştır. Bunlar, 212'si Türkiye'de,
+115'i yurt dışında olmak üzere 327 adet doğrudan işletilen mağazayı ve 29'u Türkiye'de, 81'i yurt dışında
+olmak üzere 110 Franchise mağazasını içermektedir. Monobrand mağazalar, Koton adını taşımakta ve bu
+mağazalarda sadece Koton ürünleri satılmaktadır. 31 Aralık 2023 tarihi itibarıyla, mağazaların toplam satış
+alanı (mağaza ve mağazaların depolama alanları dâhil) 507.351 metrekaredir. Doğrudan işletilen mağazalar,
+2023 yılında gelirin %781ini (%51'si Türkiye'deki, %27'si yurt dışındaki doğrudan işletilen mağazalara aittir)
+oluşturmuştur. Franchise mağazaları 2023 yılında gelirin %7'sini oluşturmuştur (%21si Türkiye'deki Franchise
+mağazalarına ve %5'i yurt dışındaki Franchise mağazalara aittir).
+Koton'un ürün yelpazesinin yaklaşık %801i Grup'un ürünlerini sunduğu ülke ve bölgelerde benzerlik
+göstermektedir. Bununla birlikte, Şirket, yerel kültür ve iklimleri göz önünde bulundurarak belirli yerel
+demografik özelliklere uygun ürünler de geliştirmektedir. Şirket, ülkeye özgü ürün sunabilmek için
+tasarımlarını MENA bölgesindeki pazarlara cazip gelecek şekilde değiştirmektedir. Bu kapsamda, bir yandan
+ilgili pazardaki yerel unsurlara adapte olmak için esnekliği ve uyarlanabilirliği korurken bir yandan da tüm
+pazarlarda tutarlı ürünler sunmayı hedeflemektedir.
+31 Aralık 2023'te sona eren finansal dönemde Şirket'in adet bazında tedariğinin %88'i, maliyet bazında ise
+%80'i yurt içinden temin edilerek, ağırlıklı olarak Türkiye'de üretilen ürünlerle geniş bir kaynak tabanı
+oluşturulmuştur. Aynı dönemlerde Çin, kaynak kullanımının %2,2'sini oluştururken, diğer ülkeler %9,9'unu
+oluşturmuştur. Koton'un yerli kaynak kullanımı, Türkiye sezon koleksiyonları için kıyafet özelinde yaklaşık dört
+ila sekiz haftalık kısa teslimat sürelerini mümkün kılmaktadır. Grup'un halihazırda Bangladeş'te bir tedarik
+ofisi mevcuttur. İlerleyen dönemlerde Şirket, Hindistan ve Endonezya bölgelerinden tedarik edilmeye uygun
+ürün gruplarında, bölgedeki müşterilerine daha verimli hizmet verebilmek amacıyla, Hindistan'da tedarik
+üssü kurmayı planlamaktadır.
+Koton'un 300 civarında faal tedarikçisi (geçen yılda iş birliği yapılan tedarikçiler) bulunmakta ve hiçbir
+tedarikçi, tek başına, toplam tedarik maliyetinin %41ten fazlasından sorumlu değildir. 2023 yılında ilk on
+tedarikçinin toplam tedarik içerisindeki payı yaklaşık %22'dir. 'tir. Tedarikçilerle uzun süreli ilişkiler kurma
+eğiliminde olan Koton'un tedarikçileri ile ortalama iş birliği süresi 7,5 yılı aşmakta olup her on tedarikçiden
+sekizi Koton ile en az beş yıldır çalışmaktadır.
+Şirket'in iki gerçek kişi ve bir tüzel kişi olmak üzere toplam üç pay sahibi bulunmaktadır. Şirketlin pay
+sahiplerinden Yılmaz Yılmaz, Şirket'in çıkarılmış sermayesinin %251ini; Şükriye Gülden Yılmaz, Şirket'in
+çıkarılmış sermayesinin %25'ini ve Nemo Apparel B.V., Şirket'in çıkarılmış sermayesinin %50'sini temsil eden
+paylara sahiptir.
+Tablo 1: Doğrudan Pay Sahipliğine ilişkin Bilgi
+Halka Arz Öncesi
+Halka Arz Sonrası
+Pay Sahibi
+Yılmaz Yılmaz
+Şükriye Gülden Yılmaz
+Nemo Apparet B.V.
+Halka Açık Kısım
+TOPLAM
+Kaynak: Şirket
+Nominal
+Değer
+99.437.500
+99.437.500
+99.437.500
+99.437.500
+397.750.000
+795.500.000
+Oran
+12,5
+12,5
+12,5
+12,5
+50,0
+100,0
+Pay
+Grubu
+A
+B
+B
+B
+Nominal
+Değer
+99.437.500
+95.387.500
+99.437.500
+95.387.500
+303.400.000
+136.600.000
+829.650,000
+Oran
+Pay
+Grubu
+12,0
+11,5
+12,0
+11,5
+36,6
+16,5
+100,0
+(11 Okuma kolaylığı sağlanması amacıyla pay sahipliğine ilişkin yüzde tutarlarının yuvarlan
+çıkmaktadır. Toplam sermaye payı %100'e yuvarlanmak suretiyle yazılmıştır.
+ğ ATR
+İş Yatırım Menkul Değerler A.ş,
+iş olması sebebiyle toplam sermaye payı %100'e eşit çıkmamakta ve sonuç
+15
+===== PAGE 16 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+İŞ YATIRIM
+31 Aralık 2023 tarihi itibarıyla Grup'un çalışan sayısı 7.933'tür. Aşağıda yer alan tablo, 31 Aralık 2023, 2022 ve
+2021 tarihleri itibarıyla çalışan sayılarının, pozisyonlara göre dağılımını yansıtmaktadır.
+Tablo 2: Çalışan Sayıları
+Genel Müdürlük
+Türkiye'deki mağazalar
+Yurt dışındaki mağazalar
+Depolar (lojistik)
+TOPLAM
+Kaynak: Şirket
+1.2.1 Ürünler
+Tablo 3: Konsolide Satışlar
+31.12.2023
+1.380
+4.221
+1.790
+542
+7.933
+31.12.2022
+1.292
+4.586
+1.910
+629
+8.417
+31 Aralık'ta sona eren yıl mali yıl
+milyon TL
+Kadın
+Erkek
+Çocuk
+Aksesuar
+Toplam
+Kaynak: Şirket
+Kadın
+2023
+mn TL
+8.597
+4.299
+2.751
+1.547
+17.194
+50
+25
+16
+9
+100
+2022
+mn TL
+7.528
+4.485
+2.723
+1.281
+16.017
+mn TL
+47
+28
+17
+8
+100
+mn TL
+6.617
+4.171
+2.301
+1.295
+-14.384
+31.12.2021
+1.160
+4.456
+1.708
+512
+7.836
+2021
+46
+29
+16
+9
+100
+Şirket ağırlıklı olarak kadın ürünlerine odaklanmakta olup, toplam ürün gamının yarısından fazlasını her
+ihtiyacı karşılamaya yönelik tasarlanan kadın ürünleri oluşturmaktadır. İlkbahar/yaz 2023 sezonu kadın
+kategorisinde üst giyim, alt giyim, elbise, aksesuarlar, denim ve plaj giyimi kadın kategorisi toplam gelirlerinin
+sırasıyla %33, %19, %13, %11, %6 ve %41ünü oluşturmuştur. Sonbahar/kış 2023 sezonu kadın kategorisinde,
+dış giyim, üst giyim, triko, alt giyim, aksesuarlar ve iş kıyafetleri kadın kategorisi toplam gelirlerinin %22, %18,
+%13, %11, %11 ve %9'Iuk payına sahiptir. İlkbahar/yaz 2023 sezonunda geriye kalan kategoriler arasında dış
+giyim, iç giyim, triko ve uyku kıyafetleri yer almıştır. Sonbahar/kış 2023 sezonunda ise diğer kategoriler
+arasında denim, spor giyim, elbise, pijama ve iç çamaşırı yer almaktadır.
+OC&C Raporu'na göre Koton'un fiyatları yerli rakipleri ile yaklaşık olarak aynı seviyedeyken global rakiplerinin
+yaklaşık yarısı kadardır. Örneğin, sonbahar/kış 2023 sezonuna ait kadın kategorisinde elbiselerin yaklaşık
+ortalama fiyatı 650 ile 700 TL, gömlek ve bluzların yaklaşık ortalama fiyatı 550 ile 600 TL, ceket ve paltoların
+yaklaşık ortalama fiyatı 1.500 ile 1.700 TL ve sweatshirtlerin yaklaşık ortalama fiyatı 500 ile 550 TL
+aralığındadır.
+İş Yatırım Menkul Değerler A.Ş.
+16
+===== PAGE 17 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Koton'un kadın ürün yelpazesinden örnekler aşağıda yer almaktadır:
+Şekil 1: Kadın Ürün Kategorisi Gelir Dağılımı
+İŞ YATIRIM
+Ust Giyim
+Kaynak: Şirket
+Erkek
+Alt Giyim
+Elbise
+Denim
+4%
+Plaj Giyim
+Aksesuar
+OC&C Raporu'na göre, Koton, bulunduğu her kategoride ilk üç firma arasında yer almakta olup, erkek
+giyiminde de geniş bir ürün yelpazesine sahiptir. İlkbahar/yaz 2023 sezonu erkek kategorisinde üst giyim,
+denim, alt giyim, aksesuarlar, spor giyim ve plaj giyimi erkek kategorisi toplam gelirlerinin sırasıyla %47, %20,
+%17, %7, %5 ve %11ini oluşturmuştur. Sonbahar/kış 2023 sezonu erkek kategorisinde, denim, üst giyim, dış
+giyim, alt giyim, aksesuarlar ve triko erkek erkek kategorisi toplam gelirlerinin sırasıyla %28, %24, %18, %7,
+%7 ve%6'lik payına sahiptir. İlkbahar/yaz 2023 sezonu için dış giyim ve pijama diğer kategoriler arasındadır.
+Sonbahar/kış 2023 sezonunda ise diğer kategoriler arasında iş kıyafetleri, spor kıyafetleri ve iç giyim
+bulunmaktadır.
+Koton'un erkek kategorisi giysilerinin ortalama fiyat aralığı yaklaşık 550 ile 600 TL, çocuk giysilerinin ortalama
+fiyat aralığı ise yaklaşık 250 ile 300 TL arasında değişmektedir. Aksesuarlar için ise ortalama fiyat aralığı
+yaklaşık 130 ile 150 TL arasında değişmektedir.
+Değerler A.S.
+17
+===== PAGE 18 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+Koton'un erkek ürün yelpazesinden örnekler aşağıda yer almaktadır:
+şekil 2: Erkek Ürün Kategorisi Gelir Dağılımı
+Ust Giyim
+Ait Giyim
+Dış Giyim
+Triko
+Denim
+İŞ YATIRIM
+7%
+Aksesuar
+ON
+ON
+Kaynak: Şirket
+Çocuk
+İlkbahar/yaz 2023 sezonu çocuk kategorisinde üst giyim, alt giyim, elbise, denim, aksesuarlar ve spor giyim
+toplam çocuk kategorisi toplam gelirlerinin sırasıyla %42, %29, %13, %9, %4 ve %1'ini oluşturmuştur.
+Sonbahar/klş 2023 sezonu çocuk kategorisinde, üst giyim, alt giyim, dış giyim, aksesuarlar, denim ve triko
+çocuk kategorisi toplam gelirlerinin sırasıyla %39, %25, %18, %5, %4 ve 964'ünü oluşturmuştur. İlkbahar/yaz
+2023 sezonunda kalan kategoriler arasında plaj kıyafetleri ve ceketler yer almıştır. Sonbahar/kış 2023
+sezonunda ise elbiseler kalan kategoriyi oluşturmuştur.
+Koton'un çocuk ürün yelpazesinden örnekler aşağıda yer almaktadır:
+Şekil 3: Çocuk Ürün Kategorisi Gelir Dağılımı
+Ust Giyim
+Kaynak: Şirket
+İş Yatırım Menkul Değerler A.Ş.
+Alt Giyim
+Denim
+ATİ
+Elbise
+Spor Giyim
+Aksesuar
+18
+===== PAGE 19 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+1.2.2 Tasarım ve Geliştirme
+İŞ YATIRIM
+Şirket'in tasarım ve geliştirme süreci çevik, veriye dayalı ve yapay zeka tabanlı araçlarla desteklenmekte ve
+bu Şirket'in moda trendlerini etkin bir şekilde takip edebilmesi ile ürünleri pazara hızlı bir şekilde
+sunabilmesine olanak tanımaktadır. Şirket, kendi ürünleri ve pazardaki diğer ürünlerden elde edilen verileri,
+aşağıda "Trend Analizi” başlığı altında detaylı bir şekilde açıklandığı üzere, trend belirleme araçları ile analiz
+etmektedir. Ayrıca ürünlerini, çevrimiçi (online) ve çevrimdışı dâhil olmak üzere müşteri odak gruplarının
+değerlendirmesine tabi tutmakta ve bu sayede, müşterilerin olumsuz tepki verdiği tasarımların elenmesine
+olanak sağlanmaktadır. Şirket, bu süreci hızlı numune geliştirmeleriyle desteklemektedir. Bu süreç sayesinde
+Koton, Türkiye koleksiyonlarını belirli bir tema veya trendin belirlenmesinden itibaren dört ila sekiz hafta
+içinde pazara sunabilmektedir.
+Şirketlin tasarım ekibi, yeni tasarım geliştirme sürecinin yanı sıra mevcut ürünlerde güncellemeler üzerinde
+çalışan yaklaşık 150 kişiden oluşmaktadır. Tasarım ekibi; kadın, erkek ve çocuk kategorilerine yönelik podyum
+ve Megatrend sunumlarıyla, haftalık özetler ve periyodik raporlarla desteklenen, takvim yılını baz alan
+kademeli bir süreç kapsamında faaliyet göstermektedir. Kapsamlı podyum sunumlarının ardından, trendler
+analiz edilip yapay zekaya dayalı araçlar kullanılarak kategoriler özelinde (örneğin elbiseler, etekler, dış giyim,
+denim ve triko için) özet raporlar ve rakip analiz raporları hazırlanmaktadır.
+Trend Analizi
+Koton, tasarım kararlarını desteklemek adına sürekli olarak trend analizleri yapmaktadır. şirket, trendleri
+belirlemek ve analiz etmek için yapay zeka tabanlı araçlar kullanmaktadır. Trend analizi, moda trendi analizi
+konusunda kapsamlı deneyime sahip beş kişiden oluşan tasarım laboratuvarı
+tarafından
+gerçekleştirilmektedir. Tasarım laboratuvarı, sezon öncesi analizlerini oluşturmak için global stil takibi
+platformlarından olan Peclers ve Tagwalk gibi platformları kullanarak uluslararası trend kaynaklarına
+ulaşmaktadır. Bu kapsamlı analiz, tüm kategorileri kapsamakta ve pazar ihtiyaçları ile zaman çizelgelerine
+uyum sağlamak üzere hassas bir şekilde yapılandırılmaktadır. Bu süreç sayesinde bugüne kadar, 75.0001in
+üzerinde trend tespit edilmiştir.
+Ürün Geliştirme
+Rakiplerine göre Koton'u farklılaştıran en önemli faktörlerden biri deneyimli Kumaş Ar-Ge ekibidir. Kumaş Ar-
+Ge ekibi yurt içi ve yurt dışındaki gelişmeleri dikkate alarak yeni kumaşlar belirlemeye odaklanmakta ve moda
+kumaşları proaktif olarak belirleyerek trendleri yakalamayı ve hızlı bir üretim süreci sağlamayı
+hedeflemektedir. Kumaş Ar-Ge ekibi, koleksiyonlarda kullanılmak üzere özel olarak tasarlanmış desenler
+sağlayarak, Şirket'in rekabette avantaj sağlamasını hedeflemektedir.
+Şirket, çeşitli kategorilerde aylık 2.000 yeni numune oluşturma kapasitesine sahip olup, kendi numune
+dikimhanesi sayesinde 48 saatlik bir süre içerisinde tasarım aşamasından numunenin oluşturulmasını
+sağlayabilmektedir.
+Şirketlin tasarım merkezi, Sanayi ve Teknoloji Bakanlığı tarafından akredite edilmiş olup, bu alanda öncü
+pozisyondadır. Ekibin 80 personeli, 76 projesi, 46 patenti ve Süleyman Demirel Üniversitesi, İstanbul Moda
+Akademisi, Nişantaşı Üniversitesi, İstanbul Teknik Üniversitesi ve Marmara Üniversitesi ile yedi alanda iş birliği
+bulunmaktadır.
+İş Yatırım Menkul Değerler A.Ş.
+19
+===== PAGE 20 =====
+KOTON MAĞAZACILIK TEKSTİL SANAYİ VE TİCARET A.ş.
+FİYAT TESPİT RAPORU
+1.2.3 Satış Kanalları
+Tablo 4: Satış Kanallarının Payları
+31.12.2023
+31.12.2022
+İŞ YATIRIM
+31.12.2021
+milyon TL
+Türkiye
+Perakende
+Şirket Mağazası
+Franchise
+E-ticaret
+Toptan
+Yurt Dışı
+Perakende
+Şirket Mağazası
+Franchise
+E-ticaret
+Toptan
+Toplam
+Kaynak: Şirket
+mn TL
+11.253
+9.093
+8.705
+388
+1.325
+835
+5.940
+5.411
+777
+521
+9
+17.194
+65,5
+52,9
+50,6
+2,3
+34,5
+31,5
+27,0
+100,0
+mn TL
+9.669
+7.887
+7.550
+337
+979
+802
+6.348
+5.744
+4.969
+775
+519
+85
+16.017
+60,4
+49,2
+47,1
+2,1
+39,6
+35,9
+31,0
+3,2
+100,0
+9.382
+7.384
+6.984
+400
+1.332
+666
+5.002
+4.623
+4.135
+487
+349
+30
+14.384
+65,2
+51,3
+48,6
+34,8
+32,1
+28,8
+3,4
+2,4
+100,0
+Koton Grubu, ürünlerini; i) doğrudan işlettiği mağazalar, Franchise mağazaları dâhil olmak üzere, yurt içi ve
+yurt dış markalı mağazaları, ii) internet sitesi olan koton.com ile Şirket mobil uygulamasını kapsayan e-ticaret
+kanalı ve Namshi, Myntra, Amazon, Trendyol, Fashion Days, Hepsiburada, Dante, Zalora, Zalando ile Jumia
+gibi çevrimiçi (online) pazaryerleri aracılığıyla ve iii) yurt içinde Boyner, Özdilek, Gencallar ve Çetinkaya gibi
+zincir mağazalara sahip müşterileri dâhil 300'ün üzerinde müşterisine ve yurt dışındaki müşterilerine toptan
+satış yoluyla satmaktadır.
+31 Aralık 2023 tarihinde sona eren yılda, Türkiye'deki mağazalar, yurt dışı mağazaları, e-ticaret (internet sitesi,
+mobil uygulama ve pazaryerleri dâhil) ve toptan satışlar, gelirlerin sırasıyla %52,9, %31,5, %10,7 ve
+31 Aralık 2022'de sona eren yılda ise, bu kanallar gelirin sırasıyla %49,2, %35,9, %9,4 ve %5,5'ini
+oluşturmuştur.
+Perakende
+Tablo 5: Koton Mağaza Sayısı
+Doğrudan işletilen mağazalar
+Türkiye'deki mağazalar
+Yurt dışındaki mağazalar
+Franchise mağazaları
+Türkiye'deki mağazalar
+Yurt dışındaki mağazalar
+Toplam
+Kaynak: Şirket
+2023
+327
+212
+115
+110
+29
+81
+437
+31 Aralık itibarıyla
+2022
+329
+218
+111
+111
+30
+81
+440
+2021
+346
+236
+110
+105
+33
+72
+451
+31 Aralık 2023 itibarıyla, Grup'un monobrand mağaza ağı 437 mağazaya ulaşmıştır. Bunlar, 212'si Türkiye'de,
+115'i yurt dışında olmak üzere 327 adet doğrudan işletilen mağazayı ve 29'u Türkiye'de, 81'i yurt dışında
+olmak üzere 110 Franchise mağazasını içermektedir. Monobrand mağazalar, Koton adını taşımakta ve bu
+mağazalarda sadece Koton ürünleri satılmaktadır. 19Arallk 2023 tarihi itibarıyla, mağazaların toplam satış
+İş Yatfrım Menkul Değerler A.Ş.
+20

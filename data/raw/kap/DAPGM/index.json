@@ -1,0 +1,78 @@
+{
+ "code": "DAPGM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1001332,
+   "publishDate": "11.02.2022 20:36:36",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "DAP GAYRİMENKUL GELİŞTİRME A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1001332_1.pdf",
+     "name": "TSSD (11022022).pdf",
+     "id": "4028328c7da7e73b017ee9d7c156635b",
+     "bytes": 199014
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1001338,
+   "publishDate": "11.02.2022 20:58:57",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "DAP GAYRİMENKUL GELİŞTİRME A.Ş Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1001338_1.pdf",
+     "name": "Fiyat Tespit Raporu_DAP Gayrimenkul Geliştirme.pdf",
+     "id": "4028328c7da7e73b017ee9ec8fe064e4",
+     "bytes": 5137957
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1001362,
+   "publishDate": "12.02.2022 15:52:39",
+   "kapTitle": "DAP GAYRİMENKUL GELİŞTİRME A.Ş.",
+   "stockCodes": "DAPGM",
+   "summary": "DAP GAYRİMENKUL GELİŞTİRME A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN İZAHNAME EK 5",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1001362_1.pdf",
+     "name": "EK 5 - BAĞIMSIZ HUKUKÇU RAPORU_1.pdf",
+     "id": "4028328d7da7e96d017eedfd34f84222",
+     "bytes": 3605159
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1003074,
+   "publishDate": "21.02.2022 10:35:37",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Dap Gayrimenkul Geliştirme A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1003074_1.pdf",
+     "name": "DAPGM Halka Arz Sonucu.pdf",
+     "id": "4028328d7da7e96d017f1b2b391a6687",
+     "bytes": 461546
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

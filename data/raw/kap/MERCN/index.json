@@ -1,0 +1,95 @@
+{
+ "code": "MERCN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 935854,
+   "publishDate": "10.05.2021 17:12:26",
+   "kapTitle": "MERCAN KİMYA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "MERCN",
+   "summary": "Mercan Kimya San. ve Tic. A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_935854_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c794d2f8a0179569d50a52a7e",
+     "bytes": 542885
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 935438,
+   "publishDate": "07.05.2021 19:38:36",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Mercan Kimya Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_935438_1.pdf",
+     "name": "MERCAN KİMYA FİYAT TESPİT RAPORU.pdf",
+     "id": "4028328d7902c29e017947afef19573e",
+     "bytes": 2356580
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 935370,
+   "publishDate": "07.05.2021 18:25:20",
+   "kapTitle": "MERCAN KİMYA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "MERCN",
+   "summary": "İzahname 1.Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_935370_1.pdf",
+     "name": "İZAHNAME 1. BÖLÜM.pdf",
+     "id": "4028328d7902c29e0179473ebd744da1",
+     "bytes": 1962702
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 936596,
+   "publishDate": "17.05.2021 18:09:09",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 937532,
+   "publishDate": "24.05.2021 17:52:44",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Mercan Kimya Sanayi ve Ticaret A.Ş'nin Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_937532_1.pdf",
+     "name": "Mercan Kimya Halka Arz Satış Sonucları.pdf",
+     "id": "4028328d794d3bd801799eda98961341",
+     "bytes": 255055
+    },
+    {
+     "n": 2,
+     "file": "sonuc_937532_2.pdf",
+     "name": "Mercan Kimya Idari Sorumlulugu Bulunan ve Icsel Bilgiye Erisimi Olanlar.pdf",
+     "id": "4028328d794d3bd801799eda989e1342",
+     "bytes": 145016
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

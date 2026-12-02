@@ -1,0 +1,106 @@
+{
+ "code": "BMSCH",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 938543,
+   "publishDate": "27.05.2021 23:10:20",
+   "kapTitle": "INVEST AZ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "IAZ, INVAZ",
+   "summary": "BMS Çelik Hasır Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_938543_1.pdf",
+     "name": "Tasarruf_Sahiplerine_Satış_Duyurusu.pdf",
+     "id": "4028328d794d3bd70179af3177224da0",
+     "bytes": 611425
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 938559,
+   "publishDate": "27.05.2021 23:14:49",
+   "kapTitle": "INVEST AZ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "IAZ, INVAZ",
+   "summary": "BMS Çelik Hasır Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_938559_1.pdf",
+     "name": "BMS_Fiyat_Tespit_Raporu_İmzali_17Mayıs.pdf",
+     "id": "4028328d794d3bd70179af640ad24f11",
+     "bytes": 2766286
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 938537,
+   "publishDate": "27.05.2021 23:08:39",
+   "kapTitle": "INVEST AZ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "IAZ, INVAZ",
+   "summary": "BMS Çelik Hasır Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_938537_1.pdf",
+     "name": "BMS_ÖZET.pdf",
+     "id": "4028328d794d3bd70179af1f52054b83",
+     "bytes": 2382280
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 938560,
+   "publishDate": "27.05.2021 23:21:43",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 939652,
+   "publishDate": "02.06.2021 17:08:02",
+   "kapTitle": "INVEST AZ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "IAZ, INVAZ",
+   "summary": "BMS Çelik Hasır Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_939652_1.pdf",
+     "name": "BMS_halkarazsonucları_02062021.pdf",
+     "id": "4028328c794d2f8a0179ccfce7913340",
+     "bytes": 339469
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 939823,
+   "publishDate": "03.06.2021 11:50:19",
+   "kapTitle": "INVEST AZ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "IAZ, INVAZ",
+   "summary": "BMS Çelik Hasır Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_939823_1.pdf",
+     "name": "BMS _Kap_İdarisorumluluğubulunan_ve _İçselbilgiyeerişimi olan.pdf",
+     "id": "4028328c794d2f890179d10ebcc052e5",
+     "bytes": 246207
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

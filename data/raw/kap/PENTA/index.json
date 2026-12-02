@@ -1,0 +1,114 @@
+{
+ "code": "PENTA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 933746,
+   "publishDate": "30.04.2021 20:33:31",
+   "kapTitle": "PENTA TEKNOLOJİ ÜRÜNLERİ DAĞITIM TİCARET A.Ş.",
+   "stockCodes": "PENTA",
+   "summary": "Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_933746_1.pdf",
+     "name": "Penta TSSD.pdf",
+     "id": "4028328c7902c29f017923cacd6861a8",
+     "bytes": 867515
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 933885,
+   "publishDate": "30.04.2021 22:15:28",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Penta Teknoloji Ürünleri Dağıtım Ticaret A.Ş.-Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_933885_1.pdf",
+     "name": "Penta Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7902c2a201792433b6c95cbb",
+     "bytes": 1866498
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 933733,
+   "publishDate": "30.04.2021 20:26:48",
+   "kapTitle": "PENTA TEKNOLOJİ ÜRÜNLERİ DAĞITIM TİCARET A.Ş.",
+   "stockCodes": "PENTA",
+   "summary": "Penta Teknoloji Ürünleri Dağıtım Tic. A.Ş.nin SPK tarafından onaylanan izahnamesi",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_933733_1.pdf",
+     "name": "Penta İzahname_1.Kısım_1-40.pdf",
+     "id": "4028328c7902c29f017923a517e55abd",
+     "bytes": 4150905
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 935550,
+   "publishDate": "10.05.2021 08:30:08",
+   "kapTitle": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ISMEN, IYM",
+   "summary": "Penta Teknoloji Ürünleri Dağıtım Ticaret A.Ş paylarının halka arzına ilişkin sonuçlar ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_935550_1.pdf",
+     "name": "KAP_Penta Satış Sonuçları.pdf",
+     "id": "4028328d794d3bd80179526ef08c0741",
+     "bytes": 40156
+    },
+    {
+     "n": 2,
+     "file": "sonuc_935550_2.pdf",
+     "name": "KAP_Penta İdari Sorumluluk.pdf",
+     "id": "4028328d794d3bd80179526ef0930742",
+     "bytes": 40818
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 935552,
+   "publishDate": "10.05.2021 08:32:24",
+   "kapTitle": "GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "GOZDE",
+   "summary": "Penta Teknoloji Ürünleri Dağıtım Ticaret A.Ş.?nin Halka Arz Sonuçları Hakkında",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_935552_1.pdf",
+     "name": "KAP_Penta Satış Sonuçları.pdf",
+     "id": "4028328d794d3bd8017952a0ef2d0797",
+     "bytes": 391125
+    }
+   ]
+  }
+ ],
+ "rejected_results": [
+  {
+   "kind": "sonuc",
+   "index": 932906,
+   "publishDate": "29.04.2021 22:54:13",
+   "kapTitle": "GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "GOZDE",
+   "summary": "Penta Teknoloji Ürünleri Dağıtım Ticaret A.Ş. Paylarının Halka Arzına İlişkin Sermaye Piyasası Kurulu Onayı Hk.",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": []
+  }
+ ]
+}

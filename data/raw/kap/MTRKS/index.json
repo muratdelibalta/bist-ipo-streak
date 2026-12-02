@@ -1,0 +1,84 @@
+{
+ "code": "MTRKS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 921467,
+   "publishDate": "29.03.2021 15:59:27",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Matriks Bilgi Dağıtım Hizmetleri AŞ paylarının halka arzına ilişkin tasarruf sahiplerine satış duyurusudur.",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_921467_1.pdf",
+     "name": "Tasarruf sahiplerine satış duyurusu.pdf",
+     "id": "4028328d7850aacb01787e0b3a1d0671",
+     "bytes": 271131
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 921208,
+   "publishDate": "26.03.2021 19:14:36",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Matriks Bilgi Dağıtım Sistemleri AŞ paylarının halka arzına ilişkin Sermaye Piyasası Kurulu tarafından onaylanan izahnamedir.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_921208_1.pdf",
+     "name": "İzahname 1-40.pdf",
+     "id": "4028328c7850aacb01786f1df935233d",
+     "bytes": 1364928
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 921232,
+   "publishDate": "26.03.2021 19:39:18",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 922804,
+   "publishDate": "02.04.2021 13:34:48",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Matriks Bilgi Dağıtım Hizmetleri AŞ'nin halka arz sonuçlarıdır.",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_922804_1.pdf",
+     "name": "Matriks Halka Arz Sonuc_20210402.pdf",
+     "id": "4028328c7850aacc017891f047f26baa",
+     "bytes": 288890
+    },
+    {
+     "n": 2,
+     "file": "sonuc_922804_2.pdf",
+     "name": "Matriks Halka arz Yuzde Besten Fazla Alan Yatirimci_20210402.pdf",
+     "id": "4028328c7850aacc017891f047fc6bab",
+     "bytes": 180124
+    },
+    {
+     "n": 3,
+     "file": "sonuc_922804_3.pdf",
+     "name": "Matriks Halka Idari sorumluluk_20210402.pdf",
+     "id": "4028328c7850aacc017891f048076bac",
+     "bytes": 232464
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

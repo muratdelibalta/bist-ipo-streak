@@ -1,0 +1,1853 @@
+===== PAGE 1 =====
+NFO YATIRIM MENKUL DEGERLERA. .
+I atılımevîm
+Katılımevim Tasarruf Finansman AŞ
+Fiyat Tespit Raporu
+3 Mayıs 2023
+atı ımevım
+INF
+DEĞE LER A.ş.
+TIR' ME
+hTh ren BüyThk
+niy hsr.
+o: 16
+697 7 75
+Kurumlar V-D. 4
+'s M: t. 271081
+===== PAGE 2 =====
+atılımevîm
+İçindekiler
+•
+o
+Kısaltmalar
+Raporun Anıacı & Etik ilkeler
+Yönetici Özeti
+Temel Yatırım Unsurları
+Riskler
+Şirket Profili
+Satışlar
+Finansal Analiz
+Değerleme Yöntemleri
+İndirgenmiş Nakit Akışı
+Piyasa Çarpanları
+Nihai Değer
+Sektör
+2
+Info Yatırım Kurumsal Finansman
+Sayfa
+3
+4
+6
+9
+12
+14
+18
+21
+27
+28
+35
+39
+40
+INFO
+y MENKU
+4 K 7 0.16 N
+fi 4/'
+===== PAGE 3 =====
+Info Yatınm Kurumsal Finansman
+atı ımevÎm
+KISALTMALAR
+Kl*ll
+ABD.
+ABD Doları, USD
+AOSM
+AR-GE
+BDFK
+BDDK
+BİST
+CEO
+EBITDA
+EBIT
+FKB
+FVFM
+GSYH
+İNA
+Info Yatınm
+Kurul, SPK
+KKO
+M.D.
+NPL
+ROE
+SMM
+TFRS
+TL
+YBBO
+Anonim Şirket
+Awupa Birliği
+Amerika Birleşik Deüetleri
+Amerika Birleşik resmi para birimi
+Ağırlıklı ortalama sermaye maliyeti
+Araştırma geliştirme
+Banka Dışı Finansal Kuruluşlar
+Bankacılık Denetleme 've Düzenleme Kurumu
+Borsa İstanbul
+İcra Komitesi Başkanı
+FAVÖK-Faiz Vergi Amortisman Öncesi Kar
+Esas Faaliyet Kan
+Firrna Değeri
+Finansal Kurumlar Birliği
+Finansal Varlıklan Fiyatlama Modeli
+Gayri Safi Yurtiçi Hasıla
+indirgenmiş nakim akımları
+Info Yatınm Menkul Değerler A.Ş.
+Sermaye Piyasası Kurulu
+Kapasite Kullanım Oranı
+Mewut Dşil
+Non-Performing Loan
+Özkaynak Getirisi
+Satılan Malın Maliyeti
+Türkiye Finansal Raporlama Standartları
+Türk Lirası
+Yıllık Bileşik Büyüme Oranı
+INF
+DEĞE
+ATIRIM MEN
+V n Bü»1kdMüz
+0:16 Ü
+021
+iş Kurumlu V.D. 4/R
+3 047m36787n)11 T
+3
+ER A.ş.
+75
+.No• 71081
+===== PAGE 4 =====
+lGÜîîffiâîm
+RAPOR ÖZETİ
+Raporun Amacı
+Info Yatırım Kurumsal Finansman
+Bu rapor, Info Yatırım Menkul Değerler A.Ş. (Info Yatırım) ile Katılımevim Tasarruf Finansman A.Ş.(Şirket) arasında 6 Ocak 2023
+tarihinde imzalanmasına karşın 9 Mart 2023, 31 Mart 2023 ve 3 Mayıs 2023 tarihlerinde güncellenmiş olan halka arza aracılık
+sözleşmesi kapsamında Şirket paylarının halka arzında fiyata esas teşkil edecek değerin Sermaye Piyasası Kurulu'nun 111.62-1 sayılı
+"Sermaye Piyasasında Değerleme Standartları Hakkında Tebliğ"i gereği Uluslararası Değerleme Standartları'na uygun olarak
+belirlenmesi amacıyla hazırlanmıştır.
+Etik İlkeler
+İşbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının Sermaye Piyasası Kurulu'nun 111.62-1 sayılı "Sermaye Piyasasında
+Değerleme Standartları Hakkında Tebliğ"i uyarınca Uluslararası Değerleme Standartları dikkate alınarak aşağıdaki etik ilkeler
+çerçevesinde hazırlandığını beyan ederiz.
+Yapılan değerleme çalışması sırasında dürüst ve doğru davranıimış ve çalışmalar Şirket ve Şirket pay sahiplerine zarar vermeyecek
+bir şekilde yürütülmüştür.
+Değerleme işini alabilmek için bilerek yanlış, yanıltıcı ve abartılı beyanlarda bulunulmamış ve bu şekilde reklam yapılmamıştır.
+Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamıştır.
+Önceden belirtenmiş fikirleri ve sonuçları içeren bir görev kabul edilmemiştir. Değerleme projesi gizlilik içerisinde ve basiretli bir
+şekilde yürütülmüştür.
+Müşterinin talimatlarını yerine getirmek için zamanında ve verimli bir şekilde hareket edilmiştir.
+Görev bağımsızlık ve objektiflik içinde kişisel çıkarlan gözetmeksizin yerine getirilmiştir.
+Görevle ilgili ücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme raporunda yer alan diğer bağımsız ve objektif
+tavsiyelere bağlı değildir.
+Raporda kullanılan bilgiler talebimiz üzerine Şirket tarafından sağlanmış bilgilerden oluşmaktadır.
+Sınırlayıcı Şartlar
+Değerlememizde kullanılan veriler, Şirket adına Aksis Uluslararası Bağımsız Denetim A.Ş tarafından 2020, 2021 ve 2022 dönemleri
+için hazırlanan bağımsız denetim raporuna, kamuya açık olan kaynaklardan elde edilen bilgilere, Bloomberg-Finnet-Rasyonet veri
+tabanına, talebimiz üzerine Şirket tarafından sağlanmış bilgilere ve diğer verilere dayanmaktadır.
+Info Yatırım değerleme çalışması kapsamında Şirket'in aktiflerinin fiziki mevcudiyeti ve kanuni mülkiyeüne ilişkin herhangi bir
+araştırma yapmamıştır.
+Değerleme çalışmasına esas teşkil etmek üzere Info Yatırım'a sunulan bi!gi ve belgelerin doğru olduğu, ticari ve hukuki olarak gizli
+ve beklenmedik herhangi bir durum veya engelin olmadığı varsayılmış, bu bilgilerin güvenilirliği ve doğruluğu teyit edilmemiştir.
+Şirket ortaklarının basiretli hareket ettiği ve Şirket yönetiminin konusunda uzman kişilerden oluştuğu varsayılmıştır. Kullan ilan geçmiş
+yıllara ait finansal bilgiler (özel bağımsız denetimden geçmiş finansal tablolar ve dipnotlar) Şirket yönetiminin ve bağımsız denetim
+firmasının görüşünden geçmiş olup, güvenilir bir kaynak olduğu varsayılmıştır. Farklı tarihlerdeki finansal verilerle değerleme
+yöntemleri ve ağırlıklandırmaların kullanılması durumunda farklı değerlere ulaşılabilir. Tarafımızca Şirket ile ilgili herhangi bir hukuki,
+vergisel ve finansal durum tespit çalışması yapılmamıştır.
+Değerlemesi Yapılacak Varlık
+Yapılan değerleme kapsamında Şirket paylarının tamamının değeri bulunarak I TL nominal değerli payın değeri hesaplanmıştır.
+INFO
+YA u NKUL
+ş.
+ERLE
+@kdwıllCÂ
+aza 7
+02166
+V.D. 4/8
+1081
+4
+===== PAGE 5 =====
+Info Yatırım Kurumsal Finansman
+atılımevîm
+Değerleme Tarihi & Rapor Tarihi
+Değerleme tarihi 23 Şubat 2023 olup rapor tarihi 3 Mayıs 2023'tür.
+Değerleme Para Birimi
+Yapılan değerleme çalışmasında para birimi olarak Türk Lirası kullanılmıştır.
+Değer Esası
+Değerleme görevinin koşulları ve amacına uygun şekilde değer esası olarak Pazar Değeri dikkate alınmıştır.
+Uluslararası değerleme standartları uyarınca Pazar Değeri, bir varlık ya da yükümlülüğün, uygun pazarlama faaliyetleri sonucunda,
+istekli bir satıcı ve istekli bir alıcı arasında, tarafların bilgili ve basiretli bir şekilde ve zorlama altında kalmaksızın hareket ettikleri
+muvazaasız bir işlem ile değerleme tarihi itibarıyla el değiştirmesinde kullanılması gerekli görülen tahmini tutardır.
+Sorumluluk Beyanı
+Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve 21/500 sayılı karan uyarınca Sermaye Piyasası Kurulu'nun 11.04.2019 tarih ve
+2019/19 sayılı haftalık bülteninde ilan edilen duyuruya istinaden;
+"Gayrimenkul Dışındaki Varlıkların Sermaye Piyasası Mevzuatı Kapsamındaki Değerlemelerinde Uyulacak Esaslar Başlığının F
+Maddesinin 9. Maddesi" çerçevesinde verdiğimiz bu beyan ile Sermaye Piyasası Kurulu'nun kararında belirtilen niteliklere sahip
+olduğumuzu ve bağımsızlık ilkelerine uyduğumuzu, Şirket Değerleme Raporu'nun bir parçası olan bu raporda yer alan bilgilerin sahip
+olduğumuz tüm bilgiler çerçevesinde gerçeğe uygun olduğunu ve bu bilgilerin anlamını değiştirecek nitelikte bir eksik!ik bulunmaması
+işin her türlü özenin gösterilmiş olduğunu beyan ederiz.
+Değerleme Çalışmasını Yöneten Uzmana İlişkin Bilgiler
+Hüseyin GÜLER, Genel Müdür Yardımcısı
+Hüseyin Güler, 2006 yılında Marmara Üniversitesi Sermaye Piyasası ve Borsa Bölümünden mezun olup, 2010 yılında Marmara
+Üniversitesi'nde Sermaye Piyasası alanında yüksek lisans derecesine sahip olmuştur. 2005 — 2013 yılları arasında Turkish Yatırım
+Menkul Değerler A.Ş.'de Kurumsal Finansman ve Araştırma departmanlarında görevler üstlenmiştir. 2005 yılından itibaren yapılan
+gerek lider olarak gerekse de konsorsiyum üyesi olarak girilen halka arzlarda aktif rol almış, şirket değerlemesi, halka arz, sermaye
+artırımına aracılık, pay alım teklifi projelerinde çeşitli görevler üstlenmiştir, Mart 2013 — Nisan 2019 dönemleri arasgnda AI Capital
+Yatırım Menkul Değerler AŞ.'de kurumsal finansman müdürü olarak görev yapmış olan Hüseyin GÜLER, 9 şirketin halka arz projesi,
+2 şirketin de özel sektör bono ihracı projelerinde görev almıştır. Bununla birlikte halka arz konsorsiyum üyelikleri, sermaye artırımı,
+pay alım teklifi ve ayrılma hakkı işlem!erine aracş!ık, marka ve şirket değerlemesi projelerini aktif olarak yürütmüştür. 2019 yılı Nisan
+ayından itibaren Info Yatırım'da kurumsal finansmandan sorumlu genel müdür yardımcısı olarak görev yapan Hüseyin Güler, Info
+Yatırım bünyesinde 14 şirketin halka arz projesi, 7 şirketin özel sektör bono ihracı, çeşitli şirketlerin sermaye artırımı, pay alım teklifi
+& ayrılma hakkı ve değerleme projelerini yürütmüş olup, Sermaye Piyasası Faaliyetleri Düzey 3, Türev Araçlar ve Kurumsal Yönetim
+Derecelendirme Lisansı'na sahiptir.
+INFO
+ENK
+Y TIR
+ER R A.ş.
+rey
+No:4 K.•7 D: 16 Üm
+15
+iş Kupumlar V.D. 4 m :z:,
+s w: Tt.st.w: 71081
+===== PAGE 6 =====
+NFO YATIRIM MENKUL DEGERLER AŞ.
+KATILIMEVİM FİYAT TESPİT RAPORU
+Değer
+Piya* Değeri
+Sermaye
+Başı Fiyat (TL)
+Bilanço (mTL)
+Aktifler
+Yükümlülükler
+Özkaynaklar
+Değer Çarpanları
+FIK 2022112
+FIK 2023T
+PD/DD 2022112
+PD/DD 2023T
+YükümlülükJÖzkaynak 2022112
+mTL
+2.015
+150
+13,43
+2022112
+1.001,2
+720,0
+281,2
+17,4x
+6,7x
+7,2x
+3,5x
+2,6x
+O
+Regülasyonla Artan Güven ve Güçlü Büyüme
+2018 yılında kuruldu. 2018 yılında kurulan Şirket faaliyetlerine, Şirket
+ile üyelik sözleşmesi imzalayanların bir araya belli şartlarla
+tasarruflarını birleştirip konut ya da taşıt almalarmı sağlayan bir
+organizasyon şirketi olarak başlamıştır. Finansal Kiralama, Faktoring
+ve Finansman Şirketleri Kanunu ile Bazı Kanunlarda Değişiklik
+Yapılmasına Dair Kanun ile 6361 Sayılı Kanun kapsamına "tasarruf
+finansman faaliyeti" ve "tasarruf finansman şirketi" tanımları eklenmiş
+ve Şirket faaliyetleri ilgili yasal düzenleme kapsamına alınmıştır. Yeni
+düzenlenen kanunla şirket tasarruf finansmanı şirketi statüsüne
+alınmış olup banka dışı finansal kuruluşların üye olduğu Finansal
+Kurumlar Birliği üyesi haline gelmiştir. 2021 yılında Şirket; tasarruf
+finansman modelini güçlendirmek maksadıyla 23.01.2020 tarihinde
+toplam 50.000.000 TL değerinde sermaye ile kurulmuş olan
+Meskenfinans ile devralma yoluyla birleşme gerçekleştirmiştir. Cari
+durum itibari ile 150 mn TL sermayeye sahip olan Şirket
+Türkiye'nin 7 bölgesinde 68 adet şube ve 760 çalışanı ile
+faaliyetlerini gerçekleştirmektedir.
+BDDK regülasyonu ile sektöre guven arttı. 2021 yılında 7292 Sayılı
+Kanun ile sektör regüle edilmiş ve tasarruf finansmanı sektöründe
+faaliyet gösteren firmalara intibak süresi tanınmıştır. ilgili süreçte BDDK
+onayı ile 29 şirket tasfiye edilirken Katılımevim lisans alan 6 şirketten
+biri olmuştur. İntibak süreci sonunda sektörde firma sayısının önemli
+oranda azalması ile rekabet intibak öncesi döneme nazaran azalmıştır.
+İntibak ile rekabetin gerilemesi ve sektöre artan güven Şirket için
+oldukça olumludur.
+Sektörün üzerinde büyüme ve karlılık dikkat çekmekte. İntibak
+yasasının oluşturduğu olumlu atmosfer 2021 yılında pandemi olmasına
+rağmen gelirlerde güçlü büyümeyi beraberinde getirmiştir. Sektöre
+artan güven ve azalan şirket sayısının etkisi ile gelirlerdeki
+büyüme 2022 yılında da devam etmiş ve gelirler yaklaşık %148
+oranında artarak 461,9 mn TL seviyesine ulaşmıştır. 2020-2022
+arası satışlardaki yıllık bileşik büyüme oranı %124,7 olurken kardaki
+bileşik büyüme oranı ise %749 seviyesinde gerçekleşmiştir. İfade
+edilen büyüme oranlan finans sektörü için sırası ile %74 ve %136
+oranında gerçekleşerek Katılımevjm büyüme oranlannın oldukça
+altında kalmıştır. Türkiye'nin genç ve dinamik nüfus yapısı, OECD
+ortalamasının altında ev ve otomobil sahipliği, negatif reel faiz
+politikasının ev ve otomobile olan talebi artırması, hatırı sayılır sayıdaki
+muhafazakar müşteri kitlesinin sahip olduğu potansiyel, sektörün
+büyümesi için önemli faktörler olarak öne çıkmaktadır.
+Değerleme. Şirket değerlemesi için İNA ve piyasa çarpanları
+yaklaşımları kullanılmış ve 2.015 mn TL halka arz değeri tespit
+edilmiştir. Belirlenen değer 2022 gerçekleşen ve 2023 beklenen net
+kar verilerine göre sırasıyla 17,4x ve 6,7x F/K çarpanlarına işaret
+etmektedir. 2023 yılı Ocak ve Şubat ayı verilerinin net kar ve
+EBlTDA'daki büyümeyi destekliyor olması, Şirket'in yatırımlarını
+büyük oranda tamamlamış olması, SPK'ya 2023 ve 2024 yılları
+performansı için taahhüt verilmiş olması, BDDK sürecinin devam
+eden pozitif etkisi ve şube verimliliğin ilerleyen yıllarda etkisini
+daha iyi gösterecek olması nedeniyle Şirket değerinin 2023T F/K
+çarpanına bakarak değerlendirilmesi gerektiği kanaatindeyiz.
+Şirket'in sektörünün oldukça üzerinde büyümesi cari
+çarpanlardan ziyade beklenti çarpanlarım (2023T F/K) öne
+Piyasa Çarpanları
+BİST Finans
+Yurtdış Çarpanlar
+Piyasa Çarpanları
+BİST Finans
+Yurtdış Çarpanlar
+Öm er Burkay
+FIK 2022/12
+9,5x
+PD/DD 2022/12
+ı,6x
+Ort. Yapısı (2022/12)
+%80
+Serdar Turhan
+INFO
+YAT at. R .Ş.
+çıkarmaktadır,
+Gelir Tablosu (mTL)
+Net Satışlar
+EBITDA
+EBffDA Marjı
+Net Kar
+2020
+91,5
+14,7
+2021
+186,2
+53,0
+280/0
+27,2
+2022
+461,9
+189,6
+4196
+115,5
+2023T
+854,9
+468,0
+55%
+300,6
+===== PAGE 7 =====
+31
+50,0
+45,0
+40,0
+35,0
+30,0
+25,0
+20,0
+15,0
+10,0
+atılımevîm
+Yatırım Tezi
+Grafik:l İntibak süreci ile oluşan tek seferlik giderlerin ortadan kalkması, şube
+başı cironun artması ile 2022 yılında %41 bandına oturan EBITDA marjının
+şube başı cironun artmaya devam etmesi ile %51-52 bandma oturması
+Kaynak: şirket
+Kaywk • Ş4rkd
+Info Yatırım Kurumsal Finansman
+Grafik:2 Regülasyonların etkisi ile azalan rekabet, komisyon ücretlerinin %6,9
+seviyesinden 2022 yılında %9,5 seviyesine kadar çıkmasının arkasındaki en
+önemli faktörlerden...
+beklenmekte...
+EBffDA & EBffiDA M:
+T%arruf Finansman (mn TL) & Orgaüasyon (kret Oranı (%)
+1200
+1000
+800
+400
+200
+2ğ5%
+53
+2021
+600
+506
+400
+300
+20C
+IOC
+2022
+2023T
+626
+2024T
+— —EBITDA Mağ
+770
+2025T
+51,796
+893
+2026T
+91
+Tasarruf Finansmanı
+796
+186
+2021
+462
+7,096
+4,00/0
+20:6
+OCİo
+2022
+.ııı.•• EBITDA (mTL)
+Organizasyon Ücreti Oranı
+Kaynak: Şirket rahminlâd
+Grafik:3 Şubeleşme yatırımlarının hemen hemen tamamlanması ile ilerleyen
+dönemlerde yatırım/satlş rasyosunun azalarak %1,1 bandına
+beklenmektedir...
+YATIRIM ORANI
+Grafik:4 Şube sayısı yıllık %78, sözleşme hacmi ise yıllık ortalama %122
+büyüyerek sırası ile 65 ve 4.868 mn TL seviyesine yükseldi...
+Saysı & Sözleşme Fhcmi
+50
+2021
+25,2
+23
+2022T 2023T
+Yatınm (mTL)
+28,7
+2.32"
+2024T 2025T
+Yatınm/Satlş
+19,4
+2026T
+oturması
+21,9
+2027T
+70
+60
+30
+20
+10
+6. cm
+4.ow
+3.000
+2.000
+1.000
+11
+2019
+2320
+Kaynak: Şirket
+30 %
+60,00/0
+50,00/0
+0,00/0
+60,00/0
+40,00/0
+7
+32
+'413
+Ortalama Şube Say ısı
+2022
+Sözleşme Hacmi (mn TL)
+Grafik:5 Gerek hacim gerekse adet olarak araç sözleşmelerinin 2022 itibari ile
+diğer yıllar ortalamasının üstüne çıktığı görülmekte...
+Sözleşme Medi ve Krdmı
+Grafik:6 Değerleme çarpanlarının tespitinde en önemli faktörlerden olan satış
+ve net kar büyümesi rasyolarında Katılımevim finans sektörünün üzerinde...
+25.000
+20.000
+15.000
+20.000
+6.000
+Kaynak: Şirket
+3.912
+2019
+Sözleşme Adedi
+55.7%
+10.733
+2020
+14.651
+2021
+57,80/0
+41,00/0
+18.283
+2022
+Araç Sözleşmesi Oranı (Adet, 0/0)
+—a—Araç Sözleşmesi Oranı (Hacim, 96)
+Ka•mak:
+7492
+Net Kar Büyümesi
+şımet
+BET Finans & Katimeyim
+Satış Büyümesi
+Katılımevim BİST Finans
+INFO
+YA IM 9 ENKULDÇ R
+y Mh Adnan
+D: 16
+Fax: 021
+Ş Kururrw V-D.
+ROE
+sas
+75
+. 271081
+===== PAGE 8 =====
+atılımevîm
+Değerleme
+Halka arz iskontosu öncesi 2.505
+mn TL adil piyasa değeri elde
+edilirken halka arz iskontosu
+sonrası 2.015 mn TL değere
+ulaşılmıştır
+İNA 'dan hesaplanan değere %80;
+BİST Finans Endeksi ve yurtdışı
+benzerlere sırasıyla %10 ve %10
+ağırlık verilmiştir
+Halka arz fiyatı ile belirlenen
+Şirket değeri, 2022'de
+gerçekleşen ve 2023 yılı için
+beklenen net kar verilerine göre
+17,4x ve 6,7x F/K çarpanlarına
+işaret etmektedir
+Duyarlılık analizinde Şirket değer
+aralığı 585 mn TL ve 2.802 mn TL
+bandında hareket etmektedir
+Grafik: 9 Duyarlılık
+Firma Değeri Kırılımı
+De vam Eden
+Değer
+Projeksiyon
+Döneni
+Info Yatırım Kurumsal Finansman
+Değerleme Özeti
+%20 halka arz iskontosu. Şirket'in iç dinamiklerini ve Yönetim'in beklentilerini
+yansıtan İNA yöntemine %80 ağırlık verilirken mevcut piyasa algısını da yansıtmak
+adına piyasa çarpanlarına %20 ağırlık verilerek şirket değeri tespit edilmiştir. Piyasa
+çarpanlarında Şirket'in finans şirketi olması sebebiyle BİST Finans endeksi ve
+yurtdışı benzerler kullanılmıştır. Şirket'in yurtiçi ve yurtdışında işlem gören tam
+benzer bir rakibinin bulunmaması, özgün finans modeli ve sektöre göre hızlı büyüme
+potansiyeli nedeniyle çarpanlara daha düşük ağırlık verilmiştir. Geleneksel
+değerleme metodolojilerine göre halka arz fiyatı belirlenirken tespit edilen değere
+%20 halka arz iskontosu uygulanmıştır. Baz değere ek olarak iyimser ve kötümser
+nakit akış modellemesi ve piyasa çarpanlarına göre duyarlılık yapılmış, baz değer
+için değer aralığı belirlenmişür.
+Değerlenp Özeti
+Metodolojiler
+BİST Finans
+Yurtdışı Benzerler
+Halka kz Piyasa Değeri
+Halka Arz Iskontosu
+Nihai Değer
+Deqer Carpanları
+EV/EBITDA
+EV/Net satış
+PD/DD
+İNA Duyarlılık Analizi
+Değer (mTL)
+2.919
+776
+928
+2.505
+-Zu-76
+Mırlık Pay Başı Değer (TL)
+80,00/0
+10,00/0
+IOO%
+2022
+10,0
+17,4
+4,1
+19,46
+517
+6,19
+1670
+13,43
+2023T
+m.d.
+Piyasa çarpanları ve İNA yaklaşımı için iyimser ve kötümser senaryolar simüle
+edilmeye değerin oynaklığı ortaya konulmuştur. Baz senaryoda İNA
+değerinin yaklaşık %61 ,7'si projeksiyon dönemindeki beklentilerden kaynaklanırken,
+İNA modeli iyimser ve kötümser senaryolarda 1.868-2.802 mn TL bandında hareket
+etmektedir. Tüm değer senaryoları ise 585 mn TL ve 2.802 mn TL bandında hareket
+etmektedir.
+(1) BET Finans
+(2) Yurtdışı Benzerler
+8
+585 mTL
+728 mTL
+1.868 mTL
+2.015 mTL
+INFO
+Y İRİM NKUL
+ray Mh.
+aza 7
+874 mTL
+1.008 mTL
+2.802 m TL
+ş.
+71081
+===== PAGE 9 =====
+atılımevîm
+Temel Yatırım
+Unsurları
+Şirket, düşük borçluluk, sade
+bilanço ve faaliyet yapısı, artan
+karlılık ile önemli bir konumda yer
+alıyor
+Finansman sağlama öncesinde
+müşterilerin bir dönem taksit
+ödemeleri gerçekleştirmeleri
+müşterilerin kredibilitesini test
+anlamında tasarruf finansman
+modelini kredi modeline göre bir
+adım öne çıkarıyor
+6361 sayılı kanun sektörü regüle
+ederek sektöre olan güveni artırdı.
+Yeni regülasyonla azalan firma
+sayısı rekabetin gerilemesine sebep
+olurken bu durumun karlılığı olumlu
+etkilemesi beklenmekte
+Uygun bir planlama ile tasarruf
+finansman modelinin fonlama
+maliyeti banka kredi maliyetlerinin
+altında kalabilir
+Info Yatırım Kurumsal Finansman
+Değerleme görüşü. Yükselen nüfusun etkisi ile düğenli olarak anan talep, BDDK'nın
+düzenlemeleri sonrası sektöre artan güven, intibak sürecinin sonunda azalan finna
+sayısı nedeniyle düşen rekabet, muhafazakar müşteri kitlesi için altematif sayısının az
+olması, bankalara kıyasla düşük kaşıhk oranlan ve vade uyumsuzluğunun daha düşük
+seviyelerde olması, Türkiye'nin araç ve ev sahipliği anlamında OECDI ortalamasının
+oldukça altında olması ve negatif reel faiz politikasının gayrimenkul ve otomobillere
+olan talebi artırması sektörü öne çıkanrken 2020-2022 arasında satış ve net kar
+rakamında güçlü büyüme, yüksek özkaynak karlılığı, nakit oluşturan ve karlı iş modeli
+nedeniyle sahip olunan düşük borçluluk ile düşük ilişkili taraf işlem hacminin bir sonucu
+olarak güçlü ve sade bilanço, şubeleşmenin hemen hemen tamamlanmış olması
+nedeniyle ilerleyen dönemler için düşük yatırım ihtiyacı Şirket'i ön plana çıkarmaktadır.
+Müşteri kredibilitesini önceden test etme imkam: Tasarruf finansmanının, finans
+sektöründen en önemli farkı tasarruf etme şartına bağlı olarak yapılmasıdır. Sektörün
+bankalardaki kredi sisteminden farkı, finans olarak temin edilecek paranın, müşteriye
+hemen değil, belirli bir sürecinin sonunda verilmesidir. Böylece finansman kullanacak
+müşterinin öncesindeki dönemde ödeme yapabilme kabiliyeti test edilebilmektedir. Bu
+durum ve aynı zamanda finansmanın ev, araba ve çatılı iş yeri satın alımında
+kullanılıyor olması olası bir borç ödeme aksamasında varlıkların likidite edilerek
+Şirkefin sağlamış olduğu finansmanı geri alabilme imkam sunmaktadir. Ek olarak
+müşteriler, konut finansmanı kullanma hakkını elde ettiğinde Şirket tarafından yine de
+kredi tahsis değerlendirmesine tabi tutulmaktadır. Söz konusu değerlendirme, Şirketin
+finansman tahsisi birimi tarafından, müşterilerce ve gerekli görüldüğü haller
+bakımından müşterilerin kefillerince temin edilen gelir belgelerinin değerIendirilmesi ile
+sağlanmaktadır. Tahsis aşamasında gerekli görülmesi halinde müşterilerin kredi
+geçmişleri, müşterilerin Findeks ve KKB (Kredi Kayıt Bürosu) kayıtlarından sorgulanma
+yapılması suretiyle bir kredi değerIendirmesine tabi tutulmaktadır. DeğerIendirme
+neticesinde ise; kredibilitesi yetersiz olan müşterilere finansman kullandırımı
+sağlanmamakta ve Şirket'e ödedikleri peşinat ve taksitler de iade edilmektedir.
+İntibak süreci sonunda sektöre güven arttı. 2021 yılında 7292 Sayılı Kanun ile
+sektör regüle edilmiş ve tasarruf finansmanı sektöründe faaliyet gösteren firmalara
+intibak süresi tanınmıştır. Bu dönemde Şirket, getirilen şartlara uyacağın: belirtmiş ve
+intibak sürecine girmiş, 29 tasarruf finansman firması ise tasfiye edilmiştir. Şirket,
+intibak sürecini tamamlamış ve BDDK'dan faaliyet iznini almıştır. İntibak süreci
+sonunda sektörde firma sayısı azalmıştır. Firma sayısının azalmasına ek olarak
+BDDK'nın getirmiş olduğu yeni kurallar gerçeği finansman sağlanacak dönemlerin
+vadenin %40'ından önce gerçekleşemeyecek olması ve tasarruf finansman
+şirketlerinin önemli bölümünün tasfiye sürecine girmiş olması nedeniyle rekabet kayda
+değer oranda azalmış ve bu durum tasarruf finansman şirketlerinin bilanço ve
+finansman yapısında iyileşmeler sağlaması beklenmektedir. BDDK'nın devreye
+girmesi ve bilançoların güçlenmesi ile insanların sektöre olan güveni artmıştır. Nitekim
+intibak yasasının hemen sonraki yıl pandemi yılı olmasına rağmen gelirler kayda değer
+oranda artış göstermiştir. Güvenin artmaya devam etmesi ve pazardaki şirket sayısının
+azalması ile de gelirlerdeki büyüme 2022 yılında da devam etmiş ve yaklaşık %148
+oranında artarak 461,9 mn TL seviyesine ulaşmıştır. Gelirlerdeki pozitif duruş 2023
+yılının ilk iki ayında da gözlenmiştir.2
+Düşük finansman maliyeti. Tasarruf finansman modelinde organizasyon ücreti
+haricinde herhangi bir ek maliyet bulunmamaktadır. Organizasyon ücreti ise toplam
+finansman tutarının yaklaşık %9,5'i olup söz konusu ücret tek seferliktir. Özellikle
+çekilişli modellerde hemen hemen vadenin başında finansman sağlama imkanı
+bulunmaktadır. Örneğin 5 yıl vadeli bir finansman grubunda 3. ayda finansmanın
+sağlanması ile yıllık fonlama maliyeti kişi için yaklaşık %2 (%9,515) olarak
+gerçekleşmektedir. Bu oran kredi maliyetlerinin oldukça aşağısındadır. Çekilişsiz
+modellerde ise vadenin %40'ı dolar dolmaz finansman sağlanmakta ve bu durum kalan
+vade için aslında bir nevi faizsiz kredi' anlamına gelmektedir. Doğru bir planlama ile
+ilgili iş modelinde finansman maliyeti banka kredi faizlerinin oldukça altına çekilebilir.
+INFO
+TIRIM ENKUL
+ş.
+ray Mh,
+Plaza 2.
+Tel:
+976 M Fu: 021 9.
+5
+'s Na• • 271M1
+1 https://www.oecd.org/housing/data/affordable-housing-database/
+2 2023 yılı Ocak ve Şubat ayında ortalama özleşme büyüklüğü 700 mn TL ile 2022 yılı ay oftalaması olan 405 mn TL'nin oldukça üzerindedir.
+9
+===== PAGE 10 =====
+atılımevîm
+Temel Yatırım
+Unsurları
+Tasarruf finansman modelinde batık
+fonlama oram bankalara kıyasla
+oldukça düşük seviyede
+Genç ve dinamik nüfus yapısının araç
+ve gayrimenkule olan ilginin
+devamlılığım sağlaması bekleniyor
+Araç ve ev sahipliği anlamında AB*
+ortalamasının altında olunması
+gelecek için önemli bir potansiyel
+Tasarruf finansman modelinde vade
+uyumsuzluğu bankacılık sistemine
+göre çok daha düşük seviyede
+Gayrimenkullerin yatırım aracı olarak
+görülmesi sektöre olan talebi
+artırırken negatif reel faiz ortamı bu
+durumu desteklemekte
+Info Yatırım Kurumsal Finansman
+Bankalara kıyasla düşük batık finansman oranı. Bankalar sadece gayrimenkul ya
+da araç alımı için kredi vermemekte birpk sektöre kredi sağlamaktadır. Bu durum
+bankaların çok sayıda sektörün riskine tabi oldukları anlamına gelmektedir. Olası bir
+kriz anında sektörlerin önemli bölümünde oluşan risk ve riskin öngörüiebilirliğin
+azalması nedeniyle bankalar genellikle sağladıkları kredi tutarlarını aşağı çekmekte
+hatta kimi zamanlarda kredileri dondurmaktad ırlar. Bununla birlikte tasarruf finansmanı
+şirketleri ise sadece genel olarak gayrimenkul ve taşıt alımı için finansman sağlamakta
+ve finansman karşılığında alınan varlığı ipotek etmekte ya da rehin almaktadır. Ek
+olarak tasarruf finansmanı modelinde kullandırılan finansmanın yaklaşık %40'ının
+zaten finansman sağlanmadan önce tahsil edilmiş olmakta, kullandırılan finansman
+karşılığında değeri genellikle finansmanın çok daha üzerinde olan varilklar ipotek
+alınmaktadır. Finansmanın sağlandığı döneme kadar müşteri taksit ödemelerini
+gerçekleştirmekte ve dolayısıyla tasarruf finansman modelinde finansman; kullanan
+kişinin borç ödeme kabiliyeti önceden test edilebilmektedir. Ayrıca finansman
+sağlanma aşamasında müşterinin kredibilitesi değerlendirilmekte ve gerekli görülürse
+herhangi bir finansman sağlanmamakta, başlangıçta alınan organizasyon ücreti ile
+müşteriden tahsil edilmiş olan tutarlar müşteriye iade edilmektedir. Bu nedenlerden
+dolayı tasarruf finansmanı şirketlerinin batık finansman oranları bankalara kıyasla
+oldukça düşüktür. Katılımevim özelinde şu ana kadar kullandırılan finansmanın
+31.12.2022 itibari ile sadece %0,81 'i kadarı takipteki alacaklara geçmişör. Bu veri
+bankalarda yaklaşık %3-5 civarındadır. İfade edilen sebepler nedeniyle olası kriz
+anlarında özellikle bankalar birçok farklı sektörün riskine maruz kaldıklarından kredi
+musluklarını kapatırken düşük batık kredi oranları olan tasarruf finansmanı şirketleri
+müşterilerine finansman sağlayabilmektedir. Bu nedenle ilerleyen dönemlerde tasarruf
+finansmanı şirketlerine olan ilginin daha artması muhtemeldir.
+Dinamik nüfus yapısı ve büyüyen ekonomi sektörü desteklemekte. Türkiye'de
+nüfus artış hızı dünya ortalamasına yakın olup genç nüfus oranı da Avrupa
+ortalamasının üzerindedir. Bu durum konut ve otomobile olan talebin canlı kalmasını
+sağlamaktadır. Bu nedenle orta ve uzun vadede konut ve otomobile olan talebin canlı
+kalması ve dolayısıyla tasarruf finansmam modellerine olan ilginin devam etmesi
+beklenebilir.
+Türkiye'de ev ve araç sahipliği oranı OECD ortalamasının altında. OECD 2020 yılı
+verileri göz önünde bulundurulduğunda, Türkiye'de ev sahipliği oranımn %56 olduğu
+görülmektedir. Avrupa Birliği ülkeleri ortalaması %75; OECD ülkeleri ortalaması ise
+%71 ,50'dir. Dolayısıyla, Türkiye'deki mevcut ev sahipliği oranı Avrupa ve OECD
+ülkelerine göre oldukça düşüktür. AB ülkelerinde her 1000 kişiye düşen otomobil
+sayısının 560 ve ilgili istatistiğin Türkiye'de 157 olduğu dikkate alındığında araç
+sahipliği açısşndan da önemii bir potansiyel görülmektedir. Bu nedenle sektörün ana
+faaliyet konusunu oluşturan konut ve taşıt finansmanı ihtiyacının ülkemizde çok güçlü
+olduğu ve sektörde yer alan firmalar için pazarın gelecek yıllarda büyümeye devam
+edeceği öngörülmektedir.
+Mevduat/kredi vade uyumsuzluğu faizlerin yüksek seyreünesine neden olmakta.
+Bankacılık sektöründeki vade uyumsuzluğu tasarruf modelinde bulunmamaktadır.
+Ülkemizin bankacılık sisteminde kısa vadeli mevduatlar hala önemli bir yer
+tutmaktadır. 3Bu vade yapısı halen ülkemizde uzun vadeli konut ve taşıt kredisi
+kullandırılabilmesinin önündeki en büyük engeldir. Mevduat/kredi vade
+uyumsuzluğundan dolayı konut ve taşıt kredisi faizleri yüksek seyredebilmektedir.
+Tasarruf finansman sistemi ise belli bir süre tasarrufa etmeye dayalı olduğundan ve
+kaynak olarak katılımcıların kendi birikimlerini kulland ığından hem uzun vadeli hem de
+düşük maliyetli bir kaynak olarak öne çıkmaktadır.
+Negatif reel faiz konut talebini artırdı. Sürdürülen negatif reel faiz politikası
+neticesinde birikimlerini enfasyona karşı erimesini engellemek isteyen yatırımcılar
+ellerindeki tutarları negatif faiz nedeniyle faize yatıramadık!arından gayrimenkul
+yatırımları tasarruflarını değerIendirmek önemli bir seçenek olmaktadır. Diğer bir ifade
+ile negatif reel faiz ortamının devam etmesi halinde gayrimenkullere olan talebin
+yukarıda belirtilen nedenlerle artması beklendiğinden Şirket'in faaliyetlerine ilginin
+artması beklenmektedir.
+INFO
+Y IR'M MENKUL
+ERLER A.ş.
+ay Mh, yükdmiz
+8,4.
+19 26 00 Fu: 0216 fi
+Kumrn)arV.D. 4/8
+5
+M: 047m3678tcmıı Tk:.se.No: 71081
+*https://ec.europa.eu/eurostat/databrowser/view/lLC LVH002
+3
+BDDK 2023 Ocak ayı verilerine göre ülkemizdeki yurt içi yerleşik TL mevduatların %80'inin vadesi 3 ay ve daha kısadır. https:ffwww.bddk.org.tr/BuftenAyIik
+10
+===== PAGE 11 =====
+atılımevîm
+Temel Yatırım
+Unsurları
+Muhafazakar müşteri kitlesi gelirlerin
+devamlılığı için önemli bir destekleyici
+Şubeleşmenin hemen hemen
+tamamlanmış olmasının jlerleyen
+dönemlerde yatırım harcamaları aşağı
+çekmesi beklenmekte
+Nakit yaratan iş modeli ve yüksek
+özkaynak karlılığı ile sağlanan düşük
+borçluluk dirençli bir bilanço yapısına
+işaret ediyor
+Info Yatırım Kurumsal Finansman
+Muhafazakar müşteriler önemli potansiyel. İslami hassasiyet nedeniyle faizli kredi
+kullanmaktan kaçınan müşteriler almak istedikleri gayrimenkul ve araçların finansmanı
+için konvansiyonel bankalardan kredi kullanmamaktadırlar. Bu tarz müşteriler için
+tasarruf finansman modeli önemli bir alternatif oluşturmaktadır. Diğer bir ifade ile kredi
+faizlerinin tasarruf finansman modelinin maliyetine kıyasla daha cazip olduğu
+durumlarda dahi muhafazakar müşteriier tasarruf finansman modelini tercih
+edeceklerdir. Bu durum tasarruf finansman modeli için hatırı sayılır bir müşteri tabanı
+anlamına gelmektedir.
+Yatırımlar büyük oranda tamamlandı. Sektörde şirketlerin gerçekleştirdiği yatırım
+harcamalarının büyük bölümü şubeleşme aşamasında katlanılan harcamalardan
+meydana gelmektedir. şirket 2023 Ocak itibari ile 68 şube sayısına ulaşmış durumdadır.
+Şirket yetkililerinin ifadelerine göre faaliyette optimum verimliliğin sağlanabilmesi için her
+şehirde şubeleşme yerine her bölgede belli başlı şehirlerde şube kurulması yeterlidir. Bu
+nedenle Yönetim yaklaşık 80 şube ile optimumum yapıya ulaşılabileceğini beyan
+etmiştir. Bu durum Şirket'in şubeleşme yatınmını hemen hemen tamamladığı anlamına
+gelmektedir. Şirket'in yaklaşık 4 senedir faaliyette olması personelin de sektörle alakalı
+yeteri kadar tecrübe edinmiş olduğunu göstermektedir. Bu durum gelecek dönemlerde
+yatırım harcamasının geçmiş yıllara nazaran daha az olması gerektiğini ifade ettiğinden
+Şirket yatırım harcamaları anlamında oldukça avantajlı bir konumdadır. Yatırım
+harcamalarının azalmasının beklenmesi karlılık ve temettü potansiyeli açısından
+olumludur.
+Yüksek özkaynak karlılığı ile özkaynaklarda önemli büyüme. Şirket'in özkaynak
+rakamı 2020 yılında 50,5 mn TL'den 2021 yılında Meskenfinans birleşmesi, BDDK'nın
+intibak süreci gereği talep ettiği sermaye artışı ve net dönem karının etkisi ile 2021
+yılında 114,3 mn TL'ye kadar yükselmiştir. Ek olarak mesken finans birleşmesi ile
+mesken finansa ait geçmiş yıl zararları da kurumlar vergisi oranının %25 olduğu sektörde
+önemli bir avantajı ifade efrnekle birlikte değerlemede göz önünde bulundurulmamıştır.
+2022 yılında ise müşteri sayısındaki yükseliş ile araç ve gayrimenkul değerlerinde
+meydana gelen artışın etkisinin doğal bir sonucu olarak organizasyon ücreti gelirleri
+geçen seneye kıyasla %148 artmıştır, Sözleşme adedindeki artış ise 2019-2022 arası
+dönem için yıllık %67,2 bileşik büyüme oranına işaret etmektedir. Gelirlerdeki bu artış
+net karın 2021 yılına kgyasla %324 artarak 27,2 mn TL'den 115,5 mn TL'ye ulaşmasını
+sağlamıştır. Karlardaki ifade edilen artış rakamları özkaynak seviyesini 281 mn TL'ye
+çıkarmıştır. 2022 sonu net dönem kan ve özkaynak rakamına göre özkaynak karlılığı
+yaklaşık %41,1 ile gerçekleşen enflasyonun oldukça üzerindedir, Bu durum Şirket'in
+sermayeyi verimli kullandığı anlamına gelmektedir.
+Sade bilanço. Finansal borç ya da herhangi bir bağlı ortaklığın bulunmaması, düşük
+işletme sermayesi ihtiyacı, artan karlılık ve düşük ilişkili taraf işlem hacmi sade ve
+anlaşılır bir finansal yapıya işaret etmektedir.
+INFO .
+Y TIRIM ENKUL
+P!B.I.,!
+No. 2/ '081
+===== PAGE 12 =====
+atılımevîm
+Riskler
+Konut ve araç kredisi faizlerinin
+düşük seviyelere gelmesi tasarruf
+finansman modeline olan talebi
+olumuz etkileyebilir.
+Müşteri sayısının artırılamaması nakit
+sıkışıklığına sebep olabilir.
+BDDK regülasyonlarına uyum
+sağlanamaması faaliyetleri sekteye
+uğratabilir.
+Info Yatırım Kurumsal Finansman
+Enflasyon: Enflasyonun beklenen oranların çok daha üzerinde gerçekleşmesi ev ve
+araç fiyatlarının tahmin edilebilirliğini azaltacağından önünü göremeyen müşteriler
+sisteme girmekten vazgeçebilir.
+Rekabet: Her ne kadar BDDK regülasyonları ile 29 olan firma sayısı 6'ya düşmüş
+olsa da ilerleyen dönemlerde rakip firma sayısının artması karlılığı olumsuz
+etkileyebilir. Özellikle katılım bankaları rakip firmalar kurabilir.
+Negatif Reel Faiz: Enflasyonun altında mevduat faizi oranları yatırımcıları
+paralarının değerini korumak adına ev ve araç sahibi olmaya yöneltmektedir.
+Mevduat faizlerinin enflasyon üzerine çıkması ev ve otomobile olan taiebin
+azalmasına sebep olabilir.
+Faiz: Konut ve kredi faizlerinin düşük oranlara çekilmesi tasarruf finansman
+modeline olan talebi olumsuz etkileyebilir.
+Doğal Afet: Geniş çaplı bir doğal afet can ve mal kaybına sebep olacağından ev ve
+otomobile olan talebin azalmasına sebebiyet verebilir.
+Büyüme: Şirket müşteri sayısını artıramaz ise nakit sıkışıklığı ile karşı karşıya
+kalabilir
+Tahsilat: Her ne kadar fonlamalar rehin veya ipotek karşılığında gerçekleşiyor oisa
+da tahsilatlarda yaşanabilecek sıkıntılar karlılığı olumsuz etkileyebilir,
+BDDK: BDDK'nın regülasyonları düzenli olarak güncelleme yetkisi bulunmaktadır.
+Şirket'in BDDK regülasyonlarına uyum konusunda sorun yaşaması faaliyetlerini
+olumsuz etkileyebilir.
+INFO •
+ĞERLE
+Y MENK
+• Bğy4kd•ılz
+0:16 ün, A.
+a 313 76 02166
+iş Kumdu v.D-
+ı 271 NI
+===== PAGE 13 =====
+Info Yatırım Kurumsal Finansman
+atılımevîm
+Yatırım Tezi
+Stratejik Sektör
+111
+Regülasyon— Sektörün 2021 yılında BDDK regülasyonlarına tabi olmıasıyla sektöre olan güven artrnakta
+Müşteri Profili —Tasarruf finansman modeü muhafazakar kjdenin ev x.eya otomobil sahipliği için başvuracağı sınırlı adreslerden bir tanesi
+Büyüme — 2020-2022 arası satışlardaki büyürre oranı %124 ile finans sektörünün üzerinde
+Katılımevim
+Karlılık— 2020-2022 arası karlardaki büyünp oranı %749 ile finans sektörünün oldukça üzerinde
+Rakip— Regülasyonu sonrası sektördeki firma sayısı önemli oranda azalması intibak sürecini geçmiş firmahr için avantaj
+Nüfus— ve dinamik nüfus yapısı ev otomobile olan talebin devamlılığını desteklerrekte
+Faiz Negaüf reel faiz politikası ev otomobile olan talebi artırmakta
+Yatırını— sürecinin hemen hemen tarmmlanması ilerBıen dönen•xie yatırım harcamalarının oldukça azalrrpsı anlamına geimekte
+NPL— Müşterinin önceden test edebilmesi ve fonlamanın ipotek wya rehin karşılığında yapılrnası nedeniyle batık finansman oranı oldukça düşük seüyede
+Halka Arz Hikayesi
+Yükselen nüfusun etkisi ile düzenli olarak artan talep; BDDK'nın sonrası sektöre artan güven; İntibak sürecinin sonunda azalan firnu sayısı
+nedeniyle azalan rekabet; muhafazakar müşteri kitlesi için hemen henwn tek seçenek olunması; bankalara kıyasla düşük batık fonlama oranı ve vade
+uyumsuzluğunun daha düşük seviyebrde olnusı; Araç ve ev sahipliği anlamında OECD ortalamasının oldukça altında olunnwsı; negatif reel faiz
+politikasının gayrimenkul ve otomobillere olan talebi artırması; Finans sektörünün üzerinde satış ve kar büyünwsi; Sektörün üzerinde özkaynak karlılığı;
+Nakit oluşturan ve karb iş nwdeli; Düşük borçluluk ile düşük ilişkili taraf işlem hacminin bir sonucu olarak sahip olunan güçlü ve sade bilanço;
+Şubeleşnwıin herrpn hetTEn tammlanmış olması düşük yatırm ihtiyacı
+Regülasyon
+Tasarruf
+Finansmanı
+2021 yılında sektörün
+BDDK
+regülasyonlarına tab'
+olmasıyla sektöre
+olan güven arttı
+Rekabet :
+kalan Rekabet
+öncesi
+29 olan firrna
+regülasyonla berab
+6'ya düşlTEşi
+azalan rekabet
+Büyüme :
+Talep Güçlü
+Negatif faiz ortam
+genç ve büyüyen
+nüfus, muhafazakar
+müşter kitlesi ile ev v
+araç sahipliğinin
+OECD ortalanwsı
+altında olnwsı t
+güçlü kılnu
+Halka arzdan elde edilecek kaynağın %50'sinin şube açılış harcamaları, %30'unun pazarlama ve reklam
+faaliyetlerinde %20'sinin ise bilgi teknolojileri altyapısının geliştirilmesi için kullanılması planlanmaktadır.
+13
+INF
+TIRI MENK DEĞE
+, BüyükdM*z C
+Plazr
+0:16 üm
+231S76MFax:021 9 .27
+iş KururNx v-D.
+781
+: 047m.36787tmı ı
+===== PAGE 14 =====
+atılımevîm
+Şirket Profili
+2018 yılında kurulda ticari sicile
+kaydoldu
+2022 yıl sonu itibarıyla Şirket,
+Türkiye'de Tasarruf Finansmanı
+sektöründe faaliyet gösteren 6
+şirketten biridir
+Şirket'in ülke çapında faaliyet
+gösteren toplam 1 adet genel
+müdürlüğü, 68 adet şubesi
+bulunmaktadır
+Hakim ortak Serdar Turhan
+Info Yatınm Kurumsal Finansman
+Kısaca Katılımevim. Şirket, 27.09.2018 tarihinde Katılımevim Otomotiv İletişim
+Organizasyon Pazarlama Sanayi ve Ticaret A.Ş. unvanıyla, kendisi ile üyelik
+sözleşmesi imzalayan müşterileri bir araya getirerek müşterilerin belli şartlarla
+tasarruflarını birleştirip konut ya da taşıt aimalarıni sağlayan bir organizasyon şirketi
+olarak kurulmuştur. Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu ile
+Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile birlikte Şirket, 6361 sayılı
+Finansal Kiralama, Faktoring, Finansman ve Tasarruf Finansman Şirketleri Kanunu
+kapsamına "tasarruf finansman faaliyeti" olarak dahil edilmiş olup; Şirket gibi tasarruf
+finansman faaliyeti yürüten şirketlere, kapsamına dahil edilen ilgili kanun hükümlerine
+uygun hale gelmeleri için intibak süresi öngörülmüştür. Şirket, intibak planlarını, intibak
+sürecinin takibi için görevlendirilen BDDK'ya sunmuştur. BDDK tarafından, intibak
+planlarının incelenmesi neticesinde Finansal Kiralama, Faktoring, Finansman ve
+Tasarruf Finansman Şirketleri Kanunu'nda belirtilen uyum sürecini tamamlama
+taahhüdünü yerine getirebileceği kanaati oluşan ve içlerinde Şirket'in de bulunduğu 6
+adet firmaya intibak planı uygunluğu verilmiştir. Şirket'in uyum süreci BDDK'nın
+28.04.2022 tarihli ve 10197 sayılı kararı ile onaylanmış ve Şirket'e BDDK'nın
+07.06.2022 tarihli ve 10218 sayılı karan ile faaliyet izni verilerek bu karar 08.06.2022
+tarihli ve 31860 sayılı Resmi Gazete'de yayımlanmıştır. Uyum sürecini tamamlama
+taahhüdünü yerine getirebileceği kanaatinin oluşmadığı 29 şirketin faaliyetlerine ise
+02.07.2021 tarihinde son verilerek tasfiye olmak üzere TMSF'ye devrolunmuştur.
+Sektörde 6 firma bulunmakta. Tasarruf finansman sektöründe 2022 yılı sonu
+itibarıyla Şirketin de içinde bulunduğu toplam 6 şirket faaliyet göstermekte olup bu
+şirketlerin tamamı Finansal Kurumlar Birliği (FKB) üyesidir. Tasfiye edilen şirketler ile
+müşteri sözleşmesi imzalayan müşteriler bakımından, ilgili sözleşmelerin faaliyetlerine
+devam eden şirketlere devredilebilme imkânı getirilmişör. Bu doğrultuda Şirket, tasfiye
+edilen çeşitli şirketlerin akdettiği 7.456 adet sözleşmeyi devralmak için TMSF'ye
+başvuımuştur. Müşterilerin, sözleşmelerini devretmesi için öngörülen yasal süre
+08.04.2023 tarihine kadar devam etmekte olup toplam 7.456 adet müşteriden 55 adedi
+Şirket ile yeni sözleşme imzalayarak devrolmayı kabul etmiştir. Devrolmayı kabul
+etmeyen müşterilerden 5.581 adet müşterinin sözleşme dosyaları TMSF'ye iade
+edilmiş olup kalan 1.820 adet müşterinin sözleşme dosyalarının iadesi için
+operasyonel süreç işbu Fiyat Tespit Raporu tarihi itibanyla devam etmektedir. Şirket,
+tasarruf finansman sektöründe faaliyet gösteren bir şirkettir. Akdettiği tasarruf
+finansman sözleşmeleri kapsamında ve önceden belirlenmiş koşulların gerçekleşmesi
+şartıyla, müşterilerinin konut, çatılı işyeri veya araç sahibi olmaları için faizsiz
+finansman kullanmalarını ve biriken tasarrufların yönetimini sağlamaktadır. Bu
+doğrultuda Şirket'in vizyonu, Türkiye'de konut, çatılı işyeri ve taşıt edinmek isteyen
+müşterilere lokasyon sınırı olmaksızın dünyanın her yerinden ulaşilabilir, yenilikçi ve
+sağlam finansman imkânı sunmaktır. BunEara ek olarak 2021 y;hnda Şirket'in tasarruf
+finansman modelini güçlendirmek amacıyla 23.01.2020 tarihinde toplam 50.000.000
+TL değerinde sermaye ile kurulmuş olan Meskenfinans ile devralma yoluyla
+birleşmesidir.
+Ortaklık yapısı. Şirket'in son durum itibarıyla sermayedeki veya toplam oy hakkı
+içindeki payları doğrudan olarak %5 ve fazlası olan yalnızca iki gerçek kişi ortağı
+bulunmakta olup dolaylı ortağı bulunmamaktadır. Şirket'in toplam paylarının doğrudan
+%80'ine Serdar Turhan ve %20'sine Ömer Burkay sahiptir.
+Ortaklık Yapısı
+OrEkIar
+Serdar Turhan
+Ömer Burkay
+Toplam
+Nominal, TL
+120.wo.ooo
+30.000.000
+150.000.000
+Oran
+20,026
+1000/0
+14
+Ortaklık Yapısı
+Serdar Turhan
+809'a
+INF
+n Aş.
+4 KVD
+w 15
+V O. 4/8 04.
+1 271081
+Ömer Burkay
+===== PAGE 15 =====
+atılımevîm
+Şirket Profili
+Şirket'in 28.02.2023 tarihi
+itibarıyla 68'i mavi yaka, 692'si
+beyaz yaka olmak üzere toplam
+760 personeli bulunmaktadır
+Şirket tarafından sağlanan konut
+finansmam faaliyetleri damga
+vergisi, harç ve banka ve sigorta
+muameleleri vergisinden muaf
+tutulurken çatılı işyeri ve taşıt
+finansmam faaliyetleri banka ve
+sigorta muameleleri vergisine
+tabidir
+Şirket tarafindan müşterilere,
+müşterilerin bireysel tüketim
+harcamaları için finansman
+sağlanması hiçbir bir şekilde
+mümkün değildir
+Şirket'in maruz kaldığı risklerin
+izlenmesi bakımından Şirket'in
+risk yönetim birimi mevcut olup
+risk yöneticisi ile birlikte
+Şirket'in en az iki Yönetim
+Kurulu üyesinden oluşan risk
+komitesi oluşturulmuştur
+31.12.2019
+Info Yatırım Kurumsal Finansman
+Personel. 2019 yılsonu itibarıyla 237 olan personel sayısı 2020 yılsonunda %120
+artışla 521'e, 2021 yılsonunda artışla 672'ye, 2022'de %14 artışla 765'e
+yükselmiştir. Şirketin artan iş hacmi ve sözleşme büyülüğü çerçevesinde artan şube
+ağınm da etkisiyle personel sayısı dönemler itibarıyla artış göstermiştir.
+Tasarruf finansman modeli. Şirket, tasarruf finansman sektöründe faaliyet gösteren
+bir şirkettir. Akdettiği tasarruf finansman sözleşmeleri kapsamında ve önceden
+belirlenmiş koşulların gerçekleşmesi şartıyla, müşterilerinin konut, çatılı işyeri veya
+araç sahibi olmaları için faizsiz finansman kullanmalarını ve biriken tasarrufların
+yönetimini sağlamaktadır. Tasarruf finansman sözleşmeleri tahtında müşteriler, belirli
+bir tasarruf tutarı ve dönemine bağlı olarak önceden belirlenmiş koşulların
+gerçekleşmesi şartıyla konut, çatılı işyeri veya araç edinimi] için finansman
+kullanabilmekte olup Şirket ise müşteriye ait olan birikmiş tasarruf tutarım yönetme,
+geri ödeme ve finansman kullandırma yükümlülüğünü yerine getirerek organizasyon
+ücreti almaktadır. Tasarruf finansmanının, finans sektöründen en önemli farkı tasarruf
+etme şartına bağlı olarak yapılmasıdır. Sektörün bankalardaki kredi sisteminden farkı.
+finans olarak temin edilecek paranın, müşteriye hemen değil, belirli bir sürecinin
+sonunda verilmesidir. Hizmet, iki farklı plan olarak sunulur. Her iki planda da anapara
+dışında herhangi bir vade farkı, ek masraf ve faiz ödemesi gibi maliyetler yoktur.
+Şirket tarafından sunulan planlar çekilişli grup planı ve kişiye özel çekilişsiz plandır.
+Finansman sağlama dönemine geçildiğinde ise henüz ödenmemiş olan kısmı için
+ipotek veya rehin teminatı alınabilecek bir konut veya taşıt olması gerekir. Müşterilerin
+konuütaşıt finansmanı kullanma hakkını elde ettiğinde kendi belidedikieri
+konuta/taşlta teminat olarak ipotek/rehin işlemi uygulanır. BDDK Yönetmeliği gereği
+ekspertiz işlemi SPK tarafından yetkilendirilmiş Değerleme Şirketlerine yaptırılır.
+Ödemenin sona ermesiyle birlikte konut ya da taşıtın ipoteği kaldırılır.
+Fon havuzu. Şirket'in fon havuzu, hesaplara müşteriler tarafından ödenen peşinat ve
+taksitlerin toplamından mahsup edilen finansman kullandırımları sonucu
+belirlenmektedir. Şirket'in fon havuzuna ilişkin hesaplamalar diğer cari
+hesaplamalardan ayrı tutulmakta olup yalnızca müşterilere finansman
+kullandırılabilen hesapları ifade etmekte ve 6361 Sayılı Kanun'un 39/B maddesi
+uyannca haczedilememektedir. Bu hesaplardan elde edilen getiri ise Şirket'in karına
+aktarılmamakta; getiri havuzu içerisinde muhafaza edilerek fon havuzunun büyümesi
+sağlanmaktadır. Şirket'in tahsil etmiş olduğu organizasyon ücretleri, fon havuzundan
+ayrı bir hesapta tutulmakta olup Şirket'in tüm giderleri söz konusu hesaptan
+karşılanmaktadır. Dolayısıyla, müşterilerin birikimleri fon havuzunda tam bir güvenlik
+içinde korunmaktadır.
+Finansman tahsisi. Müşteriler, konut finansmam kullanma hakkiltğ elde etliğinde
+Şirket tarafından kredi tahsis değerlendirmesine tabi tutulmaktadır. Tahsis
+aşamasında gerekli görülmesi halinde müşterilerin kredi geçmişleri, müşterilerin
+Findeks ve KKB (Kredi Kayıt Bürosu) kayıtlarından sorgulanma yapılması suretiyle
+bir kredi değerIendirmesine tabi tutulmaktadır. Değerlendirme neticesinde ise;
+kredibilitesi yetersiz olan müşterilere finansman kullandırımı sağlanmamakta ve
+Şirket'e ödedikleri peşinat ve taksitler de iade edilmektedir. Finansman kullanım sırası
+gelen müşterilerin, finansman kullanım tutarları ile orantılı edinecekleri konut, çatılı
+işyeri veya taşıt mevcut değilse; yeni bir sözleşme akdetmek suretiyle finansman
+kullanım tutarlarını yükseltebilmektedirler. Bu doğrultuda, müşterilerin yalnızca
+finansman kullanım tarihleri değişmemekte, aynı zamanda yükseltilen tutar farkı
+kadar da Şirket'e ilave organizasyon ücreti ödemektedirler.
+Risk izleme ve risk yönetimi. Müşteriler ile akdedilen tasarruf finansman
+sözleşmeleri uyarınca finansman kullandırılmış müşterilerin taksit geri ödemeleri,
+Şirket'in risk izleme birimi tarafından takip edilmektedir. Şirket'in akdettiği tasarruf
+finansman sözleşmeleri değerIendirildiğinde; 31.12.2022 tarihi itibarıyla üç ayı geçmiş
+ödenmemiş kredilerin, toplam finansman bakiyesine oranının %0,81 seviyesinde
+olduğu ve bu seviyenin, %3,16 olan genel bankacilık sektörü konut+taşt NPL (Non-
+performing Ioan; tahsili gecikmiş/takipteki krediler) oranlarına göre oldukça düşük
+seviyede olduğu görülmektedir.
+Personel Say ısı
+YBBO.•
+INFO
+I R I M ENK
+41 sas
+r.,ni AST.
+75
+":271081
+31.222020
+31.122021
+31.12.2022
+Not: Fiyat Tespit Raporunda y,'i sonu persone! sayısı, Bağımsız Denetim Raporunda yıllık ortalama personel sayış' verilmiştir. Bu nedenle Fiyat Tesp!t Raporu ve Bağımsız Denetim Raporundaki personel
+şamar; farkiif'k gösterebilir.
+15
+===== PAGE 16 =====
+Serdar
+Turhan
+YK Başkanı
+Ömer
+Burkay
+YK Başkan
+Yardımcısı
+Ahmet
+Özcan
+YK Üyesi
+Hayri
+Gökhan
+Alpman
+Bağımsız
+YK Üyesi
+Osman İlker
+Savuran
+Bağımsız
+YK Üyesi
+Ortaklar & Kuruluş & Mali Veriler
+Ortaklar
+200/0
+2018 yılnda kuruldu
+Faaliyet Alam: Tasarruf Finansmanı
+Merkez: Ümrariye I
+atılımevîm
+Ömer Bu«ay - Çatılı İş Yeri
+Info Yatırım Kurumsal Finansman
+Yönetim Kurulu
+Lisans eğitimini 2008-2012 yılları arasında Anadolu ffiiversitesi İktisat Bölümü'nde tamamlayan Serdar
+Turhan, iş hayatına 2010 yılında inşaat sektöründe başlamıştır. Turyapı Grup İnşaat Taahhüt Sanayi ve Ticaret
+Ltd. Şti. bünyesinde genel müdür olarak çalışmış ve 2015 yılı itibarıyla, Miem Yapı inşaat Sanayi ve Ticaret
+A.Ş. bünyesinde yönetim kurulu başkanı görevini icra etmiştir. Gelinen aşamada, 2018 yılında kurucu ortak
+sıfatıyla bünyesinde bulunduğu Şirket'te yöneüm kurulu başkanı görevini yürütmektedir.
+Ömer Burkay, lisans eğitimini sırasıyla 2011 yılında Anadolu Üniversitesi Adalet Bölümü'nde ve 2022 yılında
+Mersin Üniversitesi İktisat Bölümü'nde tamamlamıştır. Serbest muhasebeci mali müşavir olarak çalışan Ömer
+Burkay, aynı zamanda 10 yıldır inşaat taahhüt işlerini de devam ettirmektedir. Bununla birlikte Şirket
+bünyesinde de yönetim kurulu başkan yardımcısı görevini yürütmektedir.
+1994 yılında Ümraniye Lisesi'nde mezun olmuş ve lisansını 1999 yılında Bilkent Üniversitesi IşleÜne
+Bölümü'nde tamamlamıştır. İş hayatına Yapı Kredi Bankası Teftiş Kurulu Başkanlığı'nda başlamış ve sırasıyla
+kıdemli müfettiş, şube müdürü ve iç denetim müdürü görevlerini yürütmüştür. 2015 yılı itibarıyla Eminevim Emin
+Otomotiv İletişim Pazarlama Sanayi ve Ticaret A.Ş. bünyesinde sırasıyla finans direktörü ve iş geliştirme ve
+pazarlama direktörü görevlerinde bulunan Özcan, güncel durumda Şirkefte genel müdür ve yönetim kurulu
+üyesi görevlerini icra etmektedir.
+1990'da Saint Benoit Koleji'nden mezun olmuş, 1996 yılında Marmara Üniversitesi İngilizce İktisat Bölümü'nü
+tamamlamıştır. Harvard Üniversitesi'nde lisansüstü eğitim aldıktan sonra Marmara Üniversitesi'nde sermaye
+piyasaları ve borsa yüksek lisansı yapmıştır. Doktorasını 2022 yılanda Medipol Üniversitesi'nde strateji ve
+yönetim alanında yapmıştır. İş hayatına 1996 yılında Deliotte Türkiye'de denetçi olarak başlamış ve sırası ile
+müdür yardımcısı, müdür, genel müdür yardımcısı ve genel müdür/CEO olarak görev almıştır. 2018 yılından
+itibaren Eurasia Invest'te kurucu ve yönetici ortak olarak iş hayatına devam etmektedir.
+1996 yılında ODTÜ Ekonomi Bölümü'nden mezun olmuş, yüksek lisans eğitimini 2008 yılında İTÜ'de
+gayrimenkul geliştirme üzerine tamamlamıştır. Ayrıca Kemerburgaz Üniversitesi'nde hukuk bölümünü
+tamamlamış olup doktorasına İstanbul Ticaret Üniversitesi'nde devam etmektedir. İş hayatına 1997 yılında
+Hazine Müsteşarlığı'nda uzman yardımcısı olarak başlamış olup 1999 yılında SPK'da denetçi olarak görevine
+devam etmiştir. SPK'da genel sekreter yardımcısı olarak çalışırken ilgili işyerinden ayrılmıştır. Güncel durumda,
+İntegral Yatırım Menkul Değerler A.Ş.'de genel müdur yardımcısı olarak görevine devam etmektedir.
+Sunulan Finansman İmkanları
+Serdar Turhan
+2023T
+854,9 mn
+4680 mn
+m.d.
+m.d.
+FAALİYET OZETİ
+Faaliyet Narıları & Referanslar
+Müşterilere Sunulan Finangnan İmkanlan
+- Konut
+- Taşıt
+Sözleşme Büyüklüğü (31.12.2022)
+Çalışan Sayısı: 765
+Mali Veriler
+Tasarruf Finansman Gel.
+EBITDA
+Özkaynak
+Aktiâer
+Net Kar
+2022
+461,9 mn
+1859 mn
+281,2 mn
+1.001,2 mn
+115,5 mn
+Toplam Sözleşne Hacmi:
+Toplam Sözleşme Adedi:
+Toplam Ak6f Oya:
+Toplam Tahi—t Adedi:
+INFO
+YA RİM ENK
+[J 41
+04.867.957.157
+18.283
+18.127
+4.140
+Aş.
+Soktör
+Ülkelerin ekonomik kalkınmaları: sahip oldüklan tüm ekonomik wlıklann
+kompozisyonuna bağlıdır. 5411 sayılı Bankacılık Kanunu'nda finansal kuruluş,
+ikua.;luşlan dışında kalan sigortacdık, bireysel emeklilik teya sermaye piyasası
+%liyetlerinde bulunmak wya bu kam;nda yer alan faaliyet konularından en az bitü
+yürütmek üzere kurulan kuruluşlar ile kalkınma yatınm finansal holdrg
+şirketleri olarak tanımlanmaktadr. Bu bağlamda finansman
+şirketleri, wnık yönetim şirket!eri, faktoring tasamd finansmanı şirketleri banka dışı
+finatWlA•Iuşlar (BDFK) olarak adlandnlmakta finansal kuruluş tanrnı çerçewsinde
+yer atmaktadırlar.
+Financial Stability Board (FSB) Hiledne göre toplam küresel finarsal "temin wrlsk
+büyüklüğü 2021'de yıllk %7 büyüyerek 486,6 trilyon USD'ye ulaşmıştır. 2021 yılında
+BDFK'Iar, finansal sistemin yaklaşık yarısını oluşturmuştur. Türkiye'de finansa! sistemin
+aktif tx-ryüklüğü 2021 yiında 939,6 milyar USD'ye ulaşmıştır. Finansal sistemin %66'snı
+bankalar oluştururken %20'sini merkez bankası wrlıklan oluşturmakladr. 2021 ydında
+finansal kiralama, faktöring, finansman şirketlerinin toplam işlem hacmi %37,2 büyüme
+ile 287.899 milyon TL olarak kaydedilmiştir. GSYHye göre işlem hacmi pyı ise %4,0
+olarak kaydedilmiştir. 2021 ydında bir öncek! yıla kıyasla %36,6 oranında artş kaydeden
+finaıwnan şirketleri toplam işlem hacmi 51.815 milyon TL olmuştur.
+Kayngk: FSB's Glcbal Mon'torlna Repce FSB
+===== PAGE 17 =====
+Info Yatırım Kurumsal Finansman
+atılımevîm
+910/0 YBBO
+2020 - 2024T
+1040/0
+2020
+14896
+186
+2021
+Tasarruf Finansman Gelirleri, mn TL
+1550/0 YBBO
+2020 - 2024T
+2610/0
+15
+2020
+TFRS EBITDA, mn TL
+2580/0
+53
+2021
+8596
+462
+2022
+14 70/o
+i9Ü
+2022
+430/0
+855
+2023T
+340/0
+468
+2023T
+1225
+2024T
+626
+2024T
+INFO
+7 D: 16
+.R Aş.
+7'CH1
+===== PAGE 18 =====
+atılımevîm
+Satışlar
+2020-2022 yılları arasında
+Şirket'in tasarruf finansman
+faaliyetlerinden elde ettiği gelirin
+yıllık bileşik büyüme oranı
+%124, 7 oranındadır
+Şirket, akdettiği tasarruf
+finansman sözleşmeleri
+kapsammda ve önceden
+belirlenmiş koşulların
+gerçekleşmesi şartıyla,
+müşterilerinin konut, çatılı işyeri
+veya araç sahibi olmaları için
+faizsiz finansman kullanmalarım
+ve biriken tasarrufların
+yönetimini sağlamaktadır
+2019-2022 yıllan ortalama
+çekilişli sözleşme tutarı, toplam
+sözleşme tutarının ortalama
+%72,3'ünü, çekilişsiz kişiye özel
+plan sözleşme tutannın ise
+ortalama %27, 7'sini
+oluşturmaktadır
+Info Yatırım Kurumsal Finansman
+Tasarruf finansman faaliyetleri. 2018 yılında kurulan Şirket, 2019 yılında 30,7 milyon
+TL tasarruf finansman geliri elde etmiş, artan sözleşme sayısıyla beraber pandemi
+etkisi ve yükselen gayrimenkul ve araç fiyatlarıyla sözleşme hacimleri büyümüş olup
+2020 yılında 2019 yılına kıyasla %198,3 artarak 91 milyon TL olarak kaydedilmiştir.
+2021 yılında 6361 Sayılı Kanun ile sektör, regüle edilmiş ve tasarruf finansmanı
+sektöründe faaliyet gösteren firmalara intibak süresi tanınmıştır. Bu dönemde Şirket,
+getirilen şartlara uyacağım belirtmiş ve intibak sürecine giniş; 29 tasarruf finansman
+firması ise tasfiye edilmiştir. Dolayısıyla sektörde firma sayısının azalması,
+Meskenfinans'la devralma yoluyla birleşmesi, Şirket'in tasarruf finansman modelini
+güçlendirme ve şubeleşme stratejisiyle artan sözleşme sayısı, araç ve gayrimenkul
+fiyatlarındaki artış ile sözleşme hacimlerinin büyümesi gibi etkenlerle tasarruf
+finansman gelirleri 2021 yılında 2020 yılına kıyasla %103,5 artarak 186,2 milyon TL'ye
+yükselmiştir. 2022 yılındaki konut ve otomotiv fiyatlarındaki önemli artışlar ve
+geleneksel finansmana erişimde yaşanan zorluklar önemli bir parametre olmuş ve
+tasarruf finansman gelirlerini %148,1 artışla 461,9 milyon TL'ye yükselmesini
+beraberinde getirmiştir. Çekilişli ve kişiye özel çekilişsiz planlara ilişkin açıklamalar
+aşağıdaki gibi olmakla birlikte Şirket, Tasarruf Finansman Şirketlerinin Kuruluş ve
+Faaliyet Esasları Hakkında Yönetmelik'in 21. maddesinin 5. fıkrası kapsamında;
+çekilişli ve kişiye özel çekilişsiz alt ürünler belirleyip bu ürünleri yine aynı Yönetneliğin
+29.maddesinin 3.flkrası uyarınca BDDK'nın uygun görüşüne sunmakta olup BDDK'nın
+uygun görüş verdiği ürünleri de müşterilerine sunmaktadır. BDDK'ca uygun
+görülmeyen tarifeler yürürlüğe konulamaz.
+Çekilişli grup planı. Çekilişli planda 24 kişilik gruplardan 240 kişilik gruplara kadar
+farklı taksit gruplan bulunmaktadır. Kişilerin tasarruf edecekleri dönem, yapılan
+çekilişlere göre değişiklik göstermektedir. Her ay noter huzurunda yapılan ve canlı
+yayınianan çekilişle, müşteriierin konuVtaşıffişyeri finansmanlarını teslim alacakları
+tarihler belirlenmektedir. Çekilişte ad: okunmayan müşterilere, bulunduğu grubun toplu
+teslimat tarihi geldiğinde konutları teslim edilmektedir. İlk olarak müşteri, almak istediği
+evin tutarını belirler, plana peşinatlı mı yoksa peşinatsız mı gireceğine karar verir, aylık
+ödeyebileceği taksit tutarını belirler ve bunların sonucunda kaç kişilik grupta yer aldığı
+belirlenmiş olup sözleşme süreci tamamlanır. Çekilişli plan dahilinde imzalanan
+sözleşmeler, 31.12.2022 yılı içerisinde toplam sözleşme hacminin %62'sinin
+oluşturmakta olup 3,3 milyar TL olarak gerçekleşmiştir.
+Kişiye özel çekilişsiz grup planı. Kişiye özel planda müşterinin belirleyeceği aylık
+taksitlerle teslim tarihi belirlenir. Kişilerin sisteme önceden kararlaştırılmış belirli bir
+vadeye kadar para yatırması gerekir. Böylece çekilişe katılmadan ev ya da araç
+finansmanına belirtilen tarihte sahip olunur. İlk olarak müşteri, almak istediği evin
+tutarım belirler, plana peşinatlı mı yoksa peşinatsız mı gireceğine karar verir, aylık
+ödeyebileceği taksit tutarını belirler ve bunların sonucunda ödeme planına göre evin
+teslim tarihi belirlenecekür. Kişiye özel plan dahilinde imzalanan sözleşmeler,
+31.12.2022 itibarıyla toplam sözleşme hacminin %31 'ini oluşturmakta olup 1,5 milyar
+TL tutarındadır.
+Konut ve otomobilin son yıllarda fiyatlarının yükselmesi ve ileride yükseleceği beklentileri hem ihtiyaç karşılama hem de yatırım aracına
+dönüşmesine neden oldu. Bu durum Şirket'in satışlarına yansımış durumda.
+Tasarruf Finansnun Faaliyetlerinden Alınan Ücret ve Konüsyonlar
+500
+450
+400
+350
+300
+250
+200
+150
+100
+50
+%198
+30,7
+%104
+91,5
+2020
+18
+%148 %198 —
+186,2
+30,7
+Kaynak: Bağımsız Denetim Raporu
+461,9
+2022
+INFO
+c ĞER
+4 16 1-
+71 15
+===== PAGE 19 =====
+atılımevîm
+Satışlar
+31.12.2022 itibarıyla konut
+finansmam sözleşmelerinin
+%73'ü, araba finansmanı
+sözleşmelerinin ise %62'si
+çekilişli sözleşmelerden
+oluşmaktadır
+Depremde yoğun hasar alan
+Hatay, Kahramanmaraş,
+Adıyaman ve Malatya illerinde
+finansman kullanmış olan
+toplam 302 müşteri mevcut olup
+toplam risk bakiyesi de 17,9
+milyon TL'dir
+Info Yatırım Kurumsal Finansman
+Sözleşme hacmi yıllara sari artmakta. Şirket, 2022 yılı içerisinde 18283 adet
+sözleşmeyi portföyüne katmış olup bunun %42'si ev, %58'i araba finansmanı
+sözleşmelerinden oluşmaktadır. Sözleşmelerin her biri tek bir gerçek ya da tüzel kişiye
+açılmakta olup ortak sözleşme bulunmamaktadır. Yine aynı dönemde Şirket'in toplam
+sözleşme hacmi 4.867.957.157 TL büyüklüğünde olup %66'sı ev, %34'ü araba
+finansmanı sözleşmelerinden oluşmaktadır. Şubat 2023 itibarıyla toplam sözleşme
+hacmi (Ocak 2023 + şubat 2023) 1.388.441.196 TL olup 2023'ün ilk iki ayında 127,3
+milyon TL gelir elde edilmiştir.
+Hasılatın büyük bölümü Marmara Bölgesi'nden. Şirkettin 31.12.2022 itibarıyla
+tasarruf finansman faaliyetlerinden elde ettiği ücret ve komisyonların %50'si Mamnara
+Bölgesi'nden, %11 ,6'Sl İç Anadolu Bölgesi'nden, %1115'i ise Akdeniz Bölgesinden elde
+edilmektedir.
+Depremin Şirket faaliyetlerine etkisi. 06.02.2023 tarihinde merkez üssü
+Kahramanmaraş olan ve 10 ili etkileyen deprem felaketi meydana gelmiş olup Şirketin
+deprem felaketinin yaşandığı illerde toplam 12 adet şubesi bulunmaktaydı. Bu
+şubelerden Hatay/Antakya Şubesi ve Kahramanmaraş Şubesi yıkılmış olup uygun bir
+yer bulunduğunda taşınacaktır. Hatay/lskenderun, Adıyaman, Diyarbakır ve Malatya
+şubelerinde ise hasar meydana gelmiştir. Hatay/lskenderun Şubesi ile birlikte; yine
+deprem bölgesinde bulunan Adana/Merkez, Adana/Seyhan, Gaziantep/Merkez,
+Gaziantep/Karataş, Şanlıurfa ve Osmaniye Şubeleri mevcut durum itibarıyla
+faaliyetlerinde devam etmektedir. Yıkılan ve hasar gören diğer şubelerde görev yapan
+personellerin ise bir bölümü çevre illerdeki şubelere geçiş yaparak ilgili şubelerde
+çalışmaya devam etmekte olup bir kısmı da evden çalışma yöntemi ile şube
+faaliyetlerini sürdürmektedir.
+Toplam Sözleşnp HacniJ TL
+Değişim
+Ev
+Çebdlişli
+Çekilişsiz
+kaba
+Çekilişli
+Çekilişsiz
+Toplam Sözleşm Met
+Değişim
+Ev
+Çekilişfi
+Çekilişsiz
+kaba
+Çekilişli
+Çekilişsiz
+Toplam *tif Üye
+Değişim
+Ev
+Çekilişli
+Çekilişsiz
+kaba
+Çekilişli
+Çekilişsiz
+Toplam Tahsisat Metl
+Değişim
+Ev
+Çekilişli
+Çekilişsiz
+kaba
+Çekilişli
+Çekilişsiz
+Kaynak: Şirket
+2019
+322.678.750
+53.861.500 E
+91.828DM
+30.353.550 r
+3.912
+1.673
+1.368
+2.239
+528 E
+3.7a
+1.579
+ı .280
+299
+2.173
+1.647
+526
+330
+36
+34
+2
+254
+40
+2020
+222196
+989.612.586
+2021
+64,396
+689.49423
+2022 2019-2022 EBO
+KIZIZ-1..4967.957.157
+106,896
+2.872.437.177
+750.086.354 El 2.097.432.881
+ı
+239.526232
+443.469.317
+332766.167
+110.703.150
+10.733
+174,426
+4.752
+3.544
+1208 |
+5.981
+4.814
+1.167
+10.174
+4aı
+3.342
+1.159
+5.673
+4.546
+1.127
+494,20/0
+312
+221
+91
+1.649
+1260
+389
+516.727.160
+664.563.640
+334.134.640
+330.429.wo
+14.651
+35526
+7.827
+5732 r:
+2.095 [
+6.824
+3.725
+3 099
+14.196
+39,526
+7.585
+5.571
+2.014
+6.611
+3.616
+2.995
+4.089
+108,50/0
+821
+477
+3.268
+2.318
+950
+775.004.2%
+1.995.519.980
+1.241.381.349
+754.138.631
+18.283
+24,870
+7.724
+5.944
+1.780
+10.559
+6,517
+4.042
+18.127
+7.667
+5.906
+1.761
+10.460
+6.478
+3.982
+4.140
+1,20/0
+1.304
+885
+419
+2.836
+1.219
+1.617
+122,00/0
+107,20/0
+153,70/0
+191,826
+66,50/0
+80,096
+67,70/0
+97,10/0
+66,596
+80,696
+68,80/0
+96,496
+132,496
+493,996
+112,90/0
+Toplam sözleşme adedi, yıllar itibariyle açılan ve iptal edilmemiş-ayrılmaya konu olmamış yürüdükte olan tüm sözleşmelerdir. Halen
+yürürlükte olan tahsisat! yapılmamış olan, finansman tahsisatı yapılmış olan ve tamamlanmış olan tüm sözleşmeler bu sayıya dâhildir.
+INFO
+ATIR MENKU
+Ezmi
+4 K 7 D 16 Ü
+.ş.
+15
+19
+===== PAGE 20 =====
+atılımevîm
+Satışlar
+Şirket gelirlerinin ortalama
+%32'si yılın son çeyreğinde
+gerçekleşmektedir.
+Info Yatırım Kurumsal Finansman
+Gelirlerin büyük çoğunluğu son çeyrekte gerçekleşmekte. Şirket'in sözleşme
+adetleri yıl içinde homojen dağılmamakta, ağırlıklı olarak yılın son çeyreğine
+yoğunlaşmaktadır. 2022 yılında top!am sözleşme adedi 18.283 adet olup %31 ,6'sına
+denk gelen 5.777 adedi yılın son çeyreğinde gerçekleşmiştir, Son üç yıldır konut
+finansmanı üzerine yapılan sözleşmeler, yılın ikinci yarısında canlılık kazanmakla
+birlikte sonraki yılın ilk çeyreğine kadar canlı bir şekilde devam etmektedir. Araç
+finansmanı sözleşmelerinde ise otomotiv pazarındaki dağılıma paralei bir dağılım
+görülmekte olup yılın sonlarına doğru yoğunlaşma daha fazladır.
+Sözleşme Adetlerinin Aylar ve Çeyrekler Bazında Dağılımı
+Tophm
+Ev
+Çekilişi
+ÇeKlişiz
+kaba
+Çekilişsiz
+Genel Topkm
+Çeyreksel Da - Ihm
+Tophm Sözbşrr»
+Ev
+ÇekifişE
+Çekiüşsiz
+Maba
+Çekjüşp
+Çekiüşiz
+Genel Toplam
+Da ıhm
+Tophm
+Met
+Çekilişli
+Çekilişsiâ
+kaba
+Çekjfişfi
+Çekiüşsiz
+Genel To lam
+Çeyreksel Da ıhm
+Tophm Sözkşnw
+Met
+Ev
+Çekilişli
+Çekilişsiz
+Araba
+Çekjüşli
+Çekiüşsiz
+Genel Toplam
+e ekselD Ilım
+Ocak ;
+11,70/0'
+7,60/0
+3,996
+5130/0
+Ocak
+6,40/0
+Ocak
+5,30/0
+7,00/0
+5,90/0
+3,50/0
+1,696
+Şubat
+Mart Nisan
+Haziran Temmuz
+8,40/0
+10,40/0
+420/0
+3,396
+5,70/0
+6,20/0
+Şubat
+14,70/0
+5,20/0
+87/0
+şubat!
+4,40/0
+4,40/0 ]
+5,896
+182/0
+5,00/0
+3,60/0
+2,80/0
+3,60/0
+10,90/0
+6,10/0
+Wrti
+10.4%
+15.5%
+11.2%
+Phrt
+7,60/0
+7,870
+6,80/0
+7,10/0
+3,396
+9,40/0
+8,50/0
+2,90/0
+5,770
+Nisan
+6,396
+4,70/0
+6,wo
+Nisan
+2,906
+4,304
+5,20/0
+Nisan!
+11,196
+6,60/0
+Mayıs
+13,10/0
+11,20/0
+5,40/0
+6,70/0
+5,40/0
+6,196
+5,396
+7,40/0
+20,90/0
+kyts
+5.2%
+6,396
+4,70/0
+8,39'.
+kys
+6,80/0
+6,70/0
+6,40/0
+5.8%
+6,90/0
+7,30/0
+5,70/0
+10320/0
+8,50/0
+2021
+Haziran
+8,30/0? 8,40/0
+6,196 5,90/0
+6.8%] 8,80/0
+10,10/0
+8,596
+2020
+Haziran Termnuz
+Ağustos
+A4ustos
+9,00/0
+12,196
+Ağustos
+10,30/0 11.3%
+9,40/0 10,396
+8,90/0)
+8,696
+7,70/0
+2019
+Hairan Termuız
+Eylül
+6,30/0
+6,10/0
+9,10/0
+Eylül
+8,30/0
+7,00/0
+9,70/0
+9,996
+Eylül
+9,30/6
+9,60/0
+10.1%1
+Eylül'
+11,10/0
+7,00/0
+14,60/0
+Ekini
+8,80/0
+12,20/0
+9,60/0
+Ekün
+7,30/0
+Ekirn
+9,904
+Ekim
+10,80/0
+7,90/0
+Kasım
+6,P/0
+6,60/0
+6,70/0
+14,1 %
+10,00/0
+Kasım
+7,996
+Kasm
+11,
+14.8%
+7,40/0
+8,50/0
+15,696
+12,40/0
+ı
+5,90/0
+11.9%
+Aral'k
+16,40/0!
+4,40/0
+4, 30/c
+10,80/0
+11,10/0
+9,80/0
+.1
+Mustos
+6,60/0
+6,896
+5,90/0
+8,50/0
+26
+11
+23.496
+17.0%
+Toplam
+Medl
+7.724
+5M.4
+1.780
+10.559
+6.517
+4.042
+18.283
+Toplam
+Medi
+7.827
+5.732
+2.095
+6.824
+3.725
+3.099
+14.651
+Toplam
+Sözkşnw Medi
+4.752
+ı .208
+5.981
+4.814
+1.167
+10.733
+Toplam
+Medi
+1.673
+1.368
+305
+2.239
+1.711
+528
+3.912
+Sözleşme adetlerinin yıl
+gerçekleşmektedir.
+2022
+Kaynak: Şirket
+içi dağılımına bakıldığında, son dört yılda, toplam sözleşmelerin yaklaşık üçte ikisi yılın ikinci yarısında
+Sözleşme Adetlerinin Çeyrekler Bazında Dağılımı
+2021
+I. Çeyrek
+2020
+• 2. Çeyrek • 3- Çeyrek
+2019
+• 4. Çeyrek
+Orülama
+Y IR MEN
+. 77 'W

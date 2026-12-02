@@ -1,0 +1,120 @@
+{
+ "code": "ARTMS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1251639,
+   "publishDate": "23.02.2024 18:05:39",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Artemis Halı A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1251639_1.pdf",
+     "name": "Artemis Halı-Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8d6db291018dd674bef67f66",
+     "bytes": 121362
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1251638,
+   "publishDate": "23.02.2024 18:05:28",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Artemis Halı A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1251638_1.pdf",
+     "name": "Ek-5 Artemis Halı Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8d6db291018dd646747f79be",
+     "bytes": 4865865
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1251626,
+   "publishDate": "23.02.2024 18:02:33",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Artemis Halı A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1251626_1.pdf",
+     "name": "Artemis Halı-İzahname-1. Bölüm.pdf",
+     "id": "4028328c8d6db291018dd6787d947ffc",
+     "bytes": 5092222
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1251644,
+   "publishDate": "23.02.2024 18:10:29",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1252937,
+   "publishDate": "29.02.2024 12:24:40",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "ARTMS Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1252937_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c8d6db292018df4281a8f38d9",
+     "bytes": 147283
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1252937_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c8d6db292018df4281a9438da",
+     "bytes": 128174
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1252941,
+   "publishDate": "29.02.2024 12:40:30",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "ARTMS Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1252941_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d8d6db484018df43aa5447f59",
+     "bytes": 210177
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1252941_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d8d6db484018df43aa54a7f5a",
+     "bytes": 128568
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

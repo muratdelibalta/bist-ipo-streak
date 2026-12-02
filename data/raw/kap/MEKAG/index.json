@@ -1,0 +1,95 @@
+{
+ "code": "MEKAG",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1198506,
+   "publishDate": "02.10.2023 11:48:56",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "Meka Beton Santralleri İmalat Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1198506_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d8ae7c758018aef742dd70b86",
+     "bytes": 175460
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1198513,
+   "publishDate": "02.10.2023 11:52:24",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Meka Beton Santralleri İmalat Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1198513_1.pdf",
+     "name": "Meka_Fiyat_Tespit_Raporu_1.Kısım.pdf",
+     "id": "4028328d8a99cc91018ae15c1f857b57",
+     "bytes": 3702194
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1198497,
+   "publishDate": "02.10.2023 11:45:22",
+   "kapTitle": "TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.",
+   "stockCodes": "KLN, KLNMA",
+   "summary": "Meka Beton Santralleri İmalat Sanayi ve Ticaret A.Ş.nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi - (1-50)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1198497_1.pdf",
+     "name": "İzahname 1-50.pdf",
+     "id": "4028328d8ae7c758018aef5bf9b508d9",
+     "bytes": 3816714
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1198754,
+   "publishDate": "02.10.2023 18:10:52",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1202560,
+   "publishDate": "09.10.2023 16:43:54",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Meka Beton Santralleri İmalat Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1202560_1.pdf",
+     "name": "MEKA İdari Sorumluluğu Bulunan ve İçsel Bilgiye Sahip Kişilerin Alımları.pdf",
+     "id": "4028328d8ae7c756018b14a939553b18",
+     "bytes": 386480
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1202560_2.pdf",
+     "name": "MEKA Halka Arz Sonuçları.pdf",
+     "id": "4028328d8ae7c756018b14a9394c3b17",
+     "bytes": 389404
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

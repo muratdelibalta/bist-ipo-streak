@@ -1,0 +1,78 @@
+{
+ "code": "BORLS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1201420,
+   "publishDate": "06.10.2023 19:53:32",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Borlease Otomotiv A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1201420_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu (SPK Onaylı).pdf",
+     "id": "4028328d8ae7c756018b05cecab166a9",
+     "bytes": 1319067
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1201421,
+   "publishDate": "06.10.2023 19:53:46",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Borlease Otomotiv A.Ş.Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1201421_1.pdf",
+     "name": "Borlease Fiyat Tespit Raporu.pdf",
+     "id": "4028328d8ae7c756018b05d2740666da",
+     "bytes": 4991124
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1201397,
+   "publishDate": "06.10.2023 19:47:11",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Borlease Otomotiv A.Ş.'nin SPK onaylı İzahnamesi hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1201397_1.pdf",
+     "name": "İzahname_Parça1.pdf",
+     "id": "4028328d8ae7c756018b05aabb916276",
+     "bytes": 4661314
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1206547,
+   "publishDate": "16.10.2023 11:01:44",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Borlease Otomotiv A.Ş.  Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1206547_1.pdf",
+     "name": "Halka Arz Sonucu .pdf",
+     "id": "4028328c8b2fcee7018b377a63860f31",
+     "bytes": 121171
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

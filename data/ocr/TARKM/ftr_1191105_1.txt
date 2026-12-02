@@ -1,0 +1,792 @@
+===== PAGE 1 =====
+tarkim
+Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş.
+FİYAT TESPT RAPORU
+07.08.2023
+Vakıf Yatırım Menkul Değerler A.Ş.
+
+===== PAGE 2 =====
+İçindekiler
+1. Giriş.................................................................................................. 4
+1.1.Raporun Amacı .................................................................................. 4
+1.2.Proje Ekibi ....................................................................................... 4
+1.3.Etik İlkeler....................................................................................... 5
+1.4.SırnrlayıcıŞartlar............................................................................... 5
+2. Şirket ve FaaliyetleriHakkında Bilgiler.................................................... 7
+2.1.Kuruluş............................................................................................ 7
+2.2.Sermaye ve Ortaklık Yapısı ................................................................... 7
+2.3.FaaUyetlere İlişkinBilgiler................................................................... 8
+3. Sektörel Bilgiler................................................................................ 9
+4. Finansal Veriler ............................................................................... 10
+4.1.Bilanço........................................................................................... 10
+4.2. Gelir Tablosu .................................................................................. 12
+5. Değerleme ..................................................................................... 14
+5.1.Değerleme Yöntemleri ...................................................................... 14
+5.1.1. İndirgenmişNakit Akımları (İNA)Yöntemi ................................. 15
+5.1.1.1. Projeksiyonlar ................................................................... 15
+5.1.1.1.2. Net SatışGelirleri Projeksiyonu .............................................. 15
+5.1.1.1.3. SatışlarınMaliyeti Projeksiyonu ............................................. 24
+5.1.1.1.4. Faaliyet Giderleri Projeksiyonu .............................................. 25
+5.1.1.1.5. Net İşletmeSermayesi Projeksiyonu ........................................ 25
+5.1.1.1.6. Yatırım Harcamaları Projeksiyonu ........................................... 26
+5.1.1.1.7. AğırlıklıOrtalama Sermaye Maliyeti(AOSM) ............................... 26
+5.1.2. INA Analizi Sonucu .............................................................. 27
+5.1.3. Çarpan Analizi ................................................................... 31
+5.1.4. Çarpan Analizi Sonucu ......................................................... 34
+5.2. Değerleme Sonucu ................................................................... 34
+6. Ekler ............................................................................................... 35
+6.1. EK
+-
+1
+-
+Fiyat Tespit Raporu Sorumluluk Beyanı ............................... 35
+6.2. EK
+-
+2
+-
+Fiyat Tespit Raporu YetkinUk Beyanı .................................. 36
+VAKIFYATRIh/METIIKULDEĞERLER A.Ş.
+2
+t3cç'zi Kururril r V.0. 922 008 8359
+., .,.' r.-
+
+===== PAGE 3 =====
+Kısaltmalar ve Tanımlar
+ABD i Amerika BirleşikDevletLeri
+AOSM : AğırLıkLıOrtaLama Sermaye MaLiyeti
+A.Ş. : Anonim Şirketi
+BGD : Bitki GeLişim Düzenleyici
+BIST : Borsa İstanbuL A.Ş.
+FD : Firma Değeri
+FAVÖK : Faiz, Amortisman, Vergi Öncesi Kr
+F/K : Fiyat/Kazanç
+FVÖK : Faiz, Vergi Öncesi Kr
+ISO : InternationaL Standardization Organization
+IVSC : ULusLararası DeğerLeme StandartLarı Konseyi
+INA : İndirgenmişNakit AkımLarı
+Kg : KiLogram
+KKTC : Kuzey Kıbrıs Türk Cumhuriyeti
+km : KiLometre
+m2 : Metrekare
+No : Numara
+OSB : Organize Sanayi BöLgesi
+PD/DD : Piyasa Değeri/DefterDeğeri
+SPK : Sermaye PiyasasıKuruLu
+SPL : Sermaye PiyasasıLisansLama SiciL ve Eğitim
+KuruLuşu A.Ş.
+_________________________________
+Tarkim, Şirket : Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş.
+T.A.Ş. : Türk Anonim Şirketi
+TL : Türk Lirası
+TÜBİTAK : Türkiye BiLimseL ve Teknik Araştırma Kurumu
+UDS : ULusLararası DeğerLeme StandartLarı
+Vakıf Yatırım : Vakıf Yatırım MenkuL DeğerLerA.Ş.
+VAKifiYTR MEJUL DEGE
+Akat/jaluıf/a Mar -ı Cad. Park
+<uruma4V.D. 922 008 8359
+No Ö -9?I3-03-,5Y'
+
+===== PAGE 4 =====
+1. Giriş
+Sermaye Piyasası Kurulu'nun Vll -128.1 sayılıPay Tebliği'nin29.maddesinin 1.fıkrası uyarınca, halka
+arz edilecek payların satış fiyatınınborsa fiyatından farklı veya nominal değerinden yüksek olması
+durumunda, söz konusu satış fiyatıve bu fiyatınhesaplanmasında kullanılan yöntemlere ilişkinolarak
+halka arzda satışa aracılık eden yetkilikuruluşça fiyattespitraporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortaklıkların,sermaye piyasası kurumlarının ve ihraççıların,
+sermaye piyasası mevzuatı uyarınca yaptıracaklarıdeğerleme faaliyetlerindekullanıLacak değerleme
+standartlarına ilişkinesasları düzenLeyen Sermaye Piyasası Kurulu'nun 111-62.1 sayılıSermaye
+Piyasasında Değerleme Standartları Hakkında TebLiğ'in3.maddesinin 1 .fıkrası uyarınca, sermaye
+piyasasımevzuatı uyarınca yapılan değerteme faaliyetlerinde,Türkiye Değerleme Uzmanları BirLiğive
+Türkiye Sermaye Piyasaları Birliğitarafından yayımlanan Uluslararası Değerleme Standartları na
+uyulması zorunludur.
+Türkiye Sermaye PiyasalarıBirliği'nin23 Haziran 2017 tarih ve 38 sayılıGenelgesi ile Uluslararası
+Değerteme Standartları Konseyi (IVSC) tarafından yayımlanan Uluslararası Değerleme Standartları
+2017 çalışmasıçerçevesinde, Türkiye Sermaye PiyasalarıBirliğive Türkiye Değerleme Uzmanları Birliği
+tarafından yayımlanan "Uluslararası Değerleme Standartları"nın güncellendiğive Kurul'un 22.06.2017
+tarih ve 25/856 sayılıkararı ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu FiyatTespit Raporu, Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş.'nin(bundan böyle
+aşağıda "Şirket"veya "Tarkim olarak anıLacaktır)halka arz edilecek paylarınınsatış fiyatıve bu
+fiyatınhesaplanmasında kullanılan yöntemlere ilişkinolarak Vakıf Yatırım Menkul Değerler A.Ş.
+(bundan böyle aşağıda "Vakıf Yatırım" olarak anılacaktır) tarafından Uluslararası Değerleme
+Standartları 2017'ye uyumlu şekilde, Tarkim ile Vakıf Yatırım arasında 23.02.2023 tarihinde
+imzalanmış olan Fiyat Tespit Raporu Sözleşmesi kapsamında, rapor tarihi itibarıylaedinilen bilgive
+veriler çerçevesinde, bilinen ve genel kabul görmüş değerleme yöntemleri kullanılarak hazırlanmıştır.
+Tarkim ile halka arzda Konsorsiyum Lideri olarak görev alan Vakıf Yatırım arasında çıkar çatışması
+veya herhangi bir menfaat çatışması bulunmamaktadır. Vakıf Yatırım ve Tarkim arasında herhangi bir
+sermaye ilişkisiyoktur. Vakıf Yatırım'ın halka arz işlemi nedeniyle elde edeceği aracılık komisyonu
+haricinde doğrudan ya da dolaylı olarak halka arzın başarısına bağlanmış bir ekonomik çıkarı
+bulunmamaktadır.
+1.1. Raporun Amacı
+Bu rapor, Vakıf Yatırım ile Tarkim arasında 23.02.2023 tarihinde imzalanmış olan Fiyat Tespit Raporu
+Sözleşmesi kapsamında, Şirketpaylarınınhalka arzında fiyata esas teşkiledecek değerin Sermaye
+Piyasası Kurulu'nun 111-62.1 sayılıSermaye Piyasasında Değerleme Standartları Hakkında Tebliğ'i
+gereğiUluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla hazırlanmıştır.
+1.2. Proje Ekibi
+Değerleme çalışması,Vakıf Yatırım'ın konusunda uzman çatışma ekibi tarafından yürütülmüştür. Proje
+Ekibi üyeleri,SPK mevzuatı uyarınca hazırlanan bu raporu hazırlayabilmekiçingereklibilgibirikimine
+sahiptir.
+Mehtap İLBİ,Kurumsal Finansman Birimi Direktörü, aracı kurumların araştırma birimlerinde hisse
+senedi anaListi olarak çalışmışolup pek çok sektöre yönelik analiz, değerleme ve raporlama süreci
+yürütmüştür. Mart/2018'de Vakıf Yatırım Araştırma ve StratejiBiriminde hisse senedi anaListi olarak
+göreve başlayan İlbi,Mart/2020'den itibaren aynı kurumda Kurumsal Finansman Biriminde görev
+almaya başlamış olup, mevcut durumda birim Direktörü olarak görev yapmaktadır. İlbi,Istanbul
+Universitesi IngilizceIşletme bölümünden Lisans derecesine sahip olup, Sermaye PiyasasıFaaliyetleri
+Düzey 3 Lisansı ve Türev Araçlar Lisansı sahibidir (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı Belge
+Numarası 209086, Türev Araçlar Lisansı Belge Numarası 305418).
+4
+Kurumla VD 922 008 8359
+Mersis No 0-92' -0833-5900017
+
+===== PAGE 5 =====
+Esra SARI, Kurumsal Finansman Birimi Müdür Yardımcısı, iş hayatına Aralık/2016'da Vakıf Yatırım
+Kurumsal Finansman biriminde başlamıştırve görevine bu kurumda devam etmektedir. Sarı,6 yılLık
+süre içerisindehalka arz projeleri,özet sektör bono ve kira sertifikası ihraç süreçlerive sermaye
+artırımları gibi birçok birim iş sürecinde görev almıştır.Marmara Universitesi Sermaye Piyasası
+bölümünden Lisans derecesine sahip olan Sarı, Sermaye Piyasası FaaliyetleriDüzey 3 Lisansı ve Türev
+Araçlar Lisansı sahibidir. (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı Belge Numarası 211522, Türev
+Araçlar Lisansı Belge Numarası 307948).
+Mehmet Doğa Doğmuş, Kurumsal Finansman Birimi Uzmanı, iş hayatına vergi denetimi alanında
+başlamıştır.Serbest Muhasebeci Mali Müşavirlikstajıbaşlatma sınavını geçerek hali hazırda Aday
+MesLek Mensubu olarak Tam Tasdik Hizmetleri ve KDV ladesi Tasdik Hizmetleri süreçlerindeaktif rol
+almıştır.Haziran/2020'de Vakıf Yatırım Menkul Kıymet Işlem AracılığıBiriminde dealer olarak göreve
+başlamış, Haziran/2022'den itibaren aynı kurumda Kurumsal Finansman Biriminde görev yapmaktadır.
+Ankara Üniversitesi Siyasal BilgilerFakültesi Çalışma Ekonomisi ve Endüstri Itişkileribölümünden
+Lisans derecesine sahip olan Doğmuş, Sermaye Piyasası FaaliyetleriDüzey 3 Lisansı, Türev AraçLar
+Lisansı ve Kredi DereceLendirme Lisansı sahibidir. (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı Belge
+Numarası 924586, Türev Araçlar Lisansı Belge Numarası 927118, Kredi Derecelendirme Lisansı Belge
+Numarası 927244).
+1.3. Etik İlkeler
+Şirket'inişbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının,Sermaye PiyasasıKurulu'nun
+111-62.1 sayılıSermaye PiyasasındaDeğerleme Standartları Hakkında TebLiğ'ive Uluslararası Değerleme
+Standartları dikkate aLınarak aşağıdakietik ilkeler çerçevesinde hazırlandığınıbeyan ederiz.
+o
+Yapılan değerleme çalışmasısırasında dürüst ve doğru davranılmış ve çalışmalarŞirket ve
+Şirkethissedarlarına zarar vermeyecek bir biçimde yürütülmüştür.
+.
+DeğerLeme işinialabilmek içinbilerek yanlış,yanıltıcıve abartılı beyanlarda bulunulmamış ve
+bu şekilde reklam yapılmamıştır.
+o Bilerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırlanmamış ve
+bildirilmemiştir.
+. Vakıf Yatırım, önceden belirlenmişfikirleri ve sonuçlarıiçeren bir görevi kabul etmemiştir.
+Değerleme işigizlilikiçinde ve basiretli bir şekildeyürütülmüştür.
+. Görev, bağımsızlıkve objektiftikiçinde kişiselçıkarlarıgözetmeksizin yerine getirilmiştir.
+.
+Değerleme ücreti,raporun herhangi bir yönüne bağlıdeğildir.
+. Görevle ilgiliücretler, değerlemenin önceden belirlenmiş sonuçlarına yahut değerleme
+raporunda yer alan diğer bağımsız,objektiftavsiyelerebağlıdeğildir.
+.
+Değerleme çalışmasında kullanılan yaklaşım ve yöntemler değerlemenin amacına uygun
+şekildedeğerlendiriLmişve belirlenmiştir.
+1.4. SınırlayıcıŞartlar
+Değerleme çalışmasında kullanılan veriler, Şirket bağımsız denetim raporları, Şirket Yönetim
+Sunumları, kamuya açık olan kaynaklardan edinilen bilgiler,tatebimiz üzerine Şirket tarafından
+sağlanmış bilgilerve Vakıf Yatırım'ın analizlerine ve tahminlerine dayanmaktadır. Vakıf Yatırım
+değerleme çalışmasıkapsamında Şirket'inaktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibibu konularda herhangi bir sorumluluğu bulunmamaktadır.
+Vakıf Yatırım, değerleme çalışmasındakianalizlerine esas verilerinin doğru ve güvenilir olduğunu,
+özen ve dikkatle sorguLamakta ve araştırmaktadır.Değerleme kapsamında kuLLanılan geçmiş yıllaraait
+finansal bilgiler(bağımsızdenetimden geçmiş finansal tablolar ve dipnotlar)Şirketyönetiminin ve
+bağımsız denetim firmasının görüşünden geçmiş olup güvenilirbir kaynak olduğu varsayılmıştır.Bilgi
+ve belgeler makul ölçüde değerlendirildiğindebariz şekildegerçeğe aykırıolduğuna ilişkinbir şüpheye
+utaşılmamıştır;bununla birlikte,Vakıf Yatırım elde edilmişolan bilgive belgelerindoğru olduğunu ve
+ticari ve hukuki olarak gizlive beklenmedik herhangi bir durum veya engelin olmadığını taahhüt
+edememektedir.
+VAKIF ATiRM EN ULDEÖERLERA.Ş
+! ( V.0.922008 8359
+0-92 0 -03 -5qO17
+
+===== PAGE 6 =====
+Vakıf Yatırım tarafından projeksiyondönemine ait verilerin oluşturulmasında,Şirket'ingeçmiş faaliyet
+ve finansal sonuçLarı iLe gelecek yıllarailişkinbeklentileri dikkate alınmıştır.Vakıf Yatırım olarak,
+Şirket'ingeçmiş finansaL performansı da dikkate alınarak projeksiyonlardakullanılan varsayımlar
+mümkün olduğunca muhafazakar bir bakışaçısıyladeğerlendirilmiştir.
+Elde edilen bilgilerinobjektif ve bağımsız bir şekildesorgulanması sonucunda oluşturulanve makul
+oldukları düşünülen verilere göre hazırlanan bu raporda, verilerin benimsenmesinde gösterilenözene
+rağmen, şartlar ve olayların beklenildiğigibi gelişmemesi ve gelecekte yaşanabilecek olumsuz
+gelişmeler dolayısıyla Şirket değerinin öngörülen şekilde oluşmaması halinde Vakıf Yatırım ve
+çalışanlarıhiçbirşekildesorumlu olmayacaktır.
+VAKUqyATJpj MEİIKULDEERLR A.
+Akat ?h. EbuiM Marlin Cad. tr?MaVa a
+6 Ii
+/ ğğ t3oğaı/ furuma4v.D. 922 008 8359
+II Msjo 0 -9X0.fl883.590017
+
+===== PAGE 7 =====
+2. Şirket ve FaaliyetleriHakkında Bilgiler
+2.1. Kuruluş
+Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş., 13 Nisan 2009 yılındakurulmuştur. Şirketfaaliyetlerine
+Turgut ÖzaL Mahallesi Turgutlu Caddesi No:287 45010 Manisa adresinde devam etmektedir.
+ŞirketTarihçesi
+2009
+-
+Manisa iLinde Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. unvanı ile bitki koruma ürünLeri
+üretimi faaliyetiamacıyla kurulmuştur.
+2012
+-
+Yurt dışı pazarına açıLmanın adımlarını tamamlayarak, 3 farklı üLkeye ihracatını
+gerçekleştirmiştir.
+2014
+-
+Manisa ilinde bulunan mevcut tesisin modernizasyonu içinyatırımlargerçekLeştirilmiştir.
+2016
+-
+Yurt içisatışve pazarlama faaLiyetLerininGübre FabrikaLarı T.A.Ş tarafından yürütülmesi adına
+tek satıcı tık sözLeşmesi imzalanmıştır.
+2018
+-
+Sektörde bir ilk oLan süspansiyon konsantre formütasyonLu ürünlerin üretimi için yatırım
+gerçekLeştiri1m iştir.
+2020
+-
+Bitki korumada dışa bağımLılığıazaltmak amacıyla yerliferomon üretiminin gerçekLeştirilmesi
+içinTUBITAK projesihayata geçmiştir.
+2022
+-
+Tarımsal faaliyetedaha iyihizmet verme adına 2022 yılıOcak ayında Manisa iLiTurgutLu ilçesi
+organize sanayi aLanında 28.000 m2 yer alınmıştır.
+2022
+-
+ISO 9001, ISO 45001, ISO 14001 ve ISO 27001 gibi uLuslararası geçerliLiğioLan dört belgeyi
+aLmaya hak kazanmıştır.
+2.2. Sermaye ve Ortaklık Yapısı
+Şirketin 31.03.2023 itibarıylasermayesi 16.000.000 adet paydan oluşmaktadır. Paylarınitibari değeri
+pay başına 1 TL'dir. Şirket'in31.03.2023 itibarıylaortaklık yapısı aşağıdagösterilmektedir.
+-
+I
+Ortaklar Pay Pay Oranı
+Türkiye Tarım Kredi KooperatifleriMerkez BirLiği 9.600.000 %60
+Gübre Fabrikaları T.A.Ş. 6.400.000 %40
+Nominal sermaye 16.000.000 %100
+Kaynak: irket
+VAKIF/AT'.
+W,ENL DEĞERLER A.Ş
+Akat ıh.uW1ardi Cad.
+7
+/rıca'.SU No:'5722a
+urunıİar s.D.922 008 8359
+No 0922<108835900017
+
+===== PAGE 8 =====
+2.3. FaaliyetlereİlişkinBilgiler
+Şirket'inana faaliyetkonusu, bitki koruma ürünlerinin üretimi, satışı ve pazarlamasıdır. Şirket'in
+üretim tesisLeri 7.800 m2'si kapaLı alan oLmak üzere topLam 20.020 m2 arazi üzerine kuruLmuştur.
+Tesislerin üretim kapasitesi 12.080 ton/yıl'dır.Şirket 157 adet zirai ilaçmarkası Lisansına sahiptir.
+!J;l•.,T_'ı''J
+It,
+.
+..
+Li.
+•
+'
+.
+1FJ 14 _E.. '.
+.
+.. 1
+•
+7:4.j ') !
+H
+Şirket,7 bölgede bulunan profesyonel personeLi ile başta 1.615 Tarım Kredi Kooperatifi olmak üzere
+diğertarımsaL birLikLere ve zirai ilaçbayilerinehizmet vermektedir. Türkiye pazari yanında Gürcistan,
+Azerbaycan, KKTC, BirleşikArap EmirLikLeri,Suriye, Mısır ve Katar'a ihracat yapmaktadır.
+Şirket kooperatif bünyesinde ticari faaliyetlerinisürdürdüğü için halka açik statüye sahiptir.
+31.12.2022 tarihi itibanyLaçalışansayısı 94 kişidir(31.12.2021 itibarıyla85 kişi).
+Şirket'inürün gami akarisit, BGD, fungusit, herbisit,insektisit,nematisit, ticari mal ve diğer
+ürünlerden oLuşmaktadır.Söz konusu ürünlere örnekler aşağıdagösteriLmiştir.
+___
+rn
+_
+__
+Afıtrid .', .
+.
+İnsektisit Herbisit Fungisit BGD Akarisit
+VAKFATtRIWİENİULDEGERLER A.Ş
+ARat '4'...ulu a .viaTd Cad. Park M ya Si st
+F.2'Ji ii e. taş 343 . ST N U
+8 Te//
+'
+J star. T a ot idi No. 7228
+/( oğazi < rumlar D. 922 008 8359
+F ' Merms No 0-922 -0833-S99<017
+
+===== PAGE 9 =====
+3. Sektörel Bilgiler
+3.1. Türkiye Bitki Koruma Urünieri Pazarı
+T.C. Tarım ve Orman BakanlığıGıda ve Kontrol Genel Müdürlüğü resmi tarımsal ilaçistatistiklerine
+göre, Türkiye'de bitki koruma ürünlerinin kullanım miktarı 2022 yıLında 55.374 ton seviyesinde
+gerçekleşmiştir.Urün türleri itibarıylaen çok kullanılan bitki koruma ürünü 19.446 ton ile fungusit
+olurken, 14.553 ton herbisit,12.205 ton insektisit,2.462 ton akarisit,298 ton rosentisitve moLlussisit,
+6.410 ton diğer ürün grubu (bitkiaktivatörü, bitki gelişim düzenleyici, böcek cezbedici, fumigant,
+nematisit) kullanımı söz konusu olmuştur. YıLlar itibarıyLaTürkiye'de bitki koruma ürünlerinin kullanım
+miktarını gösteren tablo aşağıdasunuLmuştur.
+I JJ frL'J 1tİ1tdfiffij IIıJ1iO (U) I
+Yıllar Toplam İnsektisit Fungisit Herbisit Akarisit Rodentisit ~ MoUussisit Diğerleri*
+2006 45.376 7.628 19.900 6.956 902 3 9.987
+2007 48.716 21 .046 16.707 6.669 966 51 3.277
+2008 38.836 9.251 16.707 6.177 737 351 5.613
+2009 37.651 9.914 17.863 5.961 1.533 78 2.302
+2010 38.555 7.176 17.396 7.452 1.040 147 5.344
+2011 39.534 6.120 17.546 7.407 1.062 421 6.978
+2012 42.611 7.264 18.124 7.351 859 247 8.766
+2013 39.440 7.741 16.248 7.336 858 129 7.128
+2014 39.723 7.586 16.674 7.794 1.513 149 6.007
+2015 39.026 8.117 15.984 7.825 1.576 197 5.327
+2016 50.054 10.425 20.485 10.025 2.025 259 6.835
+2017 54.098 11.436 22.006 11.759 2.452 236 6.209
+2018 60.020 13.583 23.047 14.794 2.486 309 5.801
+2019 51.297 11.609 19.698 12.644 2.124 264 4.958
+2020 53.672 12.347 20.600 13.250 2.200 280 4.995
+2021 52.965 11.071 19.098 13.320 2.342 283 6.851
+2022 55.374 12.205 19.446 14.553 2.462 298 6.410
+Kaynak: www. tarimorman. gov. tr
+*Diğerleri:Bitki Aktivatörü~Bitki GelişimDüzenleyici~Böcek Cezbedici±Fumigant~Nematisit
+___________________
+.
+"ISIS'S
+60.000
+50.000
+40. 000
+30.000
+!SISI•ISJ
+10. 000
+'.o r- 00 O. 0'- Nm tr .o r ooo' 0'- N
+0000 ' '- ' '- '- '- '- '- '- '- N N N
+0000 C> 000000000000
+N N N N N N N N N N N N N N N N N
+Kaynak: www. tarimorman. gov. tr
+Sicit : 357225
+Kurumlar V.D. 922 008 8359
+No 0'220.085359flOfl7
+
+===== PAGE 10 =====
+4. Finansal Veriler
+4.1. Bilanço
+Şirket'inbağımsız denetimden geçmiş biLanço kalemleri aşağıdayer almaktadır.
+I
+Bilanço (TL) 31.12.2020 31.12.2021 31.12.2022 31.03.2023
+Dönen varlıklar 164.876.573 387.131.084 683.389.020 848.261.708
+Nakit ve nakit benzerleri 3.618.960 19.589.620 51.767.350 3.766.205
+Ticari alacakLar 26.231.965 23.339.518 36.090.443 118.210.995
+Diğeralacaklar 37.513.947 1.869.888 3.290.718 1.541.386
+Stoklar 77.525.637 275.515.184 482.912.106 488.543.501
+Peşin ödenmiş giderler 19.862.756 66.522.808 108.648.996 235.520.299
+Diğerdönen varLıkLar 123.308 294.066 679.407 679.322
+Duran varlıklar 23.921.869 65.302.799 339.316.610 297.372.493
+Maddi duran varlıkLar 8.182.088 27.781.638 151.963.360 164.487.115
+Maddi olmayan duran varlıklar 2.080.401 2.427.419 3.198.362 3.680.995
+Kullanım hakkı varlıkları 1.183.637 2.870.767 1.844.283 1.597.389
+Ertelenmiş vergivarlığı 243.989 0 137. 528.990 86.640.759
+Peşin ödenmiş giderler 0 0 44. 960 200.78 1
+Diğerduran varlıklar 12.231.754 32.222.975 44.736.655 40.765.454
+Toplam varlıklar 188.798.442 452.433.883 1.022.705.630 1.145.634.201
+Kısa vadeli yükümlüLükler 117.245.282 342.640.860 400.545.790 474.381.793
+Kısa vadeli borçLanmalar 91.174.993 167.194.005 321.122.829 347.601.839
+Uzun vadeli borçLanmaLann kısa vadeli kısımları 8.224.347 85.443.206 2.821.911 0
+KiraLama yükümLülükleri 503.111 1.028.620 1.421.484 814.060
+Ticari borçlar 5.954.090 39.279.796 49.808.595 75.171.863
+Çalışanlarasağlananfaydalar kapsamında borçlar 166.670 251.204 481.857 1.576.769
+Kısa vadeLi karşıLıklar 736.314 859.587 3.480.939 7.330.275
+Ertelenmiş geLirler 5.779.879 42.366.952 5.363.032 4.456.398
+Dönem kan vergi yükümlülüğü 1.032.738 0 15.289.943 21 .467.300
+Diğerkısa vadeli borçLar 3.993 425.956 0 0
+Diğer kısa vadeli yükümLülükler 139.938 5.791.534 755.200 15.963.289
+Uzun vadeli yükümlülükler 12.596.585 9.867.770 121.314.257 164.612.971
+Uzun vadeli borçLanmaLar 10.844.805 2.731.506 102.003.050 145.635.243
+KiraLama yükümlülükleri 738.741 2.043.459 704.220 1.064.656
+Uzun vadeLi karşılıkLar 1.013.039 1.575.358 2.223.596 2.506.258
+ErtelenmişvergiyükümLülüğü 0 3.517.447 16.383.391 15.406.814
+Özkaynaklar 58.956.575 99.925.252 500.845.583 506.639.437
+Ana ortaklığaait özkaynaklar 58.956.575 99.925.252 500.845.583 506.639.437
+Ödenmiş sermaye 16.000.000 16.000.000 16.000.000 16.000.000
+Kar veya zararda yeniden sınıflandıırLmayacak
+birikmişdiğerkapsamlı geLirlerveya giderler 63.549 13.908.539 64.317.738 64.669.994
+Kardan aynLmış kısıtlanmışyedekler 0 2.108.645 2.108.645 2.108.645
+Geçmiş yılkarlan ve zararları 36.270. 377 40.784. 381 67.908.068 418.419.200
+Net dönem kan veya zaran 6.622.649 27.123.687 350.511.132 5.441.598
+Toplam kaynaklar 188.798.442 452.433.883 1.022.705.630 1.145.634.201
+Kaynak: Şirket
+10
+Boğ .i <uruma
+Mro. No 0-92
+V.0. 322 008 8359
+0 -0883.591Pfl17
+
+===== PAGE 11 =====
+Şirket'intoplam varlıkLarı 2020 yıLsonuitibarıyla188.798.442 TL, 2021 yıLsonu itibarıyla452.433.883
+TL, 2022 yılsonu itibarıyLa1.022.705.630 TL ve 31.03.2023 itibarıyLa1.145.634.201 TL seviyesindedir.
+Toplam varlıklar içerisindeağırlığıdönen varlıklar oluşturmaktadır. Dönen varlıklar 2020 yıtsonu
+itibanyla164.876.573 TL, 2021 yıLsonuitibarıyLa387.131.084 TL, 2022 yıLsonuitibarıyla683.389.020
+TL ve 31.03.2023 itibarıyla848.261.708 TL seviyesindedir.Nakit ve nakit benzerleri, ticari alacaklar,
+diğer aLacakLar, stoklar, peşin ödenmiş giderler ve diğer dönen varLıklardan oLuşan toplam dönen
+varlıklar içerisindeağırLığıstokLar kalemi oluşturmaktadır. Şirket'instokLarı 2020 yıLsonu itibarıyla
+77.525.637 TL, 2021 yıtsonu itibarıyla275.515.184 TL, 2022 yıLsonu itibarıyla482.912.106 TL ve
+31 .03.2023 itibarıyla488.543.501 TL seviyesindegerçekleşmiştir.
+Şirket'induran varlıklarının toplam varlıklar içerisindekipayı 2020, 2021 ve 2022 yıllarındasırasıyla
+%12,7 (23.921.869 TL), %14,4 (65.302.799 TL) ve %33,2 (339.316.610 TL) seviyesindegerçekLeşmiştir.
+31 .03.2023 itibarıyLaise duran varLıkların toplam varlıklar içerisindekipayı %26 (297.372.493 TL)
+olmuştur. Maddi duran varlıklar kalemi 2020 yıLsonu itibarıyla8.182.088 TL, 2021 yıLsonuitibarıyLa
+27.781.638 TL, 2022 yılsonu itibarıyla151.963.360 TL ve 31.03.2023 itibarıyla164.487.115 TL'dir.
+Şirket'in31.03.2023 sonu itibarıyLa86.640.759 TL seviyesinde ertelenmiş vergi varlığıbulunmaktadır.
+Şirket'inkısa vadeli yükümLüLükLeri 2020 yılsonuitibarıyla117.245.282 TL (toplam kaynaklar içerisinde
+ağırlığı%62,1), 2021 yılsonu itibarıyLa342.640.860 TL (topLam kaynaklar içindekiağırlığı%75,7) ve
+2022 yıLsonu itibarıyla400.545.790 TL (toplam kaynaklar içindeki ağırlığı%39,2) seviyesindedir.
+31 .03.2023 itibarıyLaise kısa vadeli yükümlülüklerin toplam kaynakLar içerisindekipayı %41,4
+(474.381.793 TL) olmuştur. Uzun vadeli yükümlülükler ise 2020 yıLsonu itibarıyla12.596.585 TL
+(toplam kaynaklar içindeki ağırlığı%6,7), 2021 yılsonu itibarıyla9.867.770 TL (toplam kaynaklar
+içindekiağırlığı%2,2) ve 2022 yılsonu itibarıyla121.314.257 TL (toplam kaynaklar içindekiağırlığı
+%11,9) seviyesindedir. 31 .03.2023 itibarıyLaise uzun vadeli yükümlülüklerin toplam kaynaklar
+içerisindekipayı %14,4 (164.612.971 TL) olmuştur. Toplam özkaynakLarı ise 2020 yılsonu itibarıyla
+58.956.575 TL, 2021 yılsonu itibarıyla99.925.252 TL, 2022 yıLsonu itibarıyla500.845.583 TL ve
+31.03.2023 itibarıyla506.639.437 TL olup, ödenmiş sermayesi 16.000.000 TL'dir.
+Şirket'infinansal borçLutukyapısı incelendiğinde,2020 yılsonu itibarıyla11 5.01 5.206 TL, 2021 yılsonu
+itibarıyla258.440.796 TL, 2022 yılsonuitibarıyla428.073.494 TL ve 31.03.2023 itibanyla495.115.798
+TL toplam finansal borcu olduğu görülmektedir. Söz konusu finansat borçLarda ağırLığıkısa vadeli
+finansal borçlar oluşturmaktadır. Kısa vadeli finansal borçlarıntopLam finansaL borçLar içerisindeki
+payı 2020 yılsonu itibarıyla%89,9 (103.431.660 TL), 2021 yılsonu itibarıyla%98,2 (253.665.831 TL),
+2022 yılsonu itibarıyla%76 (325.366.224 TL) ve 31 .03.2023 itibarıyLa%70,4 (348.415.899 TL)
+seviyesindedir.Şirket'innet borç pozisyonu 2020 yılsonu itibarıyla111.396.246 TL, 2021 yıLsonu
+itibarıyla238.851.176 TL, 2022 yılsonuitibarıyla376.306.144 TL ve 31.03.2023 itibarıyla491.349.593
+TL seviyesinde gerçekleşmiştir.
+Finansal Borçtuluk (TL) 31.12.2020 31.12.2021 31.12.2022 31.03.2023
+Finansat borçlar toplamı 115.015.206 258.440.796 428.073.494 495.115.798
+Kısa vadeLi finansal borçlar 103.431.660 253.665.831 325.366.224 348.415.899
+Uzun vadeli finansat borçlar 11.583.546 4.774.965 102.707.270 146.699.899
+Nakit ve nakit benzerleri 3.618.960 19.589.620 51.767.350 3.766.205
+Net borç 111.396.246 238.851.176 376.306.144 491.349.593
+Kaynak: Şirket
+YAKF YP/71RM ENKUL DEGERL9 A.Ş
+p/ka
+..
+h.ğbuIuia ardin Ccı Park Ma 'a itcsi
+1/ F IA Bk '0:1 Beşiktaş 34. iJi U
+11 //ffiŞ .v. ka.cı
+M t Ti arer Sıcıl N J572 8
+/ ziçı Kurt atlar 'iD. 922 008 8359
+/ % 'rala No .0220.0883.Sqrıp0'7
+
+===== PAGE 12 =====
+4.2. GeUr Tablosu
+Şirket'inbağımsız denetimden geçmiş getirtabLosu kalemLeri aşağıdayer almaktadır.
+Gelir tablosu (TL) 2020 2021 2022_ 1Ç22 I
+Hasılat 124.167.310 251.901.471 711.233.305 213.064.941 268.743.514
+SatışLarınmaliyeti (-) -98.160.602 -172.817.359 -367.937.351 -105.754.207 -157.145.109
+Brüt kar 26.006.708 79.084.112 343.295.954 107.310.734 111.598.405
+Genel yönetim giderLeri(-) -8.710.492 -10.592.958 -15.977.715 -3.353.419 -7.635.491
+Pazarlama giderleri(-) -5.502.647 -10.661.603 -22.465.184 -5.343.818 -9.669.844
+Esas faaliyetlerdendiğergeLirler 4.337.441 4.236.476 7.628.965 2.549.209 3.513.002
+Esas faaLiyetlerdendiğer giderLer -2.072.751 -4.043.964 -13.197.786 -6.938.014 -4.931.045
+Esas faaliyetkarı/zararı 14.058.259 58.022.063 299.284.234 94.133.692 92.875.027
+Yatıırm faaiiyetlerindengelirler 0 0 0 0 0
+Finansman gideri öncesi faaliyet
+karı/zararı 14.058.259 58.022.063 299.284.234 94.133.692 92.875.027
+Finansman geLirLeri 2.246.600 1.551.737 551.065 0 158.871
+Finansman giderleri -9.412.207 -25.607.806 -59.731.944 -13.193.158 -16.282.877
+Vergi öncesi karı 6.892.652 33.965.994 240.103.355 80.940.534 76.751.021
+Vergi gideri/geliri -270.003 -6.842.307 110.407.777 89.728.008 -71.309.423
+Dönem vergi gideri/geLiri -1.043.695 -6.542.119 -26.857.569 0 -21 .485.832
+Ertetenmiş vergi geliri/gideri 773.692 -300.188 137.265.346 89.728.008 -49.823.591
+Dönem karı/zararı 6.622.649 27.123.687 350.511.132)170.668.542 5.441.598
+Şirket'inhasılatı 2020 yılında124.167.310 TL oLup, 2021 yılındayıLLıkbazda %103 artışLa251.901.471
+TL ve 2022 yılındayıllıkbazda %182 artışLa711.233.305 TL olmuştur.Şirketin hasıLatı 1Ç23 döneminde
+ise yıLlıkbazda %26,1 artışla268.743.514 TL'ye yükseLmiştir.2020 yıLında26.006.708 TL oLan brüt kr
+2021 yıLındahasılattaki büyümenin desteğiyLeyıLLıkbazda %204 artışLa79.084.112 TL oLurken, 2022
+yıLındayıllıkbazda %334 artışLa343.295.954 TL seviyesindegerçekleşmiştir.1Ç23 döneminde ise brüt
+karda yılLıkbazda %4 oranında artış gerçekLeşmiştir.Brüt kr marjı 2020, 2021 ve 2022 yıLLarında
+sırasıyLa%20,9, %31,4 ve %48,3 seviyesinde gerçekteşerek yükseLiş eğilimi göstermiştir. 1 Ç23
+döneminde ise brüt kr marjı yıLlıkbazda 8,8 puan geriLeyerek%41,5 seviyesinde gerçekleşmiştir.
+Şirket'inFAVÖK'Ü 2020 yıLında14.328.045 TL (FAVÖK marjı %11,5), 2021 yılında61.271.953 TL (FAVÖK
+marjı %24,3) ve 2022 yıLında 399.301.925TL (FAVÖK marjı %43,5) olmuştur. 1Ç23 döneminde ise
+FAVÖK'Ü 95.649.857 TL (FAVÖK marjı %35,6) seviyesinde gerçekLeşmiştir.Şirket 2020 yılında
+6.622.649 TL, 2021 yıLında27.123.687 TL, 2022 yıLında350.511.132 TL ve 1Ç23 döneminde 5.441.598
+TL net dönem karı kaydetmiştir.
+VAK1L/ YA1RW1MENİIUL DEĞE
+Akattİah.tluIuIJMardJ4 Cad. P k
+F4A 1W'No:I8arsIkias343 5
+12 1 111 /4vM
+/
+IV ista/ıI
+-
+ar't Si':ilNo: 7228
+K umlar V'7.922 008 8359
+I Marsis No 0-9220-3-%00("7
+
+===== PAGE 13 =====
+Satışlarınmaliyeti (TL) 2020 2021 2022 1Ç22 1Ç23
+İlkmadde ve malzeme gideri -71.500.914 -180.194.036 -348.788.009 -99.573.271 -121.500.126
+Personel gideri -2.500.818 -2.853.833 -4.947.012 -1.222.777 -2.753.986
+Genel üretim gideri -8.995.929 -9.715.819 -26.163.564 -4.156.426 -7.328.527
+Amortisman ve itfa paylan gideri -1 .688.391 -1 .407.643 -2.419.481 -463.840 -817.143
+Toplam üretim maliyeti -84.686.052 -194.171.330 -382.318.066 -105.416.313 -132.399.782
+Yan mamut stoklanndaki değişim 562.259 3.853.341 6.360.891 1.194.132 14.719.266
+Mamut stoklarındaki değişim -764.556 44.613.383 63.920.702 2.121.006 -35.348.439
+SatıLan ticari mallar maliyeti -13.272.253 -27.112.752 -55.900.878 -3.653.032 -4.116.154
+Satışlarınmaliyeti (TL) -98.160.602 -172.817.359 -367.937.351 -105.754.207 -157.145.109
+Kaynak: Şirket
+jirn[pti
+Genel yönetim giderleri(TL) 2020 2021 2022 1Ç22 1Ç23
+Personel giderleri 3.661.308 3.274.001 6.830.674 1.185.783 3.228.847
+Amortisman giderLerive itfa payları 689.585 1.568.010 778.962 321 .635 218.124
+Danışmanlık giderleri 1.403.233 1.293.069 2.177.648 361.495 1.222.782
+Bilgiişlem giderleri 481.633 452.929 783.398 232.439 177.410
+Üst yönetime sağlananfaydalar 502.386 2.113.426 3.238.677 745.311 1.451.360
+Dışarıdansağlanan hizmetLer 579.571 386.544 546.619 121.878 295.178
+Vergi ve noter giderleri 205.355 84. 521 487.512 26.963 40.982
+Bakım onanm giderleri 211.348 68.385 93.309 16.918 54.385
+İletişimgiderleri 59.719 87.150 26.815 25.477 49.516
+Seyahat giderleri 475.157 22.407 111.707 17.117 101.533
+Kargo giderleri 26.204 19.229 50. 592 30. 591 60.868
+Kira giderleri 116.913 94.560 273.489 72.610 183.150
+Diğer 98.080 1.128.727 578.313 195.202 551.356
+Toplam 8.710.492 10.592.958 15.977.715 3.353.419 7.635.491
+Pazarlama giderleri(TL) 2020 2021 2022 1Ç22 tÇ23
+Personel giderleri 2.709.121 3.323.896 7.434.919 1.769.789 4.262.218
+Nakliye giderleri 786.224 5.176.302 9.798.980 2.614.997 4.026.038
+Kira giderleri 655.327 251.387 445.400 74.199 288.994
+Reklam tanıtım giderleri 42.910 542.955 240.688 416.440 92.533
+Seyahat giderleri 201.944 101.446 155.634 32.842 46.449
+Amortisman giderlerive itfa paylan 156.500 466.749 1.250.427 142.775 321.520
+Dışarıdansağlanan hizmetler 14.580 35.131 11.002 81.548 89.325
+Bakım onanm giderleri 20.258 28.102 62.525 7.566 16.105
+Sigortagiderleri 14.580 42.217 279.581 41 .698 157.650
+Diğer 336.456 693.418 2.786.028 252.964 369.012
+Toplam 5.502.647 10.661.603 22.465.184 5.434.818 9.669.844
+VA4F YATır M M NUL DEĞERLFR '.ŞAk/. Mad E uıa f rdn Cad. ' rk Ma a tasi
+If,L21
+. k 0:18 şıktaş 43. . l3 L
+roı'-, 3' R ''
+İ 3 P . w ki ya urn.
+'t d i .ar t Sick No. 357228
+oğ' 0 Ku umı r V.0. 922 008 3359
+M r No 0-9'20-08835930017
+
+===== PAGE 14 =====
+IŞkilI1PBOaİPIIIK!ılılik .
+:
+I Karlılık (TL) 2020 2021 2022 1Ç22
+Brüt kr 26.006.708 79.084.112 343.295.954 107.310.734 111.598.405
+Brüt kar mani 20,9% 31,4% 48,3% 50,4% 41,5%
+FVÖK 11.793.569 57.829.551 304.853.055 98.613.497 94.293.070
+FYÖK mani 9,5% 23,0% 42,9% 46,3% 35,1%
+FAVÖK 14.328.045 61.271.953 309.301.925 99.541.747 95.649.857
+FAVöKmarjı 11,5% 24,3% 43,5% 46,7% 35,6%
+5. Deerleme
+5.1. DeğerLeme Yöntem İeri
+İşbuFiyatTespit Raporu'nun hazırlanması kapsamında Uluslararası DeğerLeme Standartları (UDS) 105
+Değerleme Yaklaşımlarıve Yöntemleri'nde belirtilen temel değerleme yaklaşımlarınıntamamı dikkate
+aLınmıştır.Söz konusu temel değerleme yaklaşımlarıaşağıda yer almaktadır.
+Pazar Yaklaşımı: UDS 105 Değerleme Yaklaşımlarıve Yöntemleri'nin 20.1. maddesi uyarınca
+pazar yakLaşımıvarlığın,fiyatbilgisielde edilebilir olan aynı veya karşılaştırılabiUr(benzer)
+varlıklarla karşılaştırı Iması suretiylegösterge niteliğindekideğerin belirlendiğiyaklaşımıifade
+eder.
+• Gelir Yaklaşımı: UDS 105 Değerleme Yaklaşımlarıve Yöntemleri'nin 40.1. maddesi uyarınca
+geliryaklaşımı,gösterge niteliğindekideğerin,gelecekteki nakit akışlarınıntek bir cari değere
+dönüştürülmesi ile beLirlenmesini sağlar.Gelir yaklaşımında varlığındeğeri,varlık tarafından
+yaratılan gelirlerin,nakit akışlarınınveya maliyet tasarruflarının bugünkü değerine
+dayanılaraktespitedilir.
+Maliyet Yaklaşımı: UDS 105 Değerleme Yaklaşımları ve Yöntemleri'nin 60.1. maddesi uyarınca
+maliyet yaklaşımı, bir alıcının,gereksiz külfet doğuran zaman, elverişsizlik,risk gibietkenler
+söz konusu olmadıkça, belli bir varlık için,ister satın alma, isterse yapım yoluyla edinilmiş
+olsun, kendisine eşitfaydaya sahip başka bir varlığıelde etme maliyetinden daha fazla ödeme
+yapmayacağı ekonomik ilkesinin uygulanmasıyla gösterge niteliğindekideğerin belirlendiği
+yaklaşımdır. Bu yaklaşımda, bir varlığın cari ikame maliyetinin veya yeniden üretim
+maliyetininhesaplanması ve fiziksel bozulma ve diğerbiçimlerde gerçekleşen tüm yıpranma
+paylarınındüşülmesi suretiylegösterge niteliğindekideğer belirlenmektedir.
+Şirketin kuruluş döneminde olmaması ve bir yatırım ortaklığıveya holding şirketiolmaması nedeniyle
+Maliyet Yaklaşımı dikkate alınmış ancak değer tespitinde kullanılmamıştır.Diğer yandan, Şirket
+Ozsermaye Değerinin tespitindepiyasa katılımcıları tarafından sıkça kullanılan "Gelir Yaklaşımı" ve
+"Pazar Yaklaşımı"dikkate alınmışve kullanılmıştır.UDS 105 Değerleme Yaklaşımlarıve Yöntemleri'nin
+50.1. maddesinde belirtildiğiüzere gelir yaklaşımınınçok sayıda uygulama yolunun bulunmasına
+karşın,gelir yaklaşımı kapsamındaki yöntemler fiilen gelecekteki nakit tutarların bugünkü değere
+indirgenmesinedayanmakta olup, Şirketdeğerlemesinde "Gelir Yaklaşımı" kapsamında indirgenmiş
+Nakit Akımları (iNA) yöntemi kullanılmıştır.Halka açıkşirketlereyatırım yapan yatırımcılartarafından
+sıkça kullanılan bir yaklaşım olması nedeniyle değer tespitinde "Pazar Yaklaşımı" bir diğer yöntem
+olarak kullanılmış,bu kapsamda "Borsadaki Kılavuz Emsaller Yöntemi" (Çarpan Analizi) dikkate
+alınmıştır.
+/AK/J YATIRr ME JKUL DEÖERLER A.Ş
+14
+Boğ' ururni'. V.0. 922 008 8359
+M rsi No 0-9Z'0-0883.5900017
+
+===== PAGE 15 =====
+5.1.1. İndirgenmişNakit Akım ları (İNA)Yöntemi
+İNA yönetimi kapsamında Şirketiçin2023-2032 dönemine ait ("Projeksiyon Dönemi") nakit akımları
+tahmin edilmeye çaLışılmışolup, ŞirkethasıLatının ağırlıklıolarak TL bazlı olması nedeniyle INA modeli
+TL bazlı hazırlanmıştır.
+5.1.1.1. Projeksiyonlar
+5.1.1.1.2. Net SatışGelirleri Projeksiyonu
+Şirketnet satış geLirlerininprojeksiyonu kapsamında, ürün bazında satışmiktarLarı ve ortaLama birim
+satış fiyatlarıtahmin ediLmiştir.Söz konusu ürünLer akarisit,BGD, fungusit, herbisit,insektisit,
+nematisit, ticari mal ve diğer ürünLerden oluşmaktadır. Söz konusu ürünler bazında satışadetteri ve
+birim ortaLama satış fiyatLarınıntahmininde Şirket öngörüLen dikkate aLınmış oLup, tahminlere
+aşağıdakitabloda yer verilmiştir.
+Şirket'in,2024 yılı2.çeyreğiiçerisindeTurgutlu OSB'de hayata geçmesi pLanLanan yeni yatırımının
+kapasite artışı etkisinin (12.080 ton oLan mevcut üretim kapasitesinin 28.000 ton'a çıkarılması
+hedeflenmektedir) satışlaraolumlu katkıda bulunması bekLenmektedir. Söz konusu yatırımLa gelen
+kapasite artışıetkisinin kendisini göstermesi planlanan satış kanalı, Firma ve Bayilerkanalıdır. Yurt
+içipazarı göz önüne alacak olursak çiftçiyeulaşan zirai ilacın yakLaşık%90'ı Firma ve Bayiler kanalı
+ile uLaşmaktadır. Şirket,2020 yılında58 oLan Firma ve Bayi sayısının 2022 sonu itibarıyLa120'ye
+çıkartıLmasınarağmen pazardaki firma ve bayi sayısı olan yaklaşık7.000 rakamı ile karşılaştırıldığında
+çok az oLduğunu değerLendirmektedin.Bu doğrultuda Şirket mevcut operasyonLarındaki odağını,
+özelLikLe 2021 yıLından itibaren bu kanala çevirmeye başlamıştır.
+Şirket,piyasanın koşulLarıile paralel olan ödeme şekiLLeriniçeşitLendirmiştir.Önceleri,peşin ya da
+teminat mektubu karşılığıbayiLere yapıLan satışLarçeşitLendirilerek,yukarıda bahsediLen ödeme
+koşulLarınınyanına, kredi kartı, DBS, Vinov, GFT (GarantiLiFon Transferi) gibi banka teminatları
+getinilmiştir.Ayrıca, DevLet Destekli Alacak Sigortası,Caface gibiAlacak SigortaLarınıdevreye sokarak
+satışlarıartırmaya çalışmıştır.Hali hazırda piyasada ürün biLinirliğinive güveniLirliğiniyıllaritibariyle
+artan saha -satıştemsilcileriyle(ziraatmühendisleri) beraber gerçekLeştirdiğitanıtım, ziyaret,teknik
+destek, saha denemeleri vasıtasıyLaFirma ve BayiLernezdinde sağLayanşirket,(bunun yanında şirketin
+özeLikLe sektördeki patentLi ürün satışı yapan şirketlere(Bayer, Singenta, BASF gibi) karşın fiyat
+avantajı da bulunmaktadır) piyasa koşuLlarınagöre de hareket etmeye başlamış ve pozitifetkiyi
+rakamlarda görmeye başlamıştır.
+Şirket,2020 yıLından 2022 yılsonuna kadar olan dönemde Firma ve Bayiler miktar bazlı büyümesini
+%220'ye çıkarmıştır.Şirket,bu büyümenin bundan sonraki yıLlardayatırımın kapasite artışıetkisi ile
+beraber artarak devam edeceğini öngörmektedir.
+Bu kanaLın yanında, Türkiye genelinde 1.615 satış noktası bulunan Tarım Kredi Kooperatiflerinin,
+Şirket'inürün bilinirLiğive güvenilirliğininartması ile beraber, sektörden aldığıpayının artması, yeni
+çıkarıLacakyurt dışı ruhsatLarı ile beraber mevcut ihracat pazarlarına ek olarak yeni giriLecek
+pazarların(Fas,Tunus, Cezayir'de ruhsatLama çalışmalarıdevam etmektedir ve kısa zamanda bitmesi
+planlanmaktadır)etkisinin Şirket'insatış büyümesine pozitifyansıması beklenmektedir.
+YATR>M MEJIİKUL DEGERLER A.
+h£bha MFlliinCad. Rrk tava Sire
+15
+.
+A
+/TIts./ıbJTWare SciI No. 357228
+I cjKurumI r VT). 922 008 8359
+I .r !, No 0-9 200887.590Ib017
+
+===== PAGE 16 =====
+--,-- 7 Xi4.ıt k&i? Xi? JJT? I
+Yurt içisatış adetleri (Ton) 8.287 11.314 15.926 20.404 21.424 22.495 23.620 24.801 26.041 27.343
+Yıllık değ. 13% 37% 41% 28% 5% 5% 5% 5% 5% 5%
+Akarasit 313 438 635 826 867 911 956 1.004 1.054 1.107
+Yıllık değ. 15% 40% 45% 30% 5% 5% 5% 5% 5% 5%
+BGD 181 253 366 476 500 525 551 579 608 638
+Yıllık değ. 15% 40% 45% 30% 5% 5% 5% 5% 5% 5%
+Fungusit 1.535 2.148 3.115 4.050 4.252 4.465 4.688 4.923 5.169 5.427
+Yıllık değ. 15% 40% 45% 30% 5% 5% 5% 5% 5% 5%
+Herbisit 2.861 4.006 5.809 7.551 7.929 8.325 8.742 9.179 9.638 10.120
+Yıllık değ. 15% 40% 45% 30% 5% 5% 5% 5% 5% 5%
+İnsektisit 1.460 2.044 2.964 3.853 4.046 4.248 4.460 4.683 4.917 5.163
+Yıllık değ. 15% 40% 45% 30% 5% 5% 5% 5% 5% 5%
+Nematisit 3 4 6 8 9 9 9 10 10 11
+Yıllık değ. 15% 40% 45% 30% 5% 5% 5% 5% 5% 5%
+Ticari mat 1.920 2.399 2.999 3.599 3.779 3.968 4.167 4.375 4.594 4.823
+Yıllık değ. 5% 25% 25% 20% 5% 5% 5% 5% 5% 5%
+Diğer 15 21 31 40 42 44 46 49 51 54
+Yıllık dei. 15% 40% 45% 30% 5% 5% 5% 5% 5% 5%
+...
+VAKIF MEı KUL DEERLF.R A.Ş
+Akat M S a Ma in Cad. Prk fİtaySitasi
+F.21 :1 E3. iktaş343'91. 'tAt B
+T. 55, .. .. .
+1 6 w (if'atırırı CO
+Ist
+'
+cars Sıcıl 357228
+oğa?ı
+. kuruınl r V.D. 922 008 8359
+.?erı No 0 9 20-0893.59000't7
+
+===== PAGE 17 =====
+Ji? ? i'4' W'? 1JI? X'U 1? Xi1I? 23fl? F?I
+Yurt içisatış ortalama birim fiyatlar(TL/Kg)
+Akarasit 195 244 293 351 386 425 467 514 565 622
+Yıllık değ. 40% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+BGD 195 244 293 351 386 425 467 514 565 622
+Yıllık değ. 40% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+Fungusit 126 157 189 226 249 274 301 332 365 401
+Yıllık değ. 40% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+Herbisit 161 202 242 290 319 351 387 425 468 514
+Yıllık değ. 40% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+İnsektisit 134 168 201 242 266 292 321 354 389 428
+Yıllık değ. 40% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+Nematisit 510 638 765 919 1.010 1.111 1.223 1.345 1.479 1.627
+Yıllık değ. 40% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+Ticari maL 62 78 94 112 123 136 149 164 181 199
+Yıllık değ. 40% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+Diğer 178 222 266 320 352 387 425 468 515 566
+Yıllık de. 126% 25% 20% 20% 10% 10% 10% 10% 10% 10%
+VAk1ATRIMEIKUL DEERLE A
+AkatJh u&I Mhn Cad. Pa k M ya it
+F7J
+'8şktaş34 'JS.4N U
+17 iiiY ıafrh/JotsıcuNoi?22sI (/ °'' JJliarV 922 008 8359 r!rİs/'o 0I9220.0893-593n17
+
+===== PAGE 18 =====
+ITitb 2Y aiıiI
+Yurt içisatış gelirleri 1.070.776.840 1.851.421.016 3.176.595.660 4.921.831.549 5.684.715.439
+Akarasit 61.036.835 106.814.461 185.857.162 289.937.173 334.877.435
+Yıllık değ. 61% 75% 74% 56% 16%
+BGD 35.202.410 61.604.217 107.191.338 167.218.488 193.137.353
+Yıllık değ. 61% 75% 74% 56% 16%
+Fungusit 193.055.401 337.846.952 587.853.696 917.051.766 1.059.194.790
+Yıllık değ. 61% 75% 74% 56% 16%
+Herbisit 461.656.752 807.899.315 1.405.744.809 2.192.961.901 2.532.870.996
+Yıllık değ. 61% 75% 74% 56% 16%
+İnsektisit 195.887.383 342.802.921 596.477.083 930.504.249 1.074.732.408
+Yıllık değ. 61% 75% 74% 56% 16%
+Nematisit 1.576.261 2.758.457 4.799.715 7.487.556 8.648.127
+Yıllık değ. 61% 75% 74% 56% 16%
+Ticari maL 119.671.753 186.987.114 280.480.671 403.892.166 466.495.452
+Yıllık değ. 47% 56% 50% 44% 16%
+Diğer 2.690.045 4.707.578 8.191.186 12.778.250 14.758.879
+Yıllık değ. 160% 75% 74% 56% 16%
+VA< V r R ME KUL DEGERL R A.Ş
+Aka lah o a Ma rIm Cad. Par' Ma a S e i
+18
+8 L
+Bo a Kuru lar V D 922 008 8359
+M NI No 9 >0 083 003' 317
+
+===== PAGE 19 =====
+hit!,
+Yurt içisatışgelirleri 6.565.846.332 7.583.552.513 8.759.003.153 10.116.648.641 11.684.729.181
+Akarasit 386.783.437 446.734.870 515.978.774 595.955.484 688.328.585
+Yıllık değ. 16% 16% 16% 16% 16%
+BGD 223.073.643 257.650.058 297.585.816 343.711.618 396.986.919
+Yıllık değ. 16% 16% 16% 16% 16%
+Fungusit 1.223.369.982 1.412.992.330 1.632.006.141 1.884.967.092 2.177.136.992
+Yıllık değ. 16% 16% 16% 16% 16%
+Herbisit 2.925.466.000 3.378.913.231 3.902.644.781 4.507.554.722 5.206.225.704
+Yıllık değ. 16% 16% 16% 16% 16%
+İnsektisit 1.241.315.931 1.433.719.900 1.655.946.484 1.912.618.190 2.209.074.009
+Yıllık değ. 16% 16% 16% 16% 16%
+Nematisit 9.988.587 11.536.818 13.325.024 15.390.403 17.775.915
+Yıllık değ. 16% 16% 16% 16% 16%
+Ticari maL 538.802.247 622.316.595 718.775.667 830.185.896 958.864.709
+Yıllık değ. 16% 16% 16% 16% 16%
+Diğer 17.046.505 19.688.713 22.740.464 26.265.236 30.336.347
+Yıllık dei. 16% 16% 16% 16% 16%
+VA Y I iriM NKULDEĞERLFRAka' a . b il la M din Cad. Prk
+F / . :1 ''
+şiktaş34 3 IS AN
+57Fax:
+.
+/ kit latin .ço n. .
+19
+Is b car t Sicil No 7228
+8o a iç Kuruml r V.0. 922 008 8359
+0 '/O p7
+
+===== PAGE 20 =====
+Yurt dışısatış adetteri (Ton) 327 458 641 898 988 1.086 1.195 1.314 1.446 1.590
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+Akarasit 14 20 28 40 44 48 53 58 64 70
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+BGD 7 10 15 20 22 25 27 30 33 36
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+Fungusit 76 107 150 209 230 253 279 307 337 371
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+Herbisit 38 53 75 104 115 126 139 153 168 185
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+İnsektisit 71 100 140 196 216 237 261 287 316 347
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+Nematisit 87 122 171 239 263 289 318 350 385 424
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+Ticari maL 4 6 8 11 12 13 15 16 18 20
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+Diğer 28 40 56 78 86 94 104 114 125 138
+Yıllık değ. 35% 40% 40% 40% 10% 10% 10% 10% 10% 10%
+20
+oğa .,ç urumar . D. 922 008 8359
+Mersis No 0.9220 3883.5990917

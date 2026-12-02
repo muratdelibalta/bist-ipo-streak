@@ -1,0 +1,78 @@
+{
+ "code": "AKHAN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1546372,
+   "publishDate": "24.01.2026 18:02:55",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Akhan Un Fabrikası ve Tarım Ürünleri Gıda Sanayi Ticaret A.Ş.?nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1546372_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c9b82727a019bf07a9b624409",
+     "bytes": 163387
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1546373,
+   "publishDate": "24.01.2026 18:03:40",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Akhan Un Fabrikası ve Tarım Ürünleri Gıda Sanayi Ticaret A.Ş.?nin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1546373_1.pdf",
+     "name": "Akhan Un Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9b827483019befd306632f81",
+     "bytes": 4274998
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1546336,
+   "publishDate": "24.01.2026 17:54:01",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Akhan Un Fabrikası ve Tarım Ürünleri Gıda Sanayi Ticaret A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1546336_1.pdf",
+     "name": "izahname_1-45 syf.pdf",
+     "id": "4028328d9b827483019bf0780ca6318a",
+     "bytes": 4076047
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1550946,
+   "publishDate": "02.02.2026 09:13:22",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Akhan Un Fabrikası ve Tarım Ürünleri Gıda Sanayi Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1550946_1.pdf",
+     "name": "kap-1 Halka Arz Sonuçları.pdf",
+     "id": "4028328c9b82727b019c1cf90ea04ac5",
+     "bytes": 393450
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

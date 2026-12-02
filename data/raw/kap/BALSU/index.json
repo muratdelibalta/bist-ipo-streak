@@ -1,0 +1,78 @@
+{
+ "code": "BALSU",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1391050,
+   "publishDate": "07.02.2025 21:58:46",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Balsu Gıda Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1391050_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328d949955a90194e1adadec78dd",
+     "bytes": 582246
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1391051,
+   "publishDate": "07.02.2025 22:05:20",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Balsu Gıda Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1391051_1.pdf",
+     "name": "Balsu - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c949953a30194e0f5de3b5af7",
+     "bytes": 4904867
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1391039,
+   "publishDate": "07.02.2025 21:40:12",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Balsu Gıda Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1391039_1.pdf",
+     "name": "İzahname-Onaylı_Parça1.pdf",
+     "id": "4028328d949955a90194e1a3d5bc77a0",
+     "bytes": 4694281
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1393175,
+   "publishDate": "17.02.2025 09:03:07",
+   "kapTitle": "ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ZRY",
+   "summary": "Balsu Gıda Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1393175_1.pdf",
+     "name": "BALSU-Halka Arz Sonuçları.pdf",
+     "id": "4028328c950ba8c801950fcd728d0242",
+     "bytes": 182246
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

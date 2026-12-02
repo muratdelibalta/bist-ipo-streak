@@ -1,0 +1,78 @@
+{
+ "code": "FRMPL",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1532425,
+   "publishDate": "02.01.2026 18:03:07",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Formül Plastik ve Metal Sanayi A.Ş.'nin Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu Hk",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1532425_1.pdf",
+     "name": "Formül Plastik_Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d9b5e6824019b7f1b7c612b4f",
+     "bytes": 220783
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1532427,
+   "publishDate": "02.01.2026 18:04:00",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Formül Plastik ve Metal Sanayi A.Ş.?nin Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu Hk",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1532427_1.pdf",
+     "name": "Formül Plastik_Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9b5e6824019b7f1d76862bff",
+     "bytes": 4152781
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1532405,
+   "publishDate": "02.01.2026 17:49:44",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Formül Plastik ve Metal Sanayi A.Ş.?nin SPK Onaylı İzahnamesi Hk",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1532405_1.pdf",
+     "name": "Formül Plastik_Onaylı İzahname (Syf 1-135).pdf",
+     "id": "4028328d9b5e6825019b7f08c7242d18",
+     "bytes": 4269457
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1540502,
+   "publishDate": "11.01.2026 15:13:53",
+   "kapTitle": "İNTEGRAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INM",
+   "summary": "Formül Plastik ve Metal Sanayi A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1540502_1.pdf",
+     "name": "Halka Arz Sonucu.pdf",
+     "id": "4028328c9b82727a019bacf076901589",
+     "bytes": 150549
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

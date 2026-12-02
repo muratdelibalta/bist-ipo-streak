@@ -1,0 +1,78 @@
+{
+ "code": "ARFYE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1528236,
+   "publishDate": "19.12.2025 22:16:16",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "ARF Bio Yenilenebilir Enerji Üretim AŞ Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1528236_1.pdf",
+     "name": "Onaylı TSSD.pdf",
+     "id": "4028328d9af24264019b370b9d805145",
+     "bytes": 1552261
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1528244,
+   "publishDate": "19.12.2025 22:18:45",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "ARF Bio Yenilenebilir Enerji Üretim AŞ Halka Arzına İlişkin Onaylı İzahname Ek-6",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1528244_1.pdf",
+     "name": "Ek6 Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9af2405e019b373a5e7764f9",
+     "bytes": 4338363
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1528233,
+   "publishDate": "19.12.2025 22:15:30",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "ARF Bio Yenilenebilir Enerji Üretim AŞ Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1528233_1.pdf",
+     "name": "İZAHNAME-1.pdf",
+     "id": "4028328c9af2405e019b37fd7d724d0e",
+     "bytes": 4547366
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1530436,
+   "publishDate": "27.12.2025 00:49:56",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "ARF Bio Yenilenebilir Enerji Üretim AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1530436_1.pdf",
+     "name": "ARF BİO Halka Arz Sonuçları.pdf",
+     "id": "4028328d9af24264019b5c99c8ac7edd",
+     "bytes": 213160
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

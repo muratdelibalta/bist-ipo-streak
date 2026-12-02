@@ -1,0 +1,85 @@
+{
+ "code": "DOFRB",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1484037,
+   "publishDate": "29.08.2025 19:54:29",
+   "kapTitle": "YATIRIM FİNANSMAN MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "YAT, YFMEN",
+   "summary": "DOFRB Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1484037_1.pdf",
+     "name": "DOFRB_Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d98455cf70198f692bdbf3248",
+     "bytes": 499202
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1484039,
+   "publishDate": "29.08.2025 20:39:34",
+   "kapTitle": "YATIRIM FİNANSMAN MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "YAT, YFMEN",
+   "summary": "DOFRB  Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1484039_1.pdf",
+     "name": "EK-3 Dof Robotik Fiyat Tespit Raporu-1.pdf",
+     "id": "4028328d98455cf70198f6c66a3f35f1",
+     "bytes": 4092850
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1484030,
+   "publishDate": "29.08.2025 19:53:16",
+   "kapTitle": "YATIRIM FİNANSMAN MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "YAT, YFMEN",
+   "summary": "DOFRB Ek1 Esas Sözleşme ve Ek 2 İç Yönerge",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1484030_1.pdf",
+     "name": "Ek 1 Esas Sözleşme.pdf",
+     "id": "4028328d98455cf70198f6aa867632c8",
+     "bytes": 4687802
+    },
+    {
+     "n": 2,
+     "file": "izahname_1484030_2.pdf",
+     "name": "EK-2 Şirket Yönetim Kurulu İç Yönergesi_.pdf",
+     "id": "4028328d98455cf70198f6aa867e32c9",
+     "bytes": 271581
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1487585,
+   "publishDate": "08.09.2025 12:15:40",
+   "kapTitle": "YATIRIM FİNANSMAN MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "YAT, YFMEN",
+   "summary": "Dof Robotik Sanayi A.Ş. paylarının halka arzına ilişkin sonuçlar ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1487585_1.pdf",
+     "name": "Dof Robotik Halka Arz Sonuçları.pdf",
+     "id": "4028328c991da58501992899903d1783",
+     "bytes": 144481
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,96 @@
+{
+ "code": "EKDMR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1603860,
+   "publishDate": "09.05.2026 09:05:58",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Ekinciler Demir ve Çelik Sanayi AŞ Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1603860_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c9d7b22d2019e0b05a77d7ada",
+     "bytes": 3074918
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1603869,
+   "publishDate": "09.05.2026 09:08:45",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Ekinciler Demir ve Çelik Sanayi AŞ Halka Arzına İlişkin Onaylı İzahname Ek-8",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1603869_1.pdf",
+     "name": "Ek8 Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9d7b22d2019e0b0fece55587",
+     "bytes": 3563698
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1603859,
+   "publishDate": "09.05.2026 09:05:44",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Ekinciler Demir ve Çelik Sanayi AŞ Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1603859_1.pdf",
+     "name": "İzahname.pdf",
+     "id": "4028328c9d7b22d2019e0b0374687aa7",
+     "bytes": 6750308
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1608311,
+   "publishDate": "16.05.2026 00:40:25",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Ekinciler Demir ve Çelik Sanayi AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1608311_1.pdf",
+     "name": "EKDMR Halka Arz Sonuçları.pdf",
+     "id": "4028328d9e2771a0019e2d86f7005da2",
+     "bytes": 218590
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1608543,
+   "publishDate": "18.05.2026 15:54:21",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Ekinciler Demir ve Çelik Sanayi AŞ Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1608543_1.pdf",
+     "name": "EKDMR Halka Arz Sonuçları.pdf",
+     "id": "4028328c9e276fa9019e3b23009f5bdc",
+     "bytes": 218571
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

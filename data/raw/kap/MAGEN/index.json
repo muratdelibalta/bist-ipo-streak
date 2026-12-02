@@ -1,0 +1,42 @@
+{
+ "code": "MAGEN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 964372,
+   "publishDate": "17.09.2021 18:25:54",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Margün Enerji Üretim Sanayi ve Ticaret A.Ş Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_964372_1.pdf",
+     "name": "Margün - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7b64858a017bf44a36ad642f",
+     "bytes": 184501
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 964370,
+   "publishDate": "17.09.2021 18:25:25",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Margün Enerji Üretim Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_964370_1.pdf",
+     "name": "Margün Fiyat Tespit Raporu ve Ekinde Sorumluluk Beyanları.pdf",
+     "id": "4028328d7b64858a017bf44611b163e3",
+     "bytes": 2486600
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

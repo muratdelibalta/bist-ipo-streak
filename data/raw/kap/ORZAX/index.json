@@ -1,0 +1,85 @@
+{
+ "code": "ORZAX",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1620811,
+   "publishDate": "25.06.2026 21:57:59",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Orzaks İlaç ve Kimya Sanayi Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1620811_1.pdf",
+     "name": "Orzaks - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d9ec11d43019f000c0774485b",
+     "bytes": 164512
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1620810,
+   "publishDate": "25.06.2026 21:57:19",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Orzaks İlaç ve Kimya Sanayi Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1620810_1.pdf",
+     "name": "Orzaks - Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9ec11d43019eff3a459940a5",
+     "bytes": 5563659
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1620805,
+   "publishDate": "25.06.2026 21:55:16",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Orzaks İlaç ve Kimya Sanayi Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1620805_1.pdf",
+     "name": "Orzaks - İzahname - 1. Bölüm.pdf",
+     "id": "4028328d9ec11d43019f001b1307488a",
+     "bytes": 9745598
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1622823,
+   "publishDate": "02.07.2026 10:06:19",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "ORZAX Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1622823_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328c9f0a085b019f21903d4d01e6",
+     "bytes": 105967
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1622823_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328c9f0a085b019f21903d5301e7",
+     "bytes": 81334
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

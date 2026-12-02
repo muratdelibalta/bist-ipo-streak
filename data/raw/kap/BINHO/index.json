@@ -1,0 +1,88 @@
+{
+ "code": "BINHO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1217196,
+   "publishDate": "10.11.2023 22:57:03",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "1000 Yatırımlar Holding AŞ Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1217196_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c8b2fcee8018bba916a630ecf",
+     "bytes": 2106963
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1217204,
+   "publishDate": "10.11.2023 22:58:47",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "1000 Yatırımlar Holding AŞ Paylarının Halka Arzına İlişkin Onaylı İzahname Ek-7",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1217204_1.pdf",
+     "name": "Ek 7 - Fiyat Tespit Raporu.pdf",
+     "id": "4028328c8b2fcee7018bba65de985f4b",
+     "bytes": 1240801
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1217193,
+   "publishDate": "10.11.2023 22:55:48",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "1000 Yatırımlar Holding AŞ Paylarının Halka Arzına İlişkin Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1217193_1.pdf",
+     "name": "1000 Yatırımlar Holding AŞ Onaylı İzahname (1. Kısım).pdf",
+     "id": "4028328c8b2fcee8018bba85f7df0d88",
+     "bytes": 2713755
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1217206,
+   "publishDate": "10.11.2023 23:04:45",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1218414,
+   "publishDate": "16.11.2023 12:21:47",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "1000 Yatırımlar Holding AŞ Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1218414_1.pdf",
+     "name": "BINHO Halka Arz Sonuçları.pdf",
+     "id": "4028328c8b2fcee7018bd767afcd78d5",
+     "bytes": 387421
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,74 @@
+{
+ "code": "EKIM",
+ "disclosures": [
+  {
+   "kind": "izahname",
+   "index": 1621257,
+   "publishDate": "26.06.2026 21:51:35",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Ekim Turizm Ticaret ve Sanayi A.Ş. İzahname 1.Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1621257_1.pdf",
+     "name": "SPK Onaylı İzahname-1.pdf",
+     "id": "4028328c9ec11d3d019f05029160710c",
+     "bytes": 9391381
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1624321,
+   "publishDate": "06.07.2026 08:48:49",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Ekim Turizm Ticaret ve Sanayi A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1624321_1.pdf",
+     "name": "Ek 1-Ekim Turizm Ticaret ve Sanayi A.Ş. Halka Arz Sonucu.pdf",
+     "id": "4028328c9f0a085a019f32fdd67477b6",
+     "bytes": 176422
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1624321_2.pdf",
+     "name": "Ek 2-Ekim Turizm Ticaret ve Sanayi A.Ş. İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c9f0a085a019f32fdd67a77b7",
+     "bytes": 115363
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1624775,
+   "publishDate": "06.07.2026 13:38:48",
+   "kapTitle": "AK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AKM, AKMEN",
+   "summary": "Ekim Turizm Ticaret ve Sanayi A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1624775_1.pdf",
+     "name": "Ek 1-Ekim Turizm Ticaret ve Sanayi A.Ş. Halka Arz Sonucu.pdf",
+     "id": "4028328c9f0a085b019f36b2bb842267",
+     "bytes": 176422
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1624775_2.pdf",
+     "name": "Ek 2-Ekim Turizm Ticaret ve Sanayi A.Ş. İdari Sorumluluğu Bulunanlar.pdf",
+     "id": "4028328c9f0a085b019f36b2bb8a2268",
+     "bytes": 115363
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

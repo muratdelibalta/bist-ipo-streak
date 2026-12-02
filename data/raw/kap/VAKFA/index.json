@@ -1,0 +1,88 @@
+{
+ "code": "VAKFA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1513670,
+   "publishDate": "08.11.2025 22:54:14",
+   "kapTitle": "VAKIF FAKTORİNG A.Ş.",
+   "stockCodes": "VAKFA",
+   "summary": "Vakıf Faktoring A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1513670_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d998eebe8019a64ed9b1b666f",
+     "bytes": 571415
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1513692,
+   "publishDate": "08.11.2025 23:38:13",
+   "kapTitle": "A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Vakıf Faktoring A.Ş.'nin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1513692_1.pdf",
+     "name": "Ek 9 Fiyat Tespit Raporu.pdf",
+     "id": "4028328c998ee9d7019a652f7c181f72",
+     "bytes": 2427044
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1513671,
+   "publishDate": "08.11.2025 22:54:27",
+   "kapTitle": "VAKIF FAKTORİNG A.Ş.",
+   "stockCodes": "VAKFA",
+   "summary": "Vakıf Faktoring A.Ş. SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1513671_1.pdf",
+     "name": "İzahname Sayfa 1-36.pdf",
+     "id": "4028328c998ee9d7019a64f8c2261eb8",
+     "bytes": 4757641
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1517269,
+   "publishDate": "17.11.2025 13:42:04",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Vakıf Faktoring A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1517269_1.pdf",
+     "name": "HalkaArzSonuclariVakifFaktoring.pdf",
+     "id": "4028328d998eebe8019a915ca998223c",
+     "bytes": 148885
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1517418,
+   "publishDate": "17.11.2025 17:33:47",
+   "kapTitle": "VAKIF FİNANSAL KİRALAMA A.Ş.",
+   "stockCodes": "VAKFN",
+   "summary": "İştirakimiz Vakıf Faktoring A.Ş.nin Halka Arzı Kapsamında Şirketimize Ait Paylarının Satış Sonucu",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": []
+  }
+ ],
+ "rejected_results": []
+}

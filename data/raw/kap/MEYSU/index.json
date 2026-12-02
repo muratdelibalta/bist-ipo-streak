@@ -1,0 +1,96 @@
+{
+ "code": "MEYSU",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1531408,
+   "publishDate": "30.12.2025 22:14:10",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Meysu Gıda Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin onaylı Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1531408_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d9b5e6824019b708706035824",
+     "bytes": 979838
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1531428,
+   "publishDate": "30.12.2025 22:18:43",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Meysu Gıda Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1531428_1.pdf",
+     "name": "Ek.8-Fiyat_Tespit_Raporu_1-41.pdf",
+     "id": "4028328d9b5e6824019b709a0a4d5b3e",
+     "bytes": 3882588
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1531404,
+   "publishDate": "30.12.2025 22:13:22",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Meysu Gıda Sanayi ve Ticaret A.Ş. Paylarının Halha Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1531404_1.pdf",
+     "name": "İzahname Birinci Bolum_1_80.pdf",
+     "id": "4028328d9b5e6825019b7082286558db",
+     "bytes": 5034817
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1537216,
+   "publishDate": "08.01.2026 17:37:06",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Meysu Gıda Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1537216_1.pdf",
+     "name": "Halka Arz Sonuçları 1-Ek.pdf",
+     "id": "4028328c9b82727a019b9e08493917b7",
+     "bytes": 217573
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1540017,
+   "publishDate": "09.01.2026 20:16:37",
+   "kapTitle": "ALNUS YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALNUS, ANC",
+   "summary": "Meysu Gıda Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1540017_1.pdf",
+     "name": "Halka Arz Sonuçları 1-Ek.pdf",
+     "id": "4028328c9b82727b019ba3c1c56e2706",
+     "bytes": 217260
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,88 @@
+{
+ "code": "TARKM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1191088,
+   "publishDate": "01.09.2023 20:43:47",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1191088_1.pdf",
+     "name": "Onaylı_TSSD.pdf",
+     "id": "4028328c89555ba9018a51d75d136772",
+     "bytes": 161095
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1191105,
+   "publishDate": "01.09.2023 21:26:07",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1191105_1.pdf",
+     "name": "Tarkim_Fiyat_Tespit_Raporu_1.Kısım.pdf",
+     "id": "4028328d89555d7f018a50772e6d3647",
+     "bytes": 2695460
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1191063,
+   "publishDate": "01.09.2023 19:42:00",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Tarkim Bitki Koruma Sanayi ve Ticaret A.Ş. paylarının halka arzına ilişkin izahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1191063_1.pdf",
+     "name": "Tarkim İzahnamesi 1.Kısım.pdf",
+     "id": "4028328c89555ba9018a517c654f60e5",
+     "bytes": 3507739
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1190926,
+   "publishDate": "01.09.2023 18:10:45",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1192598,
+   "publishDate": "07.09.2023 15:52:25",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "TARKİM BİTKİ KORUMA SANAYİ ve TİCARET A.Ş. HALKA ARZINA İLİŞKİN SONUÇLAR",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1192598_1.pdf",
+     "name": "1-HalkaArzaIliskinSonuclar.pdf",
+     "id": "4028328c89555ba9018a6fa8404f09ec",
+     "bytes": 392230
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

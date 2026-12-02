@@ -1,0 +1,84 @@
+{
+ "code": "OZATD",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1327502,
+   "publishDate": "24.08.2024 02:30:38",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Özata Denizcilik Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1327502_1.pdf",
+     "name": "Onaylı TSDD (002).pdf",
+     "id": "4028328c916b969d019181901ff80fd4",
+     "bytes": 439392
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1327492,
+   "publishDate": "24.08.2024 01:04:59",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Özata Denizcilik Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu 1-2-3. Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1327492_1.pdf",
+     "name": "FTR_KISIM_1_revizesize.pdf",
+     "id": "4028328c916b969d01918132eb080cba",
+     "bytes": 984550
+    },
+    {
+     "n": 2,
+     "file": "ftr_1327492_2.pdf",
+     "name": "FTR_KISIM_2_revizesize.pdf",
+     "id": "4028328c916b969d01918132eb1b0cbb",
+     "bytes": 1152205
+    },
+    {
+     "n": 3,
+     "file": "ftr_1327492_3.pdf",
+     "name": "FTR_KISIM_3_revizesize.pdf",
+     "id": "4028328c916b969d01918132eb2e0cbc",
+     "bytes": 1205155
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1327480,
+   "publishDate": "23.08.2024 23:57:27",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Özata Denizcilik Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1329148,
+   "publishDate": "02.09.2024 10:29:11",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Özata Denizcilik Sanayi ve Ticaret A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1329148_1.pdf",
+     "name": "HalkaArzSonuclari.pdf",
+     "id": "4028328d919f184a0191b1935cda0e1c",
+     "bytes": 374178
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

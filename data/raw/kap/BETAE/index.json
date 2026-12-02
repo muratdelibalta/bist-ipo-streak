@@ -1,0 +1,114 @@
+{
+ "code": "BETAE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1616576,
+   "publishDate": "12.06.2026 10:05:44",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Beta Enerji ve Teknoloji A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1616576_1.pdf",
+     "name": "Beta Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d9e9b8f9d019eba80824e2d31",
+     "bytes": 3372480
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1616583,
+   "publishDate": "12.06.2026 10:07:53",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Beta Enerji ve Teknoloji A.Ş.  Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1616583_1.pdf",
+     "name": "Ek-9 Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9e9b8f9d019eba8f1ea72ee5",
+     "bytes": 3479693
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1616555,
+   "publishDate": "12.06.2026 09:52:59",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Beta Enerji ve Teknoloji A.Ş.'nin SPK tarafından onaylanan izahnamesinin 1. kısmı ektedir.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1616555_1.pdf",
+     "name": "Beta izahname compressed Part1.pdf",
+     "id": "4028328d9e9b8f9d019eba85b6e947be",
+     "bytes": 5192974
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1621052,
+   "publishDate": "26.06.2026 16:03:47",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Beta Enerji ve Teknoloji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1621052_1.pdf",
+     "name": "Halka Arz Sonucu.-TSKB.pdf",
+     "id": "4028328c9ec11d3d019f03fce76b06de",
+     "bytes": 124181
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1621114,
+   "publishDate": "26.06.2026 17:26:11",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Beta Enerji ve Teknoloji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1621114_1.pdf",
+     "name": "Halka Arz Sonucu.-TSKB-.pdf",
+     "id": "4028328d9ec11d41019f044ededf6fcb",
+     "bytes": 124206
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1621579,
+   "publishDate": "29.06.2026 17:41:33",
+   "kapTitle": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
+   "stockCodes": "TSK, TSKB",
+   "summary": "Beta Enerji ve Teknoloji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1621579_1.pdf",
+     "name": "Halka Arz Sonucu.-TSKB-.pdf",
+     "id": "4028328c9f0a0859019f13cb53b52272",
+     "bytes": 124206
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,88 @@
+{
+ "code": "SMRVA",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1364421,
+   "publishDate": "09.12.2024 23:17:43",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Sümer Varlık Yönetim A.Ş.nin Paylarına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1364421_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c9373b8ac0193acf9e5bd23bb",
+     "bytes": 639781
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1364422,
+   "publishDate": "09.12.2024 23:18:00",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Sümer Varlık Yönetim A.Ş.nin Fiyat Tespit Raporu 1",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1364422_1.pdf",
+     "name": "SMRVA_Fiyat_Tespit_Raporu_1.pdf",
+     "id": "4028328c9373b8ab0193acfc1e49038d",
+     "bytes": 3837794
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1364403,
+   "publishDate": "09.12.2024 23:12:33",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Sümer Varlık Yönetim A.Ş.nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi  1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1364403_1.pdf",
+     "name": "SMRVA_İzahname_1.pdf",
+     "id": "4028328d9373bab00193acf1d5c80b16",
+     "bytes": 2289814
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1364785,
+   "publishDate": "10.12.2024 18:28:37",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı hk.",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1365904,
+   "publishDate": "16.12.2024 11:56:38",
+   "kapTitle": "ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "SKY, SKYMD",
+   "summary": "Sümer Varlık Yönetim A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1365904_1.pdf",
+     "name": "Halka_Arz_Satis_Sonuclari_SMRVA.pdf",
+     "id": "4028328d93c3b68c0193ce820fa40c09",
+     "bytes": 122745
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

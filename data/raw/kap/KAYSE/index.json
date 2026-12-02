@@ -1,0 +1,78 @@
+{
+ "code": "KAYSE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1147730,
+   "publishDate": "06.05.2023 20:06:50",
+   "kapTitle": "KAYSERİ ŞEKER FABRİKASI A.Ş.",
+   "stockCodes": "KAYSE",
+   "summary": "Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1147730_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d86d233bf0187f1850ab01908",
+     "bytes": 163981
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1147725,
+   "publishDate": "06.05.2023 20:04:37",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Kayseri Şeker Fabrikası A.Ş. Fiyat Tespit Raporu ve Sorumluluk Beyanı",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1147725_1.pdf",
+     "name": "Fiyat Tespit Raporu 1 - 24.pdf",
+     "id": "4028328d86d233be0187f1e7b12a77ec",
+     "bytes": 3290686
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1147702,
+   "publishDate": "06.05.2023 19:54:04",
+   "kapTitle": "KAYSERİ ŞEKER FABRİKASI A.Ş.",
+   "stockCodes": "KAYSE",
+   "summary": "Kayseri Şeker Fabrikası A.Ş. İzahname - Sayfa: 1-65",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1147702_1.pdf",
+     "name": "İzahname (SPK Tarafından Onaylanan) - 1.pdf",
+     "id": "4028328c86d232000187f17965af120c",
+     "bytes": 4926622
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1151365,
+   "publishDate": "15.05.2023 15:31:12",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Kayseri Şeker Fabrikası A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1151365_1.pdf",
+     "name": "KAYSERI SEKER FABRIKASI AS PAYLARININ HALKA ARZINA ILISKIN SONUCLAR.pdf",
+     "id": "4028328d86d233bd01881f5661eb795f",
+     "bytes": 555865
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

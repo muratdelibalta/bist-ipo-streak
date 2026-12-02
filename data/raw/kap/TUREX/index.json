@@ -1,0 +1,95 @@
+{
+ "code": "TUREX",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 921100,
+   "publishDate": "26.03.2021 17:21:21",
+   "kapTitle": "TUREKS TURİZM TAŞIMACILIK A.Ş.",
+   "stockCodes": "TUREX",
+   "summary": "Tureks Turizm Taşımacılık A.Ş. Tasarruf Sahiplerinin Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_921100_1.pdf",
+     "name": "TASARRUF SAHİPLERİNE SATIŞ DUYURUSU.pdf",
+     "id": "4028328d7850aacb01786ebcc6d1308b",
+     "bytes": 1635661
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 921098,
+   "publishDate": "26.03.2021 17:20:36",
+   "kapTitle": "TUREKS TURİZM TAŞIMACILIK A.Ş.",
+   "stockCodes": "TUREX",
+   "summary": "Tureks Turizm Taşımacılık A.Ş. nin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_921098_1.pdf",
+     "name": "TUREKS FİYAT TESPİT RAPORU.pdf",
+     "id": "4028328d7850aacb01786eb86dd32fe9",
+     "bytes": 4927530
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 921087,
+   "publishDate": "26.03.2021 17:17:22",
+   "kapTitle": "TUREKS TURİZM TAŞIMACILIK A.Ş.",
+   "stockCodes": "TUREX",
+   "summary": "Tureks Turizm Taşımacılık A.Ş. Sermaye Piyasası Kurulu Tarafından Onaylanan İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_921087_1.pdf",
+     "name": "İzahname 1. Kısım (1-60 Sayfa).pdf",
+     "id": "4028328d7850aacb01786ea9e60b2ddd",
+     "bytes": 4440913
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 921908,
+   "publishDate": "30.03.2021 18:10:48",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 923947,
+   "publishDate": "06.04.2021 17:44:53",
+   "kapTitle": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "OYA, OYYAT",
+   "summary": "Tureks Turizm Taşımacılık A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_923947_1.pdf",
+     "name": "KAP Açıklaması.pdf",
+     "id": "4028328c7850aacc0178a792d1e34386",
+     "bytes": 211226
+    },
+    {
+     "n": 2,
+     "file": "sonuc_923947_2.pdf",
+     "name": "İdari Sorumluluğu Bulunanların Pay Alımları.pdf",
+     "id": "4028328c7850aacc0178a792d1ee4387",
+     "bytes": 177349
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

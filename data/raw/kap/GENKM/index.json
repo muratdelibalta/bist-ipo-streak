@@ -1,0 +1,70 @@
+{
+ "code": "GENKM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1562128,
+   "publishDate": "26.02.2026 18:49:21",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Gentaş Kimya Sanayi ve Ticaret Pazarlama A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1562128_1.pdf",
+     "name": "GENKM Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c9c81f417019c9a7eea037eb0",
+     "bytes": 2950119
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1562101,
+   "publishDate": "26.02.2026 18:39:10",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Gentaş Kimya Sanayi ve Ticaret Pazarlama A.Ş. İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1562101_1.pdf",
+     "name": "GENKM Gentaş Kimya SPK Onaylı İzahname_1.pdf",
+     "id": "4028328c9c81f417019c9a7ac0c97d83",
+     "bytes": 5181966
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1562008,
+   "publishDate": "26.02.2026 18:10:44",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1565543,
+   "publishDate": "04.03.2026 14:13:24",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Gentaş Kimya Sanayi ve Ticaret Pazarlama A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1565543_1.pdf",
+     "name": "KAP GENKM Gentaş Kimya Halka Arzına İlişkin Sonuçlar.pdf",
+     "id": "4028328c9c81f417019cb87786fb3d63",
+     "bytes": 116978
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

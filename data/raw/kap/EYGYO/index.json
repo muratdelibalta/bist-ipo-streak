@@ -1,0 +1,70 @@
+{
+ "code": "EYGYO",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1088518,
+   "publishDate": "19.12.2022 18:37:46",
+   "kapTitle": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "EYGYO",
+   "summary": "EYG Gayrimenkul Yatırım Ortaklığı A.Ş.nin Paylarına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1088518_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c84686b4001852ae71c2f4dbb",
+     "bytes": 1220384
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1088507,
+   "publishDate": "19.12.2022 18:28:41",
+   "kapTitle": "EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "stockCodes": "EYGYO",
+   "summary": "1)EYG Gayrimenkul Yatırım Ortaklığı A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi - 1",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1088507_1.pdf",
+     "name": "EYG_İzahname_1.pdf",
+     "id": "4028328c84686b4001852ae3e3f04d51",
+     "bytes": 4683070
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1088523,
+   "publishDate": "19.12.2022 18:46:13",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1089787,
+   "publishDate": "26.12.2022 13:02:41",
+   "kapTitle": "TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş.",
+   "stockCodes": "TAC, TCRYT",
+   "summary": "EYG GYO A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1089787_1.pdf",
+     "name": "EYGYO Halka arz Sonuçları.pdf",
+     "id": "4028328c853ff1c801854dc720b61055",
+     "bytes": 149258
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

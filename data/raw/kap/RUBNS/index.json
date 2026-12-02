@@ -1,0 +1,135 @@
+{
+ "code": "RUBNS",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1039267,
+   "publishDate": "24.06.2022 21:32:48",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Rubenis Tekstil Sanayi Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1039267_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d812b6aea018196c644fd54c5",
+     "bytes": 426055
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1039302,
+   "publishDate": "24.06.2022 22:46:08",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Rubenis Tekstil Sanayi Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1039302_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d812b6c2f018197376e883f37",
+     "bytes": 4399316
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1039260,
+   "publishDate": "24.06.2022 21:30:52",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Rubenis Tekstil Sanayi Ticaret A.Ş.'nin Sermaye Piyasası Kurulu Tarafından Onaylanan İzahnamesi- (01-40)",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1039260_1.pdf",
+     "name": "EK1_İzahname 1-40.pdf",
+     "id": "4028328c812b700601819609a97735ef",
+     "bytes": 4978788
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1040593,
+   "publishDate": "01.07.2022 10:32:01",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Rubenis Tekstil Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1040593_1.pdf",
+     "name": "İdari Sorumlulugu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımı.pdf",
+     "id": "4028328c819d4b9f0181b89dc10810ef",
+     "bytes": 124772
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1040593_2.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328c819d4b9f0181b89dc10e10f0",
+     "bytes": 123217
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1040610,
+   "publishDate": "01.07.2022 11:35:26",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Rubenis Tekstil Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1040610_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328d819d4b9e0181b8e3757319e2",
+     "bytes": 123220
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1040610_2.pdf",
+     "name": "İdari Sorumlulugu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımı.pdf",
+     "id": "4028328d819d4b9e0181b8e3757919e3",
+     "bytes": 124772
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1040639,
+   "publishDate": "01.07.2022 13:39:58",
+   "kapTitle": "AHLATCI YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "AYX",
+   "summary": "Rubenis Tekstil Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları\n",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1040639_1.pdf",
+     "name": "Halka Arz Sonuçları.pdf",
+     "id": "4028328c819d4b9e0181b95702e3270c",
+     "bytes": 123587
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1040639_2.pdf",
+     "name": "İdari Sorumlulugu Bulunan ve İçsel Bilgiye Ulaşan Kişilerin Pay Alımı.pdf",
+     "id": "4028328c819d4b9e0181b95702e8270d",
+     "bytes": 124772
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

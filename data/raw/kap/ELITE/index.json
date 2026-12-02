@@ -1,0 +1,78 @@
+{
+ "code": "ELITE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 975455,
+   "publishDate": "05.11.2021 23:47:00",
+   "kapTitle": "ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "ELITE",
+   "summary": "ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş. PAYLARININ HALKA ARZINA İLİŞKİN TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_975455_1.pdf",
+     "name": "EliteNaturel-TasarrufSahiplerineSatisDuyurusu.pdf",
+     "id": "4028328d7bf4b81c017cf1da25220231",
+     "bytes": 203946
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 975450,
+   "publishDate": "05.11.2021 23:35:32",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_975450_1.pdf",
+     "name": "20211101_Elite_Naturel_Fiyat_Tespit_Raporu_İmzalı.pdf",
+     "id": "4028328d7bf4b81c017cf17f9ffc3d1c",
+     "bytes": 3698346
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 975396,
+   "publishDate": "05.11.2021 22:16:39",
+   "kapTitle": "ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "ELITE",
+   "summary": "ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş.PAYLARININ HALKA ARZINA İLİŞKİN İZAHNAME",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_975396_1.pdf",
+     "name": "EliteNaturel_OnayliIzahname-3.pdf",
+     "id": "4028328d7bf4b81c017cf152bdee7698",
+     "bytes": 4269696
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 976738,
+   "publishDate": "10.11.2021 09:19:48",
+   "kapTitle": "HALK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "HALKI, HLY",
+   "summary": "Elite Naturel Organik Gıda Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_976738_1.pdf",
+     "name": "Özel Durum Açıklaması_1_SatisSonuclari.pdf",
+     "id": "4028328c7bf4b5e3017d087aef1c6a98",
+     "bytes": 217033
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

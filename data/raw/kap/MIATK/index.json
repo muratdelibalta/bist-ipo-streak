@@ -1,0 +1,70 @@
+{
+ "code": "MIATK",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 977369,
+   "publishDate": "12.11.2021 14:56:19",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Mia Teknoloji A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_977369_1.pdf",
+     "name": "Metro - MİA Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d7bf4b81c017d13d810d33aa2",
+     "bytes": 282677
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 977368,
+   "publishDate": "12.11.2021 14:56:06",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Mia Teknoloji A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_977368_1.pdf",
+     "name": "Metro - MİA Teknoloji Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7bf4b81c017d13cc24b13a45",
+     "bytes": 3164898
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 977237,
+   "publishDate": "11.11.2021 22:25:06",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 978449,
+   "publishDate": "18.11.2021 12:12:59",
+   "kapTitle": "METRO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "MTY",
+   "summary": "Mia Teknoloji A.Ş. nin Halka arzına ilişkin sonuçlar ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_978449_1.pdf",
+     "name": "Mia Teknoloji A.Ş. nin Halka arzına ilişkin sonuçlar.pdf",
+     "id": "4028328d7bf4b81d017d32451f8d31e0",
+     "bytes": 205748
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

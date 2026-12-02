@@ -1,0 +1,78 @@
+{
+ "code": "UCAYM",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1540397,
+   "publishDate": "09.01.2026 23:03:28",
+   "kapTitle": "KUVEYT TÜRK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "KVY",
+   "summary": "Üçay Mühendislik Enerji ve İklimlendirme Teknolojileri A.Ş.Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1540397_1.pdf",
+     "name": "Üçay Mühendislik_TSSD.pdf",
+     "id": "4028328c9b82727b019ba44e9f1d2e0b",
+     "bytes": 1260359
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1540398,
+   "publishDate": "09.01.2026 23:03:58",
+   "kapTitle": "KUVEYT TÜRK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "KVY",
+   "summary": "Üçay Mühendislik Enerji ve İklimlendirme Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1540398_1.pdf",
+     "name": "Üçay Mühendislik_Fiyat Tespit Raporu-part-1.pdf",
+     "id": "4028328c9b82727b019ba45151512e46",
+     "bytes": 2772217
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1540377,
+   "publishDate": "09.01.2026 22:56:30",
+   "kapTitle": "KUVEYT TÜRK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "KVY",
+   "summary": "Üçay Mühendislik Enerji ve İklimlendirme Teknolojileri A.Ş. İzahname 1.Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1540377_1.pdf",
+     "name": "Üçay Mühendislik_İzahname_part-1.pdf",
+     "id": "4028328c9b82727b019ba41f2dea295c",
+     "bytes": 2004903
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1544371,
+   "publishDate": "17.01.2026 20:04:34",
+   "kapTitle": "KUVEYT TÜRK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "KVY",
+   "summary": "Üçay Mühendislik Enerji ve İklimlendirme Teknolojileri A.Ş. Halka Arzına İlişkin Satış Sonuçları Hakkında",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1544371_1.pdf",
+     "name": "UCAYM_Halka Arz Sonucu.pdf",
+     "id": "4028328c9b82727b019bcce34354462a",
+     "bytes": 119419
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

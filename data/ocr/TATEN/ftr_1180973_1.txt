@@ -1,0 +1,1176 @@
+===== PAGE 1 =====
+TATLJPflNA
+''\1 ENERJİ ÜRETİM A.Ş.
+TatLıpınarEnerji Üretim A.Ş.
+FİYAT TESPİT RAPORU
+31.07.2023
+Vakıf Yatırım Menkul Değerler A.Ş.
+YAJ -RI MKUL DEĞfP'ER A.
+E u . a fvğ#tinCad. ParIMt,aıSte
+..
+,
+:4şiktaş345T4}UL'
+VvıcafetSicU (ffi57228
+KururIar V.D. 922 008 8359
+No.019220.0883 -5900017
+
+===== PAGE 2 =====
+İçindekiler
+1. Giriş.................................................................................................. 4
+1.1.Raporun Amacı .................................................................................. 4
+1.2.Proje Ekibi ....................................................................................... 4
+1.3. Etik İlkeler....................................................................................... 5
+1.4.SınırtayıcıŞartlar............................................................................... 5
+2. Şirket ve FaaliyetleriHakkında Bilgiler.................................................... 7
+2.1.Kurutuş ............................................................................................. 7
+2.2. Sermaye ve Ortaklık Yapısı ................................................................... 7
+2.3. FaaliyetlereİlişkinBilgiler................................................................... 7
+3. Sektörel Bilgiler................................................................................ 8
+4. Finansal Veriler ............................................................................... 15
+4.1.Bilanço........................................................................................... 15
+4.2. Gelir Tablosu .................................................................................. 18
+5. Değerleme ..................................................................................... 21
+5.1. Değerleme Yöntemleri ...................................................................... 21
+5.1.1. İndirgenmişNakit Akımları (İNA)Yöntemi ................................. 21
+5.1.1.1. Projeksiyonlar ................................................................... 22
+5.1.1.1.2. Net SatışGelirleri Projeksiyonu .............................................. 22
+5.1.1.1.3. SatışlarınMaliyeti Projeksiyonu ............................................. 25
+5.1.1.1.4. FaaliyetGiderleri Projeksiyonu .............................................. 26
+5.1.1.1.5. Net İşletmeSermayesi Projeksiyonu ........................................ 26
+5.1.1.1.6. Yatırım Harcamaları Projeksiyonu ........................................... 26
+5.1.1.1.7. AğırlıklıOrtalama Sermaye Maliyeti(AOSM) ............................... 27
+5.1.2. NA Analizi Sonucu .............................................................. 29
+5.1.3. Çarpan Analizi ................................................................... 32
+5.1.4. Çarpan Analizi Sonucu ......................................................... 38
+5.2. Değerleme Sonucu ................................................................... 40
+6. Ekler ............................................................................................... 41
+6.1. EK
+-
+1
+-
+Fiyat Tespit Raporu Sorumluluk Beyanı ............................... 41
+6.2. EK
+-
+2
+-
+Fiyat Tespit Raporu Yetkinlik Beyanı .................................. 42
+VE'tKUL DEÖRLER A.Ş
+Mağqın Cad. Par !4y Sitesi
+43iktaş b5 S1IIUL
+2
+[stjI rı4JreISicil tJ357228
+)dzk( Kurı!ınJrV.0. 922 008 8359
+Mersis No 0-9220-0883-5900017
+
+===== PAGE 3 =====
+Kısaltmalar ve Tanımlar
+ABD DoLarı T Amerika BirLeşikDevLetLeri Resmi Para Birimi
+AOSM : AğırlıkLıOrtaLama Sermaye MaLiyeti
+A.Ş. : Anonim Şirketi
+ATY : Atıktan TüretiLmişYakıt
+cent/kWh : 1 Kilowatsaat'e KarşıLıkGelen Cent
+D. : Daire
+EDAŞ : ELektrik DağıtımA.Ş.
+EPDK : EnerjiPiyasasıDüzenLeme Kurumu
+EUR : Avrupa BirLiğiResmi Para Birimi
+FAVÖK : Faiz, Amortisman ve Vergi Öncesi Kr
+FD : Firma Değeri
+F/K : Fiyat/Kazanç
+FVÖK : Faiz, Vergi Öncesi Kr
+GES : Güneş EnerjisiSantraLi
+GÖP : Gün Öncesi Piyasası
+GW : Gigawatt
+GWh : Gigawattsaat
+HES : Hidroelektrik SantraL
+lEA : ULusLararası EnerjiAjansı
+IVSC : ULusLararası DeğerLeme StandartLarı Konseyi
+İNA : İndirgenmişNakit AkımLarı
+JES : JeotermaL Enerji SantraLLeri
+km : KiLometre
+LFG : LandfiLL Gas
+LNG : SıvıLaştırıLmışDoğaL Gaz
+LPG : SıvıLaştırıLmışPetrol Gazı
+Ltd. : Limited
+mn : Milyon
+MW : Megawatt
+MWh : Megawattsaat
+No : Numara
+PD/DD : Piyasa Değeri/DefterDeğeri
+PTF : Piyasa Takas Fiyatı
+PV : FotovoLtaik HücreLer
+RES : Rüzgar Enerji SantraLi
+SPK : Sermaye PiyasasıKuruLu
+SPL
+________________________________
+: Sermaye PiyasasıLisansLama Sicil ve Eğitim
+Kuruluşu A.Ş.
+TatLıpınar,Şirket : TatLıpınarEnerjiÜretim A.Ş.
+TEİAŞ : Türkiye Elektrik İletim Anonim Şirketi
+Tic. : Ticaret
+TL : Türk Lirası
+TÜFE : Tüketici Fiyat Endeksi
+UDS : UlusLararası Değerleme StandartLarı
+Vakıf Yatırım : Vakıf Yatırım MenkuL DeğerLerA.Ş.
+Vb. : Ve benzeri
+XELKT : BIST ELektrik Endeksi
+YEK : YeniLenebiLir Enerji KaynakLarı
+YEKDEM
+_________________________________
+: YeniLenebiLir Enerji KaynakLarını Destekleme
+Mekanizması / .
+VAKF»ATiRwEt4UL 010 L R .Ş
+Akat M . t Mar n Cad. Park a a osi
+F-2 B N ı8 e. ktaş 3 5 T L
+T 3 7 Fax:
+M t atirirn 0 .tr
+k I r SIcil . 57228
+oğazi U ar V.D. 922 008 8359
+Mersis No 0-9220-0883.5900017
+
+===== PAGE 4 =====
+1. Giriş
+Sermaye Piyasası Kurulu'nun VII -128.1 sayılıPay Tebliği'nin29.maddesinin 1.fıkrası uyarınca, halka
+arz edilecek payların satış fiyatınınborsa fiyatından farklı veya nominal değerinden yüksek olması
+durumunda, söz konusu satış fiyatıve bu fiyatınhesaplanmasında kullanılan yöntemLere ilişkinolarak
+halka arzda satışa aracılık eden yetkilikuruluşça fiyattespit raporu hazırlanması gerekmektedir.
+Sermaye piyasası mevzuatına tabi ortaklıkların,sermaye piyasası kurumlarının ve ihraççıların,
+sermaye piyasasımevzuatı uyarınca yaptıracakLarıdeğerleme faaliyetlerindekullanılacak değerleme
+standartlarına ilişkinesasları düzenleyen Sermaye Piyasası Kurulu'nun 111-62.1 sayılı Sermaye
+Piyasasında Değerleme Standartları Hakkında Tebliğ'in 3.maddesinin 1 .fıkrası uyarınca, sermaye
+piyasasımevzuatı uyarınca yapılan değerleme faaliyetlerinde,Türkiye Değerleme Uzmanları Birliğive
+Türkiye Sermaye Piyasaları Birliğitarafından yayımlanan Uluslararası Değerleme Standartları na
+uyulması zorunludur.
+Türkiye Sermaye PiyasalarıBirliği'nin23 Haziran 2017 tarih ve 38 sayılıGenelgesi ile Uluslararası
+Değerleme Standartları Konseyi (IVSC) tarafından yayımlanan Uluslararası Değerleme Standartları
+2017 çalışmasıçerçevesinde, Türkiye Sermaye PiyasalarıBirliğive Türkiye Değerleme Uzmanları Birliği
+tarafından yayımlanan "Uluslararası Değerteme Standartları"nın günceLlendiğive Kurul'un 22.06.2017
+tarih ve 25/856 sayılıkararı ile uygun görüldüğü duyurulmuştur.
+Bu kapsamda, işbu Fiyat Tespit Raporu, Tatlıpınar Enerji Üretim A.Ş.'nin (bundan böyle aşağıda
+"Şirket veya "Tatlıpınar"olarak anılacaktır)halka arz edilecek paylarınınsatış fiyatıve bu fiyatın
+hesaplanmasında kullanılan yöntemlere ilişkinolarak Vakıf Yatırım Menkul Değerler A.Ş. (bundan
+böyle aşağıda "Vakıf Yatırım" olarak anılacaktır)tarafından Uluslararası Değerleme Standartları
+2017'ye uyumlu şekilde,Tatlıpınarile Vakıf Yatırım arasında 26.01.2023 tarihinde imzalanmış olan
+Fiyat Tespit Raporu Sözleşmesi kapsamında, rapor tarihi itibarıyla edinilen bilgi ve veriler
+çerçevesinde, bilinen ve genel kabul görmüş değerleme yöntemleri kullanılarak hazırlanmıştır.
+Tatlıpınarile halka arzda Konsorsiyum Lideri olarak görev alan Vakıf Yatırım arasında çıkar çatışması
+veya herhangi bir menfaat çatışması bulunmamaktadır. Vakıf Yatırım ve Tatlıpınararasında herhangi
+bir sermaye ilişkisiyoktur. Vakıf Yatırım'ın halka arz işleminedeniyle elde edeceği aracılık komisyonu
+haricinde doğrudan ya da doLaylı olarak halka arzın başarısına bağlanmış bir ekonomik çıkarı
+bulunmamaktadır.
+1.1. Raporun Amacı
+Bu rapor, Vakıf Yatırım ile Tatlıpınar arasında 26.01.2023 tarihinde imzalanmış olan Fiyat Tespit
+Raporu Sözleşmesi kapsamında, Şirket paylarının halka arzında fiyata esas teşkiledecek değerin
+Sermaye Piyasası Kurulu'nun 111-62.1 sayılıSermaye Piyasasında Değerleme Standartları Hakkında
+Tebliğ'i gereği Uluslararası Değerleme Standartları'na uygun olarak belirlenmesi amacıyla
+hazırlanmıştır.
+1.2. Proje Ekibi
+Değerleme çalışması,Vakıf Yatırım'ın konusunda uzman çalışma ekibi tarafından yürütülmüştür. Proje
+Ekibi üyeleri,SPK mevzuatı uyarınca hazırlanan bu raporu hazırtayabilmekiçingereklibilgibirikimine
+sahiptir.
+Mebtap İLBİ,Kurumsal Finansman Birimi Direktörü, aracı kurumların araştırma birimlerinde hisse
+senedi analisti olarak çalışmışolup pek çok sektöre yönelik analiz, değerleme ve raporlama süreci
+yürütmüştür. Mart/2018'de Vakıf Yatırım Araştırma ve StratejiBiriminde hisse senedi analisti olarak
+göreve başlayan Ilbi,Mart/2020'den itibaren aynı kurumda Kurumsal Finansman Biriminde görev
+almaya başlamış olup, mevcut durumda birim Direktörü olarak görev yapmaktadır. Ilbi,Istanbul
+ÜniversitesiIngilizceIşletme bölümünden Lisans derecesine sahip olup, Sermaye PiyasasıFaaliyetleri
+Düzey 3 Lisansı ve Türev Araçlar Lisansı sahibidir (Sermaye Piyasası FaaliyetleriDüzey 3 Lisansı Belge
+Numarası 209086, Türev Araçlar Lisansı Belge Numarası 305418).
+VAKIF 4'fIRı JENKJL DEĞEfLF A.Ş
+F 2/ tok o
+j(şit ş 34 tSA
+Akat Ma Eb
+UFardjad
+P rk rpysesi
+>J([
+.
+r
+cii No: .>7228
+Mersis o, 0-9220.0883.5900017/
+oğa çil umarv.D 9220088359
+
+===== PAGE 5 =====
+Esra SARI, Kurumsal Finansman Birimi Müdür Yardımcısı, iş hayatına Aralık/2016'da Vakıf Yatırım
+Kurumsal Finansman biriminde başlamıştırve görevine bu kurumda devam etmektedir. Sarı, 6 yıllık
+süre içerisindehalka arz projeLeri,özet sektör bono ve kira sertifikası ihraç süreçlerive sermaye
+artırımları gibi birçok birim iş sürecinde görev atmıştır.Marmara Universitesi Sermaye Piyasası
+bölümünden Lisans derecesine sahip oLan Sarı,Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı ve Türev
+AraçLarLisansı sahibidir. (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı Belge Numarası 211522, Türev
+Araçlar Lisansı Belge Numarası 307948).
+Mehmet Doğa Doğmuş, Kurumsal Finansman Birimi Uzmanı, işhayatına EyLüL/2019'da Konsey Yeminli
+Mali Müşavirlik Denetim ve Danışmanlık şirketindeVergi Denetimi biriminde başlamıştır.Serbest
+Muhasebeci Mali Müşavirlikstajıbaşlatma sınavını geçerek hali hazırda Aday Meslek Mensubu olarak
+Tam Tasdik Hizmetleri ve KDV İadesiTasdik Hizmetleri süreçLerindeaktif rol almıştır.Haziran/2020'de
+Vakıf Yatırım Menkul Kıymet işlem Aracılığı Biriminde dealer olarak göreve başlamış,
+Haziran/2022'den itibaren aynı kurumda Kurumsal Finansman Biriminde görev yapmaktadır. Ankara
+Üniversitesi Siyasal BilgilerFakültesi Çalışma Ekonomisi ve Endüstri Ilişkileribölümünden Lisans
+derecesine sahip olan Doğmuş, Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı,Türev AraçLar Lisansı ve
+Kredi Derecetendirme Lisansı sahibidir. (Sermaye PiyasasıFaaliyetleriDüzey 3 Lisansı Belge Numarası
+924586, Türev Araçlar Lisansı Belge Numarası 927118, Kredi Derecetendirme Lisansı Belge Numarası
+927244).
+1.3. Etik İLkeler
+Şirket'inişbu Fiyat Tespit Raporu'nda yer alan değerleme çalışmasının,Sermaye PiyasasıKurulu'nun
+111-62.1 sayılıSermaye PiyasasındaDeğerleme Standartları Hakkında Tebliğ'ive Uluslararası Değerleme
+Standartları dikkate alınarak aşağıdakietik ilkeler çerçevesinde hazırLandığınıbeyan ederiz.
+.
+YapıLan değerleme çalışması sırasında dürüst ve doğru davranılmış ve çalışmalar Şirket ve
+Şirkethissedarları na zarar vermeyecek bir biçimde yürütülmüştür.
+.
+Değerleme işinialabilmek içinbilerek yanlış,yanıltıcıve abartılı beyanlarda bulunutmamış ve
+bu şekilde reklam yapılmamıştır.
+. BiLerek aldatıcı, hatalı, önyargılı görüş ve analiz içeren bir rapor hazırLanmamış ve
+bitdiriLmemiştir.
+o Vakıf Yatırım, önceden belirlenmişfikirleri ve sonuçlarıiçeren bir görevi kabul etmemiştir.
+Değerleme işigizlilikiçinde ve basiretli bir şekildeyürütülmüştür.
+. Görev, bağımsızlıkve objektifLik içindekişiselçıkarlarıgözetmeksizin yerine getiriLmiştir.
+. DeğerLeme ücreti, raporun herhangi bir yönüne bağlıdeğildir.
+e Görevle ilgiliücretler, değerlemenin önceden belirlenmişsonuçlarına yahut değerleme
+raporunda yer alan diğerbağımsız,objektif tavsiyelerebağlıdeğildir.
+. Değerleme çalışmasında kullanılan yaklaşım ve yöntemler değerlemenin amacına uygun
+şekildedeğerlendirilmişve belirlenmiştir.
+1.4. SınırlayıcıŞartlar
+Değerleme çalışmasında kullanılan veriler, Şirket bağımsız denetim raporları, Şirket Yönetim
+Sunumları, kamuya açık olan kaynaklardan edinilen bilgiler,talebimiz üzerine Şirket tarafından
+sağlanmış bilgilerve Vakıf Yatınm'ın analizlerine ve tahminlerine dayanmaktadır. Vakıf Yatırım
+değerleme çalışmasıkapsamında Şirket'inaktiflerinin fiziki mevcudiyeti ve kanuni mülkiyetine ilişkin
+herhangi bir araştırma yapmadığı gibibu konularda herhangi bir sorumluluğu bulunmamaktadır.
+Vakıf Yatırım, değerleme çalışmasındaki analizlerine esas verilerinin doğru ve güvenilirolduğunu,
+özen ve dikkatle sorgulamakta ve araştırmaktadır.Değerleme kapsamında kullanılan geçmiş yıllaraait
+finansal bilgiler(bağımsızdenetimden geçmiş finansal tablolar ve dipnotLar)Şirket yönetiminin ve
+bağımsız denetim firmasının görüşünden geçmiş olup güvenilirbir kaynak olduğu varsayılmıştır.Bilgi
+ve belgeler makul ölçüde değerlendirildiğindebariz şekildegerçeğe aykırıolduğuna ilişkinbir şüpheye
+ulaşıtmamıştır;bununla birlikte,Vakıf Yatırım elde edilmiş olan biLgive belgelerindoğru olduğunu ve
+ticari ve hukuki olarak gizlive beklenmedik herhangi bir durum veya engelin olmadığını taahhüt
+edememektedi r.
+VAKIF YMİRiM ENUL DEERLER A Ş
+Akat Mah/6uJaJf1ardfflCad. Park M F -2/A '1k
+.
+trim. ö, t
+;i1<tirumtrV.D. 922 008 8359
+is No 0-9'20-0883-5900017
+
+===== PAGE 6 =====
+Vakıf Yatı rim tarafından projeksiyondönemine ait veri lerin oLuşturuLmasında,Şirket'in geçmiş faaliyet
+ve finansaL sonuçLarıiLe gelecek yılLaraiLişkinbekLentiLeri dikkate alınmıştır.Vakıf Yatırım olarak,
+Şirket'ingeçmiş finansaL performansı da dikkate aLınarak projeksiyonLarda kulLanılan varsayımlar
+mümkün oLduğunca muhafazakar bir bakışaçısıyLadeğerlendirilmiştir.
+ELde ediLen biLgilerinobjektif ve bağımsız bir şekiLdesorgulanması sonucunda oluşturuLanve makul
+oldukLarı düşünüLen verilere göre hazırlanan bu raporda, veriLerin benimsenmesinde gösterilenözene
+rağmen, şartlarve olayların bekLeniLdiğigibi gelişmemesi ve geLecekte yaşanabiLecek oLumsuz
+gelişmeler doLayısıyLa Şirket değerinin öngörüLen şekilde oluşmaması halinde Vakıf Yatırım ve
+çalışanlarıhiçbirşekildesorumlu oLmayacaktır.
+Istıbut Ticaret Sicil No:57228
+BoğaziçiKurumlar V.0. 922 008 8359
+Mersis Nc, 0-9220-08835900017
+
+===== PAGE 7 =====
+2. Şirketve FaaliyetleriHakkında Bilgiler
+2.1. Kuruluş
+TatlıpınarEnerji Üretim A.Ş. 27 Aralık 2011 tarihinde kurulmuştur. Şirket'intescil edilmiş Merkez
+adresi: Barbaros MahaUesi, Ihlamur Bulvarı No:4 B D:1 Ataşehir / Istanbul'dur.
+2.2. Sermaye ve Ortaklık Yapısı
+Şirket'in31.12.2020, 31.12.2021 ve 31 .12.2022 itibarıylaortaklık yapısı aşağıda gösterilmektedir.
+LJiiB flj•
+Ödenmiş Sermaye (TL) 31.Ara.20 31.Ara.21 31.Ara.22
+Ali İbrahimağaoğlu 29.697.840 29.697.840 116.792.466
+Hüseyin A. İbrahimağaoğlu 19.980.000 19.980.000 78.575.192
+Akdeniz İnşaatve Eğitim Hizmetleri A.Ş. 12.720.000 12.720.000 50.023.846
+Ali Can İbrahimağaoğlu 1 .080 1.080 4.248
+Hakkı İbrahimağaoğlu 1 .080 1.080 4.248
+Toplam 62.400.000 62.400.000 245.400.000
+Hisse oranı (%) 31.Ara.20 31.Ara.21 31.Ara.22
+Ali İbrahimağaoğLu %47,59 %47,59 %47,59
+Hüseyin A. İbrahimağaoğlu %32,02 %32,02 %32,02
+Akdeniz İnşaatve Eğitim Hizmetleri A.Ş. %20,39 %20,39 %20,39
+Ali Can İbrahimağaoğlu %0,00 %0,00 %0,00
+Hakkı İbrahimağaoğlu %0,00 %0,00 %0,00
+Toplam %100,00 %100,00 %100,00
+Kaynak: Şirket
+2.3. FaaliyetlereİlişkinBilgiler
+Şirket'inesas faaLiyetleri;elektrik enerjisi üretim tesisi kurulması, işLetmeye alınması, elektrik
+enerjisiüretimi, elektrik enerjisininve/veya kapasitenin müşterilere satışıile iştigaLetmekte ve ana
+sözleşmesinde yazılıolan diğerişleriyapmaktadır.
+Şirket'insahip olduğu RES Üretim lisansı ve süresi aşağıdakişekildedir.Söz konusu Rüzgar Enerjisi
+Santrali EPDK üretim lisansına sahiptir.
+..
+Tı ;Jj4 V!TiBI tı,ıı
+TatLıpınarRES Faz 1 21 .06.2012 14.02.2061 30.11.2019
+Tesis Adı BaşlangıçTarihi BitişTarihi Devreye Alınma Tarihi
+TatlıpınarRES Faz 2 21.06.2012 14.02.2061 12.12.2020 -10.06.2021
+Kaynak: Şirket
+KUL C
+in Cad.
+7
+nbul Tıc&'ot Sicil Nd57228
+içiKurumlar V.D. 922 008 8359
+sis No 0-9220-0883-5930017
+
+===== PAGE 8 =====
+18 Mayıs 2005 tarihinde yayımlanan 5346 No'lu YenilenebiLir Enerji Kaynaklarının ELektrik Enerjisi
+Üretimi Amaçlı Kullanımına İLişkinKanun'un 6. Maddesi uyarınca; yenilenebiLirenerji kaynakLarından
+elektrik enerjisiüreten gerçek ve tüzel kişiler;I SayıLıCetveldeki fiyatLardanon yıL,buna ilave oLarak
+II SayılıCetveldeki fiyatLardanilk beş yıL süre ile faydalanabitirhükmü yer almaktadır. Bu hüküm
+uyarınca ilgilisantraLdeki eLektrik üretiminin iLk beş yıl 9,4 ABD Doları cent/kwh fiyat üzerinden
+sonraki beş yıLda ise 7,3 ABD Doları cent/kwh üzerinden devlet tarafından alım garantisi
+buLunmaktadır.
+3. Sektörel Bilgiler
+3.1. Türkiye Elektrik Piyasası
+TEİAŞverilerine göre, Türkiye'de elektrik toplam kuruLu güç büyükLüğü 2010 yılında49.524 MW iken
+2022 yıLında 103.809 MW'ye ulaşmıştır.TopLam elektrik üretimi ise 2010 yıLında 211.208 GWh iken
+2022 yılında326.015 GWh seviyesinde gerçekLeşmiştir.Yıllar itibarıylakuruLu güç ve üretim verilen
+aşağıdakigrafiklerdegösterilmektedir.
+._. .
+120.000
+100.000
+80.000
+60.000
+40.000
+0
+2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
+Kaynak: TEIAŞ
+8
+
+===== PAGE 9 =====
+400.000
+350.000
+300.000
+250.000
+100.000
+50.000
+0
+- - - - - - .- - - - - -
+2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
+Kaynak:
+TEİAŞverilerine göre, 2022 sonu itibarıylabirincil kaynaklara göre toplam santraL sayısı 11 .427 adet
+olup, bunun 9.353 adet ile ağırLıkLıkısmı güneş santraLLerinden oluşmaktadır. 2022 sonu itibarıyLa
+topLam kuruLu gücün (103.809 MW) %24,4'ünü doğaLgaz, %22,4'ünü barajLıve %11 'ini rüzgar santralleri
+oluşturmaktadır. BirinciL kaynakLara göre santral adetleri ve kuruLu güç dağıLımıaşağıdakitabLoda
+gösterilmektedir.
+_.ILLJ
+BİRİNCİL KAYNAK SANTRAL ADEDİ KURULU GUÇ (MW)
+Akarsu 610 8.296,3
+AsfaLtit Kömür 1 405,0
+ATIK ISI 94 387,5
+BARAJLI 141 23.275,2
+Biyokütle 384 1.921,3
+DOĞALGAZ 345 25.345,3
+FueL OiL 9 251,9
+GÜNEŞ 9.353 9.425,4
+İTHAL KÖMÜR 16 10.373,8
+JEOTERMAL 63 1.691,3
+Linyit 46 10.191,5
+LNG 1 2,0
+Motorin 1 1,0
+NAFTA 1 4,7
+RÜZGAR 358 11.396,2
+TAŞKÖMÜR 4 840,8
+TOPLAM 11.427 103.809,3
+KaynaK: IlIAŞ
+9
+Go içiKuru lar V.D. 922 008 8359
+M rsis No 0 9220-0883-5900017
+
+===== PAGE 10 =====
+TEİAŞ veriLerine göre, 2022 sonu itibarıylatoplam kurulu gücün kuruLuşLara göre dağıtımını
+incetediğimizde;103.809 MW'Lik topLam kurulu gücün 70.788 MW'sinin serbest üretim şirketi
+santraLLerine, 20.995 MW'sinin EÜAŞ santraLLerine,8.635 MW'sinin Lisanssız santraLLere, 3.275
+MW'sinin işLetme hakkı devrediLen santraLLere ve 116 MW'sinin yap işletdevret santraLLerine ait olduğu
+görülmektedir.
+Yap İşLetDevret santraLLeri 116
+İşLetmehakkı devrediLen santralLer 3.275
+Lisanssız santraLler 8.635
+EÜAŞ santraLleri 20.995
+Serbest üretim şirketisantraLLeri 70.788
+0 20.000 40.000 60.000 80.000
+Kaynak:
+Uluslararası Enerji Ajansı (lEA) veriLerine göre, yıLLaritibarıylaTürkiye'de kişi başına eLektrik
+tüketiminin yukarı yönlü seyir izLediğigörülmektedir. Buna göre 2010 yıLında2,5 MWh olan kişibaşı
+eLektrik tüketimi 2021 yıLında3,6 MWh seviyesinde gerçekleşmiştir.
+4,0
+3,5
+3,1
+3,0 2,7 2,8 2,8 2,9 2,9
+2,5
+2,5
+2,0
+1,5 I I
+1,0 I I
+0,5 I I
+nnLJ
+3,3 33 33
+3,6
+2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021
+lEA
+Aka lah ula 'rdin Cad, Park MaI3tes
+/A 1 . 8 şiktaş '3ŞTSTUL
+,YATIPMMKUL OĞERLFR A.Ş
+10 Sicil No 357228
+( 3 S
+a
+fvatir'rn'fı.tr
+I.Boğaziçi
+lliu-uıjılarV.0.922 008 8359
+lersis o 0-9220-0883-5900017
+
+===== PAGE 11 =====
+Türkiye eLektrik piyasasında fiyathareketLerinin seyriniincetediğimizdeaşağıdakigrafik üzerinde de
+görüLeceğigibiözeLLikLe de 2021 yıLındanitibaren yukarıyönde eğiLiminyaşandığıgörüLmektedir. EPİAŞ
+veriLerine göre Gün Öncesi Piyasası'nda(GÖP) yıLLıkortaLama Piyasa Takas Fiyatı(PTF) 2020 yıLında
+278,72 TL/MWh (40,11 USD/MWh, 41,11 EUR/MWh), 2021 yıLında 508,10 TL/MWh (55,60 USD/MWh,
+47,25 EUR/MWh) ve 2022 yıLında2.510,72 TL/MWh (147,50 USD/MWh, 141,63 EUR/MWh) seviyeLerinde
+gerçekLeşmiştir.
+160
+140
+120
+100
+80
+60
+40
+20
+3.000
+2.500
+2.000
+1 .500
+1.000
+500
+0 0
+2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
+Kaynak: EPİAŞ
+ORTALAMA PTF PTF (TL/MWh) PTF (USD/MWh) PTF (EURIMWh)
+2013 150,08 78,86 59,39
+2014 163,97 75,07 56,56
+2015 138,01 51,05 45,83
+2016 140,57 46,30 41,93
+2017 163,84 45,00 39,86
+2018 231,64 47,42 40,25
+2019 260,32 46,03 41,11
+2020 278,72 40,11 35,19
+2021 508,10 55,60 47,25
+2022 2.510,72 147,50 141,63
+KaynaR: tPIA
+VAK YATiR M 4KUL DEĞERLER A.Ş
+"
+/ I Poz/ 'Jururnir V.0. 922 008 8359
+/ ursıs Jo c4:2o.o83-5soo3ı-ı
+-PTF (USD/MWh)
+
+===== PAGE 12 =====
+4500 -2021 -2022
+4000
+3500
+3000
+2500
+2000
+1500
+1000
+500
+[J
+Kaynak:
+& I <' '
+YEK Destekleme Mekanizması
+Ülkemizde yenitenebihr enerji kaynaklarından elektrik enerjisi üretimi 5346 sayı Lı "Yenihenebilir
+EnerjiKaynaklarınınElektrik EnerjisiÜretimi AmaçLı KulLanımına ilişkinKanun" Ile destektenmektedir.
+5346 sayıLı Kanunun amacı; yeniLenebihirenerji kaynaklarının elektrik enerjisi üretimi amaçlı
+kullanımının yaygınlaştırılması,bu kaynakların güvenilir,ekonomik ve kaliteli biçimde ekonomiye
+kazandırıLması, kaynak çeşitLiliğininartırıLması, sera gazı emisyonlarının azaltıLması, atıkLarın
+değerLendiriLmesi,çevrenin korunması ve bu amaçLarın gerçekLeştiriLmesindeihtiyaç duyulan imalat
+sektörünün geLiştiriLmesidir.
+Bu Kanunun yürürlüğegirdiği18/5/2005 tarihinden 31/12/2020 tarihine kadar işLetmeye girmiş veya
+girecek olan YEK Destekleme Mekanizmasına tabi üretim lisansı sahipleriiçin,aşağıdakitabloda yer
+alan fiyatlar,on yılsüre ile uygulanır.31/12/2020 tarihinden sonra işletmeye girecek olan YEK BeLgeLi
+üretim tesisleri içinbu Kanuna göre uyguLanacak fiyatve süreler aşağıdakitabloda yer alan fiyatları
+geçmemek üzere Cumhurbaşkanı tarafından belirlenir. 30/6/2021 tarihinden sonra işletmeye girecek
+olan eLektrik üretim tesisleri içinTürk lirası olarak uygulanacak YEK Destekleme Mekanizmasına ve
+fiyatlarıngüncetLenmesine ilişkinusul ve esaslar Cumhurbaşkanı tarafından belirLenir. işletmeye giren
+LisansLı elektrik üretim tesislerinden YEK Destekleme Mekanizmasına bir sonraki takvim yıLındatabi
+olmak isteyenlerYEK BeLgesi aLmak ve EPDK tarafından beLirLenecek tarihe kadar EPDK'ya başvurmak
+zorundadır.
+12
+( Zçi Ku rnlar V.0. 922 008 8359
+orss No O -9220.08835900J17
+
+===== PAGE 13 =====
+Yenilenebilir Enerji Kaynağına Dayalı Üretim Tesis Tipi .
+Uygulanacak Fiyatlar
+Hidroelektrik üretim tesisi 7,3 (ABD Doları cent/kWh)
+Rüzgar enerjisinedayalı üretim tesisi 7,3 (ABD DoLarı cent/kWh)
+Jeotermal enerjisinedayaLı üretim tesisi 10,5 (ABD DoLarı cent/kWh)
+BiyokütLeye dayaLı üretim tesisi (çöp gazı dahiL) 13,3 (ABD DoLarı cent/kWh)
+Güneş enerjisinedayaLı üretim tesisi 13,3 (ABD DoLarı cent/kWh)
+10/5/2019 tarihinden itibaren bağLantı anlaşmasına çağrı
+mektubu aLmaya hak kazanılan yeniLenebiLir enerji
+kaynakLarına dayalı Lisanssız eLektrik üretim faaliyeti
+kapsamındaki tesisler
+EPDK tarafından TL
+kuruş/kWh oLarak ilan edilen kendi
+abone grubuna ait perakende tek
+zamanLı aktif enerji bedeLi
+Kaynak: 5346 SayılıKanun
+Yerli Ürün Kullanımı
+Lisans sahibi tüzel kişilerin5346 sayıLıKanun kapsamındaki yenilenebilirenerji kaynaklarına dayalıve
+30/6/2021 tarihinden önce işLetmeye giren üretim tesislerinde kullanılan mekanik ve/veya eLektro
+-
+mekanik aksamın yurt içindeimal edilmişolması halinde; bu tesislerde üretilerek iletim veya dağıtım
+sistemine verilen elektrik enerjisi için, yukarıdaki tabLoda belirtiLen fiyatlara, üretim tesisinin
+işletmeye giriştarihinden itibaren beş yılsüreyle aşağıdakitabloda beLirtilen fiyatlariLave edilir.
+30/6/2021 tarihinden sonra işletmeye girecek yerliaksam kullanan, YEK BeLgeLiüretim tesisleri ile
+tüketim tesisinin ihtiyacınıkarşılamaya yönelik olarak kurulacak lisanssız üretim tesisleri içinTürk
+lirası oLarak uygulanacak yerLi katkı fiyatLarı,bu fiyatlarıngünceLlenmesi, uygulanacak süre ve
+uyguLamaya iLişkindiğer usuL ve esaslar Cumhurbaşkanı tarafından belirlenerek ilan edilir.
+Tesis Tipi
+__________________________
+Yurt İçindeGerçekleşen İmalat
+Yerli Katkı Fiyatları
+(ABD Doları
+cent/kWh)
+A- Hidroelektrik üretim tesisi
+___________________________
+____________________________________
+1 -Türbin 1,3
+2- Jeneratör ve güç eLektroniği 1,0
+B- Rüzgar enerjisine dayalı
+üretim tesisi
+__________________________
+1 -Kanat 0,8
+2- Jeneratör ve güç elektroniği 1,0
+3- Türbin kulesi 0,6
+4- Rotor ve naseL gruplarındaki mekanik
+aksamın tamamı (Kanat grubu iLe
+jeneratör ve güç elektroniğiiçin yapılan
+ödemeler hariç.)
+1,3
+____________________
+C- Fotovoltaik güneş
+enerjisinedayaLı üretim tesisi
+___________________________
+1- PV panel entegrasyonu ve güneş yapısaL
+mekaniği imalatı
+0,8
+2- PV modülLeri
+_____________________
+1,3
+3- PV modülünü oluşturan hücreLer 3,5
+.
+4- Invertör 0,6
+5- PV modüLü üzerine güneş ışınını
+odaklayan malzeme
+0,5
+D- YoğunLaştırıtmışgüneş
+enerjisinedayaLı üretim tesisi
+__________________________
+1- Radyasyon toplama tüpü 2,4
+2- Yansıtıcı yüzey levhası 0,6
+3- Güneş takip sistemi (1 a
+13
+'
+'/'.AT A.Şkat /,hE':IuaMa ifinCad.Pakr ya si
+F-.! 31 k ?c I S ,iktaş343 S N U
+k :323 Fax:
+•
+'i jaurirn.co .tt
+•
+ıca t Sicfi No: 228
+cq. çi Kurumlar V.0.922 008 8359
+.s No ç -ç220.o8a3.5q:lrc,
+
+===== PAGE 14 =====
+4- Isı enerjisi depoLama sisteminin
+mekanik aksamı
+1,3
+_____________________
+..
+5- KuLede guneş ışınını toplayarak buhar
+üretim sisteminin mekanik aksamı
+2,4
+6- StirLingmotoru 1,3
+7- Panel entegrasyonu ve güneş paneLi
+yapısaLmekaniği
+0,6
+_____________________
+___________________________
+E- BiyokütLe enerjisinedayaLı
+uretım tesisi
+1- Akışkan yatakLıbuhar kazanı 0,8
+2- Sıvı veya gaz yakıtLıbuhar kazanı 0,4
+3- GazLaştırma ve gaz temizleme grubu 0,6
+4- Buhar veya gaz türbini 2,0
+.
+. .
+5- Içten yanmaLı motor veya stirling
+motoru
+0,9
+_____________________
+6- Jeneratör ve güç eLektroniği 0,5
+7- Kojenerasyon sistemi 0,4
+F- JeotermaL enerjisine
+dayalı üretim tesisi
+1- Buhar veya gaz türbini 1,3
+2- Jeneratör ve güç eLektroniği 0,7
+3- Buhar enjektörü veya vakum
+kompresörü
+0,7
+_____________________
+___________________________
+Kaynak: 5346 Sayılı Kanun
+A.Ş
+ltosj
+Ia
+.v /atrj14
+urumıar V.D. 922 008 33S9
+Tıcar t ScıI No. 357228
+M rss No 0.92200883.5900017
+
+===== PAGE 15 =====
+4. Finansal Veriler
+4.1. Bilanço
+Şirket'inbağımsız denetimden geçmiş konsoLide biLanço kaLemLeri aşağıdayer aLmaktadır.
+EH J1JB 1İb 1'k'hı I
+Bilanço (TL)
+VARLIKLAR 2020 2021 2022 31.03.2023
+Dönen varlıklar 47.344.505 269.770.813 160.811.027 358.269.474
+Nakit ve nakit benzerleri 1.812.285 43.438.091 154.281.730 180.995.901
+Ticari aLacaklar 3.405.371 19.281.678
+-
+11.970.750
+-ilişkilitaraflardan ticari atacaklar
+- - - -
+-ilişkiliolmayan taraflardan ticari alacaklar 3.405.371 19.281.678
+-
+11.970.750
+Diğeralacaklar 3.949.792 148.542.079 2.150.267 52.595
+-ilişkilitaraflardan diğer atacaklar 720 148.324.923 2. 144.751
+-
+-ilişkiliolmayan taraflardan diğer alacaklar 3.949.072 217. 156 5.516 52.595
+Stoktar
+-
+55.649.828
+- -
+Peşin ödenmiş giderler 38.177.057 2.806.994 3.934.889 164.564.754
+-ilişkilitaraflarapoşin ödenmiş giderler 15.085.970
+- - -
+-ilişkiliolmayan taraflarapeşin ödenmiş giderler 23.091.087 2.806.994 3.934.889 164.564.754
+Cari dönem vergisiyLeiLgiLivarLıklar
+-
+52.143 444.141 685.474
+Duran varlıklar 418.884.700 1.418.599.059 2.532.958.273 2.569.271.366
+Ticari aLacakLar 2.357.826
+- - -
+-ilişkilitaraflardan ticari alacaklar
+- - - -
+-ilişkiliolmayan taraflardan ticari alacaklar 2.357.826
+- - -
+DiğeraLacakLar 286.574 291 .932 343.619 565.479
+-ilişkilitaraflardan diğer alacaklar
+- - - -
+-ilişkiliolmayan taraflardan diğeralacaklar 286.574 291.932 343.619 565.479
+Özkaynakyöntemiyle değerLenenyatırımLar
+- -
+643.734.003 659.183.982
+Maddi duran varLıklar 392.813.374 1.376.512.941 1.831.723.613 1.851.351.396
+KulLanım hakkı varLıkLar' 23.424.760 41 .793.786 57.157.038 58.170.509
+Maddi oLmayan duran varLıklar 2.166 400
+- -
+-Diğermaddi olmayan duran varlıklar 2. 166 400
+- -
+TOPLAM VARLIKLAR 466.229.205 1.688.369.872 2.693.769.300 2.927.540.840
+KAYNAKLAR
+Kısa vadeli yükümlülükler 91.198.026 301.945.942 169.204.487 265.653.774
+Kısa vadeli borçlanmalar
+- - - -
+Uzun vadeLi borçLanmaLarın kısa vadeli kısımLarı 79.449.487 277.622.623 127.528.146 150.835.434
+Ticari borçlar 9.585.783 15.313.661 19.515.322 106.257.893
+-ilişkilitaraflaraticari borçlar
+- - - -
+-ilişkiliolmayan taraflaraticari borçlar 9.585.783 15.313.661 19.515.322 106.257.893
+ÇaLışanLarasağLananfaydalar kapsamında borçLar 364.471 745.238 306.259 749.197
+Diğerborçlar 1.006.479 6.947.008 10.625.496 6.817.907
+-ilişkilitaraflaradiğerborçlar
+- - - -
+-ilişkiliolmayan taraflaradiğerborçlar 1.006.479 6.947.008 10.625.496 6.817.907
+ErteLenmişgeLirLer
+- -
+10.073.186
+-
+-ilişkilitaraflardan ertelenmiş gelirler
+- -
+F /A o Peşiktaş34 3 'A 1
+15
+e'
+,
+vfJ4airn.&,'r
+oiiÇi Kurum lar VD. 922 008 8359
+
+===== PAGE 16 =====
+-ilişkiliolmayan taraftardan ertelenmiş gelirler
+- -
+10.073.186
+-
+Kısa vadeli karşılıktar 791.806 1.317.412 1.156.078 993.343
+-Çalışanlarasağlananfaydalara ilişkinkısa 2 15.259 457.678 508.070 803.324vadeli kcırşılıklar
+-Diğerkısa vadeli karşılıklar 576.547 859.734 648.008 190.019
+Uzun vadeli yükümlülükler 332.083.686 1.053.106.946 1.443.735.308 1.514.907.529
+Uzun vadeli borçtanmatar 328.316.730 1.020.261.694 1.411.778.960 1.479.285.048
+DiğerborçLar 1.227.762 30.307.251
+-
+306
+-ilişkilitaraflaradiğer borçlar 1.227.762 30.274.328
+-
+306
+-ilişkiliolmayan taraflaradiğer borçlar
+-
+32.923
+- -
+Uzun vadeli karşıLıkLar 362.683 409.760 949.556 1.310.941
+-Çalışanlarasağlanan faydalara ilişkinuzun 362.683 409.760 949.556 1.310.941vadeli karşılıklar
+ErteLenmişvergiyükümLüLüğü 2.176.511 2.128.241 31.006.792 34.311.234
+Toplam yükümlülLikler 423.281.712 1.355.052.888 1.612.939.795 1.780.561.303
+Özkaynaklar 42.947.493 333.316.984 1.080.829.505 1.146.979.537
+Ana ortaklığaait özkaynaklar 42.947.493 333.316.984 1.080.829.505 1.146.979.537
+Ödenmiş sermaye 62.400.000 62.400.000 245.400.000 245.400.000
+Kar veya zararda yeniden sınıfLandırıLmayacak 145.717.435 245.277.999 449.288.706 474.835.316
+bırıkmışdıger kapsamLı geLirLerI (giderler)
+planlarıyeniden ölçüm -213.810 -124. 652 -382.800 -579.561kazan
+-Yabancı para çevrim farklan 145.931.245 245.402.651 410.660.794 436.158.257
+-Özkaynakyön. ile değ. yat. diğerkap. gelir
+- -
+39.010.712 39.256.620
+Geçmiş yılkarLari /zararLarı -133.496.911 -165.169.942 25.638.985 386.140.799
+Net dönem karı -31 .673.031 190.808.927 360.501.814 40.603.422
+TOPLAM KAYNAKLAR 466.229.205 1.688.369.872 2.693.769.300 2.927.540.840
+*Şirket'in Uludağ Tur -Uludağ Turizm ve Tic. A.Ş.'deki %30,42 'uk payı 24.07.2023 tarihinde Akdeniz inşaat'a
+satılmıştır.
+Kaynak: Şirket
+Şirket'intopLam vartıkları 2020 yılsonuitibarıyLa466.229.205 TL, 2021 yıLsonuitibarıyLa1.688.369.872
+TL, 2022 yılsonu itibanyla 2.693.769.300 TL ve 31.03.2023 itibarıyLa2.927.540.840 TL'dir. Toplam
+varLıkLar içerisindedönen varLıkların ağırlığısöz konusu tarihLer itibarıyLasırasıyLa%10,2, %16, %6 ve
+%12,2 seviyeLerindegerçekLeşmiştir.Dönen varLıklar;nakit ve nakit benzerLeri,ticari aLacaklar,diğer
+alacakLar, stokLar, peşin ödenmiş giderLer, cari dönem vergisiyLe ilgiLivarLıkLar kaLemLerinden
+oluşmaktadır. Şirket'in2020 sonu itibarıyla1.812.285 TL ve 2021 sonu itibarıyla43.438.091 TL olan
+nakit ve nakit benzerLeri 31 .03.2023 itibarıyla180.995.901 TL'dir.
+Duran varLıkLann topLam varLıkLar içerisindekipayı 2020 sonu itibarıyla%89,8, 2021 sonu itibarıyla%84,
+2022 sonu itibarıyLa%94 ve 31.03.2023 itibanyLa%87,8 seviyesindedir.Duran varlıkLar;ticari aLacakLar,
+diğer aLacaklar, özkaynak yöntemiyLe değerLenen yatırımLar, maddi duran varLıkLar,kuLlanım hakkı
+varlıkLarı,maddi oLmayan duran varlıklar kalemlerinden oluşmaktadır. Duran varLıkLar içerisinde
+önemli ağırLığasahip olan maddi duran varLıkLar 2020 sonu itibarıyLa392.813.374 TL, 2021 sonu
+itibarıyla1.376.512.941 TL, 2022 sonu itibarıyla 1.831.723.613 TL ve 31.03.2023 itibarıyLa
+1 .851.351.396 TL seviyesinde gerçekleşmiştir.
+-/AKIF/'A<,j MCIhKUL DEGE LE ŞAkat r44/ı.b ;IL a M ğdinCad. P k h y !
+F -2/U a /şktaş34 . S
+TeJ( ( 1 ) . ?J7Fax: 0,.16 J w .v vJiyaUrın.cor t
+/ 1 stan Ut Tiret S;cil No: 357228 Boğazi Kurınn!ar V.0. 922 008 8359
+( Mersis No O -9220-0883.590o017
+
+===== PAGE 17 =====
+Bilançonun kaynakLar dağıLımına baktığımızda; toplam yükümlüLükLerin 2020 sonu itibarıyLa
+423.281.712 TL, 2021 sonu itibarıyLa1.355.052.888 TL, 2022 sonu itibarıyLa1.612.939.795 TL ve
+31.03.2023 itibarıyla1.780.561 .303 TL olduğu ve toplam kaynaklar içerisindekipayının söz konusu
+tarihler itibarıylasırasıyla%90,8, %80,3, %59,9 ve %60,8 seviyesindeolduğu görüLmektedir.
+Kısa vadeli yükümLülükLerin toplam kaynaklar içerisindekipayının 2020 sonu itibarıyLa%19,6, 2021
+sonu itibanyta %17,9, 2022 sonu itibarıyla%6,3 ve 31 .03.2023 itibarıyLa%9,1 seviyesinde oLduğu
+görülmektedir. Kısa vadeLi yükümlülükLer içerisindeönemLi bir ağırLığasahip oLan uzun vadeli
+borçlanmaLarın kısa vadeli kısımları kalemi 2020 sonu itibarıyla79.449.487 TL, 2021 sonu itibarıyLa
+277.622.623 TL, 2022 sonu itibarıyLa127.528.146 TL ve 31.03.2023 itibarıyLa150.835.434 TL'dir.
+Uzun vadeLi yükümlüLükLerin toplam kaynaklar içerisindekipayı 2020 sonu itibarıyLa%71,2, 2021 sonu
+itibarıyla%62,4, 2022 sonu itibarıyLa%53,6 ve 31.03.2023 itibarıyLa%51,7 seviyesindedir.Uzun vadeLi
+yükümlüLükler içerisindeağırlığıoLuşturan uzun vadeli borçlanmatar 2020 sonu itibarıyLa328.316.730
+TL, 2021 sonu itibarıyla1.020.261.694 TL, 2022 sonu itibarıyLa1.411.778.960 TL ve 31.03.2023
+itibarıyLa1.479.285.048 TL seviyesinde gerçekLeşmiştir.
+Şirket'intopLam özkaynakLarı 2020 sonu itibarıyla42.947.493 TL, 2021 sonu itibarıyLa333.316.984 TL,
+2022 sonu itibanyla 1.080.829.505 TL ve 31 .03.2023 itibarıyla1.146.979.537 TL seviyesindedir.2020
+ve 2021 yıLLarında62.400.000 TL oLan ödenmiş sermaye 31 .03.2023 itibarıyla245.400.000 TL
+seviyesindedir.
+Şirket'inborçtulukyapısı incelendiğinde;topLam finansal borçLarının2020 sonu itibarıyla407.766.217
+TL, 2021 sonu itibarıyla1.297.884.317 TL, 2022 sonu itibarıyLa1.539.307.106 TL ve 31.03.2023
+itibarıyla1.630.120.482 TL oLduğu, toplam finansal borçların ağırlıklıkısmının uzun vadeLi
+borçianmaLardan oluştuğu görüLmektedir. Buna göre, uzun vadeli borçLanmaların toplam finansaL
+borçlariçerisindekipayı 2020 sonu itibarıyLa%80,5, 2021 sonu itibarıyLa%78,6, 2022 sonu itibarıyla
+%91,7 ve 31 .03.2023 itibarıyla%90,7 seviyesinde oLup, söz konusu tarihLer itibarıylasırasıyla
+328.316.730 TL, 1.020.261.694 TL, 1 .411.778.960 TL ve 1.479.285.048 TL seviyesindedir.Şirket'innet
+borç pozisyonu 2020 sonu itibarıyla405.953.932 TL, 2021 sonu itibarıyla1.254.446.226 TL, 2022 sonu
+itibarıyla1 .385.025.376 TL ve 31.03.2023 itibarıyLa1 .449.124.581 TL seviyesindedir.
+Finansal Borçlutuk (TL) 2020 2021 2022 31.03.2023
+FinansaL borçLartopLamı 407.766.217 1.297.884.317 1.539.307.106 1.630.120.482
+Kısa vadeLi borçLanmatar
+uzun vadeli borçLanmaLarın kısa vadeli kısımLan
+Uzun vadeLi borçLanmaLar
+Nakit ve nakit benzerLeri
+79.449.487 277.622.623 127.528.146 150.835.434
+328.316.730 1.020.261.694 1.411.778.960 1.479.285.048
+1.812.285 43.438.091 154.281.730 180.995.901
+Net borç 405.953.932 1.254.446.226 1.385.025.376 1.449.124.581
+Kaynak: Şirket
+Kurum'ar V.0 322 008 8359M.çs-
+
+===== PAGE 18 =====
+4.2. GeUr Tablosu
+Şirket'inbağımsızdenetimden geçmiş konsoLide geLirtabLosu kaLemLeri aşağıdayer aLmaktadır.
+Geir Tablosu (TL) 2020 2021 2022 1Ç22 1Ç23
+HasıLat 20.566.219 300.239.441 766.479.936 156.418.160 187.358.186
+SatışLarınmaUyeti -14.600.745 -98.050.046 -390.555.021 -76.342.399 -92.361.538
+Brüt kar 5.965.474 202.189.395 375.924.915 80.075.761 94.996.648
+Genel yönetim giderleri -1.317.601 -2.004.189 -4.356.574 -734.193 -483.331
+Esas faaliyetlerdendiğergelirler 2.483.298 101.931.709 169.862.380 91.929.002 10.094.798
+Esas faaliyetlerdendiğergiderLer -5.046.270 -167.706.233 -231.386.411 -78.649.252 -9.449.605
+Esas faaliyetkarı / (zararı) 2.084.901 134.410.682 310.044.310 92.621.318 95.158.510
+Yatırım faatiyetlerindengelirler
+-- -- -- -- --
+Yatırım faaliyetlerindengiderLer
+-- -- -- -- --
+Özkaynakyön. Değerlenen yat. Kar (zarar)payLar
+-- --
+4.695.592
+--
+-456.957
+Finans, getir/ (gideri)önc. faal. kan/zararı 2.084.901 134.410.682 314.739.902 92.621.318 94.701.553
+Finansman gelirleri 680.941 123.878.163 255.324.993 1.305.018 5.769.701
+Finansman giderleri -34.121.093 -69.284.078 -181.477.298 -26.473.145 -57.268.551
+Sürd. faat.verglönc. kar/(zarar) 31.355.25 189.004.767 388.587.597 67.453.191 43.202.703
+Sürd. faaLvergi gelir/(giderl) -317.780 1.804.160 -28.085.783 -11.051.398 -2.599.281
+-
+Dönem vergi gideri
+-- --
+-
+ErteLenmişvergigeliri/ (gideri) -317.780 1.804.160 -28.085.783 -11.051.398 -2.599.281
+Sürd. faal. dönem karı / (zararı) 31.673.031 190.808.927 360.501.814 56.401.793 40.603.422
+-6,4% -0,7% -0,6%
+DÖNEM KARl/ (ZARARI) 31.673.031 190.808.927 360.501.814 56.401.793 40.603.422
+Dönem kar / zararının dağılımı
+Kontrol gücü olmayan paylar
+-- -- -- -- --
+Ana ortaklık paytarı -31 .673.031 190.808.927 360.501.814 56.401.793 40.603.422
+Kaynak: irket
+Şirket hasıLatının tamamı eLektrik satış geLirterinden oLuşmaktadır. TopLam hasıLat 2020 yıLında
+20.566.219 TL, 2021 yıLında 300.239A41 TL ve 2022 yıLında 766.479.936 TL seviyesinde
+gerçekLeşmiştir.1Ç23 döneminde ise topLam hasıLat 187.358.186 TL seviyesinde gerçekLeşmiştir(1Ç22:
+156.418.160 TL).
+"AKI
+•
+/ ii '1 ii ME 'İKUL DEĞERLE A.ŞAkat a E ul M ç ın Cad. PakM a it si
+18
+F -i
+11k.
+.ya. rr'
+ST
+Is nbul Ticaret Sicil No: 3 228
+Bo jziçlKurumlar V.0. 922 008 8359
+Morsis No 0-9220-0883-5900017
+
+===== PAGE 19 =====
+ıııj ı: •Uımı]
+- - - . -
+_
+Hasılat (TL) 2020 2021 2022 1Ç22 1Ç23
+Elektrik satışgeUrteri 20.566.219 300.239.441 1.034.116.907 164.994.274 246.916.147
+Satışiskontolan
+-- --
+-267.636.971 -8.576.114 -59.557.961
+Toplam 20.566.219 300.239.441 766.479.936 156.418.160 187.358.186
+Elektrik satış gelirleri(TL) 2020 2021 2022 1Ç22 1Ç23
+Göp alacak tutan 17.698.119 168.116.403 892.848.269 140.330.141 232.716.287
+Yek aLacak tutan
+--
+99.317.544 5.129.049 5.129.049
+--
+Pozitif dengesizlikbedeli 2.089.736 15.767.950 67.819.515 8.327.149
+--
+Dengesizliktutan 408.991 14.303.984 54.841.534 9.589.802 14.199.047
+Dengesizlikfaydageliri
+--
+2.000.257 9.723.754 1.116.117
+Diğergelirler 369.373 733.303 3.754.786 502.016 813
+Satışiskontolan
+-- --
+-267.636.971 -8.576.114 -59.557.961
+Toplam 20.566.219 300.239.441 766.479.936 156.418.160 187.358.186
+Kaynak: Şirket
+Şirket'insatışLarınmaliyetinindetayına aşağıdakitabloda yer verilmektedir.
+EU BL1WWIIİUI UWU1
+. - -
+-I
+Satışlarınmaliyeti (TL) 2020 2021 2022 1Ç22 1Ç23
+Elektrik satışgiderLeri -4.864.340 -51.121.751 -243.031.952 -48.223.212 -55.876.721
+Amortisman giderleri -7.581.254 -36.016.127 -93.636.964 -19.971.855 -26.141.878
+Bakım onanm giderleri -1.513.075 -6.334.486 -47.322.631 -7.183.487 -5.951.636
+SigortagiderLeri -482.437 -1.666.523 -1.792.132 -364.139 -643.570
+Personel giderleri -58.057 -780.423 -2.437.153 -470.522 -2.881.067
+Müşavirlikgiderleri -17.755 -187.465 -1.214.875
+--
+-605.156
+Diğerçeşitligiderler -83.827 -1.943.271 -1.119.314 -129.184 -261.510
+Toplam -14.600.745 -98.050.046 -390.555.021 -76.342.399 -92.361.538
+VAKIF rlİ!jEN/JJL DEĞERLER A
+AkatM/ bj jrrI Cad. Park Iaoı Sifi
+19 İstan Tcarot SciI N
+v'
+w.vax;rYatırırncğ..#'
+-
+V.0. 922 008 8359
+Mersis No 0-9220.0883.5900017
+
+===== PAGE 20 =====
+Şirket'infaaliyet giderLeri sadece genel yönetim giderlerinden oluşmakta oLup, genel yönetim
+giderlerinindetayına aşağıdakitabloda yer verilmektedir.
+Genel yönetim giderleri(TL) 2020 2021 2022 1Ç22 1Ç23
+Memur ücret ve giderleri -958.060 -1.548.086 -2.560.423 -589.975 -92.606
+MüşavirlikgiderLeri -55.453 -95.900 -346.228 -40.448 -97.125
+Diğerpersonel giderLeri -23.841 -81.587 -149.734 -27.643 -39.476
+TemsiL ve ağırLama giderLeri -392 -1.180 -58.226 -32.025 -58.727
+Seyahat giderleri -13.191 -14.059 -61.938 -3.940 -2.699
+Akaryakıt giderleri
+--
+-16.425 -74.223 -4.209 -25.067
+Araç kiraLama giderLeri -18.400 -24.127 -48.840 -12.840 -45.000
+Danışmanlık giderleri -799 -155.816 -943.687 -12. 500 -9.250
+Kira giderleri -11.760 -13.452 -16.119 -4.030 -6.941
+Vergi resim ve harç giderLeri -117.613 -29.673 -52.858 -5.713 -69.312
+Diğer çeşitligiderler -118.092 -23.884 -44.298 -870 -37.128
+Toplam -1.317.601 -2.004.189 -4.356.574 -734.193 -483.331
+Şirket'inoperasyoneL performans göstergeleriniinceLediğimizde,FAVÖK'Ü 2020 yıLında12.229.127 TL
+(FAVÖK marjı %59,5), 2021 yıLında236.201.333 TL (FAVÖK marjı %78,7), 2022 yılında465.205.305 TL
+(FAVOK marjı %60,7) ve 1Ç23 döneminde 120.655.195 TL (FAVOK marjı %64,4) seviyeLerinde
+gerçekleşmiştir.
+IŞkilI1$lOp:easyonel1KaLilık
+-.-
+_i
+Operasyonel Karlılık (TL) 2020 2021 2022 1Ç22 1Ç23
+FVÖK 4.647.873 200.185.206 371.568.341 79.341.568 94.513.317
+FVÖK Marjı 22,6% 66,7% 48,5% 50,7% 50,4%
+FAVÖK 12.229.127 236.201.333 465.205.305 99.313.423 120.655.195
+FAVÖKMarjı 59,5% 78,7% 60,7% 63,5% 64,4%
+Kaynak: Şirket
+-..
+'JAKiF//!A1f MEKUL DEGERL -R A.Şkat h -b ii : Ma in Cad. ar Ma- a itosi
+F- 10. : şiktaş 4 5 TA
+20 21)
+'
+/
+yatini t .tr
+<star ri Ticar t Sıcr< Nc. 357226
+Boa «ı K:rrurniar V.3. 22 ÜC3 d359
+
+===== PAGE 21 =====
+5. Değerleme
+5.1. Değerleme Yöntemleri
+İşbuFiyat Tespit Raporu'nun hazırlanması kapsamında Uluslararası Değerleme StandartLarı (UDS) 105
+Değerleme YakLaşımLarıve Yöntemleri 'nde belirtilen temel değerleme yaklaşımlarınıntamamı dikkate
+alınmıştır.Söz konusu temel değerleme yaklaşımlarıaşağıdayer aLmaktadır.
+• Pazar Yaklaşımı: UDS 105 Değerleme YakLaşımLarıve Yöntemleri'nin 20.1. maddesi uyarınca
+pazar yaklaşımı varlığın,fiyatbilgisielde edilebiLir olan aynı veya karşıLaştırılabilir(benzer)
+varlıklarLa karşıLaştırılmasısuretiylegösterge niteliğindekideğerin belirlendiğiyakLaşımıifade
+eder.
+• Gelir Yaklaşımı: UDS 105 DeğerLeme YakLaşımLarıve Yöntemleri'nin 40.1. maddesi uyarınca
+geliryakLaşımı,gösterge niteliğindekideğerin,gelecekteki nakit akışlarınıntek bir cari değere
+dönüştürüLmesi iLe belirLenmesini sağlar.Gelir yaklaşımında varlığındeğeri,varlık tarafından
+yaratılan gelirlerin, nakit akışlarınınveya maliyet tasarruflarının bugünkü değerine
+dayanılarak tespitedilir.
+Maliyet Yaklaşımı: UDS 105 Değerleme YaklaşımlarıveYöntemLeri'nin 60.1. maddesi uyarınca
+maliyet yaklaşımı,bir aLıcının,gereksiz külfet doğuran zaman, elverişsizlik,risk gibi etkenler
+söz konusu olmadıkça, belli bir varLık için,ister satın atma, isterse yapım yoluyla edinilmiş
+olsun, kendisine eşitfaydaya sahip başka bir varlığıelde etme maliyetinden daha fazla ödeme
+yapmayacağı ekonomik ilkesinin uyguLanmasıyLa gösterge niteliğindekideğerin belirlendiği
+yaklaşımdır. Bu yakLaşımda, bir varlığın cari ikame maLiyetinin veya yeniden üretim
+maLiyetininhesaplanması ve fiziksel bozulma ve diğerbiçimlerde gerçekleşen tüm yıpranma
+payLarınındüşütmesi suretiylegösterge niteliğindekideğer belirlenmektedir.
+Şirket'inkuruLuş döneminde olmaması ve bir yatırım ortaklığıveya holding şirketiolmaması nedeniyle
+Maliyet YakLaşımı dikkate alınmış ancak değer tespitinde kuLlanıLmamıştır.Diğer yandan, Şirket
+Özsermaye Değerinin tespitinde "Gelir YakLaşımı" ve "Pazar Yaklaşımı" dikkate aLınmış ve
+kullanılmıştır.Şirket'in2030 yılınakadar (2030 yılıdahil)ürettiğielektriğiYEKDEM kapsamında satma
+hakkı buLunduğundan Şirket'ingelecekte eLde edeceği gelirinöngörülebilirolduğu düşünülmektedir.
+Bu doğrultudadeğer tespitinde "Gelir Yaklaşımı" kullanıLmıştır.UDS 105 Değerleme Yaklaşımlarıve
+Yöntemleri'nin 50.1. maddesinde belirtildiğiüzere geliryaklaşımınınçok sayıda uyguLama yoLunun
+bulunmasına karşın, gelir yaklaşımı kapsamındaki yöntemler fiiLen gelecekteki nakit tutarların
+bugünkü değere indirgenmesine dayanmakta oLup, Şirket değerlemesinde "Gelir Yaklaşımı"
+kapsamında İndirgenmişNakit AkımLarı (INA) yöntemi kullanıLmıştır.Halka açık şirketlereyatırım
+yapan yatırımcılartarafından sıkça kullanıLan bir yaklaşım oLması nedeniyLe değer tespitinde "Pazar
+YakLaşımı" bir diğer yöntem olarak kulLanıLmış,bu kapsamda "Borsadaki Kılavuz EmsaLler Yöntemi"
+(Çarpan Analizi)dikkate alınmıştır.
+5.1.1. İndirgenmişNakit Akımları (INA)Yöntemi
+İNA yönetimi kapsamında Şirketiçin2023-2032 dönemine ait ("Projeksiyon Dönemi") nakit akımLarı
+tahmin edilmeye çaLışıLmıştır.Şirket'inürettiğielektriği2030 yılınakadar (2030 yılıdahil)YEKDEM
+kapsamında satma hakkı buLunmakta olup, sonrasında ise piyasa fiyatıüzerinden satacaktır. YEKDEM
+kapsamından çıkması ile Şirket nakit akımLarının öngörülebiLirLiğininazaLacağı düşünüLdüğünden,
+Projeksiyon Dönemi sonrası devam eden değerin hesabında UDS 105 DeğerLeme Yaklaşımları ve
+Yöntemleri'nin 50.22. maddesinin b bendi uyarınca bozulan bir yapıda kullanılabilen <'Pazar
+yaklaşımı/çıkışdeğeri" yöntemi kullanılmıştır.
+DEĞ
+Akat M . 'ı1'inCad. Pa
+21
+IstanğtVrıcaretSciI No: 357228
+)ğafÇi Kurumlar V.0. 922 008 8359
+Mersis No 09220 -O88359OQQ17
+
+===== PAGE 22 =====
+5.1.1.1. Projeksiyonlar
+5.1.1.1.2. Net SatışGelirleri Projeksiyonu
+Şirket'inürettiğieLektriği2025 yıLınakadar (2025 yılıdahil)9,4 ABD Doları cent/kwh fiyatüzerinden,
+2026 yıLından2030 yılınakadar ise (sözkonusu yılLardahil)7,3 ABD Doları cent/kwh üzerinden YEKDEM
+kapsamında satma hakkı bulunmaktadır. Şirket'in, YEKDEM kapsamında olduğu süre boyunca
+YEKDEM'den yararlanıp yararlanmamayı seçme hakkı bulunmakta olup, bu hakkı kullanıp
+kuLlanmayacağı ile ilgiliolarak, her yıl için bir önceki yıLın Kasım ayında bildirim yapması
+gerekmektedir. Şirket YEKDEM hakkını kullanmadığı yıllarda ürettiğielektriğipiyasa fiyatından
+satacaktır. Şirketin Projeksiyon Dönemi boyunca YEKDEM'den yararlanma hakkının bulunduğu 2030
+yılınakadar (2030 yılıdahil)YEKDEM hakkını kullanacağıvarsayıLmıştır.
+Enerji Piyasası Düzenleme KuruLunun 30/03/2023 tarihLi toplantısında;6446 sayılıElektrik Piyasası
+Kanununun 17 nci maddesinin onbirinci fıkrası ve 18/3/2022 tarihli 31782 sayılıResmi Gazete'de
+yayımlanarak yürürlüğegiren Kaynak Bazında Destekleme Bedelinin Belirlenmesine ve Uygulanmasına
+ilişkinUsuL ve Esaslar'ın 4 üncü maddesinin birinci ve ikinci fıkraları kapsamında; 01/04/2023
+tarihinden itibaren 6 (altı)ay süreyle, tüketiciyive/veya maliyeti yüksek üretimi desteklemek
+amacıyla destekleme bedeli uygulanmasına, destekleme bedelinin belirLenmesinde kullanılacak olan
+"azami uzLaştırma fiyatLarı"nın01/04/2023 tarihi itibarıylaaşağıdaki tabloda yer aldığışekilde
+uygulanmasına karar verilmiştir.
+Kaynak Tipi
+Azami Uzlaştırma
+Fiyatı Başlangıç
+Değeri (TL/MWh)
+_______________________________________
+Yerli Kömür 1.800
+İthalKömür 1.800
+Doğalgaz/FueLOil/Nafta/LPG /Motorin 2.550
+Diğer kaynaklar 1 .700
+Yenilenebilir enerji kaynaklarından elektrik üreten şirketleriçin azami uzLaştırma fiyatıbaşlangıç
+değeri 1.700 TL/MWh'dir. ŞirketYEKDEM hakkını kuLlanmadığındaürettiğielektriğimaksimum azami
+uzlaştırma fiyatından satabilecektir. ihtiyatlıLıkgereği azami uzlaştırma fiyatıuygulamasının iNA
+modetimiz kapsamında Projeksiyon Dönemi boyunca devam edeceği varsayılmıştır.Mevcut durumda
+1.700 TL/MWh olan azami uzLaştırma fiyatıbaşlangıç değerininyıl içinde değişme ihtimalini göz
+önünde bulundurarak 2023 yılıiçin sınırlı bir artışla1 .788 TL/MWh olarak dikkate alırken, sonraki
+yıllardaortalama enflasyon tahminLerimiz doğrultusunda artırıLmıştır.2022 yılında2.511 TL/MWh olan
+ortalama piyasa takas fiyatıProjeksiyon Dönemi boyunca her yıl ortaLama TÜFE tahminlerimiz
+doğrultusunda artırılmıştır.Şirket'inYEKDEM'den çıkış sonrası dönemde (2031 yılından itibaren)
+ürettiğieLektriğiPTF ve azami uzlaştırma fiyatındandüşük olan fiyattansatacağıvarsayıLmıştır.
+Şirket mevcut durumda satışlarınıdengeLeme grubu kapsamında satmakta olup, dengeleme grubu
+kapsamında ekstra 3,75 ABD Doları/MWh prim almaktadır. Şirket yönetimi, dengeleme grubundaki
+satışlarınıngelecekte devam edeceğini öngörmekte ve bu doğrultudamodeLimizde sonraki yıllardada
+3,75 ABD Doları /MWh seviyesindeyıllıkprim alacağıvarsayılmıştır.
+Şirket'inmevcut durumda toplam kurulu gücünün tamamı RES'ten oluşmakta olup 115,5 MW'dir.
+Şirketsöz konusu kapasiteyiyeni eklenecek RES ve GES ile 228,1 MW'ye yükseltecek olup, söz konusu
+kapasite artırımları içinlisans onaylarıalınmıştır.Yeni eklenecek RES için7 türbin alınacak oLup, Şirket
+yönetimi bu türbinlerin tamamının 2024 yılıbaşında tam kapasite devreye girmesini beklemektedir.
+Aynı şekilde GES'in de 2024 yıLıbaşında tam kapasite devreye alınması pLanlanmaktadır. Projeksiyon
+Dönemi boyunca oluşturulankurulu güç ve üretim tahminLerine aşağıdayer verilmektedir.
+Şirket Gold Standart'tan karbon kredisi satışıyapmak üzere sertifika almıştır.Söz konusu anlaşma
+nedeniyle INA modelimizde Projeksiyon Dönemi boyunca her yıliçinŞirket öngörülen doğrultusunda
+yıllık2 mn ABD Doları karbon kredisi satış gelirivarsayılmıştır.
+KUL DEERL
+ii Cad. Pa<k tla
+,22
+rul
+caret SicU No: 57228
+t> aziçilurumIar V.0. 922 008 8359
+Qtorai9 Nt, 0-9220-0883.5990017
+
+===== PAGE 23 =====
+Yıi?I
+NET SATIŞ GELİRLERİ 862.845.273 1.673.783.140 2.447.349.279 2.300.929.946 2.557.194.612
+Elektrik satış gelirleri(TL/MWh) 816.959.645 1.609.403.547 2.363.703.875 2.201.520.228 2.446.515.364
+TopLam Kurulu Güç (MW) 115,5 228,1 228,1 228,1 228,1
+MevcutRES 115,5 115,5 115,5 115,5 115,5
+Yeni RES 33,6 33,6 33,6 33,6
+Yeni GES 79 79 79 79
+Üretim miktan (GWh) 364 511 578 577 576
+Mevcut RES 364,3 364,3 364,3 364,3 364,3
+Yeni RES 77,6 105 105 105
+Yeni GES 69,6 109 108 107
+Satış miktan (GWh) 364 511 578 577 576
+Kapasite faktörü 36,0% 25,6% 28,9% 28,9% 28,8%
+Ortalama birim eLektrik satış fiyatı(TL/MWh) 2.243 3.147 4.088 3.815 4.247
+YEKDEM fiyatı(USD/MWh) 94 94 94 73 73
+DengeLeme şirketindenaLınan prim (USD/MWh) 3,75 3,75 3,75 3,75 3,75
+Serbest piyasa fiyatı(TL/MWh) 1.788 2.523 3.302 3.944 4.398
+PTF (TL/MWh) 3.887 5.485 7.177 8.573 9.559
+Azami uzLaştırma fiyatıbaşLangıçdeğeri (TL/MWh) 1.788 2.523 3.302 3.944 4.398
+Karbon gelirLeri(USD) 2.000.000 2.000.000 2.000.000 2.000.000 2.000.000
+Kaynak: Vakıf Yatırım
+23
+tıAp<ırv/fvıENu DEERLFJ A.Ş4Mardn Cad. Prk ay' S es 1 Beşiktaş3 i .3
+2. t577 Fax: ..
+Www.takifyaıirjm
+.
+ir
+S anbui ŞcarotSicil N 3572213
+)ğaziçiK1rurnIarV.!.).922 008 8359
+Mersis No 0-9220.0883.5900017
+
+===== PAGE 24 =====
+IL
+NET SATIŞ GELİRLERİ 2.782.400.849 3.027.484.791 3.294.204.517 3.873.256.606 4.214.585.128
+Elektrik satış gelirleri(TL/MWh) 2.661.760.467 2.895.986.776 3.150.871.680 3.717.023.814 4.044.291.384
+Topiam KuruLu Güç (MW) 228,1 228,1 228,1 228,1 228,1
+MevcutRES 115,5 115,5 115,5 115,5 115,5
+Yeni RES 33,6 33,6 33,6 33,6 33,6
+Yeni GES 79 79 79 79 79
+Üretim miktarı (GWh) 575 574 573 572 571
+Mevcut RES 364,3 364,3 364,3 364,3 364,3
+Yeni RES 105 105 105 105 105
+Yeni GES 106 105 104 103 102
+Satışmiktarı (GWh) 575 574 573 572 571
+Kapasite faktörü 28,8% 28,7% 28,7% 28,6% 28,6%
+OrtaLama birim etektrik satış fiyatı(TL/MWh) 4.630 5.046 5.500 6.500 7.086
+YEKDEM fiyatı(USD/MWh) 73 73 73
+DengeLeme şirketindenaLınan prim (USD/MWh) 3,75 3,75 3,75 3,75 3,75
+Serbest piyasa fiyatı(TL/MWh) 4.793 5.225 5.695 6.208 6.766
+PTF(TL/MWh) 10.420 11.357 12.380 13.494 14.708
+Azami uzLaştırma fiyatıbaşLangıçdeğeri (TL/MWh) 4.793 5.225 5.695 6.208 6.766
+Karbon geLirLeri(USD) 2.000.000 2.000.000 2.000.000 2.000.000 2.000.000
+Kaynak: Vakıf Yatırım
+24
+oğaz uruni r V.0. 922 008 8359Mer s No 0-9220.08835930917
+
+===== PAGE 25 =====
+5.1.1.1.3. SatışlarınMaliyetiProjeksiyonu
+Elektrik satış giderleri:Satışlarınmaliyeti içerisindeağırlığıelektrik satış giderlerioLuşturmaktadır.
+Elektrik satışgiderlerininnet satışgelirlerineoranı 2020-2021 döneminde ortalama %20,3 seviyesinde
+gerçekleşirken, yükselen PTF fiyatları nedeniyle 2022 yılında %31,7 seviyesinde oluşmuştur.
+Modelimizde elektrik satış giderlerininhasılata oranının Projeksiyon Dönemi boyunca 2020-2021
+dönemi ortalaması olan %20 düzeyinde olacağıtahmin ediLmektedir.
+Amortisman giderleri: Projeksiyon dönemi boyunca amortisman giderlerinin net satış gelirLerine
+oranının ortalama %8 seviyesinde oLacağıtahmin ediLmektedir.
+Bakım -onarım ve sigorta giderleri:Bakım -onarım ve sigortagiderleriAvro bazlı kontratLar üzerinden
+ödenmekte olup, Projeksiyon Dönemi boyunca Avro Bölgesi tahmini enfLasyon oranı ile büyüyeceği
+tahmin edilmektedir.
+Diğer satışlarınmaliyeti:Satışlarınmaliyeti içerisindeyer alan diğer maliyet kalemLerinin (personel
+giderleri,müşavirlik giderleri vb.) Projeksiyon Dönemi boyunca ortalama TÜFE tahminlerimiz
+doğrultusundaartacağıtahmin edilmektedir.
+I
+-
+.
+-.
+SATIŞLARIN MALİYETİ -430.552.496 -628.441.857 -821.265.436
+ELektrik satış giderLeri -172.569.055 -334.756.628 -489.469.856
+Amortisman giderleri
+-
+177.276.144 -177.407.254 -177. 598.957
+Bakım onanm giderLeri -70.644.256 -101.991.452 -135.428.019
+Sigortagiderleri -2.675.334 -3.862.468 -5.128.728
+PersoneL giderLeri -3.773.566 -5.324.501 -6.967.110
+MüşavirLikgiderLeri -1.881.052 -2.654.164 -3.472.974
+Diğerçeşitligiderler -1.733.090 -2.445.390 -3.199.792
+SATIŞLARIN MALİYETİ -824.979.958 -901.842.347 -970.877.990
+Elektrik satışgiderleri -460.185.989 -511.438.922 -556.480.170
+Amortisman giderleri -177.779.192 -177.979.500 -178.197.449
+Bakım onanm giderleri -164.492.529 -187.169.224 -208.502.772
+SigortagiderLeri -6.229.415 -7.088.193 -7.896.106
+Personel giderleri -8.322.213 -9.279.268 -10.114.402
+Müşavirlikgiderleri -4.148.467 -4.625.541 -5.041.839
+Diğerçeşitligiderler -3.822.152 -4.261.700 -4.645.253
+SATIŞLARIN MALİYETİ -1.046.579.203 -1.129.600.191 -1.278.439.606 -1.383.440.333
+Elektrik satışgiderleri -605.496.958 -658.840.903 -774.651.321 -842.917.026
+Amortisman giderleri -178.434. 596 -178.692.635 -178.996.032 -179.326.166
+Bakım onanm giderleri -232.267.918 -258.741.815 -288.233.207 -321.086.028
+Sigortagiderleri -8.796.104 -9.798.684 -10.915.538 -12.159.690
+Personel giderleri -11.024.698 -12.016.921 -13.098.443 -14.277. 303
+Müşavirlikgiderleri -5.495.605 -5.990.209 -6.529.328 -7.116.968
+Diğerçeşitligiderler -5.063.325 -5.519.025 -6.015.737 -6.557.153
+Kaynak: Vakıf Yatırım
+VA> !
+'
+FIt 1MEriKUL DEĞERLER'AŞ
+.
+'JMardinCad P&k (9tya 1itisi
+IA > 1 Beşiktaş 343/31ISft\NBİJ1L
+I.
+'
+577
+25,/W
+v v.vakifyatirm.cotn,
+tanbul Ticaret SciI No:7228
+B ğaziç Kurumlar V.D. 922 008 8359
+Mersis No 0-9220-0883-5900017

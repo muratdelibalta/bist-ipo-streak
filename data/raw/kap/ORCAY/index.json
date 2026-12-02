@@ -1,0 +1,52 @@
+{
+ "code": "ORCAY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 959912,
+   "publishDate": "23.08.2021 08:43:53",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Orçay Ortaköy Çay Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_959912_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyusu.pdf",
+     "id": "4028328c7b648351017b653fa2ee072e",
+     "bytes": 144743
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 960072,
+   "publishDate": "23.08.2021 18:10:31",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 960955,
+   "publishDate": "31.08.2021 15:01:21",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Orçay Ortaköy Çay Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_960955_1.pdf",
+     "name": "Orcay Halka Arz Sonucları.pdf",
+     "id": "4028328c7b648351017b9c0f57a320f1",
+     "bytes": 208126
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

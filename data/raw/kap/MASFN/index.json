@@ -1,0 +1,78 @@
+{
+ "code": "MASFN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1634687,
+   "publishDate": "17.07.2026 20:09:37",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Masfen Enerji Anonim Şirketi Paylarının Halka Arzına İlişkin TSSD",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1634687_1.pdf",
+     "name": "MASFN TSSD.pdf",
+     "id": "4028328d9f52dddc019f70f1fdb33a64",
+     "bytes": 1874171
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1634696,
+   "publishDate": "17.07.2026 20:11:47",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Masfen Enerji Anonim Şirketi Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1634696_1.pdf",
+     "name": "EK 5 - FTR_Parça1.pdf",
+     "id": "4028328d9f52dddc019f70c44595376d",
+     "bytes": 6272109
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1634685,
+   "publishDate": "17.07.2026 20:08:54",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Masfen Enerji Anonim Şirketi Paylarının Halka Arzına İlişkin SPK Onaylı İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1634685_1.pdf",
+     "name": "MASFN İzahname 1.pdf",
+     "id": "4028328d9f52dddc019f70e859423962",
+     "bytes": 8651131
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1636762,
+   "publishDate": "27.07.2026 08:52:25",
+   "kapTitle": "DENİZ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "DZY, DZYMK",
+   "summary": "Masfen Enerji A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1636762_1.pdf",
+     "name": "MASFN Halka Arzına İlişkin Sonuçları.pdf",
+     "id": "4028328c9f52dc40019fa21c40e17d92",
+     "bytes": 111713
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

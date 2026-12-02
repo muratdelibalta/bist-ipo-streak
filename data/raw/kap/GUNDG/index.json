@@ -1,0 +1,88 @@
+{
+ "code": "GUNDG",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1324185,
+   "publishDate": "12.08.2024 20:32:59",
+   "kapTitle": "ALB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALBMD, ALM",
+   "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1324185_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d9132fce80191477b42336402",
+     "bytes": 441063
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1324186,
+   "publishDate": "12.08.2024 20:34:00",
+   "kapTitle": "ALB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALBMD, ALM",
+   "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1324186_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d9132fce8019147822e746456",
+     "bytes": 4884036
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1323988,
+   "publishDate": "12.08.2024 16:57:08",
+   "kapTitle": "ALB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALBMD, ALM",
+   "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş. SPK Onaylı İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1323988_1.pdf",
+     "name": "İzahname 1.pdf",
+     "id": "4028328d9132fce7019146d502da4d95",
+     "bytes": 3794203
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1324528,
+   "publishDate": "13.08.2024 18:11:38",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1326149,
+   "publishDate": "19.08.2024 19:26:20",
+   "kapTitle": "ALB YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "ALBMD, ALM",
+   "summary": "Gündoğdu Gıda Süt Ürünleri Sanayi ve Dış Ticaret A.Ş. Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1326149_1.pdf",
+     "name": "HalkaArzaİlişkinSonuçlar.pdf",
+     "id": "4028328c915d1dad01916b750c3e2b70",
+     "bytes": 413256
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

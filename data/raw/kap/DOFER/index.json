@@ -1,0 +1,88 @@
+{
+ "code": "DOFER",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1201489,
+   "publishDate": "06.10.2023 21:28:21",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Dofer Yapı Malzemeleri Sanayi ve Ticaret AŞ Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1201489_1.pdf",
+     "name": "TSSD.pdf",
+     "id": "4028328c8ae7be4e018b05f69ede182d",
+     "bytes": 217255
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1201488,
+   "publishDate": "06.10.2023 21:27:39",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Dofer Yapı Malzemeleri Sanayi ve Ticaret AŞ Fiyat Tespit Raporu ve Sorumluluk Beyanı",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1201488_1.pdf",
+     "name": "EK-10 Fiyat Tespit Raporu ve Ekleri.pdf",
+     "id": "4028328c8ae7be4e018b05ebe27f172b",
+     "bytes": 4529184
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1201470,
+   "publishDate": "06.10.2023 21:22:59",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Dofer Yapı Malzemeleri Sanayi ve Ticaret AŞ İzahname Sayfa 1-64",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1201470_1.pdf",
+     "name": "İzahname-1.pdf",
+     "id": "4028328c8ae7be4e018b05ef1e7d1759",
+     "bytes": 4453911
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1201215,
+   "publishDate": "06.10.2023 18:10:04",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1205014,
+   "publishDate": "12.10.2023 16:11:29",
+   "kapTitle": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "GEDIK",
+   "summary": "Dofer Yapı Malzemeleri Sanayi ve Ticaret A.Ş. Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1205014_1.pdf",
+     "name": "DOFER PAYLARININ HALKA ARZINA İLİŞKİN SONUÇLAR.pdf",
+     "id": "4028328d8ae7c756018b23df6dcb224a",
+     "bytes": 428872
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

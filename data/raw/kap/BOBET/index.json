@@ -1,0 +1,60 @@
+{
+ "code": "BOBET",
+ "disclosures": [
+  {
+   "kind": "ftr",
+   "index": 937339,
+   "publishDate": "21.05.2021 20:51:16",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Boğaziçi Beton Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu (1.Kısım)",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_937339_1.pdf",
+     "name": "BogaziciBeton_FiyatTespitRaporu_1-24.pdf",
+     "id": "4028328c794d2f8901798f46080e4806",
+     "bytes": 3164719
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 937280,
+   "publishDate": "21.05.2021 18:53:52",
+   "kapTitle": "BOĞAZİÇİ BETON SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "BOBET",
+   "summary": "İZAHNAME",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_937280_1.pdf",
+     "name": "boğaziçi beton izahname_Parça1.pdf",
+     "id": "4028328d794d3bd801798f96d092785c",
+     "bytes": 4251382
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 938907,
+   "publishDate": "31.05.2021 09:59:40",
+   "kapTitle": "VAKIF YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "VKY",
+   "summary": "Boğaziçi Beton Sanayi ve Ticaret A.Ş. Paylarının Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_938907_1.pdf",
+     "name": "BogaziciBeton_Halka_Arz_Sonucları.pdf",
+     "id": "4028328d794d3bd70179c12f6cf00cc2",
+     "bytes": 108280
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

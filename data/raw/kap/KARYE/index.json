@@ -1,0 +1,70 @@
+{
+ "code": "KARYE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 945993,
+   "publishDate": "02.07.2021 21:51:55",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Kartal Yenilenebilr Enerji Üretim A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_945993_1.pdf",
+     "name": "Kartal Enerji TSSD.pdf",
+     "id": "4028328c7a4e423c017a68632da332fb",
+     "bytes": 874982
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 946004,
+   "publishDate": "02.07.2021 21:59:40",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "Kartal Yenilenebilr Enerji Üretim A.Ş.'nin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_946004_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328c7a4e423c017a688ba8472c4d",
+     "bytes": 3245087
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 945935,
+   "publishDate": "02.07.2021 18:21:05",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 950652,
+   "publishDate": "13.07.2021 14:17:33",
+   "kapTitle": "A1 CAPITAL YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "A1CAP, ACP",
+   "summary": "KARYE Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_950652_1.pdf",
+     "name": "KARYE Halka Arz Sonuçları.pdf",
+     "id": "4028328c7a4e423c017a9f920e205d10",
+     "bytes": 212293
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

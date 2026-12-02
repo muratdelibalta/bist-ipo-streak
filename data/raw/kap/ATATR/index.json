@@ -1,0 +1,78 @@
+{
+ "code": "ATATR",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1554318,
+   "publishDate": "06.02.2026 23:27:58",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Ata Turizm İşletmecilik Taşımacılık Madencilik Kuyumculuk San. ve Dış Tic. A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1554318_1.pdf",
+     "name": "Ata Turizm Onaylı TSSD.pdf",
+     "id": "4028328c9b82727a019c3422403d6aa7",
+     "bytes": 204371
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1554316,
+   "publishDate": "06.02.2026 23:27:38",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Ata Turizm İşletmecilik Taşımacılık Madencilik Kuyumculuk San. ve Dış Tic. A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu 1.Kısım",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1554316_1.pdf",
+     "name": "Fiyat Tespit Raporu ve Ekleri_1.Kısım.pdf",
+     "id": "4028328c9b82727a019c342c90d66c39",
+     "bytes": 4815099
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1554303,
+   "publishDate": "06.02.2026 23:16:12",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Ata Turizm İşletmecilik Taşımacılık Madencilik Kuyumculuk San. ve Dış Tic. A.Ş. Paylarının Halka Arzına İlişkin İzahname 1. Kısım",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1554303_1.pdf",
+     "name": "1 - Ata Turizm Onaylı İzahname 1 (Syf 1-61).pdf",
+     "id": "4028328c9b82727a019c342ed7a66cd7",
+     "bytes": 4748899
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1556993,
+   "publishDate": "16.02.2026 17:40:49",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Ata Turizm İşletmecilik Taşımacılık Madencilik Kuyumculuk San. ve Dış Tic. A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1556993_1.pdf",
+     "name": "Ata Turizm Halka Arzı Dağıtım Sonuçları.pdf",
+     "id": "4028328c9c4c12c1019c66e5215c361f",
+     "bytes": 175165
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

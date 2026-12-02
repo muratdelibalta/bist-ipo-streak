@@ -1,0 +1,123 @@
+{
+ "reviewer": "Opus 5.5, en yüksek akıl yürütme düzeyi; hattı yazan ajandan bağımsız, salt okunur",
+ "when": "29 Kasım 2026, 17:15–17:50",
+ "verdict": [
+  "O bloğu iki konu dışında kullanılabilir: fiyat aralığıyla satılan dört arzda arz fiyatı t0'da bilinmiyordu; “sonuç duyurusundaki tutarı tut” kuralı on arzda sizin kararınızı bekliyor.",
+  "D bloğu büyük ölçüde sağlam, ama bireysel sütunları “yüksek başvurulu bireysel” dilimi dışarıda bırakıyordu (43 arz) ve tam 1,0 olan üç talep katı talebi değil dağıtımı ölçüyordu.",
+  "C bloğu o hâliyle kullanılamazdı: hiçbir kör örneğe girmemiş arzlarda 5 şirkette 17 yanlış oran (3'ü A durumunda) bulundu.",
+  "Raporda üç yanlış ifade vardı: “kör sınavlarda A değerlerinde yanlış çıkmadı”, “eski sütun yayımlanmaz”, “tahmin tabloları hiç kullanılmaz”."
+ ],
+ "findings": [
+  {
+   "sev": "KRİTİK",
+   "title": "En yeni sütun kaybolunca eski sütun güncel diye yayımlanıyordu",
+   "what": "HOROZ, BEGYO, DOFER, ISKPL: tablonun en yeni sütununun başlığı OCR'da bozulunca, çeyrek etiketiyle yazılınca (“3.Ç. 2020”) ya da toplam hücresi okunamayınca okuyucu bir önceki sütunu en güncel sanıyordu. Tek koruma yaş eşiğiydi (bilanço 15 ay, mali yıl 20 ay) ve çoğu durumu kaçırıyordu. 4 arzda 13 yanlış oran; üçü A durumundaydı (BEGYO: PD/DD 4,55 yayımlandı, doğrusu 1,87).",
+   "done": "Düzeltildi. (1) Bilanço ve gelir tablosu için kural artık “tablonun en yeni sütunu ya da hiç”: en yeni sütunun toplamları okunamadıysa ya da tarihi okunamayan bir sütun daha yeni olabilecekse tablo yayımlanmıyor, eski sütuna geri düşülmüyor. (2) “3.Ç. 2020” çeyrek sonu olarak tarihleniyor. (3) Ayıracı bozuk tarihler (“31.122023”) ve tutarlar (“2.391,206.823”) onarılıyor. (4) Yaş eşikleri, bağımsız okunan 44 raporun gösterdiği kuralla değişti: bilanço listelemeden en çok 8 ay eski olabilir; Nisan ve sonrasındaki listelemelerde mali yıl bir önceki yıl olmak zorunda. Dört arzın değerleri incelemenin okuduğu doğru değerlerle aynı çıktı ya da geri çekildi."
+  },
+  {
+   "sev": "KRİTİK",
+   "title": "SMRTG: dokuz aylık sütun mali yıl diye yayımlanmış, doğru bilanço geri çekilmişti",
+   "what": "Başlık iki satırlıydı (“31 Aralık: 2018 2019 2020 | 30 Eylül: 2020 2021”); ikinci açıklama okunamayınca tek açıklama bütün sütunlara yayıldı. 2021'in dokuz aylık rakamları 2021 mali yılı diye yayımlandı (F/K 65,1; doğrusu 30,9) ve gerçek 2021-09 bilançosu “mali yıldan eski” diye geri çekildi.",
+   "done": "Düzeltildi. Yıl dizisi yeniden başlıyorsa tek açıklama yalnızca ilk gruba uygulanıyor; ikinci grup ara dönem sayılıyor. Mali yıl bilançonun izin verdiğinden yeniyse artık ikisi de geri çekiliyor. SMRTG şimdi 2020 mali yılını (hasılat 579.697.636, net kâr 57.741.901) ve 2021-09 bilançosunu veriyor."
+  },
+  {
+   "sev": "KRİTİK",
+   "title": "Düz yıl başlıklı projeksiyon tabloları gerçek tablo sanılıyordu",
+   "what": "Tablo ancak “2024T” gibi bir hücre ya da başlığın üstünde “tahmin/projeksiyon” sözcüğü varsa tahmin sayılıyordu. GOKNR'de “Gelir Tablosu 2022–2027” projeksiyonundan hasılat (3,61 milyar) ve FAVÖK yayımlandı; gerçek bilanço da bu yüzden geri çekildi. 26 arzda listeleme ayından sonraya uzanan 38 tablo sayfası gerçek sayılmıştı.",
+   "done": "Düzeltildi. Listeleme ayında ya da sonrasında tarihli sütunu olan her tablo projeksiyon sayılıyor ve hiçbir kalem için kaynak olamıyor. GOKNR şimdi 2021 mali yılını ve 2022-09 bilançosunu veriyor."
+  },
+  {
+   "sev": "KRİTİK",
+   "title": "Raporda “kör sınavlarda A durumundaki değerlerde yanlış çıkmadı” yazıyordu; yanlıştı",
+   "what": "Üçüncü kör sınavda A durumundaki bir değer yanlıştı (HUNER iskontosu); inceleme A durumunda üç yanlış daha buldu (BEGYO).",
+   "done": "Düzeltildi. 6.6 ve 6.7 artık dosyalardaki sayıyı veriyor ve A'nın yalnızca “aynı sayı iki yerde basılı” demek olduğunu, dönemin doğruluğunu denetlemediğini söylüyor."
+  },
+  {
+   "sev": "KRİTİK",
+   "title": "Raporun 6.9 bölümündeki iki kural olduğu gibi doğru değildi",
+   "what": "“Tahmin ve yabancı para tabloları hiç kullanılmaz” ve “eski sütun yayımlanmaz” cümleleri, yukarıdaki karşı örnekler varken kesin kural gibi yazılmıştı.",
+   "done": "Düzeltildi. Kurallar yeniden yazıldı; her birinin neyi yakalayıp neyi yakalayamayabileceği ve incelemenin bulduğu karşı örnekler 6.9'da."
+  },
+  {
+   "sev": "ÖNEMLİ",
+   "title": "Bireysel sütunları “yüksek başvurulu bireysel” dilimi kapsamıyordu (43 arz)",
+   "what": "Ağustos 2021'den beri bazı arzlarda yurt içi bireysel tahsisat ikiye bölünüyor. Üç sütun yalnızca “bireysel” satırını alıyordu: SUNTK'te bireysele dağıtılan pay %12,24 yayımlandı, tanımına göre %73,03. Raporda bu sütunlar için “bilinen yanlış yok” yazıyordu.",
+   "done": "Düzeltildi. Pay alan bireysel yatırımcı, bireysele dağıtılan pay ve bireysel talep katı artık iki dilimin toplamı; dar değerler yardımcı sütunlarda duruyor (x_participants_retail_regular, x_alloc_retail_regular_pct)."
+  },
+  {
+   "sev": "ÖNEMLİ",
+   "title": "Fiyat aralığıyla satılan arzlarda O ve C blokları t0'dan sonraki bilgiyi taşıyor",
+   "what": "AYDEM, MERCN, BIOEN, HTTBT: arz fiyatı talep toplamadan sonra kesinleşti. Fiyat, arz büyüklüğü, piyasa değeri ve bunlara bağlı bütün C oranları t0'da bilinmiyordu.",
+   "done": "Düzeltilmedi, kararınıza bırakıldı. Dört arz problems.csv'de ve x_price_range yardımcı sütununda işaretli. Seçenekler: t0 için aralığın üst sınırını kullanmak, bu dört arzı t0 modellerinden çıkarmak ya da olduğu gibi bırakıp belirtmek."
+  },
+  {
+   "sev": "ÖNEMLİ",
+   "title": "Durum harfleri denetlenenden fazlasını söylüyordu",
+   "what": "Finansal kalemlerde A yalnızca aynı sayının başka bir tabloda da bulunması; yanlış dönemi yakalayamaz. B+ aynı OCR modelinin ikinci okuması; rakamı yeniden okur, sütun seçimini değil. Talep katı, duyurudaki kat talep ÷ dağıtılan ile örtüştüğünde de A alıyordu. Çıkarımla bulunan “ortak satışı %100” A alıyordu.",
+   "done": "Kısmen düzeltildi. Talep katı artık yalnızca duyurudaki kat yayımlanan tanımla (talep ÷ planlanan) örtüşüyorsa A alıyor; çıkarımla bulunan ortak satışı payı B. A ve B+'nın neyi denetleyip neyi denetlemediği raporda açıkça yazıyor. Harflerin anlamı değişmedi: dönem ve tablo seçimini denetleyen ayrı bir işaret yok."
+  },
+  {
+   "sev": "ÖNEMLİ",
+   "title": "İkinci OCR geçişi yalnızca durumu değil, hangi tablonun seçildiğini de değiştiriyordu",
+   "what": "İkinci okumanın tek başına gördüğü tablolar veri setine giriyordu. BALSU'da bin dolarlık bir projeksiyon tablosu gelir tablosu sanılıp doğru değerleri (A durumundaki hasılat dahil) düşürdü; AKHAN'da doğru net kâr kayboldu.",
+   "done": "Düzeltildi. İkinci okuma artık yalnızca üç şey yapabiliyor: ilk okumanın bulduğu tablodaki bir sayıyı doğrulamak (B+), onunla çelişmek (geri çekilir), boş kalmış bir hücreyi ya da tarihi okunamamış bir sütun başlığını doldurmak (B). Kendi başına tablo ekleyemiyor. BALSU ve AKHAN'ın değerleri geri geldi."
+  },
+  {
+   "sev": "ÖNEMLİ",
+   "title": "Doğrulama istatistikleri fazla iyimser okunmuştu",
+   "what": "“%19 → %10 → %4” bir eğilim değil: ilk sayı başka bir okuyucuya ait, örnekler farklı, güven aralıkları örtüşüyor. Arz bazında bakınca kör sınavlarda değer yayımlanan 22 arzın 4'ünde en az bir yanlış vardı (%18; %95 aralık %5–40). C değeri olan arzların çoğu hiç örneklenmedi; örnekler OCR sırası yüzünden yalnızca A–M kodlarından geldi. “Doğrulayan yanlış: 0” bir bulgu değil, varsayım (uyuşmazlıklar için ayrı hakemlik yapılmadı).",
+   "done": "Düzeltildi (anlatım). 6.6 artık arz bazında oranı ve aralıkları veriyor, eğilim iddiası kaldırıldı, K–S kodlarının sınanmadığı yazıyor. İncelemeden sonraki düzeltmeler için dördüncü bir kör sınav yapıldı (sonucu 6.6'da)."
+  },
+  {
+   "sev": "ÖNEMLİ",
+   "title": "Veri seti anlatıldığı gibi baştan üretilemiyor",
+   "what": "Proje bir git deposu değil. Asıl girdi sayfa önbelleği; değişebilir durumda ve içerik özeti yoktu. Önbelleğin büyük bölümü ekran kartında yapılan OCR'dan; belgelenen yeniden kurulum işlemcide. dataset_v4.sha256 eskiydi (adımlar tek tek çalıştırılmıştı). 4b adımı OCR ortamı yoksa sessizce atlanıyordu. Dondurulmuş hattan gelen gizli girdiler var (universe.csv, labels.csv, kap_index.csv, Borsa paneli).",
+   "done": "Kısmen düzeltildi. Sayfa önbelleğinin içerik özeti yazılıyor (data/v4/out/pages_manifest.csv; her dosyanın SHA-256'sı, OCR motoru, ikinci okuma sayısı); 4b atlanırsa uyarı basılıyor; gizli girdiler README'de listeli; son kurulum tek komutla yapılıp özet yenileniyor. Düzeltilmeyenler: git deposu yok; önbelleği ekran kartı olmadan baştan üretmek aynı sözcükleri vermeyebilir (sınanmadı)."
+  },
+  {
+   "sev": "ÖNEMLİ",
+   "title": "Tam 1,0 olan üç talep katı talep ölçüsü değildi",
+   "what": "BALSU, KZBGY, BASGZ: duyurunun “talep” sütunu dağıtılan tutarı basıyor; kat belirtilmemiş.",
+   "done": "Düzeltildi. Talep, dağıtılan ve planlanan tutarlar aynıysa ve duyuru kat belirtmiyorsa talep katı geri çekiliyor (talep açıklanmamış sayılıyor)."
+  },
+  {
+   "sev": "KÜÇÜK",
+   "title": "Arz sonrası oranlar t1 bilgisi taşımıyor",
+   "what": "Arz sonrası F/K ve PD/DD yalnızca t0'da bilinen girdilerden hesaplanıyor; arz sonrası FD/FAVÖK, sermaye artırımı tutarı net borçtan düşüldüğü için arz öncesiyle aynı sayı.",
+   "done": "Düzeltildi (kararınızla). C bloğu arz öncesini anlatır; D bloğundaki arz sonrası F/K ve PD/DD artık gerçekleşen arzla hesaplanıyor: sonuç duyurusuna göre fiilen ihraç edilen yeni pay (yeni 3b adımı). 223 arzda kesinleşti; 9 arzda kesinleşmediği için boş, plandan hesaplanmıyor. Arz sonrası FD/FAVÖK çıkarıldı: gerçekleşen rakamlarla da arz öncesiyle aynı sayı."
+  },
+  {
+   "sev": "KÜÇÜK",
+   "title": "“EBITDA” etiketli satırlar okunmuyordu; birim korumaları yalnızca birimi yazmayan tablolara uygulanıyordu; FD/FAVÖK'te birim denetimi yoktu",
+   "what": "CATES'te FAVÖK “EBITDA” etiketiyle basılı. Yedi sayfa “TL” deyip bin ya da milyon basıyor.",
+   "done": "Düzeltildi. “EBITDA” etiketi tanınıyor; tutarı lira olamayacak kadar küçük tablolar birim yazsa da kaynak olmuyor; FD/FAVÖK'e birim denetimi eklendi."
+  },
+  {
+   "sev": "KÜÇÜK",
+   "title": "Yardımcı sütunlar geri çekilen tablonun dönemini gösteriyordu; rapordaki sayım tutarsızlıkları",
+   "what": "x_fiscal_year ve x_balance_sheet_date tablo geri çekilse de yazılıyordu. Raporda “sekiz arzda” düzeltilmiş duyuru (veride 14), 1.051 belge (1.052), “her sayı iki bağımsız yoldan” (127 talep katı tek okumaya dayanıyor), “çelişen değer girmiyor” (çelişen 10 arz büyüklüğü tutuluyor) gibi tutarsızlıklar vardı.",
+   "done": "Düzeltildi."
+  },
+  {
+   "sev": "KÜÇÜK",
+   "title": "Net kâr bazı arzlarda azınlık payları dahil, bazılarında ana ortaklık payı; “rapordaki ilk tablo” sayfa sırasını değil bildirim sırasını izliyor; problems.csv notları “ | ” ile bölünüyor",
+   "what": "Raporun satırı nasıl etiketlediğine bağlı (AGROT). Çok parçalı raporlarda “ilk tablo” parçaların dizindeki sırasına göre belirleniyor.",
+   "done": "Düzeltilmedi. Açık sorunlar listesinde."
+  }
+ ],
+ "checked_ok": [
+  "5. adımdaki bütün aritmetik (piyasa değeri, arz büyüklüğü, halka açıklık, sermaye özdeşliği) her satırda yeniden hesaplandı: ihlal yok.",
+  "Zaman tutarlılığı: 232 arzın hepsinde t0 < t1 < ilk işlem seansı; t1'den sonra yayımlanmış satış duyurusu ya da fiyat tespit raporu yok; iki arza bağlı belge yok.",
+  "D bloğu ilişkileri: bireysel ≤ toplam pay alan ≤ başvuran. D/O doğrulaması yeniden üretildi (412'de 411).",
+  "Ek satış işareti: işaretli 10 arz kaynak belgeden doğrulandı; 122 ek belgenin hepsi kendi arzını anıyor.",
+  "Kör sınav protokolü: ikinci ve üçüncü örnekte çıktı ve kod, ajanlar okumadan önce dondurulmuş.",
+  "Yayımlanan değerlerde bin kat ölçeğinde birim hatası bulunmadı."
+ ],
+ "not_checked": [
+  "Ticari tabloyla karşılaştırma (dosya proje klasörünün dışında).",
+  "Henüz OCR'ı yapılmamış arzlar ve ikinci geçiş bittikten sonraki son durum.",
+  "Gelir tablosunda tarihsiz sütunu olan diğer arzların tamamı; inceleme hedefli tarama yaptı, bulduğu 5 arz bir alt sınır.",
+  "Ekran kartı ve işlemci OCR'ının aynı sözcükleri verip vermediği.",
+  "R bloğu, izahnameler ve bildiri."
+ ]
+}

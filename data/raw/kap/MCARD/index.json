@@ -1,0 +1,96 @@
+{
+ "code": "MCARD",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1562300,
+   "publishDate": "26.02.2026 22:31:43",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Metropal Kurumsal Hizmetler A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1562300_1.pdf",
+     "name": "MetropolCard - Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c9c81f417019c9b5be6071bea",
+     "bytes": 221791
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1562299,
+   "publishDate": "26.02.2026 22:31:05",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Metropal Kurumsal Hizmetler A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1562299_1.pdf",
+     "name": "MetropolCard -  Fiyat Tespit Raporu.pdf",
+     "id": "4028328c9c81f417019c9a3d04056dfe",
+     "bytes": 2224715
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1562280,
+   "publishDate": "26.02.2026 22:17:38",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Metropal Kurumsal Hizmetler A.Ş. Paylarının Halka Arzına İlişkin İzahname",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1562280_1.pdf",
+     "name": "MetropolCard - Onaylı İzahname.pdf",
+     "id": "4028328c9c81f417019c9b5aa4691bbb",
+     "bytes": 4840734
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1567399,
+   "publishDate": "06.03.2026 16:48:46",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Metropal Kurumsal Hizmetler A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1567399_1.pdf",
+     "name": "MetropolCard Halka Arz Sonuçları.pdf",
+     "id": "4028328c9c81f417019cc35ad5c71772",
+     "bytes": 115467
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1568273,
+   "publishDate": "09.03.2026 14:23:53",
+   "kapTitle": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "TERA, TRA",
+   "summary": "Metropal Kurumsal Hizmetler A.Ş. Halka Arzına İlişkin Satış Sonuçları",
+   "subject": "Halka Arz Sonuçları",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1568273_1.pdf",
+     "name": "MetropolCard Halka Arz Sonuçları.pdf",
+     "id": "4028328c9cc9d175019cd255b30c298b",
+     "bytes": 115495
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

@@ -1,0 +1,13 @@
+code,action,kind,index,reason
+MAGEN,exclude,,,"Not an IPO: Margun Enerji was listed as MAREN on 2021-09-30; the ticker changed to MAGEN on 2021-11-01 (bulletin history of MAREN ends 2021-10-28). The frozen universe counted the same offering twice."
+GMTAS,exclude,,,"Not an offering: Gimat Magazacilik became a public company by its number of shareholders and its shares started trading on the pre-market platform (market code T) without a sale; no offer price, no sale announcement, no result announcement."
+LIDER,relink,tssd,1013208,"LDR Turizm: the frozen link rule dropped the three-letter brand LDR and matched the word TURIZM to Gezinomi's sale announcement (1004831)."
+LIDER,relink,ftr,1013201,"LDR Turizm: frozen link pointed to Gur-Sel Turizm's price report (1004724)."
+LIDER,relink,izahname,1013111,"LDR Turizm: frozen link pointed to Gur-Sel Turizm's prospectus (1004712)."
+MHRGY,relink,tssd,1201264,"MHR GYO: the frozen link rule dropped the brand MHR and matched the GYO words to Kuzugrup GYO's sale announcement (1186833)."
+MHRGY,relink,ftr,1201255,"MHR GYO: frozen link pointed to Kuzugrup GYO's price report (1186827)."
+MHRGY,relink,izahname,1201236,"MHR GYO: frozen link pointed to Kuzugrup GYO's prospectus (1186794)."
+ZGYO,relink,tssd,1532561,"Z GYO: the frozen link rule dropped the one-letter brand Z and matched the GYO words to Zeray GYO's sale announcement (1523902)."
+ZGYO,relink,ftr,,"Z GYO: frozen link pointed to Zeray GYO's price report (1523985); no price report was published under its own KAP subject for Z GYO, so the link is removed."
+ZGYO,relink,izahname,1532540,"Z GYO: frozen link pointed to Zeray GYO's prospectus (1523871)."
+SELVA,add_local,sonuc,943588,"Correction of the result announcement (22.06.2021 17:20, flagged as a correction on KAP, before the first trading day). The frozen pipeline downloaded it but its filter dropped it because of a typing error in the title (Halak Arz Sonuclari). Found by the independent verification of 29 November 2026."

@@ -1,0 +1,42 @@
+{
+ "code": "GMTAS",
+ "disclosures": [
+  {
+   "kind": "ftr",
+   "index": 976800,
+   "publishDate": "10.11.2021 13:09:51",
+   "kapTitle": "GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "GMTAS",
+   "summary": "Gimat Mağazacılık San. ve Tic. A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_976800_1.pdf",
+     "name": "ICBC Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7bf4b81c017d0951653c0097",
+     "bytes": 3578339
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 975958,
+   "publishDate": "08.11.2021 18:34:12",
+   "kapTitle": "GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş.",
+   "stockCodes": "GMTAS",
+   "summary": "Gimat Mağazacılık San. ve Tic. A.Ş.'nin Sermaye Piyasası Kurulu Onaylı İzahnamesi",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_975958_1.pdf",
+     "name": "Gimat Mağazacılık Onaylı İzahname.pdf",
+     "id": "4028328c7bf4b5e4017d002d6bcc5a79",
+     "bytes": 4326811
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

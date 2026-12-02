@@ -1,0 +1,115 @@
+code,input,item,verdict,cells,columns
+AHGAZ,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+AHGAZ,ebitda,operating_profit,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+AHGAZ,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+AHGAZ,net_profit,net_profit,AMBIGUOUS,4,c_roe_pct;c_pe;c_peg;d_pe_post
+AHGAZ,net_profit,net_profit,AMBIGUOUS,1,c_profit_margin_pct
+AHGAZ,revenue,revenue,AMBIGUOUS,1,c_profit_margin_pct
+AHGAZ,revenue,revenue_prev,AMBIGUOUS,1,c_profit_margin_pct
+AHGAZ,revenue,revenue,AMBIGUOUS,1,c_revenue_growth_pct
+AHGAZ,revenue,revenue_prev,AMBIGUOUS,1,c_revenue_growth_pct
+AHSGY,ebitda,operating_profit,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+AHSGY,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+AHSGY,net_profit,net_profit,AMBIGUOUS,5,c_profit_margin_pct;c_roe_pct;c_pe;c_peg;d_pe_post
+AKFIS,realised,realised,(no A row),2,d_pe_post;d_pb_post
+ANGEN,realised,realised,(no A row),2,d_pe_post;d_pb_post
+ASGYO,ebitda,depreciation,NOT_PRINTED,2,c_ev_ebitda;c_netdebt_ebitda
+ASGYO,proceeds,proceeds,(no A row),1,o_proceeds_debt_pct
+ASTOR,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+ATATR,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+ATATR,ebitda,depreciation,UNREADABLE,2,c_ev_ebitda;c_netdebt_ebitda
+AYDEM,discount,discount,AMBIGUOUS,1,o_valuation_discount_pct
+BASGZ,ebitda,depreciation,NOT_PRINTED,2,c_ev_ebitda;c_netdebt_ebitda
+BASGZ,net_profit,net_profit_prev,AMBIGUOUS,1,c_peg
+BETAE,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+BINHO,ebitda,operating_profit,OTHER_PERIOD_ONLY,2,c_ev_ebitda;c_netdebt_ebitda
+BINHO,ebitda,depreciation,OTHER_PERIOD_ONLY,2,c_ev_ebitda;c_netdebt_ebitda
+BINHO,net_profit,net_profit,OTHER_PERIOD_ONLY,4,c_roe_pct;c_pe;c_peg;d_pe_post
+BINHO,net_profit,net_profit_prev,(no A row),4,c_roe_pct;c_pe;c_peg;d_pe_post
+BINHO,net_profit,net_profit,OTHER_PERIOD_ONLY,1,c_profit_margin_pct
+BINHO,net_profit,net_profit_prev,(no A row),1,c_profit_margin_pct
+BINHO,revenue,revenue,OTHER_PERIOD_ONLY,1,c_profit_margin_pct
+BINHO,revenue,revenue_prev,(no A row),1,c_profit_margin_pct
+BINHO,revenue,revenue,OTHER_PERIOD_ONLY,1,c_revenue_growth_pct
+BINHO,revenue,revenue_prev,(no A row),1,c_revenue_growth_pct
+BORLS,realised,realised,(no A row),2,d_pe_post;d_pb_post
+BYDNR,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+CONSE,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+EBEBK,equity,equity,AMBIGUOUS,4,c_roe_pct;c_equity_to_assets_pct;c_pb;d_pb_post
+ECOGR,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+EKDMR,ebitda,depreciation,NOT_PRINTED,2,c_ev_ebitda;c_netdebt_ebitda
+EKSUN,proceeds,proceeds,(no A row),3,o_proceeds_invest_pct;o_proceeds_debt_pct;o_proceeds_wc_pct
+EMPAE,borrowings,debt_short,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+ENDAE,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+EYGYO,ebitda,operating_profit,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+EYGYO,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+EYGYO,net_profit,net_profit,AMBIGUOUS,5,c_profit_margin_pct;c_roe_pct;c_pe;c_peg;d_pe_post
+EYGYO,net_profit,net_profit_prev,UNDEFINED,5,c_profit_margin_pct;c_roe_pct;c_pe;c_peg;d_pe_post
+EYGYO,revenue,revenue_prev,UNDEFINED,1,c_revenue_growth_pct
+FZLGY,ebitda,depreciation,UNREADABLE,2,c_ev_ebitda;c_netdebt_ebitda
+GLRMK,realised,realised,(no A row),2,d_pe_post;d_pb_post
+GUNDG,borrowings,debt_short,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+HEDEF,proceeds,proceeds,(no A row),3,o_proceeds_invest_pct;o_proceeds_debt_pct;o_proceeds_wc_pct
+HOROZ,ebitda,operating_profit,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+HOROZ,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+HOROZ,revenue,revenue,AMBIGUOUS,2,c_profit_margin_pct;c_revenue_growth_pct
+IHAAS,proceeds,proceeds,(no A row),3,o_proceeds_invest_pct;o_proceeds_debt_pct;o_proceeds_wc_pct
+IMASM,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+ISSEN,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+KARCL,ebitda,depreciation,NOT_PRINTED,2,c_ev_ebitda;c_netdebt_ebitda
+KCAER,realised,realised,(no A row),2,d_pe_post;d_pb_post
+KLRHO,ebitda,depreciation,UNREADABLE,2,c_ev_ebitda;c_netdebt_ebitda
+KLSER,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+KOCMT,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+KRPLS,realised,realised,(no A row),2,d_pe_post;d_pb_post
+KTSKR,realised,realised,(no A row),2,d_pe_post;d_pb_post
+KZBGY,ebitda,operating_profit,OTHER_PERIOD_ONLY,2,c_ev_ebitda;c_netdebt_ebitda
+KZBGY,ebitda,depreciation,OTHER_PERIOD_ONLY,2,c_ev_ebitda;c_netdebt_ebitda
+KZBGY,net_profit,net_profit,OTHER_PERIOD_ONLY,4,c_roe_pct;c_pe;c_peg;d_pe_post
+KZBGY,net_profit,net_profit_prev,OTHER_PERIOD_ONLY,4,c_roe_pct;c_pe;c_peg;d_pe_post
+KZBGY,net_profit,net_profit,OTHER_PERIOD_ONLY,1,c_profit_margin_pct
+KZBGY,net_profit,net_profit_prev,OTHER_PERIOD_ONLY,1,c_profit_margin_pct
+KZBGY,revenue,revenue,OTHER_PERIOD_ONLY,1,c_profit_margin_pct
+KZBGY,revenue,revenue_prev,OTHER_PERIOD_ONLY,1,c_profit_margin_pct
+KZBGY,revenue,revenue,OTHER_PERIOD_ONLY,1,c_revenue_growth_pct
+KZBGY,revenue,revenue_prev,OTHER_PERIOD_ONLY,1,c_revenue_growth_pct
+KZGYO,revenue,revenue_prev,FOUND / agreed,1,c_revenue_growth_pct
+LXGYO,ebitda,depreciation,UNREADABLE,2,c_ev_ebitda;c_netdebt_ebitda
+MAKIM,borrowings,debt_short,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+MANAS,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+MAREN,proceeds,proceeds,(no A row),1,o_proceeds_wc_pct
+MCARD,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+MEDTR,ebitda,depreciation,FOUND / disagreed,2,c_ev_ebitda;c_netdebt_ebitda
+MEGMT,borrowings,borrowings,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+MOGAN,ebitda,depreciation,NOT_PRINTED,2,c_ev_ebitda;c_netdebt_ebitda
+MTRKS,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+OBASE,borrowings,borrowings,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+OFSYM,borrowings,borrowings,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+ONRYT,ebitda,depreciation,UNREADABLE,2,c_ev_ebitda;c_netdebt_ebitda
+OZYSR,borrowings,borrowings,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+PRDGS,net_profit,net_profit,AMBIGUOUS,4,c_roe_pct;c_pe;c_peg;d_pe_post
+PRDGS,net_profit,net_profit_prev,(no A row),4,c_roe_pct;c_pe;c_peg;d_pe_post
+PSGYO,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+PSGYO,ebitda,depreciation,NOT_PRINTED,2,c_ev_ebitda;c_netdebt_ebitda
+PSGYO,net_profit,net_profit_prev,NOT_PRINTED,1,c_peg
+PSGYO,revenue,revenue_prev,NOT_PRINTED,1,c_revenue_growth_pct
+SEGMN,realised,realised,(no A row),2,d_pe_post;d_pb_post
+SURGY,ebitda,operating_profit,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+SURGY,ebitda,depreciation,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+SURGY,net_profit,net_profit,AMBIGUOUS,4,c_roe_pct;c_pe;c_peg;d_pe_post
+SURGY,net_profit,net_profit_prev,UNDEFINED,4,c_roe_pct;c_pe;c_peg;d_pe_post
+SURGY,net_profit,net_profit,AMBIGUOUS,1,c_profit_margin_pct
+SURGY,net_profit,net_profit_prev,UNDEFINED,1,c_profit_margin_pct
+SURGY,revenue,revenue,AMBIGUOUS,1,c_profit_margin_pct
+SURGY,revenue,revenue_prev,UNDEFINED,1,c_profit_margin_pct
+SURGY,revenue,revenue,AMBIGUOUS,1,c_revenue_growth_pct
+SURGY,revenue,revenue_prev,UNDEFINED,1,c_revenue_growth_pct
+TEZOL,borrowings,borrowings,(no A row),2,c_ev_ebitda;c_netdebt_ebitda
+TNZTP,ebitda,depreciation,UNREADABLE,2,c_ev_ebitda;c_netdebt_ebitda
+TRILC,borrowings,debt_short,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+TRILC,borrowings,debt_long,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+VRGYO,revenue,revenue,FOUND / agreed,2,c_profit_margin_pct;c_revenue_growth_pct
+YYLGD,borrowings,debt_short,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+YYLGD,borrowings,debt_short_ltpart,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+YYLGD,borrowings,debt_long,AMBIGUOUS,2,c_ev_ebitda;c_netdebt_ebitda
+ZERGY,revenue,revenue_prev,FOUND / agreed,1,c_revenue_growth_pct

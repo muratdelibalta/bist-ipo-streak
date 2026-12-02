@@ -1,0 +1,120 @@
+{
+ "code": "FORTE",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1155847,
+   "publishDate": "02.06.2023 19:11:00",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Forte Bilgi İletişim Teknolojileri ve Savunma Sanayi A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1155847_1.pdf",
+     "name": "Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d86d233bf01887cccb1ad44e8",
+     "bytes": 162730
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1155848,
+   "publishDate": "02.06.2023 19:11:40",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Forte Bilgi İletişim Teknolojileri ve Savunma Sanayi A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1155848_1.pdf",
+     "name": "Fiyat Tespit Raporu.pdf",
+     "id": "4028328d86d233bd01887cbbb8d35de5",
+     "bytes": 4180290
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1155840,
+   "publishDate": "02.06.2023 19:08:54",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Forte Bilgi İletişim Teknolojileri ve Savunma Sanayi A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1155840_1.pdf",
+     "name": "İzahname 1. Bölüm.pdf",
+     "id": "4028328c86d2320001887cdadef26377",
+     "bytes": 3526383
+    }
+   ]
+  },
+  {
+   "kind": "birincil",
+   "index": 1156218,
+   "publishDate": "05.06.2023 18:50:41",
+   "kapTitle": "BORSA İSTANBUL A.Ş.",
+   "stockCodes": null,
+   "summary": "-",
+   "subject": "Payların Borsa Birincil Piyasada Halka Arzı",
+   "files": []
+  },
+  {
+   "kind": "sonuc",
+   "index": 1157992,
+   "publishDate": "12.06.2023 15:13:27",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "FORTE Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1157992_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d887d12f90188af8404626d3f",
+     "bytes": 118932
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1157992_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d887d12f90188af8404686d40",
+     "bytes": 129259
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1158053,
+   "publishDate": "12.06.2023 17:43:38",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "FORTE Halka Arz Sonuçları ",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1158053_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d887d12fa0188b00bf6ec7411",
+     "bytes": 118747
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1158053_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d887d12fa0188b00bf6f17412",
+     "bytes": 129259
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

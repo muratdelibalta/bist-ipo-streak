@@ -1,0 +1,13 @@
+code,field,value,document,page,note,override
+AKFYE,capital_before,1016031947,izahname_1120056_1.pdf,22,"Şirketin çıkarılmış sermayesi 1.016.031.947,0 TL; the price report ftr_1120085_1.pdf p79 prints Pay Adedi 1.016.031.947; the offer is a sale by Akfen Holding only (no new shares)",
+LILAK,price,37.39,sonuc_1281662_1.pdf,1,"result announcement: '37,39 TL'den ... halka arz edilen' (the bulletin's base price 37,40 is the tick-rounded value); Astra's check of 2 Dec 2026, read again on the page text",1
+SNICA,price,20.03,izahname_1079650_1.pdf,28,"'satış fiyatı 20,03 TL olarak belirlenmiştir'; also tssd_1079665_1 p1 and ftr_1079655_1 p27 (bulletin base price 20,04); Astra's check of 2 Dec 2026, read again on the page text",1
+GWIND,capital_before,534791457.65,ftr_926376_1.pdf,11,"shareholder table: Doğan Şirketler Grubu Holding 534.791.457,65 TL = TOPLAM; Astra's check of 2 Dec 2026, read again on the page text",1
+GWIND,capital_after,534791457.65,ftr_926376_1.pdf,11,"no capital increase (sale by the shareholder); Astra's check of 2 Dec 2026, read again on the page text",1
+ISSEN,capital_before,125965993.92,tssd_975381_1.pdf,2,"'çıkarılmış sermayesinin 125.965.993,92 TL'den 141.465.993,92 TL'ye'; Astra's check of 2 Dec 2026, read again on the page text",1
+ISSEN,capital_after,141465993.92,tssd_975381_1.pdf,2,"same sentence; Astra's check of 2 Dec 2026, read again on the page text",1
+KLSER,capital_before,405388195.51,tssd_1172860_1.pdf,1,"'405.388.195,51 TL'den 514.778.660,51 TL'ye'; Astra's check of 2 Dec 2026, read again on the page text",1
+KLSER,capital_after,514778660.51,tssd_1172860_1.pdf,1,"same sentence; Astra's check of 2 Dec 2026, read again on the page text",1
+SOHOE,capital_before,206760337.13,tssd_1620800_1.pdf,1,"'206.760.337,13 TL'den 306.760.337,13 TL'ye'; Astra's check of 2 Dec 2026, read again on the page text",1
+SOHOE,capital_after,306760337.13,tssd_1620800_1.pdf,1,"same sentence; Astra's check of 2 Dec 2026, read again on the page text",1
+MTRKS,capital_after,19500000,ftrannex_921226_1.pdf,11,"shareholder table TOPLAM 19.500.000 (sale by shareholders only; 19.500.604 came from the rounded free float %38,05); Astra's check of 2 Dec 2026, read again on the page text",1

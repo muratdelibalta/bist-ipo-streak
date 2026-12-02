@@ -1,0 +1,110 @@
+{
+ "code": "GLCVY",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 969623,
+   "publishDate": "11.10.2021 18:29:00",
+   "kapTitle": "GELECEK VARLIK YÖNETİMİ A.Ş.",
+   "stockCodes": "GLCVY",
+   "summary": "GELECEK VARLIK YÖNETİMİ A.Ş. TASARRUF SAHİPLERİNE SATIŞ DUYURUSU",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_969623_1.pdf",
+     "name": "11. Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328c7bf4b5e2017c6fdd70ba6e28",
+     "bytes": 275766
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 969118,
+   "publishDate": "08.10.2021 19:14:58",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Gelecek Varlık Yönetimi A.Ş. paylarının halka arz işlemi için hazırlanan fiyat tespit raporudur.",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_969118_1.pdf",
+     "name": "Gelecek Varlık Fiyat Tespit Raporu.pdf",
+     "id": "4028328d7bf4b81c017c60ad248631ac",
+     "bytes": 4150752
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 969602,
+   "publishDate": "11.10.2021 18:22:21",
+   "kapTitle": "GELECEK VARLIK YÖNETİMİ A.Ş.",
+   "stockCodes": "GLCVY",
+   "summary": "GELECEK VARLIK YÖNETİMİ A.Ş.'NİN SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN İZAHNAMESİ HK.",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_969602_1.pdf",
+     "name": "Onaylı İzahname 1. Kısım.pdf",
+     "id": "4028328c7bf4b5e2017c6fe93bbe6e6b",
+     "bytes": 5063046
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 971181,
+   "publishDate": "18.10.2021 11:08:28",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Gelecek Varlık Yönetimi A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_971181_1.pdf",
+     "name": "GLCVY Halka Arz Sonucu.pdf",
+     "id": "4028328c7bf4b5e4017c925596aa4d5b",
+     "bytes": 281356
+    },
+    {
+     "n": 2,
+     "file": "sonuc_971181_2.pdf",
+     "name": "GLCVY-İdari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328c7bf4b5e4017c925596b74d5c",
+     "bytes": 355423
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 971188,
+   "publishDate": "18.10.2021 12:10:09",
+   "kapTitle": "GARANTİ YATIRIM MENKUL KIYMETLER A.Ş.",
+   "stockCodes": "GRM, GRYAT",
+   "summary": "Gelecek Varlık Yönetimi A.Ş. paylarının halka arzına ilişkin sonuçlar",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_971188_1.pdf",
+     "name": "GLCVY Halka Arz Sonucu.pdf",
+     "id": "4028328c7bf4b5e3017c92a6e0e8570f",
+     "bytes": 469898
+    },
+    {
+     "n": 2,
+     "file": "sonuc_971188_2.pdf",
+     "name": "GLCVY-İdari Sorumlulugu Bulunanlar.pdf",
+     "id": "4028328c7bf4b5e3017c92a6e1055710",
+     "bytes": 355423
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}
