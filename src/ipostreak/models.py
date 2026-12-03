@@ -272,6 +272,28 @@ class RandomForestOrdinal:
         return _normalise(p)
 
 
+class NominalClassifier:
+    """The classifier group (the author's decision of 3 Dec 2026): standard nominal multi-class classifiers that ignore
+    the order of the classes, reported next to the ordinal families and outside ENS, to show whether using the order
+    helps. Median imputation (fitted on the training rows), scaling where the model needs it, fixed settings, no
+    tuning, no class weights; the probabilities of classes absent from a training window are EPS."""
+
+    def __init__(self, n_classes: int, estimator, scale: bool):
+        self.K = n_classes
+        steps = [SimpleImputer(strategy="median")] + ([StandardScaler()] if scale else []) + [estimator]
+        self.m_ = make_pipeline(*steps)
+
+    def fit(self, X, y_class, y_count=None, meta=None):
+        self.classes_seen_ = np.unique(y_class)
+        self.m_.fit(X, y_class)
+        return self
+
+    def predict_proba(self, X, meta=None):
+        p = np.full((len(X), self.K), EPS)
+        p[:, self.classes_seen_] = self.m_.predict_proba(X)
+        return _normalise(p)
+
+
 class SmallMLP:
     def __init__(self, n_classes: int, hidden: int = 16, alpha: float = 1e-2, seed: int = 0):
         self.K = n_classes
@@ -436,8 +458,6 @@ def make_model(name: str, n_classes: int, bounds=(0, 3, 6, 9), demand_column: st
         return DemandLevelRule(n_classes, demand_column)
     if name == "rule_recent_pit":
         return RecentPITRule(n_classes)
-    if name == "rule_all_pit":
-        return RecentPITRule(n_classes, prefix="r_pitall_share_c", scale=None)
     if name == "random_forest_nw":
         return RandomForestOrdinal(n_classes, min_samples_leaf=hp.get("min_samples_leaf", 3), seed=hp.get("seed", 0),
                                    balanced=False)
@@ -461,6 +481,30 @@ def make_model(name: str, n_classes: int, bounds=(0, 3, 6, 9), demand_column: st
         return RandomForestOrdinal(n_classes, min_samples_leaf=hp.get("min_samples_leaf", 3), seed=hp.get("seed", 0))
     if name == "mlp":
         return SmallMLP(n_classes, hidden=hp.get("hidden", 16), alpha=hp.get("alpha", 1e-2), seed=hp.get("seed", 0))
+    # the classifier group (3 Dec 2026): settings of the course (W4, W5) and, for the two boosting models, those of
+    # the ordinal stacked LightGBM, so that the ordinal and the nominal version of the same learner are comparable
+    if name == "multinomial_logit":
+        from sklearn.linear_model import LogisticRegression as _LR
+        return NominalClassifier(n_classes, _LR(C=hp.get("C", 1.0), max_iter=5000), scale=True)
+    if name == "svm":
+        # class probabilities by Platt scaling fitted inside the training rows (course W7: CalibratedClassifierCV with
+        # ensemble=False; SVC(probability=True) is deprecated in scikit-learn 1.9); 3 folds, because the first
+        # window has only 4 training IPOs in class 10+
+        from sklearn.calibration import CalibratedClassifierCV
+        from sklearn.svm import SVC
+        return NominalClassifier(n_classes, CalibratedClassifierCV(
+            SVC(kernel="rbf", C=hp.get("C", 1.0), gamma="scale", random_state=hp.get("seed", 0)),
+            method="sigmoid", cv=3, ensemble=False), scale=True)
+    if name == "hist_gbm":
+        from sklearn.ensemble import HistGradientBoostingClassifier
+        return NominalClassifier(n_classes, HistGradientBoostingClassifier(
+            learning_rate=hp.get("learning_rate", 0.03), max_iter=hp.get("n_estimators", 300),
+            max_leaf_nodes=hp.get("num_leaves", 7), early_stopping=False, random_state=hp.get("seed", 0)), scale=False)
+    if name == "lgbm_multiclass":
+        import lightgbm as lgb
+        return NominalClassifier(n_classes, lgb.LGBMClassifier(
+            objective="multiclass", n_estimators=hp.get("n_estimators", 300), learning_rate=hp.get("learning_rate", 0.03),
+            num_leaves=hp.get("num_leaves", 7), verbose=-1, random_state=hp.get("seed", 0), n_jobs=2), scale=False)
     raise KeyError(name)
 
 
@@ -473,12 +517,16 @@ GRIDS = {
     "random_forest": [{"min_samples_leaf": v} for v in (2, 5)],
     "mlp": [{"alpha": v} for v in (1e-3, 1e-1)],
 }
-RULES = ("rule_mode", "rule_all", "rule_all_pit", "rule_recent", "rule_recent_pit", "rule_demand")
+RULES = ("rule_mode", "rule_all", "rule_recent", "rule_recent_pit", "rule_demand")  # rule_all_pit removed with r_pitall (3 Dec 2026)
 ROBUSTNESS_MODELS = ("random_forest_nw",)
 SIMPLE = ("demand_logit",)
 LEARNED = ("ordinal_logit", "threshold_logit", "stacked_gbm", "hazard_logit", "hurdle_nb", "random_forest", "mlp")
+CLASSIFIERS = ("multinomial_logit", "svm", "hist_gbm", "lgbm_multiclass")   # nominal, outside ENS (3 Dec 2026)
 # fixed hyper-parameters for the pre-registered runs (no tuning on the small time windows)
 FIXED_HP = {"ordinal_logit": {"l2": 1.0}, "threshold_logit": {"C": 0.3}, "stacked_gbm": {"num_leaves": 7, "n_estimators": 300},
             "hazard_logit": {"C": 0.3}, "hurdle_nb": {"C": 0.3, "l2_count": 0.5}, "random_forest": {"min_samples_leaf": 3},
             "mlp": {"hidden": 16, "alpha": 1e-1}, "demand_logit": {"l2": 1.0},
-            "random_forest_nw": {"min_samples_leaf": 3}}
+            "random_forest_nw": {"min_samples_leaf": 3},
+            "multinomial_logit": {"C": 1.0}, "svm": {"C": 1.0},
+            "hist_gbm": {"num_leaves": 7, "n_estimators": 300, "learning_rate": 0.03},
+            "lgbm_multiclass": {"num_leaves": 7, "n_estimators": 300, "learning_rate": 0.03}}

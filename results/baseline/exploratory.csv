@@ -1,0 +1,4 @@
+hypothesis,A,B,diff,ci_low,ci_high,p_boot,prob_a_better,n,n_clusters,p_holm
+E,ordinal models (mean RPS) @ t1: O+D+R,classifiers (mean RPS) @ t1: O+D+R,0.0030139319886896376,-0.012572569895351965,0.01907131174828587,0.7084,0.3542,143,84,1.0
+E,ordinal_logit @ t1: O+D+R,multinomial_logit @ t1: O+D+R,-0.012571925348731174,-0.0256810857858833,0.0007893598137827386,0.0636,0.9682,143,84,0.19080000000000003
+E,stacked_gbm @ t1: O+D+R,lgbm_multiclass @ t1: O+D+R,-0.006513176318972334,-0.026175761429484988,0.013549175915389027,0.5292,0.7354,143,84,1.0

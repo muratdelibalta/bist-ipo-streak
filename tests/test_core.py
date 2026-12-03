@@ -156,8 +156,8 @@ def test_every_model_returns_valid_probabilities():
     meta = pd.DataFrame({"first_day": pd.date_range("2021-01-01", periods=n, freq="7D"), "d": X.a.values})
     for k in range(5):
         meta[f"r_pit_share_c{k}"] = 0.2
-        meta[f"r_pitall_share_c{k}"] = 0.2
-    names = list(models.RULES) + list(models.SIMPLE) + list(models.LEARNED) + list(models.ROBUSTNESS_MODELS)
+    names = (list(models.RULES) + list(models.SIMPLE) + list(models.LEARNED) + list(models.ROBUSTNESS_MODELS)
+             + list(models.CLASSIFIERS))
     for name in names:
         m = models.make_model(name, 5, demand_column="d", **models.FIXED_HP.get(name, {}))
         m.fit(X.iloc[:90], y[:90], y_count=y_count[:90], meta=meta.iloc[:90])
@@ -207,9 +207,6 @@ def test_recent_pit_rule_uses_the_shares():
     P = models.make_model("rule_recent_pit", 5).predict_proba(pd.DataFrame({"x": [0.0]}), meta=meta)
     want = np.array([6.25, 3.25, 1.25, 0.25, 0.25]) / 11.25
     assert np.allclose(P[0], want, atol=1e-6)
-    meta_all = pd.DataFrame({f"r_pitall_share_c{k}": [v] for k, v in enumerate([0.6, 0.3, 0.1, 0.0, 0.0])})
-    Pa = models.make_model("rule_all_pit", 5).predict_proba(pd.DataFrame({"x": [0.0]}), meta=meta_all)
-    assert np.allclose(Pa[0], np.array([0.601, 0.301, 0.101, 0.001, 0.001]) / 1.005, atol=1e-3)
 
 
 def test_nominal_number_reads_ocr_commas_as_thousands():
@@ -245,3 +242,20 @@ def test_demand_block_prefers_the_realised_offer_size():
     assert np.isclose(features.demand_block(row2, offer)["x_log_offer_size_tl"], np.log(1.3e8))
     oc = features._bounded({"o_log_offer_size_tl": np.log(3e5)})                # 300 thousand liras is a parse error
     assert np.isnan(oc["o_log_offer_size_tl"])
+
+
+def test_warmup_keeps_incomplete_recent_market_windows_out_of_training():
+    """The first IPOs, whose last-10 or 90-day windows reach back before the sample, are never training rows."""
+    from ipostreak import validation as V
+    fd = pd.date_range("2021-01-20", periods=40, freq="7D")
+    # t0 two days before listing: the i-th IPO has i earlier IPOs, and its t0 (18 Jan + 7i) is 90 days past
+    # 1 Jan 2021 from i = 11 on, so both conditions end at the 11th IPO
+    df = pd.DataFrame({"code": [f"C{i:02d}" for i in range(40)], "first_day": fd, "t0": fd - pd.Timedelta(days=2),
+                       "t1": fd - pd.Timedelta(days=1), "label_known_at": fd + pd.Timedelta(days=14)})
+    w = V.warmup(df)
+    earlier = np.array([(fd < t).sum() for t in df.t0])
+    late = df.t0 >= pd.Timestamp("2021-04-01")
+    assert (w == ((earlier < 10) | ~late)).all()
+    assert w[:11].all() and not w[11:].any()
+    fs = V.folds(df, "t0", first_origin="2021-08-01", freq="2MS")
+    assert fs and all(not w[f.train].any() for f in fs)

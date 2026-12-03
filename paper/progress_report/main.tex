@@ -4,22 +4,33 @@
 \usepackage[T1]{fontenc}
 \usepackage{cite,graphicx,booktabs,amsmath,amssymb,url,xcolor}
 \usepackage[hidelinks]{hyperref}
-\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \begin{document}
 \title{Forecasting the Limit-Up Streak of Borsa Istanbul IPOs Before Trading Starts\\
 \large Progress report (AIE683, 3 December 2026), draft for IEEE IISEC 2027}
-\author{\IEEEauthorblockN{Murat Delibalta}\IEEEauthorblockA{Graduate School of Informatics, Hacettepe University, Ankara, T\"urkiye}}
+\author{\IEEEauthorblockN{Murat Delibalta}\IEEEauthorblockA{Graduate School of Informatics, Hacettepe University, Ankara, T\"urkiye\\[4pt]
+\textbf{Code and data: \url{https://github.com/muratdelibalta/bist-ipo-streak}}}}
 \maketitle
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small\textbf{Interim report.} This is the
+progress report of an ongoing study, not the final paper. Every part of it is preliminary and will be updated as the
+dataset is updated and results are obtained: the treatment of the inputs and the set of models are under review,
+and the results below are a first run with fixed hyper-parameters and will change.
+The repository linked above always holds the current version.}}
+\vspace{2pt}
 
 \begin{abstract}
 After listing, a Borsa Istanbul (BIST) IPO often closes at its +10\% daily price limit for several days in a row. We
-forecast the length of this run, the limit-up streak, in five ordered classes at two moments before the first trade:
-when the last offer document is published (t0) and when the allocation results are published (t1). We rebuilt all
-232 IPOs of January 2021 to September 2026 from public sources: every value of the company, offer and demand blocks is
-read from the offer documents with its page, verified by a second reading or a second document where possible, and
-the whole data set is rebuilt by one command, byte for byte. The forecasts of a plan fixed before any model was fitted
-are evaluated under a rolling-origin design in which no model sees an outcome that was unknown at the decision time.
-\todo{one sentence on the baseline results}.
+forecast the length of this run, the limit-up streak, in five ordered classes. Forecasts are made at two moments
+before trading starts: at t0, when the last offer document is published and investors decide whether to apply, and at
+t1, when the allocation results are published after subscription has closed. We built a dataset of 233 IPOs listed
+from January 2021 to September 2026 from exchange bulletins and offer documents. Ordinal models, their ensemble and
+standard classifiers are compared out of time with simple rules on the 143 IPOs listed from 2023 on. The allocation
+results carry most of the signal. With offer and demand inputs at t1, the ensemble improves on the class frequencies of
+earlier IPOs by 26\% in ranked probability score, against 6\% with offer and recent-market inputs at t0. A one-variable
+demand model reaches 22\%. With all inputs at t1, the ensemble improves by 13\%, about as much as a rule that uses only
+the ten latest IPOs (12\%); in the planned tests it beats neither this rule nor the demand model. Adding recent-market
+inputs at t1 thus makes the ensemble worse, and the planned test of t1 against t0, which includes them, is not
+significant. Ordinal models are not clearly better than standard classifiers.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -28,155 +39,341 @@ initial public offerings, price limits, ordinal forecasting, data leakage, Borsa
 
 \section{Introduction}\label{sec:intro}
 
-When a company sells its shares to the public on BIST, the offer price is set before trading, and once trading
-starts the price can move by at most 10\% a day. During the 2021--2023 IPO wave most offerings closed at the upper
-limit on their first day \cite{kutlar2025,ilbasmis2023}, so the first-day return, the usual target of IPO studies, is
-censored at +10\% and differs little between offerings. What differs is how long excess demand lasts: some shares never
-close at the limit, others stay locked there for weeks. We call the number of consecutive closes at the upper limit
-from the first trading day the \emph{limit-up streak}. It is the limit-adjusted initial return, conventionally measured
-at the first close below the limit \cite{huang1999,qian2024}, on a coarse grid of five classes: 0, 1--3, 4--6, 7--9
-and 10 or more days.
+Shares sold in an initial public offering (IPO) are on average underpriced: once listed, they trade above the offer
+price. Classic explanations are the winner's curse of uninformed investors \cite{rock1986} and the reward that
+underwriters pay for the information they collect from investors before pricing \cite{benveniste1989}; Ritter and
+Welch review the evidence \cite{ritter2002}. On Borsa Istanbul (BIST) the offer price is fixed before trading, and
+after listing the price can move by at most 10\% a day. In the 2021--2023 IPO wave most offerings closed at the upper
+limit on their first day \cite{kutlar2025,ilbasmis2023}; in our sample, 187 of the 233 IPOs (80\%) did. The first-day
+return, the usual target of IPO studies, is therefore capped at +10\% and differs little between offerings. What
+differs is how long the excess demand lasts. The daily limit releases retail demand gradually \cite{tutuncu2023}: some
+shares never close at the limit, while others stay there for weeks.
 
-Investors apply for shares before any price is observed, and those who receive shares must judge how long the share
-will stay locked. Their information arrives in two steps: the offer documents disclose the company and the terms
-(t0), and a few days later, after subscription has closed and before the first trade, the allocation results disclose
-how many investors received shares and how strongly the offer was oversubscribed (t1). We ask whether, with the
-information public at t0 or at t1, machine-learning models forecast the streak better than rules that ignore the
-offering, and which information carries the signal.
+We call the number of consecutive closes at the upper limit from the first trading day the \emph{limit-up streak}. It
+measures how long the upper limit binds after listing; IPO returns under such limits are usually measured at the first
+close below the limit \cite{huang1999,qian2024}. We use five classes: 0, 1--3, 4--6, 7--9 and 10 or more days. Each
+close at the limit adds about 10\%, so a streak of ten days ends at roughly 2.6 times the offer price.
 
-This progress report describes (i) a data set of every BIST IPO of 2021--2026 built from public documents, in which
-every value carries its source page and a verification status and which is rebuilt by one command; (ii) a validation
-design that is leakage-free by construction; and (iii) the baseline results of the forecasts fixed in the analysis
-plan. Code and data: \url{https://github.com/muratdelibalta/bist-ipo-streak}.
+Investors decide in two steps, and our forecasts follow them. At t0 the offer documents are public. They describe the
+company and the terms of the offer, and investors decide whether to apply. At t1 the allocation results are public.
+They report how many investors received shares and how far demand exceeded the offer. Subscription has closed and
+trading has not started; investors decide whether to hold, sell or buy when trading starts. We ask three questions. Do
+learned models forecast the streak better than simple rules that ignore the offering? Which information carries the
+signal? Do models that use the order of the classes forecast better than standard classifiers?
+
+The paper makes three contributions. First, a dataset of the BIST IPOs of 2021--2026 built from public documents, with
+the source document and page of the values read from them. Second, an out-of-time validation that uses, at each
+decision time, only the information public at that time. Third, a comparison of ordinal models and standard
+classifiers with simple rules and with a one-variable demand model.
+
+The rest of the paper is organised as follows. Section~\ref{sec:related} reviews related work, and
+Section~\ref{sec:method} defines the task and the forecasts. Section~\ref{sec:setup} describes the data, the inputs and
+the validation. Section~\ref{sec:results} reports the results, Section~\ref{sec:discussion} discusses them with the
+limitations of the study, and Section~\ref{sec:conclusion} concludes.
 
 \section{Related Work}\label{sec:related}
 
-\emph{IPOs on Borsa Istanbul.} Earlier work classifies short-run IPO performance or predicts initial returns with
-decision trees, support vector machines and random forests \cite{basti2015,baba2020}; Ayberkin finds that out-of-sample
-fit nearly vanishes under cross-validation \cite{ayberkin2026}. For the 2021--2023 wave, Kutlar and S\"onmezer predict
-top-quartile returns from allocation results and post-listing limit hits with random cross-validation \cite{kutlar2026}
-and describe how often IPOs closed at the limit \cite{kutlar2025}; price limits truncate first-day returns
-\cite{ilbasmis2023} and delay price discovery \cite{bildik2006}. Over 1990--2020 the sales method shaped Turkish
-underpricing: book-building with a price range, where investors bid at the ceiling, gave lower first-day returns than
-fixed-price offers \cite{tanyeri2021}, and book-built offers were discounted more by the underwriters' valuation without
-being more underpriced \cite{tutuncu2020}.
+\emph{IPOs on Borsa Istanbul.} Earlier studies classify short-run IPO performance or predict initial returns with
+decision trees, support vector machines and random forests \cite{basti2015,baba2020}. Ayberkin finds that the
+out-of-sample fit almost vanishes under cross-validation \cite{ayberkin2026}. The only out-of-time test we found
+trained models on earlier offerings and tested them on those of 1997--2000. Its predictive ability was mediocre, and
+only the logit models beat naive strategies, by a small margin \cite{aktas2003}. Over 1990--2020, book-built offers
+with a price range had lower first-day returns than fixed-price offers \cite{tanyeri2021}, and the underwriters
+discounted them more without more underpricing \cite{tutuncu2020}. In the pandemic IPOs, retail investors controlled
+66\% of the market, against 35\% before, and the average number of retail investors per offering grew 55-fold
+\cite{tutuncu2023}. The effect of margin trading and of regulation on Turkish underpricing has also been studied
+\cite{arslan2025}. For the 2021--2023 wave, Kutlar and S\"onmezer predict top-quartile returns from allocation results
+and post-listing limit hits, with random cross-validation \cite{kutlar2026}; they also describe how often IPOs closed
+at the limit \cite{kutlar2025}.
 
-\emph{Demand, price revision and cycles.} The relation of the final offer price to the filing range, that is
-information gathered during book-building, predicts initial returns (partial adjustment) \cite{hanley1993}; the price
-update is partly predictable from what is public when the range is set, and the expected price at that moment is the
-midpoint of the range \cite{lowry2004}. Strong pre-listing demand predicts high initial returns \cite{derrien2005}, and
-IPO outcomes come in autocorrelated waves \cite{lowry2002}. Machine learning has been applied to first-day returns
-elsewhere, mostly with random splits and with the final offer price among the inputs \cite{colak2025,quintana2017}.
-Where daily limits bind after listing, the run of limit-up days has been measured and explained after the fact, in
-Taiwan \cite{huang1999,chin2011} and in mainland China \cite{wu2018}. An open-source project of October 2026 forecasts
-the number of limit-up closes of BIST IPOs after book-building with a hazard model \cite{borsai2026}; it is not peer
-reviewed.
+\emph{Demand, price revision and cycles.} In book-building, the underwriter collects information from investors and
+pays for it with underpricing \cite{benveniste1989}. Hence the final price relative to the filing range predicts
+initial returns (partial adjustment) \cite{hanley1993}. This price update is partly predictable from public
+information, and the expected price when the range is set is its midpoint \cite{lowry2004}. Strong pre-listing demand
+predicts high initial returns \cite{derrien2005}, and IPO outcomes come in waves \cite{lowry2002}. Elsewhere, machine
+learning has been used for first-day returns, mostly with random splits and with the final offer price as an input
+\cite{colak2025,quintana2017}.
 
-\emph{Gap.} We found no peer-reviewed study that takes the length of this run as the forecast target, uses only
-information public before the first trade and evaluates out of time. Prior BIST studies target returns, mix information
-published at different moments, sometimes use post-listing information, and validate on random splits, which invites
-leakage \cite{kapoor2023}.
+\emph{Price limits.} Daily price limits truncate first-day returns \cite{ilbasmis2023} and delay price discovery on
+Borsa Istanbul \cite{bildik2006}. In Taiwan, IPOs under a 7\% limit needed 6.24 days on average to reach their
+equilibrium price \cite{kimyang2009}. Where daily limits bind after listing, the run of limit-up days has been measured
+and explained after the fact, in Taiwan \cite{huang1999,chin2011} and in mainland China \cite{wu2018}. An open-source
+project from October 2026 forecasts the number of limit-up closes of BIST IPOs after book-building with a hazard model
+and scores the forecasts with the ranked probability score (RPS) against rules based on all earlier IPOs and on the
+ten latest ones
+\cite{borsai2026}; it is not peer reviewed.
 
-\section{Data}\label{sec:data}
-
-\emph{Sources.} Borsa Istanbul publishes for every trading day a trading bulletin and a price-limit bulletin
-\cite{bist}; the Public Disclosure Platform (KAP) \cite{kap} provides the offer documents (sale announcement, price
-determination report, prospectus with its audited statements, allocation results) with publication times. Nothing
-comes from a commercial data vendor.
-
-\emph{Sample and target.} An IPO is a new equity code with an approved offer document on KAP within 75 days before its
-first trading day; renamings, market transfers and demergers are excluded. The sample has 232 IPOs listed from 28
-January 2021 to 17 September 2026. A day counts as a limit-up close when the bulletin close equals the published upper
-limit or, on a day without any trade, when the best bid rests at the limit; the streak ends at the first close below
-the limit. The classes 0, 1--3, 4--6, 7--9 and 10+ hold \todo{v5 class counts} IPOs. One IPO (first trading day 22
-September 2023, about 13 limit-up closes) was found missing from the universe after this version was frozen; it is
-added in the next version.
-
-\emph{From documents to values.} Every page of the 2,985 linked documents is cached with the position of every word,
-from the PDF text layer or, for scanned pages, from optical character recognition (RapidOCR on the CPU). Readers locate
-the tables by position (balance sheet, income statement, cash flow, the result table) and read each value with its
-period and unit; scanned statement pages are read twice, the second time without the text-direction classifier that
-turns short digit strings upside down. A value read alike in the price report and the audited statements is marked A2,
-two independent readings that agree A, a reading confirmed by a second OCR pass B+, a single reading B. Values that two
-readings or a plausibility check contradict are withheld. Gaps were then closed by hand only with a cited document page,
-each value read twice independently on the page image; \todo{n} values were entered so. Of the \todo{n} cells of the
-company, offer and demand blocks, \todo{\%} are filled; the empty cells are mostly undefined by construction (the P/E
-ratio of a loss-making firm, the demand of a tranche that did not exist). Which pages were read, and how, is itself an
-input, so a build from the documents gives the same data set byte for byte.
-
-\emph{Decision times.} t1 is the publication time of the first allocation-result announcement; t0 is that of the last
-offer document before t1, moved to the latest document of the same day that the readers use. For the four offers sold
-with a price range the final price is fixed after book-building, so the t0 inputs use the midpoint of the range, as in
-\cite{hanley1993,lowry2004}, and the final price enters only post-offer ratios.
-
-\emph{Features.} \todo{v5 feature list per block: company (C), offer (O), demand at t1 (D), recent market at t0 and t1
-(R, 9 per decision time)}.
+\emph{Gap.} We found no peer-reviewed study that forecasts the length of this run with information public before the
+first trade and evaluates the forecasts out of time. Most earlier BIST studies target returns, mix information
+published at different times, sometimes use information from after listing, and validate on random splits, which can
+leak information \cite{kapoor2023}. The peer-reviewed studies we read report the accuracy or the error of point or
+class forecasts; none of them scores probabilistic forecasts with a proper scoring rule \cite{gneiting2007}.
 
 \section{Method}\label{sec:method}
 
-\emph{Forecasts.} All forecasts give probabilities for the five classes. Rules that ignore the offering use the
-streaks of earlier IPOs only: the most frequent class, the class frequencies of all earlier IPOs (climatology), those of
-the ten latest IPOs, and the point-in-time class shares of the ten latest IPOs in which a streak still running at the
-decision time counts as ``at least k''. Two one-variable references use demand: class frequencies by demand tercile and
-an ordinal logit on investors per million liras offered. Six learned families with hyper-parameters fixed in advance: a
-penalised proportional-odds model \cite{mccullagh1980}; per-threshold penalised logistic regressions \cite{frank2001};
-one LightGBM model on stacked threshold data, monotone in the threshold; a discrete-time hazard logit; a hurdle model
-(logistic for a zero streak, negative binomial for the rest); and a random forest. ENS, the primary forecast, is the
-equal-weight average of the six; a small perceptron is reported for completeness only.
+\emph{Task.} The target is the limit-up streak in five ordered classes (0, 1--3, 4--6, 7--9 and 10+ days). A forecast
+gives a probability for each class. It is made at one of two decision times (Fig.~\ref{fig:pipeline}). t0 is the
+publication time of the last offer document before the allocation results; it gives the information that investors
+have when they decide whether to apply. t1 is the publication time of the allocation results; subscription has closed
+and trading has not started. In our sample, t1 comes a median of 7.9 days after t0 and about three days before the
+first trading day, and the class is known at the close of the tenth trading day. For the four offers sold with a price
+range, the final price is set only after book-building, so the t0 inputs use the midpoint of the range
+\cite{hanley1993,lowry2004}.
 
-\emph{Validation.} Test windows of half a year from January 2023 by first trading day; IPOs listed on the same day are
-never split. For each window the models are refitted on the IPOs whose class was settled (the close of their tenth
-trading day) before the earliest decision time of the window's test IPOs, a rule that does not select on the outcome
-\cite{tashman2000}. Imputation, scaling and a 30\% minimum feature coverage are fitted on the training rows only. The
-information ladder adds blocks one at a time: C+O and C+O+R at t0, C+O+D and C+O+D+R at t1. As a leakage control, the
-whole pipeline is rerun with the targets permuted across IPOs; no learned forecast may then beat climatology.
+\emph{Information sets.} The inputs come in three blocks: O, the offer and the company, public at t0; D, demand and
+allocation, public at t1; and R, the recent IPO market and the stock market, computed at each decision time. The blocks
+are added one at a time: O and O+R at t0, O+D and O+D+R at t1.
 
-\emph{Score and inference.} The ranked probability score
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_pipeline.pdf}
+\caption{Decision times. At t0 the offer documents are public (block O) with the recent market as of that time, R(t0).
+At t1 the allocation results add demand (block D), and the recent market is taken again, R(t1). The class of the
+streak is known at the close of the tenth trading day; an IPO is used for training only after that. The gaps are
+medians of the sample.}
+\label{fig:pipeline}
+\end{figure}
+
+\emph{Reference rules.} Four rules ignore the offering and use only the streaks of earlier IPOs: the most frequent
+class and the class frequencies of the training IPOs (climatology); the class frequencies of the ten latest training
+IPOs; and the point-in-time recency rule, the class shares of the ten IPOs listed last before each decision time, where
+a streak still running counts as ``at least k''. Two more references use demand only: the class frequencies within
+demand terciles, and an ordinal logit on one variable, the log of the investors allotted shares per million Turkish
+lira offered.
+
+\emph{Learned models.} Five \emph{ordinal models} use the order of the classes: a penalised proportional-odds model,
+which maps the inputs to one score cut by four thresholds \cite{mccullagh1980}; penalised logistic regressions for each
+threshold \cite{frank2001}; one LightGBM model on the stacked threshold data; a discrete-time hazard logit, which
+models for each of the first ten trading days the chance that the streak ends on that day; and a hurdle model
+(logistic for a zero streak, negative binomial for the length of the others). The ensemble (ENS), the primary forecast,
+averages the class probabilities of the five ordinal models with equal weights. Five \emph{classifiers} treat the
+classes as unordered labels: a random forest (500 trees, balanced class weights), a multinomial logit, a support vector
+machine with Platt-scaled probabilities, and histogram-based gradient boosting and LightGBM multi-class models with the
+settings of the ordinal LightGBM. A small multilayer perceptron (16 hidden units) is reported separately. All
+hyper-parameters are fixed in advance; their values are in the repository.
+
+\section{Experimental Setup}\label{sec:setup}
+
+\emph{Data sources.} Borsa Istanbul publishes a trading bulletin and a price-limit bulletin for every trading day
+\cite{bist}. The Public Disclosure Platform (KAP) \cite{kap} provides the offer documents with their publication times:
+the sale announcement, the price determination report, the prospectus with its audited statements, and the allocation
+results. No commercial data vendor is used.
+
+\emph{Sample and target.} An IPO is a new equity code with an approved offer document on KAP in the 75 days before its
+first trading day; renamings, market transfers and demergers are excluded. The sample has 233 IPOs listed from 28
+January 2021 to 17 September 2026. A day is a limit-up close when the close equals the upper limit or, on a day without
+trades, when the best bid is at the limit. The streak ends at the first close below the limit. The classes 0, 1--3,
+4--6, 7--9 and 10+ hold 46, 64, 58, 34 and 31 IPOs. One IPO that the automatic name matching had missed (first trading
+day 22 September 2023) was added by hand; a search of all new codes and of the unlinked offer documents found no other.
+
+\emph{From documents to values.} The 3,005 offer documents are read from their text layer or, for scanned pages, with
+optical character recognition (OCR; RapidOCR). Table readers find the financial statements and the result tables by
+the position of the words and read each value with its period and unit. Each value read from a document carries its
+document, page and verification status; values contradicted by a second reading or a plausibility check are withheld.
+Remaining gaps were filled by hand from a cited page, and most single readings of three columns (offered shares,
+additional sale, founding year) were read again: 6 of these 362 values were corrected, and one more error was found
+along the way. Of the 6,990 company, offer and demand cells of the full dataset, 93.7\% are filled; most empty cells
+are undefined, such as the P/E ratio of a loss-making firm.
+
+\emph{Inputs.} The analysis uses a selection of the full dataset (version 5), chosen without looking at the target.
+Block O: offer price, free float, share of existing shares sold, additional sale, valuation discount, price
+stabilisation, firm age, and market value at the offer price. Block D: investors allotted shares, demand multiple, and
+the share allotted to retail investors. Block R, at each decision time: IPOs listed in the last 90 and 30 days, the mean
+streak of the ten latest IPOs so far, streaks still running among the 30 latest IPOs, days since the last listing, the
+20-day return and volatility of the daily median share return, and offerings announced but not yet listed. The four
+information sets have 8 (O), 16 (O+R), 11 (O+D) and 19 (O+D+R) inputs. The offer price, firm age, market value,
+investors and demand multiple enter as $\log(1+x)$. The model inputs have no empty cell. The full dataset also holds
+earnings, revenue and valuation ratios; they are left out here because some of them are often empty (up to 31\%) and
+the sample is small.
+
+\emph{Validation.} The test windows are half-years by first trading day, from January 2023; IPOs listed on the same
+day stay in the same window. For each window, the models are refitted on the IPOs whose class was known before the
+earliest decision time of the window's test IPOs \cite{tashman2000}. The models and the frequency rules are therefore
+fixed for up to six months, while the point-in-time rule and the R block are updated at each decision time. The longest
+look-back windows of the R block are the last ten IPOs and the last 90 days. For the first 11 IPOs of the sample (to 6
+May 2021) they start before the sample, so these IPOs serve only as history and are never used for training. Scaling
+and imputation are fitted on the training rows only; after this warm-up no input is missing. The eight windows from
+January 2023 to September 2026 hold 143 test IPOs (classes 0 to 10+: 22, 34, 40, 22 and 25) in 84 listing weeks; the
+training sets grow from 74 (t0) and 76 (t1) to 202 IPOs. As a leakage control, the targets are shuffled across IPOs and
+the models refitted. The inputs, including the R block, are not rebuilt, so this checks that no target reaches the
+training data; no learned forecast should then beat climatology.
+
+\emph{Score and inference.} We use the ranked probability score
 \begin{equation}\label{eq:rps}
-\mathrm{RPS} = \frac{1}{K-1} \sum_{k=1}^{K-1} (F_k - O_k)^2
+\mathrm{RPS} = \frac{1}{K-1} \sum_{k=1}^{K-1} (F_k - o_k)^2
 \end{equation}
-where $F_k$ and $O_k$ are the forecast and observed probabilities of a streak in class $k$ or below and $K=5$
-\cite{epstein1969,gneiting2007}; lower is better, and $\mathrm{RPSS} = 1-\mathrm{RPS}/\mathrm{RPS}_{\mathrm{clim}}$.
-Paired per-IPO differences are assessed with a cluster bootstrap over listing weeks (5,000 draws). The primary
-hypotheses are that ENS at t1 beats ENS at t0 (H1, the value of demand information) and the point-in-time recency rule
-(H2); secondary comparisons are Holm-adjusted.
+where $F_k$ is the forecast probability of a streak in class $k$ or below, $o_k$ is 1 if the observed class is $k$ or
+below and 0 otherwise, and $K=5$ \cite{epstein1969,gneiting2007}. The score is averaged over the test IPOs; lower is
+better. Because it compares cumulative probabilities, weight placed next to the observed class costs less than weight
+placed far from it: for a 10+ streak, weight on 7--9 days costs less than weight on 0 days.
+$\mathrm{RPSS} = 1-\mathrm{RPS}/\mathrm{RPS}_{\mathrm{clim}}$ is the improvement over climatology. Paired per-IPO
+differences are tested with a cluster bootstrap over listing weeks (5,000 draws; two-sided p-values). The primary
+hypotheses, each at the 5\% level, are H1, ENS at t1 beats ENS at t0, both with all blocks (O+D+R against O+R), and
+H2, ENS at t1 beats the point-in-time recency rule. The 21 secondary comparisons (H3) of the models with the rules are
+Holm-adjusted. Three exploratory comparisons ask whether the order of the classes helps: the mean RPS of the ordinal
+models against that of the classifiers, the proportional-odds model against the multinomial logit, and the ordinal
+against the multi-class LightGBM, all at t1 with all blocks and Holm-adjusted among themselves. H1 answers the second
+question of the introduction, H2 and H3 the first, and the exploratory comparisons the third.
 
-\section{Baseline Results}\label{sec:results}
+\emph{Implementation.} The random seed is 0, and everything runs on a CPU in a locked Python environment. A script and
+a notebook give the same numbers, and each run is logged to MLflow with the hash of the dataset and of the code. The
+code and the dataset are available at \url{https://github.com/muratdelibalta/bist-ipo-streak}.
 
-\todo{tables and text from scripts/run\_baseline.py and notebooks/baseline\_validation.ipynb}
+\section{Results}\label{sec:results}
 
-\section{Next Steps}\label{sec:next}
+Table~\ref{tab:rps} gives the mean RPS of each forecast. Table~\ref{tab:tests} gives the planned tests and a selection
+of the 21 secondary comparisons; of the 18 comparisons of a model with a history rule, only the two random-forest rows
+stay significant after Holm adjustment, and all rows are in the repository. All forecasts are scored on the same 143
+test IPOs.
 
-\todo{HATSN; robustness of the plan; final paper; journal extension}
+\begin{table}[t]
+\centering
+\caption{Mean RPS on the 143 test IPOs (lower is better; best of each column in bold). ENS averages the forecasts of
+the five ordinal models; the group rows average the five models' RPS. Last row: RPSS of ENS relative to climatology,
+from unrounded values.}
+\label{tab:rps}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{t0} & \multicolumn{2}{c}{t1} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Forecast & O & O+R & O+D & O+D+R \\
+\midrule
+Most frequent class & 0.309 & 0.309 & 0.309 & 0.309 \\
+Climatology & 0.203 & 0.203 & 0.202 & 0.202 \\
+Last ten training IPOs & 0.208 & 0.208 & 0.206 & 0.206 \\
+Point-in-time recency rule & \textbf{0.186} & 0.186 & 0.178 & 0.178 \\
+Demand terciles & -- & -- & 0.166 & 0.166 \\
+Demand logit & -- & -- & 0.158 & \textbf{0.158} \\
+\midrule
+\multicolumn{5}{l}{\emph{Ordinal models}} \\
+Proportional odds & 0.217 & 0.188 & \textbf{0.143} & 0.176 \\
+Threshold logits & 0.212 & 0.190 & 0.153 & 0.174 \\
+Stacked LightGBM & 0.232 & 0.206 & 0.163 & 0.179 \\
+Hazard logit & 0.217 & 0.199 & 0.164 & 0.201 \\
+Hurdle (logit + NB) & 0.213 & 0.196 & 0.157 & 0.192 \\
+ENS (average forecast) & 0.213 & 0.191 & 0.149 & 0.177 \\
+\emph{Mean RPS of the five} & 0.218 & 0.196 & 0.156 & 0.184 \\
+\multicolumn{5}{l}{\emph{Classifiers}} \\
+Random forest & 0.196 & \textbf{0.172} & 0.160 & 0.159 \\
+Multinomial logit & 0.217 & 0.201 & 0.154 & 0.188 \\
+SVM & 0.205 & 0.193 & 0.174 & 0.170 \\
+Histogram gradient boosting & 0.256 & 0.256 & 0.189 & 0.203 \\
+LightGBM multi-class & 0.265 & 0.245 & 0.178 & 0.186 \\
+\emph{Mean RPS of the five} & 0.228 & 0.213 & 0.171 & 0.181 \\
+\midrule
+Small perceptron & 0.314 & 0.260 & 0.203 & 0.227 \\
+\midrule
+RPSS of ENS & $-$0.049 & 0.062 & 0.261 & 0.125 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Paired RPS differences A$-$B on the 143 test IPOs (negative: A better), with the 95\% interval and the
+two-sided p-value of a cluster bootstrap over listing weeks. Holm: adjusted over the 21 secondary comparisons (H3,
+selection shown) or over the three exploratory ones (E). At t1 with all blocks unless stated; H1 compares with t0: O+R.
+PIT: point-in-time recency rule; RF: random forest; LGBM: LightGBM.}
+\label{tab:tests}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+ & A vs.\ B & Diff. & 95\% CI & p & Holm \\
+\midrule
+H1 & ENS t1 vs.\ ENS t0 & $-$0.014 & [$-$0.034, 0.004] & 0.13 & -- \\
+H2 & ENS vs.\ PIT rule & $-$0.002 & [$-$0.033, 0.033] & 0.94 & -- \\
+H3 & ENS vs.\ demand logit & 0.019 & [$-$0.005, 0.044] & 0.13 & 1.00 \\
+H3 & RF vs.\ climatology & $-$0.043 & [$-$0.059, $-$0.027] & $<$0.001 & $<$0.01 \\
+H3 & RF vs.\ last ten IPOs & $-$0.047 & [$-$0.067, $-$0.027] & $<$0.001 & $<$0.01 \\
+H3 & RF vs.\ PIT rule & $-$0.020 & [$-$0.038, $-$0.001] & 0.034 & 0.54 \\
+H3 & Prop.\ odds vs.\ climatology & $-$0.026 & [$-$0.048, $-$0.003] & 0.028 & 0.47 \\
+H3 & ENS t0: O+R vs.\ O & $-$0.023 & [$-$0.047, 0.004] & 0.094 & 1.00 \\
+H3 & ENS t1: O+D+R vs.\ O+D & 0.027 & [0.011, 0.045] & $<$0.001 & $<$0.01 \\
+E & Ordinal vs.\ classifiers & 0.003 & [$-$0.013, 0.019] & 0.71 & 1.00 \\
+E & Prop.\ odds vs.\ multinom. & $-$0.013 & [$-$0.026, 0.001] & 0.064 & 0.19 \\
+E & LGBM ordinal vs.\ multi. & $-$0.007 & [$-$0.026, 0.014] & 0.53 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{At t0.} The offer and company block alone does not beat climatology: ENS is 4.9\% worse. Only the random forest
+is better (3.7\%), and the point-in-time recency rule is the best forecast (8.3\%). With the recent market (O+R), ENS is
+6.2\% and the random forest 15.1\% better than climatology; the gain of ENS over O alone is not significant (difference
+$-$0.023, $p=0.094$). ENS stays slightly behind the point-in-time rule (0.191 vs.\ 0.186).
+
+\emph{At t1.} Demand information gives the largest gain. With O+D, ENS is 26.1\% better than climatology, and the
+proportional-odds model 29.1\%, the best result in Table~\ref{tab:rps}. The one-variable demand logit alone reaches
+21.8\%. In this sample, adding the recent market at t1 makes ENS worse (0.177 vs.\ 0.149; Holm-adjusted $p<0.01$),
+while the random forest and the SVM do not get worse. H1, which compares t1 and t0 with all blocks, is not significant
+(difference $-$0.014, $p=0.13$). H2 is not significant either: at t1, ENS and the point-in-time rule differ by only
+0.002 ($p=0.94$), and ENS is 0.019 worse than the demand logit ($p=0.13$). The models with 11 or 19 inputs are thus not
+clearly better than the one-variable demand model. The random forest is the only learned model better than climatology
+at all four information sets. For the probability of at least one limit-up close, the Brier score of ENS at t1 (O+D)
+is 0.081, against 0.140 for climatology; for a streak longer than six days it is 0.188, against 0.236.
+
+\emph{Ordinal models and classifiers.} Averaged over their five models, the ordinal models score better than the
+classifiers at t0 (0.218 vs.\ 0.228 with O; 0.196 vs.\ 0.213 with O+R) and at t1 with O+D (0.156 vs.\ 0.171), and
+alike with O+D+R (0.184 vs.\ 0.181). None of the three exploratory comparisons is significant (Table~\ref{tab:tests}).
+A similar gap appears with shuffled targets (0.190 vs.\ 0.210 with O), so it comes mainly from the weak boosting
+classifiers with fixed settings, not from the order of the classes. Among the classifiers, the random forest and the
+SVM do well; the small perceptron is the weakest learned model at every information set.
+
+\emph{Leakage control.} With shuffled targets, no learned forecast beats climatology beyond noise. The RPSS of the
+learned models ranges from $-$0.52 to 0.007, and that of ENS from $-$0.089 to $-$0.025. The only positive value (the
+SVM at t1 with O+D) is a difference of 0.001 in mean RPS ($p=0.65$).
+
+\section{Discussion and Limitations}\label{sec:discussion}
+
+\emph{To be added in the final version.}
+
+\section{Conclusion}\label{sec:conclusion}
+
+\emph{To be added in the final version.}
+
+\section*{AI-Use Statement}
+
+Claude Code (Anthropic) wrote most of the code under the author's direction and drafted parts of this text, which the
+author revised. ChatGPT was used to review the dataset. The research question, the analysis plan and all decisions are
+the author's, who takes responsibility for the content.
 
 \begin{thebibliography}{99}
+\bibitem{rock1986} K. Rock, ``Why new issues are underpriced,'' \emph{J. Financ. Econ.}, vol. 15, no. 1--2, pp. 187--212, 1986, doi: 10.1016/0304-405X(86)90054-1.
+\bibitem{benveniste1989} L. M. Benveniste and P. A. Spindt, ``How investment bankers determine the offer price and allocation of new issues,'' \emph{J. Financ. Econ.}, vol. 24, no. 2, pp. 343--361, 1989, doi: 10.1016/0304-405X(89)90051-2.
+\bibitem{ritter2002} J. R. Ritter and I. Welch, ``A review of IPO activity, pricing, and allocations,'' \emph{J. Finance}, vol. 57, no. 4, pp. 1795--1828, 2002, doi: 10.1111/1540-6261.00478.
 \bibitem{kutlar2025} M. Kutlar and S. S\"onmezer, ``Borsa \.Istanbul'da halka arzlar\i n fiyat performans\i n\i n analizi (2021--2023),'' \emph{\.I\c{s}letme Ara\c{s}t\i rmalar\i\ Dergisi}, vol. 17, no. 4, pp. 3070--3089, 2025, doi: 10.20491/isarder.2025.2140.
 \bibitem{ilbasmis2023} M. \.Ilbasm\i\c{s}, ``Underpricing and aftermarket performance of IPOs during the Covid-19 period: Evidence from Istanbul stock exchange,'' \emph{Borsa Istanbul Rev.}, vol. 23, no. 3, pp. 662--673, 2023, doi: 10.1016/j.bir.2023.01.004.
+\bibitem{tutuncu2023} L. Tutuncu, ``The changing investor demographics of an emerging IPO market during the COVID-19 pandemic,'' \emph{China Finance Rev. Int.}, vol. 13, no. 3, pp. 342--361, 2023, doi: 10.1108/CFRI-07-2022-0111.
 \bibitem{huang1999} Y.-S. Huang, ``The price behaviour of initial public offerings on the Taiwan Stock Exchange,'' \emph{Appl. Financ. Econ.}, vol. 9, no. 2, pp. 201--208, 1999, doi: 10.1080/096031099332465.
 \bibitem{qian2024} Y. Qian, J. R. Ritter, and X. Shao, ``Initial public offerings Chinese style,'' \emph{J. Financ. Quant. Anal.}, vol. 59, no. 1, pp. 1--38, 2024, doi: 10.1017/S002210902200134X.
 \bibitem{basti2015} E. Bast\i, C. Kuzey, and D. Delen, ``Analyzing initial public offerings' short-term performance using decision trees and SVMs,'' \emph{Decis. Support Syst.}, vol. 73, pp. 15--27, 2015, doi: 10.1016/j.dss.2015.02.011.
 \bibitem{baba2020} B. Baba and G. Sevil, ``Predicting IPO initial returns using random forest,'' \emph{Borsa Istanbul Rev.}, vol. 20, no. 1, pp. 13--23, 2020, doi: 10.1016/j.bir.2019.08.001.
 \bibitem{ayberkin2026} D. Ayberkin, ``Analyzing IPO performance on Borsa Istanbul: A hybrid econometric and machine learning framework (2013--2025),'' \emph{Manag. Decis. Econ.}, 2026, doi: 10.1002/mde.70132.
-\bibitem{kutlar2026} M. Kutlar and S. S\"onmezer, ``Spek\"ulatif balon d\"onemlerinde halka arz dinamikleri: Borsa \.Istanbul \"orne\u{g}i (2021--2023),'' \emph{Akademik Hassasiyetler}, no. 31, pp. 568--601, 2026, doi: 10.58884/akademik-hassasiyetler.1808126.
-\bibitem{bildik2006} R. Bildik and G. G\"ulay, ``Are price limits effective? Evidence from the Istanbul Stock Exchange,'' \emph{J. Financ. Res.}, vol. 29, no. 3, pp. 383--403, 2006, doi: 10.1111/j.1475-6803.2006.00185.x.
+\bibitem{aktas2003} R. Aktas, M. B. Karan, and K. Aydogan, ``Forecasting short run performance of initial public offerings in the Istanbul Stock Exchange,'' \emph{J. Entrepreneurial Finance}, vol. 8, no. 1, pp. 69--85, 2003, doi: 10.57229/2373-1761.1211.
 \bibitem{tanyeri2021} B. Tanyeri, B. \"Ozt\"urkkal, and D. T\i rt\i ro\u{g}lu, ``Turkish IPOs in a changing regulatory and economic environment,'' \emph{Borsa Istanbul Rev.}, 2021, doi: 10.1016/j.bir.2021.06.006.
 \bibitem{tutuncu2020} L. Tutuncu, ``Valuation and underpricing of Turkish IPOs,'' \emph{J. Bus. Econ. Manag.}, vol. 21, no. 1, pp. 157--179, 2020, doi: 10.3846/jbem.2020.11927.
+\bibitem{arslan2025} A. G. Arslan, G. Colak, and B. Pirgaip, ``The impact of margin trading and regulatory policy on IPO underpricing: Evidence from T\"urkiye,'' \emph{Borsa Istanbul Rev.}, vol. 25, no. 5, pp. 1012--1025, 2025, doi: 10.1016/j.bir.2025.05.014.
+\bibitem{kutlar2026} M. Kutlar and S. S\"onmezer, ``Spek\"ulatif balon d\"onemlerinde halka arz dinamikleri: Borsa \.Istanbul \"orne\u{g}i (2021--2023),'' \emph{Akademik Hassasiyetler}, no. 31, pp. 568--601, 2026, doi: 10.58884/akademik-hassasiyetler.1808126.
 \bibitem{hanley1993} K. W. Hanley, ``The underpricing of initial public offerings and the partial adjustment phenomenon,'' \emph{J. Financ. Econ.}, vol. 34, no. 2, pp. 231--250, 1993, doi: 10.1016/0304-405X(93)90019-8.
 \bibitem{lowry2004} M. Lowry and G. W. Schwert, ``Is the IPO pricing process efficient?'' \emph{J. Financ. Econ.}, vol. 71, no. 1, pp. 3--26, 2004, doi: 10.1016/S0304-405X(03)00205-8.
 \bibitem{derrien2005} F. Derrien, ``IPO pricing in `hot' market conditions: Who leaves money on the table?'' \emph{J. Finance}, vol. 60, no. 1, pp. 487--521, 2005, doi: 10.1111/j.1540-6261.2005.00736.x.
 \bibitem{lowry2002} M. Lowry and G. W. Schwert, ``IPO market cycles: Bubbles or sequential learning?'' \emph{J. Finance}, vol. 57, no. 3, pp. 1171--1200, 2002, doi: 10.1111/1540-6261.00458.
 \bibitem{colak2025} G. Colak, M. Fu, and I. Hasan, ``Predicting IPO first-day returns: Evidence from machine learning analyses,'' \emph{J. Bank. Finance}, vol. 178, Art. no. 107500, 2025, doi: 10.1016/j.jbankfin.2025.107500.
 \bibitem{quintana2017} D. Quintana, Y. S\'aez, and P. Isasi, ``Random forest prediction of IPO underpricing,'' \emph{Appl. Sci.}, vol. 7, no. 6, Art. no. 636, 2017, doi: 10.3390/app7060636.
+\bibitem{bildik2006} R. Bildik and G. G\"ulay, ``Are price limits effective? Evidence from the Istanbul Stock Exchange,'' \emph{J. Financ. Res.}, vol. 29, no. 3, pp. 383--403, 2006, doi: 10.1111/j.1475-6803.2006.00185.x.
+\bibitem{kimyang2009} Y. H. Kim and J. J. Yang, ``Effect of price limits: Initial public offerings versus seasoned equities,'' \emph{Int. Rev. Finance}, vol. 9, no. 3, pp. 295--318, 2009, doi: 10.1111/j.1468-2443.2009.01092.x.
 \bibitem{chin2011} C.-L. Chin, H.-W. W. Lin, and Y.-J. E. Syu, ``On the association between IPO underpricing and reversal and Taiwan's regulatory reforms for mandatory forecasts,'' \emph{J. Forecast.}, vol. 30, no. 2, pp. 225--248, 2011, doi: 10.1002/for.1168.
 \bibitem{wu2018} T. Wu, Y. Wang, and M.-X. Li, ``Price performance following stock's IPO in different price limit systems,'' \emph{Physica A}, vol. 490, pp. 953--966, 2018, doi: 10.1016/j.physa.2017.08.101.
 \bibitem{borsai2026} A. E. \"Oz\"uma\u{g}\i, ``BorsAi: Forecasting and measurement for Borsa Istanbul IPOs,'' open-source software, v0.1.0, Oct. 2026. [Online]. Available: https://github.com/AhmetEmreOzumagi/borsai-app
 \bibitem{kapoor2023} S. Kapoor and A. Narayanan, ``Leakage and the reproducibility crisis in machine-learning-based science,'' \emph{Patterns}, vol. 4, no. 9, Art. no. 100804, 2023, doi: 10.1016/j.patter.2023.100804.
-\bibitem{bist} Borsa Istanbul, ``Equity market daily trading and price-limit bulletins.'' [Online]. Available: https://www.borsaistanbul.com/data/thb/ and https://www.borsaistanbul.com/data/thm/
-\bibitem{kap} Public Disclosure Platform (KAP), ``Disclosure query.'' [Online]. Available: https://www.kap.org.tr/tr/bildirim-sorgu
+\bibitem{gneiting2007} T. Gneiting and A. E. Raftery, ``Strictly proper scoring rules, prediction, and estimation,'' \emph{J. Amer. Statist. Assoc.}, vol. 102, no. 477, pp. 359--378, 2007, doi: 10.1198/016214506000001437.
 \bibitem{mccullagh1980} P. McCullagh, ``Regression models for ordinal data,'' \emph{J. R. Stat. Soc. Ser. B}, vol. 42, no. 2, pp. 109--142, 1980, doi: 10.1111/j.2517-6161.1980.tb01109.x.
 \bibitem{frank2001} E. Frank and M. Hall, ``A simple approach to ordinal classification,'' in \emph{Proc. 12th Eur. Conf. Mach. Learn. (ECML)}, LNAI 2167, 2001, pp. 145--156.
+\bibitem{bist} Borsa Istanbul, ``Equity market daily trading and price-limit bulletins.'' [Online]. Available: https://www.borsaistanbul.com/data/thb/ and https://www.borsaistanbul.com/data/thm/
+\bibitem{kap} Public Disclosure Platform (KAP), ``Disclosure query.'' [Online]. Available: https://www.kap.org.tr/tr/bildirim-sorgu
 \bibitem{tashman2000} L. J. Tashman, ``Out-of-sample tests of forecasting accuracy: An analysis and review,'' \emph{Int. J. Forecast.}, vol. 16, no. 4, pp. 437--450, 2000, doi: 10.1016/S0169-2070(00)00065-0.
 \bibitem{epstein1969} E. S. Epstein, ``A scoring system for probability forecasts of ranked categories,'' \emph{J. Appl. Meteorol.}, vol. 8, no. 6, pp. 985--987, 1969.
-\bibitem{gneiting2007} T. Gneiting and A. E. Raftery, ``Strictly proper scoring rules, prediction, and estimation,'' \emph{J. Amer. Statist. Assoc.}, vol. 102, no. 477, pp. 359--378, 2007, doi: 10.1198/016214506000001437.
 \end{thebibliography}
+
 \end{document}

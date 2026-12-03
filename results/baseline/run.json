@@ -1,0 +1,11 @@
+{
+ "data": "data/dataset/v5/dataset_v5.csv",
+ "sha256": "f9f89ac71d5e78f692c205a591484a315334183b46141aeb7c55cb375813fe9c",
+ "n_ipos": 233,
+ "mlflow_experiment": "progress_report_v5",
+ "mlflow_run_id": "d07878ebddd341808a19af1bb82d461f",
+ "mlflow_tracking_uri": "sqlite:///mlflow.db (repository root)",
+ "git_commit": "7369ea0a1284418fb42361ab771ee3c3c39e9bf1",
+ "git_uncommitted_changes": true,
+ "code_sha256": "38a84c84ceb9d31bd2cb062ffd368492114da20ac03253d39f5b41288645d482"
+}

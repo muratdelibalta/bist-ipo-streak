@@ -35,6 +35,7 @@ pilot on a commercial dataset (141 IPOs, 2023–2026) motivated the design; its 
   logit; hurdle (logistic × negative binomial); random forest; small MLP (course coverage, expected weak).
 - **Primary learned forecast ENS**: equal-weight average of the class probabilities of the six learned families
   other than the MLP. It involves no selection on test data.
+  *(Amended on 3 December 2026, see the amendment at the end.)*
 
 ## 4. Validation
 - Rolling origin, expanding window, origins every half-year from 2023-01-01. Training uses IPOs whose 5-class label
@@ -80,3 +81,10 @@ label-permutation control below had been run), and motivated by data availabilit
 *End of the plan as it was fixed before any model was fitted. The revisions made later, after test runs on an earlier
 version of the data set, are not part of this repository. Changes for the present analysis are listed in
 `docs/DEVIATIONS.md`.*
+
+## Amendment of 3 December 2026 (after the first run on data set v5)
+- **ENS** (section 3) is the equal-weight average of the five ordinal families: penalized ordinal logit,
+  per-threshold penalized logistic, stacked threshold LightGBM, discrete-time hazard logit and hurdle. The random
+  forest is a nominal classifier; it is reported with the classifiers and stays among the families of H3. H1 and H2
+  (section 5) use this ENS. The decision was taken after the first results had been seen, so the primary tests with
+  the ENS defined above (six families) are also reported: `docs/DEVIATIONS.md`, E.15, and `scripts/ens_plan_check.py`.
