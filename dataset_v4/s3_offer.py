@@ -24,7 +24,17 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from dataset_v4 import docs  # noqa: E402
-from dataset_v4.common import MANUAL, OUT, RAW_KAP, fold, page_text, tr_number  # noqa: E402
+from dataset_v4.common import MANUAL, OUT, RAW_KAP, V4, fold, page_text, tr_number  # noqa: E402
+
+_SECOND: dict[str, pd.DataFrame] = {}
+
+
+def second_reading(name: str) -> pd.DataFrame:
+    """A table of the second, independent reading (data/v4/verification/second_reading/), read once."""
+    if name not in _SECOND:
+        p = V4 / "verification" / "second_reading" / name
+        _SECOND[name] = pd.read_csv(p) if p.exists() else pd.DataFrame()
+    return _SECOND[name]
 
 AMT = r"(?:(?<![a-z0-9.,])|(?<=[a-z]{4})|(?<=[dt][ea]n))(\d{1,3}(?:\s?[.,]\s?\d{3})+|\d{4,})(?:\s?[,.]\s?(?:\d{2}(?!\d)|-))?"     # nominal amount, optional ",00" / ",-"
 PRICE = r"(?<![a-z0-9.,])(\d{1,4}(?:[.,]\d{1,2})?)"
@@ -444,9 +454,41 @@ def one_ipo(u: pd.Series, res: pd.Series | None) -> tuple[dict, list[dict]]:
     base = put("offered_base", prefer="sonuc" if sonuc_ok else None)
     put("offered_with_additional")
     put("free_float_pct", 5e-3)
+    # checked corrections of the offered shares and of the additional-sale flag (offer_manual.csv, override = 1; 3 Dec
+    # 2026: the result table's planned column included the additional sale for ARMGD and MEGMT; the sale announcement's
+    # phrase "ek satış dahil" set the flag for EMPAE, whose prospectus item 25.2.5 says no additional sale is planned)
+    add_flag = None
+    if man_p.exists():
+        for x in pd.read_csv(man_p).itertuples():
+            if x.code != code:
+                continue
+            if x.field == "offered_base":
+                notes.append(f"offered shares {float(x.value):,.0f}: manual entry, replaces {base or 0:,.0f} ({x.document} p{x.page})")
+                base = rec["offered_base"] = float(x.value)
+                rec["offered_base__st"], rec["offered_base__src"] = "M", f"manual: {x.document} p{x.page}"
+            elif x.field == "has_additional_sale":
+                add_flag = (float(x.value), f"manual: {x.document} p{x.page}")
+    # the second, independent reading of 3 Dec 2026 (data/v4/verification/second_reading/): a single reading that it
+    # read alike in a t0 document becomes A
+    sec_b = second_reading("offered_base_check.csv")
+    if rec.get("offered_base__st") == "B" and base is not None and not sec_b.empty:
+        hit = sec_b[(sec_b.code == code) & (sec_b.verdict == "SAME") & (abs(sec_b.t0_value - base) < 0.5)]
+        if len(hit):
+            rec["offered_base__st"] = "A"
+            rec["offered_base__src"] = f"{rec.get('offered_base__src')}+second reading ({hit.document.iloc[0]} p{hit.page.iloc[0]})"
     # the opening sentence names the additional sale and a price range when there is one; the prospectus cover's sentence
     # stands in for a missing sale announcement (1 Dec 2026)
     rec["has_additional_sale"] = 1.0 if R.get("has_additional_sale") else (0.0 if (tssd_main or cover_read) else None)
+    rec["has_additional_sale__st"] = "B" if rec["has_additional_sale"] is not None else None
+    if add_flag is not None:
+        notes.append(f"additional sale flag {add_flag[0]:.0f}: manual entry, replaces {rec['has_additional_sale']} ({add_flag[1]})")
+        rec["has_additional_sale"], rec["has_additional_sale__st"] = add_flag[0], "M"
+    else:
+        sec_a = second_reading("additional_sale_check.csv")
+        if rec["has_additional_sale"] is not None and not sec_a.empty:
+            want = "CONFIRMED_1" if rec["has_additional_sale"] == 1 else "CONFIRMED_0"
+            if ((sec_a.code == code) & (sec_a.verdict == want)).any():
+                rec["has_additional_sale__st"] = "A"
     rec["price_range"] = 1.0 if R.get("price_range") else (0.0 if (tssd_main or cover_read) else None)
     # derived quantities
     if base and new is not None and new <= base + 0.5:

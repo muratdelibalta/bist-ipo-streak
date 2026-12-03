@@ -47,8 +47,10 @@ def main() -> None:
                                            else ("include" if r.has_offering_doc else "exclude_no_offering_doc")), axis=1)
     for code, r in decisions.items():  # manual fixes of disclosure indices
         for col in ("tssd_index", "ftr_index", "izahname_index", "birincil_index", "sonuc_index", "name_kap"):
-            if col in r and str(r[col]).strip():
-                uni.loc[uni.code == code, col] = r[col]
+            # only columns of the universe table; disclosure indices are numeric there (pandas >= 3 refuses a string;
+            # 3 Dec 2026, first override with indices: HATSN)
+            if col in r and col in uni.columns and str(r[col]).strip():
+                uni.loc[uni.code == code, col] = float(r[col]) if col.endswith("_index") else r[col]
     inc = uni[uni.decision == "include"].sort_values("first_day")
     inc.to_csv(PROCESSED / "universe.csv", index=False, encoding="utf-8")
 

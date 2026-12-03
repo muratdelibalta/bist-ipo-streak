@@ -25,7 +25,7 @@ sys.path.insert(0, str(ROOT))
 import pandas as pd  # noqa: E402
 
 from dataset_v4 import docs  # noqa: E402
-from dataset_v4.common import MANUAL, OUT, fold, page_text, page_text_all  # noqa: E402
+from dataset_v4.common import MANUAL, OUT, V4, fold, page_text, page_text_all  # noqa: E402
 
 MONTH = r"(?:ocak|subat|mart|nisan|mayis|haziran|temmuz|agustos|eylul|ekim|kasim|aralik)"
 # a date in figures ("15.06.1961") or with the month's name ("11 ekim 1988", ISKPL)
@@ -259,6 +259,17 @@ def main() -> None:
         rec["evidence"] = " || ".join(f"[{x['kind']} {x['file']} p{x['page']}] {x['year']}: {x['quote'][:140]}" for x in uniq[:4])
         rows.append(rec)
     r = pd.DataFrame(rows)
+    # second reading of the single-reading (B) founding years (3 Dec 2026, data/v4/verification/second_reading/):
+    # the same year read again, by the founding rule, in two documents -> status A. A year the second reading corrected
+    # is entered in firm_age_manual.csv with document and page (applied below, status M).
+    sec = V4 / "verification" / "second_reading" / "firm_age_check.csv"
+    if sec.exists():
+        s = pd.read_csv(sec)
+        ok = s[(s.verdict == "CONFIRMED") & s.second_document.notna()].set_index("code").founded_verified
+        up = r.code.isin(ok.index) & (r.founded__st == "B")
+        up &= pd.Series([ok.get(c) == y for c, y in zip(r.code, r.founded)], index=r.index)
+        r.loc[up, "founded__st"] = "A"
+        r.loc[up, "evidence"] = r.loc[up, "evidence"] + " || second reading (3 Dec 2026): same year in two documents"
     man = MANUAL / "firm_age_manual.csv"
     if man.exists():
         m = pd.read_csv(man)

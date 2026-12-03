@@ -1,6 +1,1 @@
 code,column,status,cause,inputs_missing,documents_held,unread_pages
-BASGZ,d_demand_multiple,X,withheld (status X),demand,"tssd 1, ftr 1, izahname 1, sonuc 2, izahm 17",12
-KZBGY,d_demand_multiple,X,withheld (status X),demand,"tssd 1, ftr 3, izahname 1, sonuc 1, bdr 1, izahm 3",14
-YIGIT,c_firm_age_years,X,withheld (status X),founded,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 2, izahm 4",58
-BALSU,c_firm_age_years,X,withheld (status X),founded,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0
-BALSU,d_demand_multiple,X,withheld (status X),demand,"tssd 1, ftr 1, izahname 1, sonuc 1, bdr 1, izahm 5",0

@@ -1,0 +1,85 @@
+{
+ "code": "HATSN",
+ "disclosures": [
+  {
+   "kind": "tssd",
+   "index": 1193334,
+   "publishDate": "08.09.2023 18:21:43",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hat-San Gemi İnşaa Bakım Onarım Deniz Nakliyat Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu",
+   "subject": "Tasarruf Sahiplerine Satış Duyurusu",
+   "files": [
+    {
+     "n": 1,
+     "file": "tssd_1193334_1.pdf",
+     "name": "Hat-San Gemi Tasarruf Sahiplerine Satış Duyurusu.pdf",
+     "id": "4028328d89555d7f018a754655c4394c",
+     "bytes": 171558
+    }
+   ]
+  },
+  {
+   "kind": "ftr",
+   "index": 1193332,
+   "publishDate": "08.09.2023 18:21:29",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hat-San Gemi İnşaa Bakım Onarım Deniz Nakliyat Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu",
+   "subject": "Fiyat Tespit Raporu",
+   "files": [
+    {
+     "n": 1,
+     "file": "ftr_1193332_1.pdf",
+     "name": "Hat-San Gemi Fiyat Tespit Raporu.pdf",
+     "id": "4028328d89555d7f018a754e5bcf39c7",
+     "bytes": 5010377
+    }
+   ]
+  },
+  {
+   "kind": "izahname",
+   "index": 1193313,
+   "publishDate": "08.09.2023 18:17:24",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "Hat-San Gemi İnşaa Bakım Onarım Deniz Nakliyat Sanayi ve Ticaret A.Ş. İzahname 1. Bölüm",
+   "subject": "İzahname (SPK Tarafından Onaylanan)",
+   "files": [
+    {
+     "n": 1,
+     "file": "izahname_1193313_1.pdf",
+     "name": "Hat-San Gemi İzahname-1.pdf",
+     "id": "4028328d89555d7f018a753f84fe38a4",
+     "bytes": 4794906
+    }
+   ]
+  },
+  {
+   "kind": "sonuc",
+   "index": 1195527,
+   "publishDate": "18.09.2023 08:33:58",
+   "kapTitle": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
+   "stockCodes": "INFO, IYF",
+   "summary": "HATSN Halka Arz Sonuçları",
+   "subject": "Özel Durum Açıklaması (Genel)",
+   "files": [
+    {
+     "n": 1,
+     "file": "sonuc_1195527_1.pdf",
+     "name": "Halka Arz Satış Sonuçları.pdf",
+     "id": "4028328d8a99cc91018a9b9b87aa0281",
+     "bytes": 120241
+    },
+    {
+     "n": 2,
+     "file": "sonuc_1195527_2.pdf",
+     "name": "İdari Sorumluluğu Bulunan Kişilerin Alımları.pdf",
+     "id": "4028328d8a99cc91018a9b9b87b10282",
+     "bytes": 129109
+    }
+   ]
+  }
+ ],
+ "rejected_results": []
+}

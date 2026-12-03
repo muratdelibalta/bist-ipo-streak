@@ -130,7 +130,21 @@ def main() -> None:
     proc_man = pd.read_csv(pm_path).set_index("code") if pm_path.exists() else pd.DataFrame()
     rm_path = DATA / "manual" / "realised_manual.csv"
     real_man = pd.read_csv(rm_path).set_index("code") if rm_path.exists() else pd.DataFrame(columns=["new_shares_realised"])
+    # (3 Dec 2026, Astra's review) demand and allocation values decided on the page image, each with its document, page
+    # and evidence: demand multiples the equality rule below would withhold, retail shares of a table that splits the
+    # retail group into natural and legal persons, an applicant count the readers could not settle
+    dm_path = DATA / "manual" / "demand_manual.csv"
+    dem_man = {(r.code, r.column): r for r in pd.read_csv(dm_path).itertuples()} if dm_path.exists() else {}
     rows, status, problems = [], [], []
+
+    def manual(code: str, col: str, value, st: str):
+        """The value of data/manual/demand_manual.csv for (code, col) with status M, else the given one."""
+        m = dem_man.get((code, col))
+        if m is None:
+            return value, st
+        problems.append({"code": code, "column": col, "problem": f"entered by hand from {m.document} p. {m.page}: {m.value:g} "
+                         f"(computed or read: {'none' if value is None else f'{value:g}'}); {m.note}"})
+        return float(m.value), "M"
 
     def g(tab: pd.DataFrame, code: str, col: str):
         if code in tab.index and col in tab.columns:
@@ -208,7 +222,8 @@ def main() -> None:
         put("o_free_float_pct", 100 * base / ca if base and ca else None, worst(s_base, s_ca))
         # where the new shares were not read, "existing" is what is left of the offer: an inference, never status A
         put("o_share_existing_pct", 100 * existing / base if (existing is not None and base) else None, worst(s_base, s_new) if new is not None else "B")
-        put("o_has_additional_sale", g(off, c, "has_additional_sale"), "B")
+        # A where the second reading of 3 Dec 2026 read the same flag, M for a manual correction (s3_offer.py)
+        put("o_has_additional_sale", g(off, c, "has_additional_sale"), g(off, c, "has_additional_sale__st") or "B")
         if disc_t0 is not None:
             put("o_valuation_discount_pct", disc_t0, "M")
         else:
@@ -347,11 +362,13 @@ def main() -> None:
                                      f"demanded {dem_nom:,.0f} / planned offer {base:,.0f} = {calc:.4g}: the computed value is used"})
                 dm_total, s_dm = calc, worst(g(res, c, "nom_demand_total__st"), s_base)
         nd_, np__ = g(res, c, "nom_dist_total"), g(res, c, "nom_planned_total")
-        if dm_total is not None and dem_nom and nd_ and np__ and abs(dem_nom - nd_) < 1 and abs(dem_nom - np__) < 1 and g(res, c, "demand_multiple_total_stated") is None:
+        if (dm_total is not None and dem_nom and nd_ and np__ and abs(dem_nom - nd_) < 1 and abs(dem_nom - np__) < 1
+                and g(res, c, "demand_multiple_total_stated") is None and (c, "d_demand_multiple") not in dem_man):
             # the announcement prints the distributed shares in its demand column and states no multiple: the demand
             # is not disclosed, and a multiple of exactly 1 would be an allocation ratio, not a demand measure
             problems.append({"code": c, "column": "d_demand_multiple", "problem": "the announcement gives the distributed amount as the demand and states no multiple: demand not disclosed, withheld"})
             dm_total, s_dm = None, "X"
+        dm_total, s_dm = manual(c, "d_demand_multiple", dm_total, s_dm)
         put("d_demand_multiple", dm_total, s_dm)
         dmr, s_dmr = g(res, c, "demand_multiple_retail"), g(res, c, "demand_multiple_retail__st") or ""
         ph, dh = g(res, c, "nom_planned_retail_high"), g(res, c, "nom_demand_retail_high")
@@ -380,6 +397,7 @@ def main() -> None:
                 ar, s_ar = ar + 100 * drh / nd_, worst(s_ar, g(res, c, "nom_dist_retail_high__st"), g(res, c, "nom_dist_total__st"))
             else:
                 ar, s_ar = None, "X"
+        ar, s_ar = manual(c, "d_alloc_retail_pct", ar, s_ar)
         put("d_alloc_retail_pct", ar, s_ar)
         if g(off, c, "price_range") == 1.0:
             if p_lo and p_hi:
@@ -413,7 +431,7 @@ def main() -> None:
         row.update({"x_shares_offered_nominal": base, "x_new_shares_nominal": new, "x_capital_before": cb, "x_capital_after": ca,
                     "x_mcap_post_tl": mcap_post, "x_sold_nominal": g(off, c, "sold_nominal"), "x_sold_tl": g(off, c, "sold_tl"),
                     "x_new_shares_realised": n_real, "x_capital_after_realised": ca_real, "x_mcap_post_realised_tl": mcap_real,
-                    "x_applicants": g(res, c, "applicants_total"), "x_fiscal_year": g(fin, c, "fy"), "x_balance_sheet_date": g(fin, c, "bs_date"),
+                    "x_applicants": manual(c, "x_applicants", g(res, c, "applicants_total"), "")[0], "x_fiscal_year": g(fin, c, "fy"), "x_balance_sheet_date": g(fin, c, "bs_date"),
                     "x_price_range": g(off, c, "price_range"), "x_price_final": price_final, "x_price_low": p_lo, "x_price_high": p_hi,
                     # the discount at the price the shares were sold at: for a price-range offer linear between the discounts
                     # printed for the floor and the ceiling (the price is linear in the discount); else the report's discount

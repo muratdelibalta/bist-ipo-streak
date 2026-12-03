@@ -43,6 +43,13 @@ def main() -> None:
     only_prospectus = "--prospectus-only" in sys.argv            # the prospectus search alone; the price-report hits are kept
     if only_prospectus:
         codes = no_iz
+    # --codes A,B: search these IPOs only (3 Dec 2026: an IPO added to the universe, HATSN, is searched without asking
+    # KAP again for the others; their hits stay as frozen in kap_search_hits.csv / kap_search_prospectus.csv)
+    if "--codes" in sys.argv:
+        only = set(sys.argv[sys.argv.index("--codes") + 1].split(","))
+        codes = [c for c in codes if c in only]
+        no_iz = [c for c in no_iz if c in only]
+        print(f"searching {codes} only", flush=True)
     uni = docs.universe().set_index("code")
     pros = []
     client = AdaptiveKap()

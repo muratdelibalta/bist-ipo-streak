@@ -1,0 +1,35 @@
+column,cause,ipos
+c_equity_to_assets_pct,input not read: printed in a held document,1
+c_ev_ebitda,input not printed in any held document,1
+c_ev_ebitda,input not read: printed in a held document,39
+c_ev_ebitda,not defined: EBITDA not positive,3
+c_ev_ebitda,not defined: financial company (no 'Hasılat' line; EBITDA not used),10
+c_ev_ebitda,withheld by a check (status X / bounds / units),1
+c_netdebt_ebitda,input not printed in any held document,1
+c_netdebt_ebitda,input not read: printed in a held document,39
+c_netdebt_ebitda,not defined: EBITDA not positive,3
+c_netdebt_ebitda,not defined: financial company (no 'Hasılat' line; EBITDA not used),10
+c_pb,input not read: printed in a held document,1
+c_pe,input not read: printed in a held document,6
+c_pe,not defined: loss in the last fiscal year,9
+c_peg,input not read: printed in a held document,8
+c_peg,not defined: loss in the last fiscal year,8
+c_peg,not defined: profit fell or the year before was a loss,56
+c_profit_margin_pct,input not read: printed in a held document,7
+c_profit_margin_pct,not defined: financial company (no 'Hasılat' line; EBITDA not used),10
+c_revenue_growth_pct,input not read: printed in a held document,9
+c_revenue_growth_pct,not defined: financial company (no 'Hasılat' line; EBITDA not used),10
+c_roe_pct,input not read: printed in a held document,7
+d_demand_multiple_inst,not defined: the offer had no investor-group tranches (sale on the exchange),68
+d_demand_multiple_retail,not defined: the offer had no investor-group tranches (sale on the exchange),68
+d_pb_post,input not read: printed in a held document,1
+d_pe_post,input not read: printed in a held document,6
+d_pe_post,not defined: loss in the last fiscal year,9
+o_proceeds_debt_pct,input not read: printed in a held document,3
+o_proceeds_debt_pct,"not defined: no new shares, the company receives no proceeds",13
+o_proceeds_invest_pct,input not read: printed in a held document,2
+o_proceeds_invest_pct,"not defined: no new shares, the company receives no proceeds",13
+o_proceeds_invest_pct,withheld (status X),2
+o_proceeds_wc_pct,input not read: printed in a held document,3
+o_proceeds_wc_pct,"not defined: no new shares, the company receives no proceeds",13
+o_proceeds_wc_pct,withheld (status X),1

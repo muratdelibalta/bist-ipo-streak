@@ -252,14 +252,19 @@ def main() -> None:
         run(py + ["dataset_v4/qa_gaps.py"], "5e boş hücrelerin arz bazında nedenleri ve belgelerdeki kanıtı")
     out = ROOT / "data" / "v4" / "out" / "dataset_v4.csv"
     digest = hashlib.sha256(out.read_bytes()).hexdigest()
-    (out.parent / "dataset_v4.sha256").write_text(digest + "  dataset_v4.csv\n", encoding="utf-8")
-    # the code and the manual inputs this output was built with (the review of 1 Dec 2026: no code version was kept)
+    (out.parent / "dataset_v4.sha256").write_text(digest + "  dataset_v4.csv\n", encoding="utf-8", newline="\n")
+    # the code and the manual inputs this output was built with (the review of 1 Dec 2026: no code version was kept);
+    # src/ipostreak is included because the steps import it (kap and universe in step 0, features in steps 5 and 6:
+    # the R block and label_known_at), and pyproject.toml / uv.lock because library versions change outputs (3 Dec 2026)
     rows = []
-    for f in sorted(list((ROOT / "dataset_v4").glob("*.py")) + list((ROOT / "data" / "manual").rglob("*.csv"))
+    for f in sorted(list((ROOT / "dataset_v4").glob("*.py")) + list((ROOT / "src" / "ipostreak").glob("*.py"))
+                    + list((ROOT / "data" / "manual").rglob("*.csv"))
                     + list((ROOT / "data" / "manual").glob("*.md")) + [ROOT / "veri_seti_olustur.py"]
-                    + [p for p in (ROOT / "data" / "v4" / "page_readings.csv",) if p.exists()]):
+                    + [p for p in (ROOT / "data" / "v4" / "page_readings.csv", ROOT / "pyproject.toml", ROOT / "uv.lock")
+                       if p.exists()]):
         rows.append(f"{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.relative_to(ROOT).as_posix()}")
-    (out.parent / "code_manifest.sha256").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    # LF line ends on every system, so that `sha256sum -c` reads the file names (3 Dec 2026)
+    (out.parent / "code_manifest.sha256").write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
     print(f"\nbitti: {out}\nsha256 {digest}")
     # step 6: the released data set (v5) = this build minus the columns of the author's feature selection
     if (ROOT / "data" / "manual" / "v5_feature_selection.csv").exists():

@@ -29,7 +29,7 @@ UNLU,net_debt,net debt without the line 'current portion of long-term borrowings
 UNLU,price report,equity is the line 'ana ortaklığa ait özkaynaklar': the table prints no total-equity line and no minority interest
 OYYAT,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
 OYYAT,offer documents,"offered shares: sale announcement 22,530,000, result table 28,200,000, new shares 5,670,000: the result table is kept"
-BASGZ,d_demand_multiple,"the announcement gives the distributed amount as the demand and states no multiple: demand not disclosed, withheld"
+BASGZ,d_demand_multiple,"entered by hand from sonuc_940358_1.pdf p. 2: 1 (computed or read: 1); checked 3 Dec 2026 (Astra's review, read again on the page image): the demand column equals the distribution because every group received what it asked for, not because the demand was left out. Foreign institutions asked for 2.000.000 of 10.500.000 planned, domestic institutions 23.454.644 of 31.500.000, retail 46.926.413 of 63.000.000; the Torunlar group and employees took 102.618.943 against 70.000.000 planned. Total demand 175.000.000 = the offer: 1.00. Second source: SPK, 2021 pay ilk halka arzları özet durum tablosu, row 20 (sheet row 22): talep edilen pay 175.000.000, talebin halka arza oranı 1"
 BASGZ,offer documents,the sale announcement names selling shareholders and no capital increase: all offered shares are existing shares
 SELVA,result announcement,sonuc_943588_1.pdf p1: column 1: comma read as thousands separator in ['employees'] (column adds up)
 SELVA,result announcement,sonuc_943588_1.pdf p1: column 4: comma read as thousands separator in ['employees'] (column adds up)
@@ -47,13 +47,14 @@ GENIL,t0,t0 moved from 2021-07-13 10:17:19 to 2021-07-13 10:18:28: a prospectus 
 GENIL,result announcement,applicants_total: readings differ: narrative=51574; table=51564
 GENIL,price report,"EBITDA 2019-12: the report prints several values (213,009,094, 218,009,094): withheld"
 KZBGY,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
-KZBGY,d_demand_multiple,"the announcement gives the distributed amount as the demand and states no multiple: demand not disclosed, withheld"
+KZBGY,d_demand_multiple,"entered by hand from sonuc_955803_1.pdf p. 1: 1 (computed or read: 1); checked 3 Dec 2026 (Astra's review, read again on the page image): retail asked for 9.941.702 of 36.000.000 planned and received all of it; institutions took 50.058.298 against 24.000.000 planned (the press reported that Sinpas Yapi took 77.71 % of the offer). Total demand 60.000.000 = the offer: 1.00. Second source: SPK, 2021 pay ilk halka arzları özet durum tablosu, row 30 (sheet row 32): talep edilen pay 60.000.000, talebin halka arza oranı 1"
 KZBGY,offer documents,the sale announcement names selling shareholders and no capital increase: all offered shares are existing shares
 KZBGY,price report,"debt_short 2021-03: the balance sheet prints no such line (liabilities read to their total, no other debt line): 0"
 KZBGY,price report,"debt_long 2021-03: the balance sheet prints no such line (liabilities read to their total, no other debt line): 0"
 BRLSM,t0,t0 moved from 2021-08-06 17:28:27 to 2021-08-06 18:46:03: a prospectus part / audit or price report read for the C and O blocks was published later on the day of t0
 BRLSM,net_debt,"net debt stated in the report 70,319,751, borrowings - cash from the balance sheet 68,817,299: 2-6 % apart (another definition); the balance-sheet value is published"
 ORCAY,price report,"balance sheet 2021-03: total assets 219,236,052 differ from total liabilities and equity 182,106,593: withheld"
+YEOTK,d_alloc_retail_pct,"entered by hand from sonuc_961151_1.pdf p. 1: 99.7686 (computed or read: 99.7); Astra's review, 3 Dec 2026, read again on the page image: domestic retail = natural persons 4.985.073 lots + non-institutional legal persons 3.357 lots, the same group as the investor count 121.211 (121.131 + 80; the text says 'yurt içi gerçek ve tüzel kişi olarak 121.211 yatırımcı'); 4.988.430 / 5.000.000 = 99.7686 %. The reader had taken the natural persons' 99,70 % only"
 YEOTK,result announcement,retail = natural persons + legal persons that are not institutions (two rows added)
 TEZOL,net_debt,"net debt stated in the report 24,595,004, borrowings - cash from the balance sheet -37,463,456: they differ (a borrowing line not read, or another definition), withheld"
 TEZOL,offer documents,the sale announcement names selling shareholders and no capital increase: all offered shares are existing shares
@@ -77,6 +78,7 @@ ULUFA,result announcement,"corrected announcement used: 975535 (08.11.2021 10:25
 ULUFA,result announcement,additional_sale_nominal: readings differ: narrative=4.1e+07; narrative=7.5e+06; narrative=4.85e+07; narrative=4.1e+07; narrative=4.1e+07; narrative=4.85e+07
 ELITE,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
 ISSEN,net_debt,"net debt stated in the report 406,061,834, borrowings - cash from the balance sheet 453,378,006: they differ (a borrowing line not read, or another definition), withheld"
+ISSEN,x_applicants,"entered by hand from sonuc_977700_1.pdf p. 2: 85082 (computed or read: none); Astra's review, 3 Dec 2026, read again on the page image: total of the 'Talep / Yatırımcı Sayısı' column (81.028 + 3.767 + 150 + 137 + 0); 79.708 received shares. The two readings of the reader had disagreed (status X)"
 ISSEN,result announcement,sonuc_977700_1.pdf p2: additional-sale column next to the planned allocation: not used
 ISSEN,result announcement,applicants_total: readings differ: narrative=75908; narrative=3527; table=85082
 ISSEN,result announcement,additional_sale_nominal: readings differ: narrative=5.17e+06; narrative=1.12975e+07; narrative=9.9505e+06; narrative=517000
@@ -90,6 +92,7 @@ MIATK,result announcement,"sonuc_978449_1.pdf p1: column 2: comma read as thousa
 MIATK,result announcement,sonuc_978449_1.pdf p1: one section with three numbers: head count < nominal < value in TL; the TL column is not used
 MOBTL,price report,"EBITDA 2020-12: the report prints several values (132,888,428, 132,900,000): withheld"
 KONKA,offer documents,the sale announcement names selling shareholders and no capital increase: all offered shares are existing shares
+PCILT,d_alloc_retail_pct,"entered by hand from sonuc_979759_1.pdf p. 1: 99.8517 (computed or read: 99.83); same table form as YEOTK, found by a search of all result announcements on 3 Dec 2026 (no third one): natural persons 11.470.898 + legal persons 2.721 lots, the group of the investor count 178.245 (178.204 + 41; the text says 'yurt içi gerçek ve tüzel kişi olarak 178.245 yatırımcı'); 11.473.619 / 11.490.659 = 99.8517 %. The reader had taken the natural persons' 99,83 % only"
 PCILT,result announcement,retail = natural persons + legal persons that are not institutions (two rows added)
 PCILT,price report,balance sheet: the table on ftr_978820_1.pdf p20 runs to 2020-12 but a column of the table could not be dated (year unknown); an older column is not published
 PCILT,price report,"several income statements for 2020-12 with different revenue (519,987,832, 630,332,982): the first one in the report is used"
@@ -146,9 +149,9 @@ HKTM,t0,t0 moved from 2022-08-05 19:48:47 to 2022-08-05 20:40:13: a prospectus p
 HKTM,offer documents,"offered shares: sale announcement 500,000, result table 12,000,000, new shares 10,000,000: the result table is kept"
 SNICA,offer documents,"price 20.03: manual entry (izahname_1079650_1.pdf p28: 'satış fiyatı 20,03 TL olarak belirlenmiştir'; also tssd_1079665_1 p1 and ftr_1079655_1 p27 (bulletin base price 20,04); Astra's check of 2 Dec 2026, read again on the page text)"
 BRKVY,price report,"balance sheet with total assets of 604,972: printed in thousand or million TL, unit unknown, withheld"
-AHGAZ,net_debt,"net debt stated in the report 622,884,476, borrowings - cash from the balance sheet 1,019,181,744: they differ (a borrowing line not read, or another definition), withheld"
 TERA,net_debt,only one of the two borrowing lines was read: net debt not computed
 TERA,price report,balance sheet: the table on ftr_1086755_1.pdf p12 runs to 2022-06 but total assets or equity of its newest column (2022-06) could not be read; nothing published
+AHGAZ,net_debt,"net debt stated in the report 622,884,476, borrowings - cash from the balance sheet 1,019,181,744: they differ (a borrowing line not read, or another definition), withheld"
 EYGYO,t0,t0 moved from 2022-12-19 18:57:11 to 2022-12-19 20:08:43: a prospectus part / audit or price report read for the C and O blocks was published later on the day of t0
 EYGYO,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
 TNZTP,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
@@ -166,12 +169,12 @@ AKFYE,offer documents,the sale announcement names selling shareholders and no ca
 EKSUN,t0,t0 moved from 2023-03-10 18:44:58 to 2023-03-10 18:52:08: a prospectus part / audit or price report read for the C and O blocks was published later on the day of t0
 EKSUN,ebitda,"EBITDA printed in the report 161,801,234, operating profit + depreciation 482,467,694: more than 10 % apart; the report's own EBITDA is used"
 EKSUN,price report,equity is the line 'ana ortaklığa ait özkaynaklar': the table prints no total-equity line and no minority interest
-CVKMD,ebitda,"EBITDA printed in the report 481,804,225, operating profit + depreciation 420,535,228: more than 10 % apart; the report's own EBITDA is used"
 KOPOL,result announcement,"corrected announcement used: 1134913 (10.04.2023 13:20:46) was followed by 1135485 (10.04.2023 16:33:01); head count 1.72915e+06 -> 1.72915e+06; numbers that differ: count_D:inst_dom, count_D:total, count_T:inst_dom, count_T:total"
 KOPOL,price report,discount: several plain discounts; the one on the 'Değerleme Sonucu' page is taken
 KOPOL,price report,discount: the report never says 'halka arz iskontosu'; taken from a plain 'iskonto' next to 'halka arz'
 KOPOL,price report,"EBITDA 2022-12: the report prints several values (34,540,193, 571,647,101): withheld"
 KOPOL,price report,"EBITDA 2021-12: the report prints several values (28,405,275, 251,210,572): withheld"
+CVKMD,ebitda,"EBITDA printed in the report 481,804,225, operating profit + depreciation 420,535,228: more than 10 % apart; the report's own EBITDA is used"
 GRTRK,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
 CWENE,c_peg,"value 0.0004196 outside the plausible range [0.0005, 100], inputs verified on the page image (data/manual/bounds_verified.csv): published"
 CWENE,result announcement,additional_sale_nominal: readings differ: narrative=5e+06; narrative=2.5e+07
@@ -189,13 +192,13 @@ KLSER,net_debt,"net debt stated in the report 1,730,710,526, borrowings - cash f
 KLSER,offer documents,"capital_before 405,388,196: manual entry (tssd_1172860_1.pdf p1: '405.388.195,51 TL'den 514.778.660,51 TL'ye'; Astra's check of 2 Dec 2026, read again on the page text)"
 KLSER,offer documents,"capital_after 514,778,661: manual entry (tssd_1172860_1.pdf p1: same sentence; Astra's check of 2 Dec 2026, read again on the page text)"
 KLSER,price report,income statement: the table on ftr_1172861_1.pdf p15 runs to 2022-12 but a column of the table could not be dated (year unknown); an older year is not published
-IZENR,result announcement,additional_sale_nominal: readings differ: narrative=2.302e+07; narrative=1.3812e+08
-IZENR,price report,discount: the report never says 'halka arz iskontosu'; taken from a plain 'iskonto' next to 'halka arz'
 OFSYM,net_debt,"net debt stated in the report 1,129,301,230, borrowings - cash from the balance sheet 1,343,044,045: they differ (a borrowing line not read, or another definition), withheld"
 OFSYM,price report,discount: several plain discounts; the one on the 'Değerleme Sonucu' page is taken
 OFSYM,price report,discount: the report never says 'halka arz iskontosu'; taken from a plain 'iskonto' next to 'halka arz'
 OFSYM,price report,"EBITDA 2022-12: the report prints several values (520,022,852, 539,438,413): withheld"
 OFSYM,price report,"EBITDA 2021-12: the report prints several values (162,118,613, 228,664,123): withheld"
+IZENR,result announcement,additional_sale_nominal: readings differ: narrative=2.302e+07; narrative=1.3812e+08
+IZENR,price report,discount: the report never says 'halka arz iskontosu'; taken from a plain 'iskonto' next to 'halka arz'
 TATEN,ebitda,"EBITDA printed in the report 465,205,305, operating profit + depreciation 403,681,274: more than 10 % apart; the report's own EBITDA is used"
 BYDNR,net_debt,"net debt stated in the report 236,244,584, borrowings - cash from the balance sheet -18,287,044: they differ (a borrowing line not read, or another definition), withheld"
 BYDNR,ebitda,"EBITDA printed in the report 181,273,015, operating profit + depreciation 162,844,489: more than 10 % apart; the report's own EBITDA is used"
@@ -204,6 +207,7 @@ TARKM,net_debt,net debt without the line 'current portion of long-term borrowing
 GIPTA,net_debt,"net debt stated in the report 103,627,782, borrowings - cash from the balance sheet -108,925,524: 2-6 % apart (another definition); the balance-sheet value is published"
 ADGYO,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
 ADGYO,c_revenue_growth_pct,"value 5941 outside the plausible range [-100, 5000], inputs verified on the page image (data/manual/bounds_verified.csv): published"
+HATSN,price report,equity is the line 'ana ortaklığa ait özkaynaklar': the table prints no total-equity line and no minority interest
 DMRGD,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
 DOFER,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
 MHRGY,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
@@ -228,7 +232,9 @@ CATES,price report,equity is the line 'ana ortaklığa ait özkaynaklar': the ta
 KBORU,net_debt,"net debt stated in the report 328,427,376, borrowings - cash from the balance sheet 345,997,072: 2-6 % apart (another definition); the balance-sheet value is published"
 MEGMT,t0,t0 moved from 2023-12-04 19:24:09 to 2023-12-04 19:28:18: a prospectus part / audit or price report read for the C and O blocks was published later on the day of t0
 MEGMT,net_debt,"net debt stated in the report 1,606,439,728, borrowings - cash from the balance sheet 1,489,612,045: they differ (a borrowing line not read, or another definition), withheld"
+MEGMT,d_demand_multiple,"multiple printed in the announcement 3.348, demanded 210,113,700 / planned offer 53,000,000 = 3.964: the computed value is used"
 MEGMT,result announcement,additional_sale_nominal: readings differ: narrative=6.275e+07; narrative=6.275e+07; narrative=9.75e+06
+MEGMT,offer documents,"offered shares 53,000,000: manual entry, replaces 62,750,000 (tssd_1222128_1.pdf p1)"
 AVPGY,offer documents,price: bulletin base price 55.10 is the offer price 55.08 rounded to the price tick; the documents' price is used
 AVPGY,offer documents,"offered shares: sale announcement 35,000,000, result table 100,000,000, new shares 65,000,000: the result table is kept"
 PATEK,net_debt,net debt without the line 'current portion of long-term borrowings' (not printed or not read) and no net debt table in the report to check against
@@ -272,7 +278,9 @@ CEMZY,price report,"net_profit 511,866,566 is more than 20 times revenue 1,898,7
 CEMZY,price report,"gross profit above revenue: the lines read as revenue and gross profit do not belong to one statement, income statement withheld"
 BINBN,price report,"revenue_prev 2022-12: the second OCR pass reads another number than 562,347,555: withheld"
 CGCAM,price report,equity is the line 'ana ortaklığa ait özkaynaklar': the table prints no total-equity line and no minority interest
+ARMGD,d_demand_multiple,"multiple printed in the announcement 1.268, demanded 69,724,006 / planned offer 45,830,000 = 1.521: the computed value is used"
 ARMGD,result announcement,additional_sale_nominal: readings differ: narrative=9.166e+06; narrative=5.4996e+07; narrative=549960
+ARMGD,offer documents,"offered shares 45,830,000: manual entry, replaces 54,996,000 (tssd_1367809_1.pdf p1)"
 GLRMK,t0,t0 moved from 2024-12-31 10:23:25 to 2024-12-31 10:24:25: a prospectus part / audit or price report read for the C and O blocks was published later on the day of t0
 GLRMK,result announcement,additional_sale_nominal: readings differ: narrative=6.46e+06; narrative=3.23e+07
 GLRMK,offer documents,"offered shares: sale announcement 6,460,000, result table 32,300,000, new shares 22,600,000: the result table is kept"
@@ -301,7 +309,7 @@ ENDAE,t0,t0 moved from 2025-01-29 12:31:50 to 2025-01-29 12:32:56: a prospectus 
 ENDAE,net_debt,"net debt stated in the report 367,757,980, borrowings - cash from the balance sheet -263,864,819: they differ (a borrowing line not read, or another definition), withheld"
 ENDAE,result announcement,"corrected announcement used: 1391165 (10.02.2025 10:27:08) was followed by 1391536 (10.02.2025 17:10:34); head count 286913 -> 286914; numbers that differ: count_D:inst_dom, count_D:total, count_T:inst_dom, count_T:total, nom_D:inst_dom, nom_D:total, nom_T:inst_dom, nom_T:total"
 ENDAE,price report,"EBITDA 2023-12: the report prints several values (478,352,394, 596,670,945): withheld"
-BALSU,d_demand_multiple,"the announcement gives the distributed amount as the demand and states no multiple: demand not disclosed, withheld"
+BALSU,d_demand_multiple,"entered by hand from sonuc_1393175_1.pdf p. 1: 1 (computed or read: 1); checked 3 Dec 2026 (Astra's review, read again on the page image): every group's demand equals its distribution (retail 168.334.375, domestic institutions 92.745.625, foreign institutions 16.920.000 against 55.600.000 planned); total demand 278.000.000 = the offer: 1.00. The press reported that retail investors received all the lots they asked for because participation was low (Midas, Rota Borsa, 17 Feb 2025). No SPK table for 2025 is published yet"
 BALSU,price report,equity is the line 'ana ortaklığa ait özkaynaklar': the table prints no total-equity line and no minority interest
 BALSU,price report,"EBITDA 2023-12: the report prints several values (43,085,408, 1,295,631,920, 1,954,000,000): withheld"
 BALSU,price report,"EBITDA 2022-12: the report prints several values (4,000,000, 30,719,737, 641,090,529): withheld"
@@ -321,6 +329,7 @@ NETCD,price report,equity is the line 'ana ortaklığa ait özkaynaklar': the ta
 ATATR,net_debt,"net debt stated in the report 213,733,151, borrowings - cash from the balance sheet -439,974,927: they differ (a borrowing line not read, or another definition), withheld"
 ATATR,result announcement,sonuc_1556993_1.pdf p1: irregular column order: roles from the sizes of the five integer columns
 EMPAE,net_debt,only one of the two borrowing lines was read: net debt not computed
+EMPAE,offer documents,"additional sale flag 0: manual entry, replaces 1.0 (manual: izahname_1556689_1.pdf p2)"
 GENKM,price report,"several income statements for 2024-12 with different revenue (4,756,900,000, 4,756,945,383): the first one in the report is used"
 GENKM,price report,EBITDA 2024-12: printed only in tables that cannot be tied to the issuer's income statement (the report prints several companies): withheld
 GENKM,price report,EBITDA 2023-12: printed only in tables that cannot be tied to the issuer's income statement (the report prints several companies): withheld

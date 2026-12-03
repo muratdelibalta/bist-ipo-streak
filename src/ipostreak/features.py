@@ -106,7 +106,10 @@ def recent_market_block(code: str, t: pd.Timestamp, labels: pd.DataFrame, calend
                         mkt: pd.Series, universe: pd.DataFrame) -> dict:
     """Recent-market features as they were public at time ``t``: earlier IPOs enter with the closes observed by t
     only (a running streak counts as 'at least k'); market returns use closes before t."""
-    lab = labels[(pd.to_datetime(labels.first_day) < t) & (labels.code != code)].sort_values("first_day")
+    # sorted by first day, then by code: IPOs listed on the same day (14 days in the sample) must enter the last-5 and
+    # last-10 windows in the same order whatever the row order of the input (3 Dec 2026: adding HATSN reordered the rows
+    # and swapped TERA/AHGAZ, both 22.12.2022, at the edge of the window of EKSUN and AKFYE)
+    lab = labels[(pd.to_datetime(labels.first_day) < t) & (labels.code != code)].sort_values(["first_day", "code"], kind="stable")
     states = [pit_state(int(s), observed_closes(pd.Timestamp(fd), t, calendar)) for s, fd in zip(lab.streak, lab.first_day)]
     obs = np.array([s[0] for s in states]) if states else np.array([])
     ended = np.array([s[1] for s in states]) if states else np.array([], dtype=bool)

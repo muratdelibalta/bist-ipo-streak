@@ -1,0 +1,196 @@
+tssd+ftr in the index: 754 | linked to an IPO: 559 | unlinked: 195
+tssd 892231 2020-12-09 | CARREFOURSA CARREFOUR SABANCI TİCARET  | CRFSA          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 892240 2020-12-09 | İNFO YATIRIM MENKUL DEĞERLER A.Ş.      | INFO, IYF      | Tasarruf Sahiplerine Satış Duyurusu
+tssd 892900 2020-12-11 | ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE | ARZUM          | ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE TİCARET A.Ş. TASARRUF SAHİPLERİNE SATIŞ DUYURUSU.
+tssd 892901 2020-12-11 | ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE | ARZUM          | ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE TİCARET A.Ş. TASARRUF SAHİPLERİNE SATIŞ DUYURUSU
+ftr  892907 2020-12-11 | YAPI KREDİ YATIRIM MENKUL DEĞERLER  A. | YKR, YKYAT     | Arzum Elektrikli Ev Aletleri Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu
+tssd 892908 2020-12-11 | YAPI KREDİ YATIRIM MENKUL DEĞERLER  A. | YKR, YKYAT     | Arzum Elektrikli Ev Aletleri Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu
+tssd 893666 2020-12-17 | TÜRKİYE KALKINMA VE YATIRIM BANKASI A. | KLN, KLNMA     | Tasarruf Sahiplerine Satış Duyurusu
+tssd 894732 2020-12-24 | BANTAŞ BANDIRMA AMBALAJ SANAYİ TİCARET | BNTAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 897020 2021-01-05 | MERKO GIDA SANAYİ VE TİCARET A.Ş.      | MERKO          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 901458 2021-01-12 | TRABZONSPOR SPORTİF YATIRIM VE FUTBOL  | TSPOR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 901468 2021-01-12 | TRABZONSPOR SPORTİF YATIRIM VE FUTBOL  | TSPOR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 905256 2021-01-28 | HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKL | HDFGS          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 905257 2021-01-28 | DOĞTAŞ KELEBEK MOBİLYA SANAYİ VE TİCAR | DGNMO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 906930 2021-02-02 | PERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş | TEHOL          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 912777 2021-02-25 | İHLAS HOLDİNG A.Ş.                     | IHLAS          | Tasarruf Sahiplerine Satış Duyurusu hk.
+tssd 913972 2021-03-01 | AKDENİZ YATIRIM HOLDİNG A.Ş.           | AKYHO          | Tasarruf Sahiplerine Satış Duyurusu Hakkında
+tssd 914456 2021-03-02 | BURSA ÇİMENTO FABRİKASI A.Ş.           | BUCIM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 916808 2021-03-10 | AKSU ENERJİ VE TİCARET A.Ş.            | AKSUE          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 917820 2021-03-12 | EMEK ELEKTRİK ENDÜSTRİSİ A.Ş.          | EMKEL          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 918418 2021-03-16 | OSTİM ENDÜSTRİYEL YATIRIMLAR VE İŞLETM | OSTIM          | Rüçhan Haklarının Kullanımından Sonra Kalan A ve B Grubu Payların Satışı Hk.
+tssd 918733 2021-03-17 | ÇEMAŞ DÖKÜM SANAYİ A.Ş.                | CEMAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 918737 2021-03-17 | AKİŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş | AKSGY          | Tasarruf Sahiplerine Satış Duyurusu
+ftr  922095 2021-03-31 | GLOBAL MENKUL DEĞERLER  A.Ş.           | GLB, GLBMD     | Tureks Turizm Taşımacılık A.Ş. nin Fiyat Tespit Raporu
+tssd 928745 2021-04-16 | İZMİR DEMİR ÇELİK SANAYİ A.Ş.          | IZMDC          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 929086 2021-04-19 | FORMET ÇELİK KAPI SANAYİ VE TİCARET A. | FORMT          | Tasarruf sahiplerine satış duyurusu
+tssd 929349 2021-04-20 | FORMET ÇELİK KAPI SANAYİ VE TİCARET A. | FORMT          | Tasarruf sahiplerine satış duyurusu
+tssd 929596 2021-04-20 | FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOT | FLAP           | Tasarruf Sahiplerine Satış Duyurusu
+tssd 930134 2021-04-21 | GÜLER YATIRIM HOLDİNG A.Ş.             | GLRYH          | Tasarrfuf sahiplerine satış duyurusu
+tssd 932263 2021-04-29 | DAGİ GİYİM SANAYİ VE TİCARET A.Ş.      | DAGI           | Tasarruf Sahiplerine Satış Duyurusu .
+tssd 934068 2021-05-03 | DENİZ GAYRİMENKUL YATIRIM ORTAKLIĞI A. | DZGYO          | Tasarruf Sahiplerine Satış Duyurusu Hakkında
+tssd 936691 2021-05-18 | TEKNOSA İÇ VE DIŞ TİCARET A.Ş.         | TKNSA          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 936726 2021-05-18 | HEKTAŞ TİCARET T.A.Ş.                  | HEKTS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 943240 2021-06-21 | İHLAS GAZETECİLİK A.Ş.                 | IHGZT          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 943723 2021-06-23 | ATAKULE GAYRİMENKUL YATIRIM ORTAKLIĞI  | AGYO           | Tasarruf Sahiplerine Satış Duyurusu
+tssd 943733 2021-06-23 | YEŞİL YATIRIM HOLDİNG A.Ş.             | YESIL          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 943948 2021-06-24 | VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A. | VKGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 943949 2021-06-24 | METEMTUR YATIRIM ENERJİ TURİZM VE İNŞA | BLUME          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 944831 2021-06-29 | MERİT TURİZM YATIRIM VE İŞLETME A.Ş.   | MERIT          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı hk.
+tssd 945008 2021-06-30 | MERİT TURİZM YATIRIM VE İŞLETME A.Ş.   | MERIT          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı hk.
+tssd 948950 2021-07-08 | PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A. | PEKGY          | Bedelli Sermaye Artırımında Kullanılmayan Payların Borsa Birincil Piyasa Satış Tarihleri
+tssd 949967 2021-07-09 | MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A. | MRGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 951766 2021-07-26 | İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI | IDGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 954471 2021-08-03 | OYAK YATIRIM MENKUL DEĞERLER A.Ş.      | OYA, OYYAT     | Girişim Elektirik Sanayi Taahhüt veTicaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu Hakkında
+tssd 956932 2021-08-10 | DENGE YATIRIM HOLDİNG A.Ş.             | DENGE          | Tasarruf Sahiplerine satış Duyurusu
+tssd 958925 2021-08-18 | AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A. | AKFGY          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 959260 2021-08-19 | GLOBAL YATIRIM HOLDİNG A.Ş.            | GLYHO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 960177 2021-08-24 | ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A. | ODAS           | Tasarruf Sahiplerine Satış Duyurusu
+tssd 960550 2021-08-26 | SÖKTAŞ TEKSTİL SANAYİ VE TİCARET A.Ş.  | SKTAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 960763 2021-08-27 | DARDANEL ÖNENTAŞ GIDA SANAYİ A.Ş.      | DARDL          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 960772 2021-08-27 | GSD DENİZCİLİK GAYRİMENKUL İNŞAAT SANA | GSDDE          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 960839 2021-08-27 | KRİSTAL KOLA VE MEŞRUBAT SANAYİ TİCARE | KRSTL          | Tasarruf Sahiplerine Satış Duyurusu hk
+tssd 963136 2021-09-10 | ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.      | ZOREN          | Tasarruf Sahipleri Satış Duyurusu
+tssd 963393 2021-09-13 | KATMERCİLER ARAÇ ÜSTÜ EKİPMAN SANAYİ V | KATMR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 964081 2021-09-16 | TSKB GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş | TSGYO          | Tasarruf Sahiplerine Satış Duyurusu Hakkında
+ftr  972351 2021-10-26 | OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.   | OMD, OSMEN     | Fiyat Tespit Raporu-Rev
+tssd 974669 2021-11-04 | INVEO YATIRIM HOLDİNG A.Ş.             | INVEO          | Inveo Yatırım Holding A.Ş. Tasarruf Sahiplerine Satış Duyurusu
+tssd 975686 2021-11-08 | ALTINYAĞ MADENCİLİK VE ENERJİ YATIRIML | RUZYE          | Tasarruf Sahipleri Satış Duyurusu
+ftr  976801 2021-11-10 | GİMAT MAĞAZACILIK SANAYİ VE TİCARET A. | GMTAS          | Gimat Mağazacılık San. ve Tic. A.Ş. Fiyat Tespit Raporu
+tssd 977982 2021-11-16 | ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET | ANELE          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 978444 2021-11-18 | FRİGO-PAK GIDA MADDELERİ SANAYİ VE TİC | FRIGO          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 978445 2021-11-18 | FRİGO-PAK GIDA MADDELERİ SANAYİ VE TİC | FRIGO          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 979500 2021-11-24 | ADESE GAYRİMENKUL YATIRIM A.Ş.         | ADESE          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 981401 2021-12-07 | DOĞUSAN BORU SANAYİİ VE TİCARET A.Ş.   | DOGUB          | Şirketin Tasarrruf sahipleri sirküsü ekte sunulmuştur.
+tssd 982708 2021-12-10 | DOĞUSAN BORU SANAYİİ VE TİCARET A.Ş.   | DOGUB          | Kalan payların Birincil piyasada satışın tamamlanması hk.
+tssd 982917 2021-12-13 | BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş. | BAGFS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 983897 2021-12-17 | METRO TİCARİ VE MALİ YATIRIMLAR HOLDİN | METRO          | Tasarruf Sahiplerine Satış Duyurusu
+ftr  984495 2021-12-18 | TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.    | TSK, TSKB      | Kimteks Poliüretan Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu
+ftr  984496 2021-12-18 | TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.    | TSK, TSKB      | Kimteks Poliüretan Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu
+ftr  984497 2021-12-18 | TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.    | TSK, TSKB      | Kimteks Poliüretan Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporu
+tssd 986566 2021-12-28 | TÜRKİYE KALKINMA VE YATIRIM BANKASI A. | KLN, KLNMA     | Tasarruf Sahiplerine Satış Duyurusu
+tssd 988891 2022-01-05 | VAKIF FİNANSAL KİRALAMA A.Ş.           | VAKFN          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1000818 2022-02-10 | DERİMOD KONFEKSİYON AYAKKABI DERİ SANA | DERIM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1002703 2022-02-18 | BAŞTAŞ BAŞKENT ÇİMENTO SANAYİ VE TİCAR | BASCM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1003398 2022-02-22 | KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A. | KLGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1006428 2022-03-02 | A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜN | AVOD           | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1006473 2022-03-02 | BURSA ÇİMENTO FABRİKASI A.Ş.           | BUCIM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1010997 2022-03-17 | HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş | HLGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1024718 2022-04-28 | OYLUM SINAİ YATIRIMLAR A.Ş.            | OYLUM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1029610 2022-05-12 | ALBARAKA TÜRK KATILIM BANKASI A.Ş.     | ALBRK, ALK     | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1032900 2022-05-27 | MARTI OTEL İŞLETMELERİ A.Ş.            | MARTI          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1037908 2022-06-17 | DÖKTAŞ DÖKÜMCÜLÜK TİCARET VE SANAYİ A. | DOKTA          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1047304 2022-07-22 | İZMİR FIRÇA SANAYİ VE TİCARET A.Ş.     | IZFAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1074629 2022-10-27 | HEKTAŞ TİCARET T.A.Ş.                  | HEKTS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1079343 2022-11-11 | AKSİGORTA A.Ş.                         | AKGRT          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 1079818 2022-11-14 | AKSİGORTA A.Ş.                         | AKGRT          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 1082249 2022-11-25 | HUB GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞ | HUBVC          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1083385 2022-12-01 | BAŞTAŞ BAŞKENT ÇİMENTO SANAYİ VE TİCAR | BASCM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1087457 2022-12-15 | TÜRKİYE KALKINMA VE YATIRIM BANKASI A. | KLN, KLNMA     | Tasarruf Sahiplerine Satış Duyurusu
+ftr  1088237 2022-12-16 | TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş. | TAC, TCRYT     | Tacirler Menkul Değerler A.Ş. Tarafından Hazırlanan Fiyat Tespit Raporu 1. Kısım
+ftr  1088238 2022-12-16 | TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş. | TAC, TCRYT     | Tacirler Menkul Değerler A.Ş. Tarafından Hazırlanan Fiyat Tespit Raporu 2. Kısım
+tssd 1091055 2022-12-29 | GEDİK YATIRIM MENKUL DEĞERLER A.Ş.     | GEDIK          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1093720 2023-01-05 | EURO YATIRIM HOLDİNG A.Ş.              | EUHOL          | Tasarruf Sahiplerine Satış Duyurusu hk.
+tssd 1095315 2023-01-06 | BİRLİK MENSUCAT TİCARET VE SANAYİ İŞLE | BRMEN          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1113018 2023-02-13 | YAPI KREDİ YATIRIM MENKUL DEĞERLER  A. | YKR, YKYAT     | Göknur Gıda Halka Arz Tarihi Hakkında
+tssd 1116742 2023-02-24 | YAPI KREDİ YATIRIM MENKUL DEĞERLER  A. | YKR, YKYAT     | Göknur Gıda Halka Arz Tarihi Hakkında
+tssd 1129705 2023-03-30 | KATMERCİLER ARAÇ ÜSTÜ EKİPMAN SANAYİ V | KATMR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1144834 2023-05-02 | MEGA POLİETİLEN KÖPÜK SANAYİ VE TİCARE | MEGAP          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1152643 2023-05-22 | EGE SERAMİK SANAYİ VE TİCARET A.Ş.     | EGSER          | Tasarruf sahiplerine satış duyurusu
+tssd 1163810 2023-07-03 | VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A. | VKGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1165211 2023-07-04 | ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.      | ZOREN          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1165876 2023-07-05 | SÖKTAŞ TEKSTİL SANAYİ VE TİCARET A.Ş.  | SKTAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1175743 2023-07-27 | FORMET METAL VE CAM SANAYİ A.Ş.        | FORMT          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1177185 2023-07-31 | REYSAŞ TAŞIMACILIK VE LOJİSTİK TİCARET | RYSAS          | Tasarruf Sahiplerine Satış Duyurusu
+ftr  1182741 2023-08-09 | QNB FİNANS YATIRIM MENKUL DEĞERLER A.Ş | FNY, QNBIN     | Aztek Teknoloji Ürünleri Ticaret A.Ş. Fiyat Tespit Raporuna İlişkin 2. Değerlendirme Raporu
+tssd 1190743 2023-09-01 | GALATASARAY SPORTİF SINAİ VE TİCARİ YA | GSRAY          | Bedelli Sermaye Artırımından Kalan Payların Satışına İlişkin Tasarruf Sahiplerine Satış Duyurusu
+tssd 1207973 2023-10-20 | DERLÜKS YATIRIM HOLDİNG A.Ş.           | DERHL          | Tasarruf sahiplerine satış duyurusu
+tssd 1208881 2023-10-24 | TRABZONSPOR SPORTİF YATIRIM VE FUTBOL  | TSPOR          | Bedelli Sermaye Artırımından Kalan Payların Satışına İlişkin Tasarruf Sahiplerine Satış Duyurusu
+ftr  1212012 2023-10-30 | TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş. | TAC, TCRYT     | Fiyat Tespit Raporu 1.Kısım
+ftr  1212013 2023-10-30 | TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş. | TAC, TCRYT     | Fiyat tespit raporu sorumluluk beyanı
+ftr  1212014 2023-10-30 | TACİRLER YATIRIM MENKUL DEĞERLER  A.Ş. | TAC, TCRYT     | Fiyat Tespit Raporu 2. Kısım
+tssd 1213943 2023-11-03 | KRON TEKNOLOJİ A.Ş.                    | KRONT          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1219132 2023-11-21 | DÖKTAŞ DÖKÜMCÜLÜK TİCARET VE SANAYİ A. | DOKTA          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1230523 2023-12-29 | AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A. | AKFGY          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1230549 2023-12-29 | EMEK ELEKTRİK ENDÜSTRİSİ A.Ş.          | EMKEL          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1232319 2024-01-04 | EGE SERAMİK SANAYİ VE TİCARET A.Ş.     | EGSER          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1241000 2024-01-17 | HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş | HLGYO          | Tasarruf Sahiplerine Satış Duyurusu (Satılmayan rüçhan hakları hk)
+tssd 1243544 2024-01-30 | METEMTUR YATIRIM ENERJİ TURİZM VE İNŞA | BLUME          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 1248057 2024-02-08 | LORAS HOLDİNG A.Ş.                     | LRSHO          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 1248894 2024-02-12 | SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.     | SEKUR          | Yeni pay alma haklarının kullanılmasından sonra kalan payların borsada satışı
+tssd 1249051 2024-02-13 | TRABZONSPOR SPORTİF YATIRIM VE FUTBOL  | TSPOR          | Bedelli Sermaye Artırımından Kalan Payların Satışına İlişkin Tasarruf Sahiplerine Satış Duyurusu
+tssd 1249466 2024-02-14 | AKSU ENERJİ VE TİCARET A.Ş.            | AKSUE          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1253562 2024-03-01 | MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE A | MNDTR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1258131 2024-03-12 | DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A | DMSAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1271755 2024-04-15 | TÜRKİYE KALKINMA VE YATIRIM BANKASI A. | KLN, KLNMA     | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1271771 2024-04-15 | VAKIF FİNANSAL KİRALAMA A.Ş.           | VAKFN          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1290580 2024-05-24 | HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.   | HUNER          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1302892 2024-06-28 | ŞEKERBANK T.A.Ş.                       | SEK, SKBNK     | Tasarruf Sahiplerine Satış Tarihleri Hk.
+tssd 1313726 2024-07-18 | BEŞİKTAŞ FUTBOL YATIRIMLARI SANAYİ VE  | BJKAS          | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul Birincil Piyasa'da Satışı
+tssd 1323232 2024-08-09 | CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETL | CONSE          | Tasarruf Sahiplerine Satış Duyurusu Hakkında
+tssd 1323524 2024-08-09 | KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHEN | KONTR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1327745 2024-08-26 | SEYİTLER KİMYA SANAYİ A.Ş.             | SEYKM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1327892 2024-08-26 | SEYİTLER KİMYA SANAYİ A.Ş.             | SEYKM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1329540 2024-09-03 | İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI | IDGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1333480 2024-09-12 | AKDENİZ YATIRIM HOLDİNG A.Ş.           | AKYHO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1339517 2024-10-01 | TRABZONSPOR SPORTİF YATIRIM VE FUTBOL  | TSPOR          | Bedelli Sermaye Artırımından Kalan Payların Satışına İlişkin Tasarruf Sahiplerine Satış Duyurusu.
+tssd 1341617 2024-10-03 | HEKTAŞ TİCARET T.A.Ş.                  | HEKTS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1342266 2024-10-04 | HEKTAŞ TİCARET T.A.Ş.                  | HEKTS          | Tasarruf Sahiplerine Satış Duyurusu / Kullanılmayan rüçhan hakkı tutarının virgül sonrası gösterimi üç haneli olarak düz
+tssd 1368477 2024-12-25 | BATISÖKE SÖKE ÇİMENTO SANAYİİ T.A.Ş.   | BSOKE          | Kullanılmayan Payların Satış Süresi Hk.
+tssd 1368731 2024-12-26 | QNB FİNANSAL KİRALAMA A.Ş.             | QNBFK          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1371192 2025-01-02 | FENERBAHÇE FUTBOL A.Ş.                 | FENER          | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul'da Satışı Hk.
+tssd 1378923 2025-01-10 | TAT GIDA SANAYİ A.Ş.                   | TATGD          | Tasarruf Sahiplerine Satış Duyurusu
+ftr  1382371 2025-01-17 | İNFO YATIRIM MENKUL DEĞERLER A.Ş.      | INFO, IYF      | Dünya Varlık Yönetim A.Ş. Fiyat Tespit Raporu
+tssd 1382372 2025-01-17 | İNFO YATIRIM MENKUL DEĞERLER A.Ş.      | INFO, IYF      | Dünya Varlık Yönetim A.Ş. Tasarruf Sahiplerine Satış Duyurusu
+tssd 1389104 2025-02-04 | GÜLER YATIRIM HOLDİNG A.Ş.             | GLRYH          | Kullanılmayan Rüçhan Haklarının Birincil Piyasada Satışına İlişkin TSSD Hk.
+tssd 1406821 2025-03-14 | BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCA | BNTAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1430055 2025-04-28 | TÜRKİYE KALKINMA VE YATIRIM BANKASI A. | KLN, KLNMA     | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1430644 2025-04-29 | KATMERCİLER ARAÇ ÜSTÜ EKİPMAN SANAYİ V | KATMR          | Kullanılmayan Rüçhan Hakkı Tutarı ve Hak Kullanım Tarihlerine İlişkin Açıklama - Tasarruf Sahiplerine Satış Duyurusu
+tssd 1433039 2025-05-02 | BEŞİKTAŞ FUTBOL YATIRIMLARI SANAYİ VE  | BJKAS          | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul Birincil Piyasa'da Satışı
+tssd 1433279 2025-05-05 | HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKL | HDFGS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1441045 2025-05-22 | BOSCH FREN SİSTEMLERİ SANAYİ VE TİCARE | BFREN          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1441844 2025-05-26 | DENGE YATIRIM HOLDİNG A.Ş.             | DENGE          | Tasarruf Sahiplerine satış Duyurusu
+tssd 1442730 2025-05-28 | FORMET METAL VE CAM SANAYİ A.Ş.        | FORMT          | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul Birincil Piyasa'da Satışı
+tssd 1443078 2025-05-29 | DARDANEL ÖNENTAŞ GIDA SANAYİ A.Ş.      | DARDL          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 1452254 2025-06-26 | KRON TEKNOLOJİ A.Ş.                    | KRONT          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1455893 2025-07-04 | TRABZONSPOR SPORTİF YATIRIM VE FUTBOL  | TSPOR          | Bedelli Sermaye Artırımından Kalan Payların Satışına İlişkin Tasarruf Sahiplerine Satış Duyurusu.
+tssd 1463921 2025-07-16 | FENERBAHÇE FUTBOL A.Ş.                 | FENER          | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul'da Satışı Hk.
+tssd 1464007 2025-07-16 | FENERBAHÇE FUTBOL A.Ş.                 | FENER          | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul'da Satışı Hk.
+tssd 1465284 2025-07-22 | GALATASARAY SPORTİF SINAİ VE TİCARİ YA | GSRAY          | Tasarruf Sahiplerine Satış Duyurusu Hakkında
+tssd 1465925 2025-07-24 | PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A. | PEKGY          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1465963 2025-07-24 | PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A. | PEKGY          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1474709 2025-08-08 | ÇELİK HALAT VE TEL SANAYİİ A.Ş.        | CELHA          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1475562 2025-08-11 | KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A | KRGYO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1477439 2025-08-13 | SÖNMEZ PAMUKLU SANAYİİ A.Ş.            | SNPAM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1486755 2025-09-05 | ETİLER GIDA VE TİCARİ YATIRIMLAR SANAY | ETILR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1488152 2025-09-08 | SÖKTAŞ TEKSTİL SANAYİ VE TİCARET A.Ş.  | SKTAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1489284 2025-09-12 | TÜRKER PROJE GAYRİMENKUL VE YATIRIM GE | TURGG          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1491260 2025-09-19 | ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE | ARZUM          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1512157 2025-11-06 | TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.    | TEHOL          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1517242 2025-11-17 | SELVA GIDA SANAYİ A.Ş.                 | SELVA          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 1523529 2025-12-05 | SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.     | SEKUR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1529247 2025-12-24 | İZMİR FIRÇA SANAYİ VE TİCARET A.Ş.     | IZFAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1529388 2025-12-24 | KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHEN | KONTR          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1532842 2026-01-05 | YÜKSELEN ÇELİK A.Ş.                    | YKSLN          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1541572 2026-01-13 | BİRLİK MENSUCAT TİCARET VE SANAYİ İŞLE | BRMEN          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1541961 2026-01-14 | BİRLİK MENSUCAT TİCARET VE SANAYİ İŞLE | BRMEN          | Tasarruf Sahiplerine Satış Duyurusu-Düzeltme
+tssd 1544551 2026-01-19 | DİTAŞ DOĞAN YEDEK PARÇA İMALAT VE TEKN | DITAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1544988 2026-01-20 | FENERBAHÇE FUTBOL A.Ş.                 | FENER          | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul'da Satışı Hk.
+tssd 1556033 2026-02-12 | FRİGO-PAK GIDA MADDELERİ SANAYİ VE TİC | FRIGO          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1557557 2026-02-17 | ALNUS YATIRIM MENKUL DEĞERLER A.Ş.     | ALNUS, ANC     | MİSH Dekorasyon Sanayi ve Ticaret A.Ş. Tasarruf Sahiplerine Satış Duyurusu
+tssd 1558212 2026-02-18 | ÇAN2 TERMİK A.Ş.                       | CANTE          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1558217 2026-02-18 | UŞAK SERAMİK SANAYİ A.Ş.               | USAK           | Yeni Pay Alma Haklarının Kullanılması Sonrasında Kalan Payların Borsa İstanbul Birincil Piyasa'da Satışı
+tssd 1559561 2026-02-20 | KENT GIDA MADDELERİ SANAYİİ VE TİCARET | KENT           | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1560191 2026-02-23 | KENT GIDA MADDELERİ SANAYİİ VE TİCARET | KENT           | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1567105 2026-03-06 | MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A. | MRGYO          | Yeni pay alma haklarının kullanılmasından sonra kalan payların Borsa İstanbul Birincil Piyasada satışına ilişkin duyuru
+tssd 1572207 2026-03-13 | MARTI OTEL İŞLETMELERİ A.Ş.            | MARTI          | Yeni pay alma haklarının kullanılmasından sonra kalan payların Borsa İstanbul Birincil Piyasada satışına ilişkin duyuru
+tssd 1594109 2026-04-16 | QNB FİNANSAL KİRALAMA A.Ş.             | QNBFK          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1617540 2026-06-16 | IC ENTERRA YENİLENEBİLİR ENERJİ A.Ş.   | ENTRA          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1620105 2026-06-24 | İHLAS HOLDİNG A.Ş.                     | IHLAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1620209 2026-06-24 | İHLAS HOLDİNG A.Ş.                     | IHLAS          | Tasarruf Sahiplerine Satış Duyurusu
+tssd 1636735 2026-07-25 | TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.    | TSK, TSKB      | Bewen Enerji A.Ş.'nin Tasarruf Sahiplerine Satış Duyurusu
+ftr  1636741 2026-07-25 | TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.    | TSK, TSKB      | Bewen Enerji A.Ş.'nin Fiyat Tespit Raporu
+tssd 1645024 2026-08-07 | ŞEKER FİNANSAL KİRALAMA A.Ş.           | SEKFK          | Tasarruf Sahiplerine Satış Tarihleri Hk.
+tssd 1651926 2026-08-18 | KARSU TEKSTİL SANAYİİ VE TİCARET A.Ş.  | KRTEK          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 1653505 2026-08-20 | CVK MADEN İŞLETMELERİ SANAYİ VE TİCARE | CVKMD          | Tasarruf Sahiplerine Satış Duyurusu Hk.
+tssd 1693696 2026-11-06 | ŞEKERBANK T.A.Ş.                       | SEK, SKBNK     | Tasarruf Sahiplerine Satış Tarihleri Hk.

@@ -1,0 +1,172 @@
+
+DERHL  DERLUKS YATIRIM HOLDING          2021-04-01 market N  tokens ['DERLUKS']
+   bulletin: {'name': 'DERLUKS YATIRIM HOLDING', 'date': '2021-04-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(7.79), 'lower_limit': np.float64(7.02), 'upper_limit': np.float64(8.56), 'open': np.float64(7.99), 'low': np.float64(7.8), 'high': np.float64(8.05), 'close': np.float64(7.9), 'best_bid': np.float64(7.89), 'best_ask': np.float64(7.9), 'volume_tl': np.float64(4851805.93), 'volume_shares': np.int64(613264), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2021-04-01'}
+   no offering disclosure with a name token in the 75 days
+
+OLMK   MONDI OLMUKSAN KAGIT VE AMBALAJ  2021-07-01 market T  tokens ['MONDI', 'OLMUKSAN']
+   bulletin: {'name': 'MONDI OLMUKSAN KAGIT VE AMBALAJ', 'date': '2021-07-01', 'market': 'T', 'method': 'SI', 'reference_price': np.float64(6.98), 'lower_limit': np.float64(6.29), 'upper_limit': np.float64(7.67), 'open': np.float64(6.97), 'low': np.float64(6.96), 'high': np.float64(7.48), 'close': np.float64(7.45), 'best_bid': np.float64(7.43), 'best_ask': np.float64(7.45), 'volume_tl': np.float64(2410531.5), 'volume_shares': np.int64(334075), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2021-07-01'}
+   no offering disclosure with a name token in the 75 days
+
+KGYO   KORAY GMYO                       2021-07-01 market N  tokens ['KORAY', 'GMYO']
+   bulletin: {'name': 'KORAY GMYO', 'date': '2021-07-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(5.43), 'lower_limit': np.float64(4.89), 'upper_limit': np.float64(5.97), 'open': np.float64(5.44), 'low': np.float64(5.44), 'high': np.float64(5.97), 'close': np.float64(5.97), 'best_bid': np.float64(5.97), 'best_ask': np.float64(0.0), 'volume_tl': np.float64(4532893.33), 'volume_shares': np.int64(764230), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2021-07-01'}
+   izahname   940755 2021-06-07 | VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. | Şirketimiz Bedelli Sermaye Artırımına İlişkin SPK Tarafından Onaylanan İzahname Hakkında
+   tssd       943948 2021-06-24 | VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. | Tasarruf Sahiplerine Satış Duyurusu
+
+AGESA  AGESA HAYAT EMEKLILIK            2021-08-02 market Z  tokens ['AGESA']
+   bulletin: {'name': 'AGESA HAYAT EMEKLILIK', 'date': '2021-08-02', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(18.2), 'lower_limit': np.float64(16.38), 'upper_limit': np.float64(20.02), 'open': np.float64(18.24), 'low': np.float64(18.03), 'high': np.float64(18.5), 'close': np.float64(18.05), 'best_bid': np.float64(18.04), 'best_ask': np.float64(18.1), 'volume_tl': np.float64(749595.51), 'volume_shares': np.int64(41226), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2021-08-02'}
+   no offering disclosure with a name token in the 75 days
+
+TETMT  TETAMAT GIDA                     2021-11-01 market T  tokens ['TETAMAT']
+   bulletin: {'name': 'TETAMAT GIDA', 'date': '2021-11-01', 'market': 'T', 'method': 'SI', 'reference_price': np.float64(192.2), 'lower_limit': np.float64(173.0), 'upper_limit': np.float64(211.4), 'open': np.float64(192.2), 'low': np.float64(183.5), 'high': np.float64(197.9), 'close': np.float64(186.5), 'best_bid': np.float64(185.8), 'best_ask': np.float64(186.5), 'volume_tl': np.float64(1846999.2), 'volume_shares': np.int64(9822), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2021-11-01'}
+   no offering disclosure with a name token in the 75 days
+
+DGNMO  DOGANLAR MOBILYA                 2022-01-03 market N  tokens ['DOGANLAR']
+   bulletin: {'name': 'DOGANLAR MOBILYA', 'date': '2022-01-03', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(2.04), 'lower_limit': np.float64(1.84), 'upper_limit': np.float64(2.24), 'open': np.float64(2.05), 'low': np.float64(2.03), 'high': np.float64(2.11), 'close': np.float64(2.08), 'best_bid': np.float64(2.08), 'best_ask': np.float64(2.09), 'volume_tl': np.float64(18482512.59), 'volume_shares': np.int64(8931727), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2022-01-03'}
+   no offering disclosure with a name token in the 75 days
+
+OTTO   OTTO HOLDING                     2022-01-03 market W  tokens ['OTTO']
+   bulletin: {'name': 'OTTO HOLDING', 'date': '2022-01-03', 'market': 'W', 'method': 'TF', 'reference_price': np.float64(36.7), 'lower_limit': np.float64(33.04), 'upper_limit': np.float64(40.36), 'open': np.float64(36.7), 'low': np.float64(36.7), 'high': np.float64(38.7), 'close': np.float64(38.7), 'best_bid': np.float64(38.7), 'best_ask': np.float64(39.0), 'volume_tl': np.float64(856279.82), 'volume_shares': np.int64(22284), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2022-01-03'}
+   no offering disclosure with a name token in the 75 days
+
+ERCB   ERCIYAS CELIK BORU               2022-01-13 market Z  tokens ['ERCIYAS']
+   bulletin: {'name': 'ERCIYAS CELIK BORU', 'date': '2022-01-13', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(nan), 'lower_limit': np.float64(nan), 'upper_limit': np.float64(nan), 'open': np.float64(59.8), 'low': np.float64(56.85), 'high': np.float64(60.35), 'close': np.float64(58.6), 'best_bid': np.float64(58.55), 'best_ask': np.float64(58.6), 'volume_tl': np.float64(31706666.1), 'volume_shares': np.int64(539591), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2022-01-13'}
+   no offering disclosure with a name token in the 75 days
+
+IZINV  IZ YATIRIM HOLDING               2022-05-05 market N  tokens []
+   bulletin: {'name': 'IZ YATIRIM HOLDING', 'date': '2022-05-05', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(19.75), 'lower_limit': np.float64(17.78), 'upper_limit': np.float64(21.72), 'open': np.float64(19.0), 'low': np.float64(19.0), 'high': np.float64(20.2), 'close': np.float64(19.72), 'best_bid': np.float64(19.7), 'best_ask': np.float64(19.72), 'volume_tl': np.float64(2305164.34), 'volume_shares': np.int64(117396), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2022-05-05'}
+   no offering disclosure with a name token in the 75 days
+
+KUVVA  KUVVA GIDA                       2022-09-01 market W  tokens ['KUVVA']
+   bulletin: {'name': 'KUVVA GIDA', 'date': '2022-09-01', 'market': 'W', 'method': 'TF', 'reference_price': np.float64(39.38), 'lower_limit': np.float64(35.46), 'upper_limit': np.float64(43.3), 'open': np.float64(39.38), 'low': np.float64(39.38), 'high': np.float64(40.4), 'close': np.float64(40.4), 'best_bid': np.float64(40.18), 'best_ask': np.float64(40.4), 'volume_tl': np.float64(1864658.58), 'volume_shares': np.int64(46471), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2022-09-01'}
+   no offering disclosure with a name token in the 75 days
+
+ZEDUR  ZEDUR ENERJI                     2022-10-03 market W  tokens ['ZEDUR']
+   bulletin: {'name': 'ZEDUR ENERJI', 'date': '2022-10-03', 'market': 'W', 'method': 'TF', 'reference_price': np.float64(24.7), 'lower_limit': np.float64(22.24), 'upper_limit': np.float64(27.16), 'open': np.float64(24.5), 'low': np.float64(22.24), 'high': np.float64(24.5), 'close': np.float64(22.24), 'best_bid': np.float64(0.0), 'best_ask': np.float64(22.24), 'volume_tl': np.float64(2205438.56), 'volume_shares': np.int64(97194), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2022-10-03'}
+   no offering disclosure with a name token in the 75 days
+
+MNDTR  MONDI TURKEY                     2022-11-01 market Z  tokens ['MONDI']
+   bulletin: {'name': 'MONDI TURKEY', 'date': '2022-11-01', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(22.88), 'lower_limit': np.float64(20.6), 'upper_limit': np.float64(25.16), 'open': np.float64(22.84), 'low': np.float64(22.7), 'high': np.float64(22.98), 'close': np.float64(22.84), 'best_bid': np.float64(22.84), 'best_ask': np.float64(22.86), 'volume_tl': np.float64(45074072.3), 'volume_shares': np.int64(1973993), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2022-11-01'}
+   no offering disclosure with a name token in the 75 days
+
+INGRM  INGRAM BILISIM                   2023-06-01 market N  tokens ['INGRAM']
+   bulletin: {'name': 'INGRAM BILISIM', 'date': '2023-06-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(319.0), 'lower_limit': np.float64(287.1), 'upper_limit': np.float64(350.9), 'open': np.float64(319.0), 'low': np.float64(314.6), 'high': np.float64(325.1), 'close': np.float64(315.0), 'best_bid': np.float64(315.0), 'best_ask': np.float64(316.9), 'volume_tl': np.float64(1836233.9), 'volume_shares': np.int64(5778), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2023-06-01'}
+   no offering disclosure with a name token in the 75 days
+
+ICUGS  ICU GIRISIM                      2023-07-03 market T  tokens ['ICU']
+   bulletin: {'name': 'ICU GIRISIM', 'date': '2023-07-03', 'market': 'T', 'method': 'SI', 'reference_price': np.float64(6.82), 'lower_limit': np.float64(6.14), 'upper_limit': np.float64(7.5), 'open': np.float64(6.82), 'low': np.float64(6.45), 'high': np.float64(7.5), 'close': np.float64(7.5), 'best_bid': np.float64(7.5), 'best_ask': np.float64(0.0), 'volume_tl': np.float64(16431467.09), 'volume_shares': np.int64(2242956), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2023-07-03'}
+   no offering disclosure with a name token in the 75 days
+
+LRSHO  LORAS HOLDING                    2023-11-01 market N  tokens ['LORAS']
+   bulletin: {'name': 'LORAS HOLDING', 'date': '2023-11-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(3.63), 'lower_limit': np.float64(3.27), 'upper_limit': np.float64(3.99), 'open': np.float64(3.68), 'low': np.float64(3.5), 'high': np.float64(3.72), 'close': np.float64(3.71), 'best_bid': np.float64(3.7), 'best_ask': np.float64(3.71), 'volume_tl': np.float64(49113880.74), 'volume_shares': np.int64(13656167), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2023-11-01'}
+   no offering disclosure with a name token in the 75 days
+
+SKYLP  SKYALP FINANSAL TEKNOLOJILER     2024-03-01 market N  tokens ['SKYALP', 'TEKNOLOJILER']
+   bulletin: {'name': 'SKYALP FINANSAL TEKNOLOJILER', 'date': '2024-03-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(203.9), 'lower_limit': np.float64(183.6), 'upper_limit': np.float64(224.2), 'open': np.float64(203.9), 'low': np.float64(194.2), 'high': np.float64(210.0), 'close': np.float64(195.5), 'best_bid': np.float64(195.5), 'best_ask': np.float64(196.4), 'volume_tl': np.float64(67845796.8), 'volume_shares': np.int64(339920), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-03-01'}
+   izahname   1246457 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname
+   izahname   1246463 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname
+   izahname   1246465 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname
+   izahname   1246467 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname
+   izahname   1246477 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname Ekleri
+   izahname   1246484 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname Ekleri
+   izahname   1246486 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname Ekleri
+   izahname   1246488 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname Ekleri
+   izahname   1246489 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname Ekleri
+   izahname   1246491 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname Ekleri
+   izahname   1246493 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin İzahname Ekleri
+   izahname   1246496 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış
+   tssd       1246502 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Tasarruf Sahiplerine Satış
+   ftr        1246503 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu ekte y
+   ftr        1246536 2024-02-02 | HALK YATIRIM MENKUL DEĞERLER A.Ş. | Pasifik Donanım ve Yazılım Bilgi Teknolojileri A.Ş. Paylarının Halka Arzına İlişkin Fiyat Tespit Raporu
+
+PEHOL  PERA YATIRIM HOLDING             2024-06-03 market N  tokens ['PERA']
+   bulletin: {'name': 'PERA YATIRIM HOLDING', 'date': '2024-06-03', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(25.0), 'lower_limit': np.float64(22.5), 'upper_limit': np.float64(27.5), 'open': np.float64(25.2), 'low': np.float64(25.2), 'high': np.float64(27.5), 'close': np.float64(26.7), 'best_bid': np.float64(26.68), 'best_ask': np.float64(26.7), 'volume_tl': np.float64(184418071.46), 'volume_shares': np.int64(6899872), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-06-03'}
+   no offering disclosure with a name token in the 75 days
+
+INTEK  INNOSA TEKNOLOJI                 2024-08-01 market S  tokens ['INNOSA']
+   bulletin: {'name': 'INNOSA TEKNOLOJI', 'date': '2024-08-01', 'market': 'S', 'method': 'TF', 'reference_price': np.float64(698.0), 'lower_limit': np.float64(628.5), 'upper_limit': np.float64(767.5), 'open': np.float64(690.0), 'low': np.float64(673.0), 'high': np.float64(690.0), 'close': np.float64(690.0), 'best_bid': np.float64(689.5), 'best_ask': np.float64(690.0), 'volume_tl': np.float64(5158161.0), 'volume_shares': np.int64(7511), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-08-01'}
+   no offering disclosure with a name token in the 75 days
+
+LYDHO  LYDIA HOLDING                    2024-08-01 market Z  tokens ['LYDIA']
+   bulletin: {'name': 'LYDIA HOLDING', 'date': '2024-08-01', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(128.8), 'lower_limit': np.float64(116.0), 'upper_limit': np.float64(141.6), 'open': np.float64(130.0), 'low': np.float64(130.0), 'high': np.float64(141.6), 'close': np.float64(141.6), 'best_bid': np.float64(141.6), 'best_ask': np.float64(0.0), 'volume_tl': np.float64(193055472.4), 'volume_shares': np.int64(1375648), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-08-01'}
+   no offering disclosure with a name token in the 75 days
+
+LYDYE  LYDIA YESIL ENERJI               2024-10-01 market T  tokens ['LYDIA', 'YESIL']
+   bulletin: {'name': 'LYDIA YESIL ENERJI', 'date': '2024-10-01', 'market': 'T', 'method': 'SI', 'reference_price': np.float64(9600.0), 'lower_limit': np.float64(8640.0), 'upper_limit': np.float64(10560.0), 'open': np.float64(9602.5), 'low': np.float64(9602.5), 'high': np.float64(10560.0), 'close': np.float64(10560.0), 'best_bid': np.float64(10560.0), 'best_ask': np.float64(0.0), 'volume_tl': np.float64(28456322.5), 'volume_shares': np.int64(2708), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-10-01'}
+   izahname   1329644 2024-09-03 | YEŞİL YATIRIM HOLDİNG A.Ş. | SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN İZAHNAME
+   izahname   1329645 2024-09-03 | YEŞİL YATIRIM HOLDİNG A.Ş. | SERMAYE PİYASASI KURULU TARAFINDAN ONAYLANAN İZAHNAME
+
+GRTHO  GRAINTURK HOLDING                2024-10-01 market Z  tokens ['GRAINTURK']
+   bulletin: {'name': 'GRAINTURK HOLDING', 'date': '2024-10-01', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(108.0), 'lower_limit': np.float64(97.2), 'upper_limit': np.float64(118.8), 'open': np.float64(108.1), 'low': np.float64(99.2), 'high': np.float64(112.8), 'close': np.float64(112.0), 'best_bid': np.float64(110.0), 'best_ask': np.float64(112.0), 'volume_tl': np.float64(36843547.1), 'volume_shares': np.int64(349105), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-10-01'}
+   no offering disclosure with a name token in the 75 days
+
+QNBTR  QNB BANK                         2024-11-01 market S  tokens ['QNB']
+   bulletin: {'name': 'QNB BANK', 'date': '2024-11-01', 'market': 'S', 'method': 'TF', 'reference_price': np.float64(288.0), 'lower_limit': np.float64(259.25), 'upper_limit': np.float64(316.75), 'open': np.float64(288.0), 'low': np.float64(284.25), 'high': np.float64(288.0), 'close': np.float64(284.25), 'best_bid': np.float64(284.25), 'best_ask': np.float64(284.75), 'volume_tl': np.float64(1416021.75), 'volume_shares': np.int64(4973), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-11-01'}
+   no offering disclosure with a name token in the 75 days
+
+QNBFK  QNB FINANSAL KIRALAMA            2024-12-02 market S  tokens ['QNB']
+   bulletin: {'name': 'QNB FINANSAL KIRALAMA', 'date': '2024-12-02', 'market': 'S', 'method': 'TF', 'reference_price': np.float64(90.6), 'lower_limit': np.float64(81.55), 'upper_limit': np.float64(99.65), 'open': np.float64(90.6), 'low': np.float64(89.55), 'high': np.float64(90.6), 'close': np.float64(89.55), 'best_bid': np.float64(89.5), 'best_ask': np.float64(89.55), 'volume_tl': np.float64(1515018.7), 'volume_shares': np.int64(16734), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2024-12-02'}
+   no offering disclosure with a name token in the 75 days
+
+RUZYE  RUZY MADENCILIK VE ENERJI        2025-04-02 market N  tokens ['RUZY']
+   bulletin: {'name': 'RUZY MADENCILIK VE ENERJI', 'date': '2025-04-02', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(7.25), 'lower_limit': np.float64(6.53), 'upper_limit': np.float64(7.97), 'open': np.float64(7.3), 'low': np.float64(7.3), 'high': np.float64(7.97), 'close': np.float64(7.97), 'best_bid': np.float64(7.97), 'best_ask': np.float64(0.0), 'volume_tl': np.float64(23866441.24), 'volume_shares': np.int64(3008367), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-04-02'}
+   no offering disclosure with a name token in the 75 days
+
+A1YEN  A1 YENILENEBILIR ENERJI          2025-05-02 market N  tokens []
+   bulletin: {'name': 'A1 YENILENEBILIR ENERJI', 'date': '2025-05-02', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(32.46), 'lower_limit': np.float64(29.22), 'upper_limit': np.float64(35.7), 'open': np.float64(34.4), 'low': np.float64(32.7), 'high': np.float64(35.7), 'close': np.float64(33.32), 'best_bid': np.float64(33.3), 'best_ask': np.float64(33.32), 'volume_tl': np.float64(443498446.96), 'volume_shares': np.int64(12791063), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-05-02'}
+   no offering disclosure with a name token in the 75 days
+
+BESLR  BESLER GIDA                      2025-06-02 market Z  tokens ['BESLER']
+   bulletin: {'name': 'BESLER GIDA', 'date': '2025-06-02', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(14.11), 'lower_limit': np.float64(12.7), 'upper_limit': np.float64(15.52), 'open': np.float64(14.99), 'low': np.float64(13.82), 'high': np.float64(14.99), 'close': np.float64(13.94), 'best_bid': np.float64(13.93), 'best_ask': np.float64(13.94), 'volume_tl': np.float64(24096800.64), 'volume_shares': np.int64(1698854), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-06-02'}
+   no offering disclosure with a name token in the 75 days
+
+TEHOL  TERA YATIRIM TEK. HOL.           2025-08-01 market N  tokens ['TERA']
+   bulletin: {'name': 'TERA YATIRIM TEK. HOL.', 'date': '2025-08-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(17.81), 'lower_limit': np.float64(16.03), 'upper_limit': np.float64(19.59), 'open': np.float64(17.9), 'low': np.float64(17.61), 'high': np.float64(19.59), 'close': np.float64(19.59), 'best_bid': np.float64(19.58), 'best_ask': np.float64(19.59), 'volume_tl': np.float64(2230076615.07), 'volume_shares': np.int64(115872820), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-08-01'}
+   no offering disclosure with a name token in the 75 days
+
+TRHOL  TERA FINANSAL YAT. HOL.          2025-09-01 market T  tokens ['TERA']
+   bulletin: {'name': 'TERA FINANSAL YAT. HOL.', 'date': '2025-09-01', 'market': 'T', 'method': 'SI', 'reference_price': np.float64(255.0), 'lower_limit': np.float64(229.5), 'upper_limit': np.float64(280.5), 'open': np.float64(256.75), 'low': np.float64(256.75), 'high': np.float64(280.5), 'close': np.float64(280.5), 'best_bid': np.float64(280.25), 'best_ask': np.float64(280.5), 'volume_tl': np.float64(205776933.75), 'volume_shares': np.int64(753641), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-09-01'}
+   no offering disclosure with a name token in the 75 days
+
+MARMR  MARMARA HOLDING                  2025-09-16 market N  tokens ['MARMARA']
+   bulletin: {'name': 'MARMARA HOLDING', 'date': '2025-09-16', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(nan), 'lower_limit': np.float64(nan), 'upper_limit': np.float64(nan), 'open': np.float64(1.5), 'low': np.float64(1.46), 'high': np.float64(1.65), 'close': np.float64(1.65), 'best_bid': np.float64(1.65), 'best_ask': np.float64(1.67), 'volume_tl': np.float64(353059807.74), 'volume_shares': np.int64(215936096), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-09-16'}
+   no offering disclosure with a name token in the 75 days
+
+BLUME  BLUME METAL KIMYA                2025-10-01 market N  tokens ['BLUME']
+   bulletin: {'name': 'BLUME METAL KIMYA', 'date': '2025-10-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(65.45), 'lower_limit': np.float64(58.95), 'upper_limit': np.float64(71.95), 'open': np.float64(61.8), 'low': np.float64(60.0), 'high': np.float64(70.75), 'close': np.float64(63.0), 'best_bid': np.float64(63.0), 'best_ask': np.float64(63.1), 'volume_tl': np.float64(489669571.35), 'volume_shares': np.int64(7250556), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-10-01'}
+   no offering disclosure with a name token in the 75 days
+
+DUNYH  DUNYA HOLDING                    2025-10-01 market T  tokens ['DUNYA']
+   bulletin: {'name': 'DUNYA HOLDING', 'date': '2025-10-01', 'market': 'T', 'method': 'SI', 'reference_price': np.float64(74.6), 'lower_limit': np.float64(67.15), 'upper_limit': np.float64(82.05), 'open': np.float64(78.0), 'low': np.float64(78.0), 'high': np.float64(82.05), 'close': np.float64(82.05), 'best_bid': np.float64(82.05), 'best_ask': np.float64(0.0), 'volume_tl': np.float64(12289097.1), 'volume_shares': np.int64(150901), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-10-01'}
+   no offering disclosure with a name token in the 75 days
+
+EFOR   EFOR YATIRIM                     2025-11-03 market Z  tokens ['EFOR']
+   bulletin: {'name': 'EFOR YATIRIM', 'date': '2025-11-03', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(141.8), 'lower_limit': np.float64(127.7), 'upper_limit': np.float64(155.9), 'open': np.float64(142.6), 'low': np.float64(140.6), 'high': np.float64(149.0), 'close': np.float64(143.8), 'best_bid': np.float64(143.0), 'best_ask': np.float64(143.8), 'volume_tl': np.float64(49178796.1), 'volume_shares': np.int64(342772), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-11-03'}
+   no offering disclosure with a name token in the 75 days
+
+BIGTK  BIG MEDYA TEKNOLOJI              2025-11-03 market N  tokens ['BIG']
+   bulletin: {'name': 'BIG MEDYA TEKNOLOJI', 'date': '2025-11-03', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(510.0), 'lower_limit': np.float64(459.0), 'upper_limit': np.float64(561.0), 'open': np.float64(515.5), 'low': np.float64(459.0), 'high': np.float64(515.5), 'close': np.float64(459.0), 'best_bid': np.float64(0.0), 'best_ask': np.float64(459.0), 'volume_tl': np.float64(92245191.0), 'volume_shares': np.int64(197091), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-11-03'}
+   no offering disclosure with a name token in the 75 days
+
+TRMET  TR ANADOLU METAL MADENCILIK      2025-11-24 market Z  tokens ['ANADOLU']
+   bulletin: {'name': 'TR ANADOLU METAL MADENCILIK', 'date': '2025-11-24', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(102.5), 'lower_limit': np.float64(92.25), 'upper_limit': np.float64(112.7), 'open': np.float64(102.1), 'low': np.float64(95.35), 'high': np.float64(102.4), 'close': np.float64(97.2), 'best_bid': np.float64(97.2), 'best_ask': np.float64(97.25), 'volume_tl': np.float64(686322266.85), 'volume_shares': np.int64(6990880), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-11-24'}
+   no offering disclosure with a name token in the 75 days
+
+TRENJ  TR DOGAL ENERJI                  2025-11-24 market Z  tokens []
+   bulletin: {'name': 'TR DOGAL ENERJI', 'date': '2025-11-24', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(81.65), 'lower_limit': np.float64(73.5), 'upper_limit': np.float64(89.8), 'open': np.float64(82.05), 'low': np.float64(75.2), 'high': np.float64(83.9), 'close': np.float64(75.45), 'best_bid': np.float64(75.45), 'best_ask': np.float64(75.5), 'volume_tl': np.float64(467602662.1), 'volume_shares': np.int64(5973449), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-11-24'}
+   no offering disclosure with a name token in the 75 days
+
+TRALT  TURK ALTIN ISLETMELERI           2025-11-24 market Z  tokens ['ALTIN']
+   bulletin: {'name': 'TURK ALTIN ISLETMELERI', 'date': '2025-11-24', 'market': 'Z', 'method': 'SI', 'reference_price': np.float64(40.0), 'lower_limit': np.float64(36.0), 'upper_limit': np.float64(44.0), 'open': np.float64(40.04), 'low': np.float64(37.2), 'high': np.float64(40.18), 'close': np.float64(37.52), 'best_bid': np.float64(37.52), 'best_ask': np.float64(37.6), 'volume_tl': np.float64(4498429637.04), 'volume_shares': np.int64(116633738), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2025-11-24'}
+   no offering disclosure with a name token in the 75 days
+
+GATEG  GATE GROUP TEKNOLOJI             2026-02-02 market W  tokens ['GATE']
+   bulletin: {'name': 'GATE GROUP TEKNOLOJI', 'date': '2026-02-02', 'market': 'W', 'method': 'TF', 'reference_price': np.float64(344.75), 'lower_limit': np.float64(310.5), 'upper_limit': np.float64(379.0), 'open': np.float64(310.5), 'low': np.float64(310.5), 'high': np.float64(345.0), 'close': np.float64(345.0), 'best_bid': np.float64(344.25), 'best_ask': np.float64(345.0), 'volume_tl': np.float64(19019510.0), 'volume_shares': np.int64(56370), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2026-02-02'}
+   no offering disclosure with a name token in the 75 days
+
+ENPRA  ENPARA BANK                      2026-04-07 market S  tokens ['ENPARA']
+   bulletin: {'name': 'ENPARA BANK', 'date': '2026-04-07', 'market': 'S', 'method': 'TF', 'reference_price': np.float64(nan), 'lower_limit': np.float64(nan), 'upper_limit': np.float64(nan), 'open': np.float64(190.0), 'low': np.float64(171.0), 'high': np.float64(190.0), 'close': np.float64(171.0), 'best_bid': np.float64(170.0), 'best_ask': np.float64(171.0), 'volume_tl': np.float64(298999941.0), 'volume_shares': np.int64(1601056), 'gross_settlement': np.int64(1), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2026-04-07'}
+   no offering disclosure with a name token in the 75 days
+
+USHOL  US YATIRIM HOLDING               2026-09-01 market N  tokens []
+   bulletin: {'name': 'US YATIRIM HOLDING', 'date': '2026-09-01', 'market': 'N', 'method': 'SI', 'reference_price': np.float64(82.55), 'lower_limit': np.float64(74.3), 'upper_limit': np.float64(90.8), 'open': np.float64(84.35), 'low': np.float64(82.6), 'high': np.float64(90.8), 'close': np.float64(85.45), 'best_bid': np.float64(85.25), 'best_ask': np.float64(85.45), 'volume_tl': np.float64(87070390.25), 'volume_shares': np.int64(996653), 'gross_settlement': np.int64(0), 'halt': np.int64(0), 'is_new_code': np.True_, 'earliest_in_panel': '2026-09-01'}
+   no offering disclosure with a name token in the 75 days
