@@ -61,6 +61,9 @@ Decided by the author on 3 December for the IISEC version, not done in the progr
 3. **Demand before or after duplicate screening**: one definition for `d_demand_multiple`; 15 result announcements
    print both amounts (`docs/DEVIATIONS.md` E.9), about 2–2.5 hours.
 4. The IISEC text: anonymised (no author, no repository link), at most 6 pages, the final results of items 1–3.
+5. **Figure 1 in the text's typeface** (the author, 3 December): the labels of `paper/progress_report/fig_pipeline.py`
+   are in DejaVu Serif while the text is in Times; set the figure's font to Times New Roman, regenerate the PDF and
+   check that no label overlaps.
 
 ## Next steps
 
